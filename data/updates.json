@@ -1,5 +1,14 @@
 [
   {
+    "id": "latest-2026-12",
+    "date": "2026-12-05",
+    "title_en": "Early December 2026: Miami Art Week and IDFA DocLab",
+    "title_zh": "2026 年 12 月初：迈阿密艺术周与 IDFA DocLab",
+    "note_en": "Four works: Jack Butcher's Cash, banknotes that collectors made from Credits in a single day (4–5 December); 0xfff's Tall Grass (Hidden From View), released at Zero 10, Art Basel Miami Beach; Jonas Lund's Network Maintenance; and Ant Hampton's All the Downtime, which premiered at IDFA DocLab in November.",
+    "note_zh": "四件作品：Jack Butcher 的 Cash，藏家在一天之内（12 月 4 日至 5 日）用 Credits 做成的钞票；0xfff 在迈阿密海滩巴塞尔艺术展 Zero 10 单元发布的 Tall Grass (Hidden From View)；Jonas Lund 的 Network Maintenance；以及 11 月在 IDFA DocLab 首演的 Ant Hampton 的 All the Downtime。",
+    "batches": ["latest-2026-12"]
+  },
+  {
     "id": "pass5",
     "date": "2026-11-23",
     "title_en": "Autumn 2026 works and earlier works we had missed",

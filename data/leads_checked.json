@@ -352,6 +352,46 @@
   "batch": "herndon-dryhurst"
  },
  {
+  "name": "Jonas Lund, Network Maintenance (2025)",
+  "why": "Now in the gallery as jonas-lund--network-maintenance.",
+  "link": "https://network-maintenance.com/",
+  "found_via": "jonas-lund",
+  "status": "covered",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "0xfff, Tall Grass (2026)",
+  "why": "Released at Zero 10, Art Basel Miami Beach, December 2026; now in the gallery as 0xfff--tall-grass.",
+  "link": "https://0xfff.love/",
+  "found_via": "0xfff",
+  "status": "covered",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Jack Butcher, KYCM (second work built on Balance)",
+  "why": "The second work built on Balance was released on 4 December 2026 under the title Cash; now in the gallery as jack-butcher--cash.",
+  "link": "https://jack.art/exchange/story",
+  "found_via": "jack-butcher",
+  "status": "covered",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Studio Drift, Murmuring Minds (2024)",
+  "why": "Sixty self-moving blocks react to a visitor wearing a sensor (TAEX at Zero 10, December 2026). A responsive installation led by one visitor at a time; no authored rules that a group carries out.",
+  "link": "https://www.theartnewspaper.com/2026/12/02/art-basels-zero-10-sector-takes-digital-art-back-to-the-future",
+  "found_via": "seed",
+  "status": "off_topic",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Le Good Society & Harto Atelier, What Still Grows (2026)",
+  "why": "Generative edition on Solana that funds one tree per mint (Right Click Save, 27 November 2026). Collectors only mint; no rule shapes collective behaviour.",
+  "link": "https://rightclicksave.beehiiv.com/p/right-click-news-ai-exchange-hermine-bourdin-anna-ridler-linda-dounia-rebeiz-deekay-mitchell-f-chan",
+  "found_via": "seed",
+  "status": "off_topic",
+  "batch": "latest-2026-12"
+ },
+ {
   "name": "Stelarc — Ping Body (1996)",
   "why": "Muscles actuated by internet ping times; the body is moved by network data, not by participants acting under a rule.",
   "link": "https://v2.nl/works/ping-body/",

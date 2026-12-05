@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-24",
+ "generated": "2026-12-05",
  "taxonomy": {
   "fields": [
    {
@@ -631,7 +631,7 @@
    "bio_zh": "瑞典艺术家（1984 年生），创作关于权力、优化与艺术市场的系统、契约和游戏，从装有 GPS 追踪器的画作，到让股东投票决定他艺术生涯的代币。",
    "why_zh": "Lund 一再通过成文规则把关于自身创作的决定交给别人：画上的契约、代币、投票与角色扮演。",
    "discovered_via": "seed",
-   "work_count": 13
+   "work_count": 14
   },
   {
    "id": "furtherfield",
@@ -734,6 +734,24 @@
    "based_zh": "柏林，德国 / 美国",
    "discovered_via": "mat-dryhurst",
    "work_count": 3
+  },
+  {
+   "id": "ant-hampton",
+   "links": {
+    "site": "https://www.anthampton.com/",
+    "timebasededitions": "https://timebasededitions.com"
+   },
+   "connected_to": [],
+   "name": "Ant Hampton",
+   "kind": "person",
+   "role": "Artist, writer and performance maker",
+   "bio": "Ant Hampton makes performances in which the audience carry out the piece themselves by following recorded instructions, a format he calls Autoteatro; The Quiet Volume, written with Tim Etchells, is one of them. He also publishes Time Based Editions, artist's books that are read to a synchronised soundtrack, alone or in a room with others.",
+   "why": "His works have no performers on stage: a soundtrack of instructions is the whole script, and the audience following it is the whole cast.",
+   "role_zh": "艺术家、作者与表演创作者",
+   "bio_zh": "Ant Hampton 创作的演出由观众自己完成：他们按照录音里的指令行动，他把这种形式称为 Autoteatro，与 Tim Etchells 合写的 The Quiet Volume 就是其中之一。他还出版 Time Based Editions 系列艺术家书，读者跟着同步的声轨翻阅，可以独自读，也可以和一屋子人一起读。",
+   "why_zh": "他的作品台上没有演员：一条指令声轨就是全部剧本，照着做的观众就是全部演员。",
+   "discovered_via": "seed",
+   "work_count": 1
   },
   {
    "id": "kit-galloway",
@@ -1819,7 +1837,7 @@
    "bio_zh": "艺术家，Visualize Value 创始人，作品常由简单符号构成（对勾、收据、商标符号）。自 2023 年起，他常与开发者 Jalil Wahdatehagh 合作，做出一系列由藏家改变图像与供应量的版数作品。",
    "why_zh": "Checks 和 Opepen 让“烧毁合成”和“持有者自愿加入”成为被广泛模仿的协议形式；他之后的作品继续检验买家的一次选择如何改变一件共有的作品。",
    "discovered_via": "seed",
-   "work_count": 11
+   "work_count": 12
   },
   {
    "id": "damien-hirst",
@@ -3206,7 +3224,7 @@
    "bio_zh": "活跃于以太坊艺术领域的匿名艺术家与策展人，策划了合约展 World Computer Sculpture Garden（2024）。",
    "why_zh": "策划了一个本身就是智能合约、没有闭幕日期的展览，其状态随观众和艺术家的操作而改变。",
    "discovered_via": "malte-rauch",
-   "work_count": 3
+   "work_count": 4
   },
   {
    "id": "protocol-institute",
@@ -6774,6 +6792,51 @@
    "added": "2026-11-23"
   },
   {
+   "id": "ant-hampton--all-the-downtime",
+   "creator_ids": [
+    "ant-hampton"
+   ],
+   "title": "All the Downtime",
+   "year": 2026,
+   "field": "score",
+   "sub": "public-instructions",
+   "also": [
+    "social"
+   ],
+   "mechanisms": [
+    "instruction",
+    "participation"
+   ],
+   "substrate": "text",
+   "kind": "artwork",
+   "description": "A performance without actors: each audience member is handed a photobook and turns its pages to a soundtrack of narration, sound and instructions. The AI-generated images follow visitors on a tour of an automated distribution centre until a power cut stops the machines. It is the fourth of Hampton's Time Based Editions and had its world premiere at IDFA DocLab in November 2026.",
+   "description_zh": "一场没有演员的演出：每位观众拿到一本摄影书，跟着由旁白、声音和指令组成的声轨翻页。书中由 AI 生成的图像讲述一群访客参观自动化配送中心，直到一次停电让机器停下。这是 Hampton 的 Time Based Editions 系列第四部，2026 年 11 月在 IDFA DocLab 全球首演。",
+   "idea_en": "Give everyone the same book and the same voice in their ears, and let a roomful of people turning pages in time be the performance.",
+   "idea_zh": "给每个人同一本书、同一段耳边的声音，让一屋子人同步翻页这件事本身成为演出。",
+   "protocol": "Written and edited by Ant Hampton, with visuals by Emanuele Dainotti, voice by Alice De Crais and book design by Roland Brauchli. The book is, in the producers' words, both the stage and the score: a synchronised audio track tells each person when to turn the page, where to look and what to do, for about 70 minutes. In the collective version the whole audience follows the track together in one room with a performer; in the individual version one visitor follows it alone on headphones.",
+   "protocol_zh": "由 Ant Hampton 撰写并剪辑，Emanuele Dainotti 负责图像，Alice De Crais 配音，Roland Brauchli 设计书籍。用制作方的话说，这本书既是舞台也是乐谱：一条同步的声轨告诉每个人何时翻页、看向哪里、做什么，全程约 70 分钟。集体版中，全体观众与一位表演者在同一个房间里一起跟随声轨；个人版中，一位观众戴着耳机独自跟随。",
+   "collective": "Prototypes ran as Every Second of Downtime at the Fidena festival in Bochum (May 2026) and at Noorderzon in Groningen (August 2026), where the festival's line was \"the book is the stage; you are the cast\". At IDFA DocLab the collective version was performed twice on 15 November 2026, both sold out, while the individual version ran in the exhibition from 13 to 22 November; according to DutchNews the work won the DocLab award for digital storytelling. The audience connects sound and image by handling the book, and nothing happens unless they do.",
+   "collective_zh": "作品的雏形以 Every Second of Downtime 为名，先后在波鸿的 Fidena 艺术节（2026 年 5 月）和格罗宁根的 Noorderzon 艺术节（2026 年 8 月）上演，后者的介绍语是“书是舞台，你是演员”。在 IDFA DocLab，集体版于 2026 年 11 月 15 日演出两场，均售罄；个人版于 11 月 13 日至 22 日在展览中开放。据 DutchNews 报道，作品获得 DocLab 数字叙事奖。声音与图像靠观众手中的书连接起来，他们不动，什么都不会发生。",
+   "keywords": [
+    "Ant Hampton",
+    "Time Based Editions",
+    "Autoteatro",
+    "photobook",
+    "IDFA DocLab",
+    "Noorderzon",
+    "Kanal-Centre Pompidou",
+    "Every Second of Downtime"
+   ],
+   "images": [
+    "https://my.idfa.nl/image-transforms/a11571b9-530a-4f4e-9f69-cdab5c774afa/2500.jpeg",
+    "https://kanal.b-cdn.net/sites/default/files/sparklink/a0wSm0000058bh3IAA.jpg?crop=5416%2C2834%2C0%2C388&width=1200"
+   ],
+   "source_url": "https://festival.idfa.nl/en/film/2dd6030a-753a-4d83-a661-98714977239f/all-the-downtime-(collective-experience)/",
+   "video": {},
+   "paper": {},
+   "added": "2026-12-05"
+  },
+  {
    "id": "holly-herndon--attention-guild",
    "creator_ids": [
     "holly-herndon",
@@ -6976,6 +7039,51 @@
    "source_url": "https://www.rimini-protokoll.de/website/en/project/book-a-scientist",
    "paper": {},
    "added": "2026-11-23"
+  },
+  {
+   "id": "jack-butcher--cash",
+   "creator_ids": [
+    "jack-butcher"
+   ],
+   "title": "Cash",
+   "year": 2026,
+   "field": "onchain",
+   "sub": "co-authored",
+   "also": [],
+   "mechanisms": [
+    "currency",
+    "co-authorship",
+    "time"
+   ],
+   "substrate": "ethereum",
+   "kind": "series",
+   "description": "The second work built on BALANCE, the token from Jack Butcher's Exchange: bank notes made from Credits during a single day, 4–5 December 2026. Each note carries a face, either rolled at random or drawn from a scan of its maker's own face, holds BALANCE, and prints the sum it holds as 80, 800, 8,000 or 80,000.",
+   "description_zh": "建立在 BALANCE（Jack Butcher 的 Exchange 中的代币）之上的第二件作品：在 2026 年 12 月 4 日至 5 日的一天之内，用 Credits 做成的钞票。每张钞票上有一张脸，或随机生成，或由制作者扫描自己的脸绘成；钞票里存着 BALANCE，票面印出它所持有的数额：80、800、8,000 或 80,000。",
+   "idea_en": "Let collectors print the banknotes themselves, with their own faces on them, and make each note's value depend on how many others join in during the same day.",
+   "idea_zh": "让藏家自己印钞，把自己的脸印上去，并让每张钞票的面值取决于同一天里有多少人一起参与。",
+   "protocol": "Written by Jack Butcher (Visualize Value) as an Ethereum contract. Notes could be made for 24 hours from 4 December 2026, 17:00 UTC, and never again. A note needs at least one Credit, which the contract keeps; Bars and BALANCE can be added, and a Bar is melted at once. Every 80 Credits put on notes form a sheet; anyone may compose a full sheet, which becomes a Statement and is released into BALANCE, each note receiving its Credits' share by rating. A note prints the largest of 80, 800, 8,000 or 80,000 BALANCE it holds; the rest is change the owner can claim, and it is paid out to the sender whenever the note changes hands. The owner may burn a note for everything in it. Credits on a last sheet short of 80 at the close go back to their notes' owners. The face is fixed when the note is made and is drawn on-chain.",
+   "protocol_zh": "由 Jack Butcher（Visualize Value）写成以太坊合约。钞票只能在 2026 年 12 月 4 日 UTC 17:00 起的 24 小时内制作，此后不再发行。每张钞票至少要放入一个 Credit，由合约收走；还可以加入 Bars 和 BALANCE，放入的 Bar 会被立即熔掉。每 80 个放进钞票的 Credit 组成一版（sheet）；任何人都可以把凑满的一版合成，它随即变成一个 Statement 并兑换为 BALANCE，各张钞票按自己 Credit 的评分分得份额。票面印出它所持有的 BALANCE 中最大的一档：80、800、8,000 或 80,000；余下的是找零，持有者可以随时领取，钞票转手时找零会付给转出的钱包。持有者可以销毁钞票，取回其中的全部数额。截止时最后一版若不满 80 个，其中的 Credit 退还给钞票的主人。脸在制作时确定，不能更改，并画在链上。",
+   "collective": "A read of the contract on 5 December 2026, about two hours after the day ended, showed 324 notes made and 745 Credits put on them. That filled 9 sheets of 80; the remaining 25 Credits sat on a tenth sheet that stayed short, so under the rules they go back to the owners of those notes. What each note could print was not known to anyone in advance: it depended on the ratings of the Credits and on how many other people put Credits on notes before the close.",
+   "collective_zh": "2026 年 12 月 5 日、这一天结束约两小时后读取合约，共制作了 324 张钞票，放入了 745 个 Credit。它们凑满了 9 版，每版 80 个；余下的 25 个落在没有凑满的第十版上，按规则退还给这些钞票的主人。每张钞票最终能印出多少，事先没有人知道：这取决于 Credit 的评分，也取决于截止前还有多少人把 Credit 放进钞票。",
+   "keywords": [
+    "Jack Butcher",
+    "Visualize Value",
+    "Cash",
+    "$BALANCE",
+    "Exchange",
+    "Credits",
+    "banknote",
+    "face scan",
+    "sheet"
+   ],
+   "images": [
+    "https://jack.art/exchange/clients/cash-share.png"
+   ],
+   "source_url": "https://jack.art/exchange/cash",
+   "contract_url": "https://etherscan.io/address/0x44Bb2740535fe14d233Ad3EE060200F9730597A5",
+   "video": {},
+   "paper": {},
+   "added": "2026-12-05"
   },
   {
    "id": "jack-butcher--credits",
@@ -7735,6 +7843,59 @@
    "video": {},
    "paper": {},
    "added": "2026-10-18"
+  },
+  {
+   "id": "0xfff--tall-grass",
+   "creator_ids": [
+    "0xfff"
+   ],
+   "title": "Tall Grass (Hidden From View)",
+   "year": 2026,
+   "field": "onchain",
+   "sub": "ownership",
+   "also": [
+    "network"
+   ],
+   "mechanisms": [
+    "constraint",
+    "participation",
+    "circulation"
+   ],
+   "substrate": "ethereum",
+   "kind": "artwork",
+   "description": "A hidden landscape on Ethereum and an edition of one hundred brass Game Boy cartridges, released at Zero 10, Art Basel Miami Beach, in December 2026. Collectors search the landscape for hidden creatures using zero-knowledge proofs, so that nobody can see where they went; each cartridge seals one creature from the artist's childhood Pokémon game that its owner can care for but never see.",
+   "description_zh": "以太坊上的一片隐藏地景，加上一百枚黄铜 Game Boy 卡带，2026 年 12 月在迈阿密海滩巴塞尔艺术展的 Zero 10 单元发布。藏家借助零知识证明在地景中寻找隐藏的生物，没有人能看到他们走过哪里；每枚卡带里封存着一只来自艺术家童年宝可梦游戏的生物，主人可以照料它，却永远看不到它。",
+   "idea_en": "Write rules under which a group can play together and verify each other's moves while every position and every possession stays hidden.",
+   "idea_zh": "写一套规则，让一群人可以一起玩、互相验证对方的行动，而每个人的位置和所持之物始终不被看见。",
+   "protocol": "Written by 0xfff as an Ethereum smart contract with zero-knowledge proofs, plus custom cartridge software. Participants move through the landscape and collect creatures by submitting proofs that their actions follow the rules, without revealing positions or paths. Each of the 100 cartridges (plus 10 artist's proofs) holds one encrypted creature; even the artist does not know which is on which. When two cartridges are connected by cable, the creatures' attributes are compared cryptographically without either being revealed, and proof of the meeting can be carried back into the landscape. The accompanying NFT can be transferred only with the cartridge's signature.",
+   "protocol_zh": "由 0xfff 写成以太坊智能合约与零知识证明，并为卡带编写了专用软件。参与者在地景中移动、收集生物时，提交的是“自己的行动符合规则”的证明，位置和路线都不公开。100 枚卡带（另有 10 枚艺术家自留版）各存一只加密的生物，连艺术家本人也不知道哪只在哪枚里。两枚卡带用连接线相连时，以密码学方式比较两只生物的属性，双方都不暴露；这次相遇的证明可以带回地景。随附的 NFT 只有凭卡带的签名才能转让。",
+   "collective": "The work was shown by Office Impart at Zero 10 from 4 to 6 December 2026, where visitors explored the landscape on modified Game Boys; cartridges had been on presale since 26 November. In the words of the project's site, the hundred creatures become known only through each other and never in themselves: whatever picture of them exists will come from owners meeting and comparing. As the gallery put it to The Art Newspaper, everybody knows you are there, but nobody knows your path.",
+   "collective_zh": "作品由 Office Impart 于 2026 年 12 月 4 日至 6 日在 Zero 10 展出，观众用改装过的 Game Boy 探索这片地景；卡带自 11 月 26 日起预售。用作品网站的话说，这一百只生物只能通过彼此被认识，而无法就其自身被认识：关于它们的任何了解，都要靠持有者相遇、比较才会出现。画廊对 The Art Newspaper 的说法是：人人都知道你在那里，却没有人知道你走过的路。",
+   "keywords": [
+    "0xfff",
+    "Tall Grass",
+    "zero-knowledge proof",
+    "secure multi-party computation",
+    "Game Boy",
+    "Pokémon Yellow",
+    "right to opacity",
+    "Office Impart",
+    "Zero 10",
+    "Art Basel Miami Beach"
+   ],
+   "images": [
+    "https://tallgrass.0xfff.love/og.jpg",
+    "https://tallgrass.0xfff.love/img/studio-cart-float-lit.jpg",
+    "https://tallgrass.0xfff.love/stills/0.webp"
+   ],
+   "paper": {
+    "url": "https://www.theartnewspaper.com/2026/12/02/art-basels-zero-10-sector-takes-digital-art-back-to-the-future",
+    "venue": "The Art Newspaper",
+    "title": "Art Basel's Zero 10 sector takes digital art back to the future"
+   },
+   "source_url": "https://tallgrass.0xfff.love/",
+   "video": {},
+   "added": "2026-12-05"
   },
   {
    "id": "peter-bauman--cerebral-samba",
@@ -9058,6 +9219,53 @@
    "paper": {},
    "also": [],
    "added": "2026-09-28"
+  },
+  {
+   "id": "jonas-lund--network-maintenance",
+   "creator_ids": [
+    "jonas-lund"
+   ],
+   "title": "Network Maintenance",
+   "year": 2025,
+   "field": "network",
+   "sub": "collective-games",
+   "also": [
+    "social"
+   ],
+   "mechanisms": [
+    "contract",
+    "time",
+    "participation"
+   ],
+   "substrate": "network",
+   "kind": "artwork",
+   "description": "A limited edition of wall-mounted devices with a screen and buttons, each a node in one shared network. Owners have to keep their device online and tend it regularly; neglect shows as decay on that device and weighs on the health of every other one.",
+   "description_zh": "一组限量的壁挂装置，各有屏幕和按钮，每一台都是同一个共享网络中的节点。持有者必须让装置保持联网并定期照料；疏于照料时，这台装置的画面会衰败，也会拖累其他所有装置的健康。",
+   "idea_en": "Make owning the work a duty of care, and make each collector's neglect visible on every other collector's wall.",
+   "idea_zh": "让“拥有作品”变成一种照料的义务，并让每位藏家的疏忽显示在其他所有藏家的墙上。",
+   "protocol": "Written by Jonas Lund as Terms of Ownership that every buyer accepts and must hand on at resale. The device must stay powered, connected to Wi-Fi and visibly installed; the owner must interact with it regularly as its display indicates, managing five resources (compute, memory, bandwidth, resonance, packages) and resolving incidents. Lack of interaction or disconnection degrades the display and may harm the whole network, which the terms define as an intended function, not a defect. A new owner inherits the device's care history. The artist commits to run the network for at least ten years; if too few devices stay active it goes dormant until enough return. Outcomes are resolved on the artist's server.",
+   "protocol_zh": "由 Jonas Lund 写成《所有权条款》，每位买家都须接受，转售时须交给下一任持有者。装置必须通电、连上 Wi-Fi 并挂在看得见的地方；持有者要按屏幕的提示定期操作，管理五种资源（算力、内存、带宽、共振、包裹）并处理故障。不操作或断网会让画面衰败，并可能损害整个网络，条款写明这是作品有意为之的功能，而非缺陷。新的持有者继承这台装置此前的照料记录。艺术家承诺网络至少运行十年；如果活跃的装置太少，网络会进入休眠，直到足够多的装置回来。结果由艺术家的服务器统一结算。",
+   "collective": "The work exists only as long as its owners keep doing their part: short visits stabilise one's own node, coordinated windows between owners build up shared reserves, and upgrades bought with collected packages make the whole network more resilient. The series now spans two generations of hardware running in the same network, and was shown by Office Impart at Zero 10, Art Basel Hong Kong, in March 2026. The size of the edition and the state of the network are not published.",
+   "collective_zh": "只有持有者持续各尽其责，作品才存在：短暂的操作稳住自己的节点，持有者之间约好的协同时段积累共享的储备，用收集到的包裹换来的升级让整个网络更有韧性。这个系列现在有两代硬件，运行在同一个网络里；2026 年 3 月由 Office Impart 在香港巴塞尔艺术展的 Zero 10 单元展出。版数和网络目前的状态没有公开。",
+   "keywords": [
+    "Jonas Lund",
+    "Network Maintenance",
+    "Terms of Ownership",
+    "care",
+    "Office Impart",
+    "Zero 10",
+    "Raspberry Pi",
+    "Berend te Linde"
+   ],
+   "images": [
+    "https://network-maintenance.com/images/device/OfficeImpart_JonasLund_MBP-3.jpg",
+    "https://network-maintenance.com/images/screenshots/01.jpg",
+    "https://network-maintenance.com/images/device/OfficeImpart_JonasLund_MBP-1.jpg"
+   ],
+   "source_url": "https://network-maintenance.com/",
+   "video": {},
+   "paper": {},
+   "added": "2026-12-05"
   },
   {
    "id": "omsk-social-club--our-br00d",
@@ -32394,6 +32602,23 @@
   ]
  },
  "updates": [
+  {
+   "id": "latest-2026-12",
+   "date": "2026-12-05",
+   "title_en": "Early December 2026: Miami Art Week and IDFA DocLab",
+   "title_zh": "2026 年 12 月初：迈阿密艺术周与 IDFA DocLab",
+   "note_en": "Four works: Jack Butcher's Cash, banknotes that collectors made from Credits in a single day (4–5 December); 0xfff's Tall Grass (Hidden From View), released at Zero 10, Art Basel Miami Beach; Jonas Lund's Network Maintenance; and Ant Hampton's All the Downtime, which premiered at IDFA DocLab in November.",
+   "note_zh": "四件作品：Jack Butcher 的 Cash，藏家在一天之内（12 月 4 日至 5 日）用 Credits 做成的钞票；0xfff 在迈阿密海滩巴塞尔艺术展 Zero 10 单元发布的 Tall Grass (Hidden From View)；Jonas Lund 的 Network Maintenance；以及 11 月在 IDFA DocLab 首演的 Ant Hampton 的 All the Downtime。",
+   "work_ids": [
+    "ant-hampton--all-the-downtime",
+    "jack-butcher--cash",
+    "0xfff--tall-grass",
+    "jonas-lund--network-maintenance"
+   ],
+   "creator_ids": [
+    "ant-hampton"
+   ]
+  },
   {
    "id": "pass5",
    "date": "2026-11-23",

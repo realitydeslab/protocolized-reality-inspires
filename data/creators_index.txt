@@ -1,4 +1,4 @@
-0xfff | 0xfff | 3 works
+0xfff | 0xfff | 4 works
 0xhaiku | 0xhaiku | 1 works
 aaron-koblin | Aaron Koblin | 6 works
 aaron-wright | Aaron Wright | 1 works
@@ -22,6 +22,7 @@ angela-walch | Angela Walch | 1 works
 anika-meier | Anika Meier | 1 works
 anil-dash | Anil Dash | 1 works
 anna-halprin | Anna Halprin | 1 works
+ant-hampton | Ant Hampton | 1 works
 anton-vidokle | Anton Vidokle | 1 works
 antoni-muntadas | Antoni Muntadas | 1 works
 aram-bartholl | Aram Bartholl | 3 works
@@ -122,7 +123,7 @@ improv-everywhere | Improv Everywhere | 2 works
 ivona-tau | Ivona Tau | 1 works
 jack-and-leigh-ruby | Jack & Leigh Ruby | 1 works
 jack-burnham | Jack Burnham | 3 works
-jack-butcher | Jack Butcher | 11 works
+jack-butcher | Jack Butcher | 12 works
 jackson-mac-low | Jackson Mac Low | 2 works
 jacob-horne | Jacob Horne | 1 works
 james-bloom | James Bloom | 1 works
@@ -138,7 +139,7 @@ john-baldessari | John Baldessari | 1 works
 john-cage | John Cage | 5 works
 john-menick | John Menick | 1 works
 jonah-brucker-cohen | Jonah Brucker-Cohen | 1 works
-jonas-lund | Jonas Lund | 13 works
+jonas-lund | Jonas Lund | 14 works
 joon-yeon-park | Joon Yeon Park | 1 works
 joseph-beuys | Joseph Beuys | 2 works
 joseph-kosuth | Joseph Kosuth | 1 works

@@ -1,5 +1,21 @@
 [
  {
+  "name": "Ant Hampton, earlier Autoteatro works and Time Based Editions (Etiquette, The Quiet Volume with Tim Etchells, Borderline Visible)",
+  "why": "Instruction-led performances carried out by the audience; The Quiet Volume and Borderline Visible are listed on his site, the latter with a collective version (IDFA DocLab special jury award 2023). Not researched in this pass.",
+  "link": "https://www.anthampton.com/menu.html",
+  "found_via": "ant-hampton",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Luke Shannon, For You (Zero 10, Art Basel Miami Beach, December 2026)",
+  "why": "Fair-goers hand over their own phones, whose feeds are steered toward one category by a feedback loop of phone, camera and scrolling device (Art Basel preview, 12 November 2026). Check whether the visitors' contributions accumulate under a stated rule.",
+  "link": "https://www.artbasel.com/stories/digital-artists-zero-10-shaping-art-basel-miami-beach-2026",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
   "name": "Scores for Meeting Otherwise, ed. Aio Frei, Franziska Koch and Irene Revell (Silver Press, November 2026)",
   "why": "Feminist history of the performance score from Pauline Oliveros onward, with newly commissioned scores; not yet published on 17 October 2026.",
   "link": "https://www.silverpress.org/products/scores-for-meeting-otherwise-edited-by-irene-revell-aio-frei-franziska-koch",
@@ -38,22 +54,6 @@
   "found_via": "christian-falsnaes",
   "status": "open",
   "batch": "pass5-leads-participatory"
- },
- {
-  "name": "Jonas Lund, Network Maintenance (2025)",
-  "why": "For the network/social batch (not on a blockchain). Limited edition of networked wall devices; terms of ownership require each owner to keep the device online and interact with it, neglect shows as decay on the device and across the whole network, which goes dormant if too few nodes stay active. Shown with Office Impart at Zero 10, Art Basel Hong Kong (March 2026) and Tokyo Jazz Club (1–8 November 2026). Verified images: https://network-maintenance.com/images/device/OfficeImpart_JonasLund_MBP-3.jpg , https://network-maintenance.com/images/screenshots/01.jpg",
-  "link": "https://network-maintenance.com/",
-  "found_via": "jonas-lund",
-  "status": "open",
-  "batch": "pass5-new-onchain-autonomous"
- },
- {
-  "name": "Jack Butcher, KYCM (second work built on Balance)",
-  "why": "Listed on jack.art/exchange/story as 'not yet announced'; rules and date to be published there and by @vvcredits. Check in the next pass.",
-  "link": "https://jack.art/exchange/story",
-  "found_via": "jack-butcher",
-  "status": "open",
-  "batch": "pass5-new-onchain-autonomous"
  },
  {
   "name": "Steve Pikelny, Free (2022)",
@@ -100,14 +100,6 @@
   "why": "Opens after this pass; no description published yet.",
   "link": "https://www.nguyenwahed.com/mint-condition",
   "found_via": "seed",
-  "status": "open",
-  "batch": "pass5-new-onchain-autonomous"
- },
- {
-  "name": "0xfff, Tall Grass (2026)",
-  "why": "Listed on 0xfff.love without link or description.",
-  "link": "https://0xfff.love/",
-  "found_via": "0xfff",
   "status": "open",
   "batch": "pass5-new-onchain-autonomous"
  },

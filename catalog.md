@@ -2,7 +2,7 @@
 
 A catalog of protocol art: works in which an artist or designer writes a protocol — instructions, a score, a contract, a game, a smart contract — that shapes what a group of people does, and that group behaviour is the work. From 1920s instructions and Fluxus scores to smart-contract art and DAOs, compiled by Reality Design Lab as idea material. Each work lists its core idea, its rules, what the collective did, and links to images, video, texts and contracts.
 
-https://protocolized.reality.design · 2026-11-24 · 314 creators · 541 works
+https://protocolized.reality.design · 2026-12-05 · 315 creators · 545 works
 
 ## How an AI assistant should use this file
 
@@ -812,6 +812,15 @@ Instructions addressed to readers, visitors and strangers, who become the perfor
 - What the collective did: Visitors and local choirs sang the songbook together in the installation designed with the architecture office sub; models trained on these sessions let the space sing back. Dryhurst says thousands of people came through the Berlin show. The work continues the method of The Call and is supported by the Kulturstiftung des Bundes 'Art & AI' fund.
 - Images: https://www.sleek-mag.com/wp-content/uploads/2026/06/2025-10-28_KW_Herndon-Dryhurst_0679-bea_Frank_Sperling_LQ.jpg https://www.kunstsammlung.de/media/Starmirror_004_%C2%A9_Achim_Kukulies.jpg https://www.kunstsammlung.de/media/Starmirror_008a_%C2%A9_Achim_Kukulies.jpg
 - Project page: https://www.kunstsammlung.de/en/exhibitions/holly-herndon-mat-dryhurst-en
+
+#### All the Downtime — Ant Hampton (2026)
+- Type: Artwork · Substrate: Text & paper · Mechanisms: Instruction & score, Open participation
+- Idea: Give everyone the same book and the same voice in their ears, and let a roomful of people turning pages in time be the performance.
+- What it is: A performance without actors: each audience member is handed a photobook and turns its pages to a soundtrack of narration, sound and instructions. The AI-generated images follow visitors on a tour of an automated distribution centre until a power cut stops the machines. It is the fourth of Hampton's Time Based Editions and had its world premiere at IDFA DocLab in November 2026.
+- Protocol: Written and edited by Ant Hampton, with visuals by Emanuele Dainotti, voice by Alice De Crais and book design by Roland Brauchli. The book is, in the producers' words, both the stage and the score: a synchronised audio track tells each person when to turn the page, where to look and what to do, for about 70 minutes. In the collective version the whole audience follows the track together in one room with a performer; in the individual version one visitor follows it alone on headphones.
+- What the collective did: Prototypes ran as Every Second of Downtime at the Fidena festival in Bochum (May 2026) and at Noorderzon in Groningen (August 2026), where the festival's line was "the book is the stage; you are the cast". At IDFA DocLab the collective version was performed twice on 15 November 2026, both sold out, while the individual version ran in the exhibition from 13 to 22 November; according to DutchNews the work won the DocLab award for digital storytelling. The audience connects sound and image by handling the book, and nothing happens unless they do.
+- Images: https://my.idfa.nl/image-transforms/a11571b9-530a-4f4e-9f69-cdab5c774afa/2500.jpeg https://kanal.b-cdn.net/sites/default/files/sparklink/a0wSm0000058bh3IAA.jpg?crop=5416%2C2834%2C0%2C388&width=1200
+- Project page: https://festival.idfa.nl/en/film/2dd6030a-753a-4d83-a661-98714977239f/all-the-downtime-(collective-experience)/
 
 #### Hooked on a Book — Rimini Protokoll (2026)
 - Type: Score & instruction set · Substrate: Text & paper · Mechanisms: Instruction & score, Open participation
@@ -2805,6 +2814,15 @@ Shared canvases, buttons and games where one simple rule meets a very large crow
 - Images: https://www.thedrive.com/wp-content/uploads/2025/05/Screenshot-2025-05-13-092520-copy.jpg?quality=85&w=2002 https://techcrunch.com/wp-content/uploads/2025/05/Screenshot-2025-05-16-at-5.29.07PM.png?w=1024
 - Project page: https://neal.fun/internet-roadtrip/
 
+#### Network Maintenance — Jonas Lund (2025)
+- Type: Artwork · Substrate: Internet & platforms · Mechanisms: Contract & certificate, Time, decay & death, Open participation
+- Idea: Make owning the work a duty of care, and make each collector's neglect visible on every other collector's wall.
+- What it is: A limited edition of wall-mounted devices with a screen and buttons, each a node in one shared network. Owners have to keep their device online and tend it regularly; neglect shows as decay on that device and weighs on the health of every other one.
+- Protocol: Written by Jonas Lund as Terms of Ownership that every buyer accepts and must hand on at resale. The device must stay powered, connected to Wi-Fi and visibly installed; the owner must interact with it regularly as its display indicates, managing five resources (compute, memory, bandwidth, resonance, packages) and resolving incidents. Lack of interaction or disconnection degrades the display and may harm the whole network, which the terms define as an intended function, not a defect. A new owner inherits the device's care history. The artist commits to run the network for at least ten years; if too few devices stay active it goes dormant until enough return. Outcomes are resolved on the artist's server.
+- What the collective did: The work exists only as long as its owners keep doing their part: short visits stabilise one's own node, coordinated windows between owners build up shared reserves, and upgrades bought with collected packages make the whole network more resilient. The series now spans two generations of hardware running in the same network, and was shown by Office Impart at Zero 10, Art Basel Hong Kong, in March 2026. The size of the edition and the state of the network are not published.
+- Images: https://network-maintenance.com/images/device/OfficeImpart_JonasLund_MBP-3.jpg https://network-maintenance.com/images/screenshots/01.jpg https://network-maintenance.com/images/device/OfficeImpart_JonasLund_MBP-1.jpg
+- Project page: https://network-maintenance.com/
+
 #### One Million Chessboards — Nolen Royalty (2025)
 - Type: Game & experiment · Substrate: Internet & platforms · Mechanisms: Open participation, Rules & constraints
 - Idea: Remove turns and ownership from chess and see what rules a crowd keeps.
@@ -3499,6 +3517,16 @@ Contracts that change what owning means: always for sale, must be passed on, die
 - Project page: https://melancholia.figure31.com/
 - Contract: https://etherscan.io/address/0x26f609Db4b517cEDEcFc9422cB85dEBd16dA883E
 
+#### Tall Grass (Hidden From View) — 0xfff (2026)
+- Type: Artwork · Substrate: Ethereum & L2s · Mechanisms: Rules & constraints, Open participation, Circulation & passing on
+- Idea: Write rules under which a group can play together and verify each other's moves while every position and every possession stays hidden.
+- What it is: A hidden landscape on Ethereum and an edition of one hundred brass Game Boy cartridges, released at Zero 10, Art Basel Miami Beach, in December 2026. Collectors search the landscape for hidden creatures using zero-knowledge proofs, so that nobody can see where they went; each cartridge seals one creature from the artist's childhood Pokémon game that its owner can care for but never see.
+- Protocol: Written by 0xfff as an Ethereum smart contract with zero-knowledge proofs, plus custom cartridge software. Participants move through the landscape and collect creatures by submitting proofs that their actions follow the rules, without revealing positions or paths. Each of the 100 cartridges (plus 10 artist's proofs) holds one encrypted creature; even the artist does not know which is on which. When two cartridges are connected by cable, the creatures' attributes are compared cryptographically without either being revealed, and proof of the meeting can be carried back into the landscape. The accompanying NFT can be transferred only with the cartridge's signature.
+- What the collective did: The work was shown by Office Impart at Zero 10 from 4 to 6 December 2026, where visitors explored the landscape on modified Game Boys; cartridges had been on presale since 26 November. In the words of the project's site, the hundred creatures become known only through each other and never in themselves: whatever picture of them exists will come from owners meeting and comparing. As the gallery put it to The Art Newspaper, everybody knows you are there, but nobody knows your path.
+- Text: https://www.theartnewspaper.com/2026/12/02/art-basels-zero-10-sector-takes-digital-art-back-to-the-future (The Art Newspaper)
+- Images: https://tallgrass.0xfff.love/og.jpg https://tallgrass.0xfff.love/img/studio-cart-float-lit.jpg https://tallgrass.0xfff.love/stills/0.webp
+- Project page: https://tallgrass.0xfff.love/
+
 ### Programmable & Co-authored Works
 
 Works whose layers, parameters or worlds are written by their holders and by the community that builds on them.
@@ -4047,6 +4075,16 @@ Works whose layers, parameters or worlds are written by their holders and by the
 - Images: https://production-cms-bucket.s3.us-east-1.amazonaws.com/final3_snowfro_33b51be92c.png https://media-proxy.artblocks.io/1/0xababababab20053426ad1c782de9ea8444358070/5004656.png https://production-cms-bucket.s3.us-east-1.amazonaws.com/gif_721defca7b.gif
 - Project page: https://www.artblocks.io/collection/sendreceive-by-snowfro
 - Contract: https://etherscan.io/address/0xababababab20053426ad1c782de9ea8444358070
+
+#### Cash — Jack Butcher (2026)
+- Type: Series & collection · Substrate: Ethereum & L2s · Mechanisms: Currency & value, Co-authorship & derivatives, Time, decay & death
+- Idea: Let collectors print the banknotes themselves, with their own faces on them, and make each note's value depend on how many others join in during the same day.
+- What it is: The second work built on BALANCE, the token from Jack Butcher's Exchange: bank notes made from Credits during a single day, 4–5 December 2026. Each note carries a face, either rolled at random or drawn from a scan of its maker's own face, holds BALANCE, and prints the sum it holds as 80, 800, 8,000 or 80,000.
+- Protocol: Written by Jack Butcher (Visualize Value) as an Ethereum contract. Notes could be made for 24 hours from 4 December 2026, 17:00 UTC, and never again. A note needs at least one Credit, which the contract keeps; Bars and BALANCE can be added, and a Bar is melted at once. Every 80 Credits put on notes form a sheet; anyone may compose a full sheet, which becomes a Statement and is released into BALANCE, each note receiving its Credits' share by rating. A note prints the largest of 80, 800, 8,000 or 80,000 BALANCE it holds; the rest is change the owner can claim, and it is paid out to the sender whenever the note changes hands. The owner may burn a note for everything in it. Credits on a last sheet short of 80 at the close go back to their notes' owners. The face is fixed when the note is made and is drawn on-chain.
+- What the collective did: A read of the contract on 5 December 2026, about two hours after the day ended, showed 324 notes made and 745 Credits put on them. That filled 9 sheets of 80; the remaining 25 Credits sat on a tenth sheet that stayed short, so under the rules they go back to the owners of those notes. What each note could print was not known to anyone in advance: it depended on the ratings of the Credits and on how many other people put Credits on notes before the close.
+- Images: https://jack.art/exchange/clients/cash-share.png
+- Project page: https://jack.art/exchange/cash
+- Contract: https://etherscan.io/address/0x44Bb2740535fe14d233Ad3EE060200F9730597A5
 
 #### Know Your Collector — Jack Butcher (2026)
 - Type: Series & collection · Substrate: Ethereum & L2s · Mechanisms: Co-authorship & derivatives, Open participation
@@ -5369,8 +5407,8 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 ## Creators
 
 - **Rhea Myers** (17) — Artist, writer and hacker. Artist, hacker and writer who has made blockchain artworks since 2011, including early smart-contract works and conceptual pieces about value and ownership. https://rhea.art/
-- **Jonas Lund** (13) — Artist. Swedish artist (born 1984) who makes systems, contracts and games about power, optimisation and the art market, from GPS-tracked paintings to a token that lets shareholders vote on his career. https://jonaslund.com
-- **Jack Butcher** (11) — Conceptual artist, founder of Visualize Value. Artist and founder of Visualize Value, known for works built from simple signs (a checkmark, a receipt, a trademark symbol). Since 2023 he has made editions whose images and supply are changed by collectors, often with developer Jalil Wahdatehagh. https://jack.art
+- **Jonas Lund** (14) — Artist. Swedish artist (born 1984) who makes systems, contracts and games about power, optimisation and the art market, from GPS-tracked paintings to a token that lets shareholders vote on his career. https://jonaslund.com
+- **Jack Butcher** (12) — Conceptual artist, founder of Visualize Value. Artist and founder of Visualize Value, known for works built from simple signs (a checkmark, a receipt, a trademark symbol). Since 2023 he has made editions whose images and supply are changed by collectors, often with developer Jalil Wahdatehagh. https://jack.art
 - **Mat Dryhurst** (11) — Artist, musician and researcher. Artist and researcher who works with Holly Herndon on AI and voice projects such as Holly+, and co-founded Spawning, which builds consent tools for AI training data.
 - **Sol LeWitt** (11) — Conceptual artist. American artist (1928–2007) and a founder of conceptual art. From 1968 he made about 1,350 wall drawings that exist as written instructions and diagrams, drawn on the wall by other people. https://www.cahiersdartinstitute.org/catalogues/sol-lewitt-wall-drawings/description
 - **Holly Herndon** (10) — Composer and artist. American composer and artist based in Berlin, with a PhD from Stanford's CCRMA. With Mat Dryhurst she makes works about AI, voice and collective training data, including PROTO, Holly+, xhairymutantx and The Call. https://holly.plus
@@ -5394,6 +5432,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Rimini Protokoll** (5) — Theatre and art collective. German-Swiss collective founded in 2000 by Helgard Haug, Stefan Kaegi and Daniel Wetzel, known for theatre made with non-professional 'experts of the everyday' and for formats in which the audience performs. https://www.rimini-protokoll.de/
 - **Snark.art** (5) — Blockchain art studio. Brooklyn technology studio founded in early 2018 by Andrey Alekhin and Misha Libman to produce blockchain-based artworks with artists; its first project was Eve Sussman's 89 Seconds Atomized. https://snark.art
 - **Steve Pikelny** (5) — Artist and programmer working with money, scams and financial instruments. Steve Pikelny (steviep) makes websites, tokens and smart contracts that borrow the forms of finance: fake ICOs, an exchange-traded fund, a prediction market, a pyramid scheme. He describes his focus as the aesthetics of money, scams and arcane financial instruments. https://steviep.xyz/
+- **0xfff** (4) — Pseudonymous artist and curator. Pseudonymous artist and curator active in Ethereum art, who curated the contract show World Computer Sculpture Garden (2024). https://www.0xfff.love/
 - **Blast Theory** (4) — Artist group (Matt Adams, Ju Row Farr, Nick Tandavanitj). Brighton-based artist group that makes interactive performances, games and apps, many of them developed with the Mixed Reality Lab at the University of Nottingham. https://www.blasttheory.co.uk
 - **Ed Fornieles** (4) — Artist. British artist (born 1983) who has lived and worked in London, Los Angeles and Montreal, known for online and live role-play works such as Dorm Daze, a Facebook performance in which participants took on the profiles of American college students.
 - **George Brecht** (4) — Artist. American artist (1926–2008), trained as a chemist, who invented the event score in John Cage's class and later lived in Germany.
@@ -5405,7 +5444,6 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Marina Abramović** (4) — Performance artist. Serbian-born performance artist working since the early 1970s with endurance, the body and the relation between performer and audience.
 - **OMSK Social Club** (4) — Artist collective. Collective that since 2017 has developed Real Game Play, a method of collective immersion and speculative world-building drawn from live-action role play; its works have been shown at Gropius Bau, HKW and HEK Basel, and it co-curated the 7th Athens Biennale in 2021. https://omsksocial.club/
 - **Ruth Catlow** (4) — Artist, curator and co-founder of Furtherfield. British artist and curator, co-founder and co-artistic director of Furtherfield, and a leading researcher of blockchain, DAOs and the arts. https://ruthcatlow.net/
-- **0xfff** (3) — Pseudonymous artist and curator. Pseudonymous artist and curator active in Ethereum art, who curated the contract show World Computer Sculpture Garden (2024). https://www.0xfff.love/
 - **Agnieszka Kurant** (3) — Conceptual artist. Artist born in Łódź, Poland, in 1978, who works with systems, sculpture and film at the meeting point of art, science and technology. She was artist in residence at MIT's Center for Art, Science & Technology (2016–18) and was commissioned in 2015 to make a project for the façade of the Solomon R. Guggenheim Museum, New York.
 - **Alison Knowles** (3) — Artist and composer. American artist (born 1933), a founding member of Fluxus, who made event scores, artist's books and sound works built from everyday materials such as food and beans.
 - **Aram Bartholl** (3) — Conceptual artist. German artist, born 1972, whose works move the internet's infrastructure into public space: USB drives in walls, offline networks, internet-café exhibitions. https://arambartholl.com/
@@ -5490,6 +5528,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Anika Meier** (1) — Curator and writer. Curator and writer on digital art who interviews artists for SLEEK magazine.
 - **Anil Dash** (1) — Technologist and writer. Technologist and writer who co-created Monegraph with Kevin McCoy at Rhizome's Seven on Seven in 2014. https://anildash.com
 - **Anna Halprin** (1) — Dancer and choreographer. American dancer and choreographer (1920–2021) who developed community dance rituals and, with Lawrence Halprin, the RSVP Cycles scoring method. https://www.annahalprin.org/
+- **Ant Hampton** (1) — Artist, writer and performance maker. Ant Hampton makes performances in which the audience carry out the piece themselves by following recorded instructions, a format he calls Autoteatro; The Quiet Volume, written with Tim Etchells, is one of them. He also publishes Time Based Editions, artist's books that are read to a synchronised soundtrack, alone or in a room with others. https://www.anthampton.com/
 - **Anton Vidokle** (1) — Artist; founder of e-flux. Russian-born artist who founded e-flux in 1998 and has organised projects such as unitednationsplaza and e-flux journal. https://www.e-flux.com/
 - **Antoni Muntadas** (1) — Media artist. Spanish artist, born 1942, whose work since the 1970s examines media, public space and censorship.
 - **BasePaint** (1) — Team behind the BasePaint daily canvas. Small team that launched BasePaint on the Base network in August 2023; its contracts were written mainly by the developer w1nt3r. Every day strangers paint one shared pixel canvas that is then sold as an open edition. https://basepaint.xyz

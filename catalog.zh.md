@@ -2,7 +2,7 @@
 
 协议艺术作品目录：艺术家或设计师写下一个协议——指令、乐谱、契约、游戏或智能合约——它塑造一群人的行为，而这群人的行为就是作品。从 1920 年代的指令、激浪派乐谱，到智能合约艺术与 DAO，由 Reality Design Lab 整理，作为灵感素材。每件作品都列出核心想法、规则、群体做了什么，以及图片、视频、文本和合约链接。
 
-https://protocolized.reality.design · 2026-11-24 · 314 位创作者 · 541 件作品
+https://protocolized.reality.design · 2026-12-05 · 315 位创作者 · 545 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -812,6 +812,15 @@ https://protocolized.reality.design · 2026-11-24 · 314 位创作者 · 541 件
 - 群体做了什么: 观众和本地合唱团在与建筑事务所 sub 合作设计的装置里一起演唱歌本；用这些录音训练出的模型让空间把歌声唱回来。Dryhurst 说柏林展有成千上万人到访。这件作品延续了 The Call 的方法，获德国联邦文化基金会“艺术与 AI”项目资助。
 - 图片: https://www.sleek-mag.com/wp-content/uploads/2026/06/2025-10-28_KW_Herndon-Dryhurst_0679-bea_Frank_Sperling_LQ.jpg https://www.kunstsammlung.de/media/Starmirror_004_%C2%A9_Achim_Kukulies.jpg https://www.kunstsammlung.de/media/Starmirror_008a_%C2%A9_Achim_Kukulies.jpg
 - 项目主页: https://www.kunstsammlung.de/en/exhibitions/holly-herndon-mat-dryhurst-en
+
+#### All the Downtime — Ant Hampton (2026)
+- 类型: 艺术作品 · 载体: 文本与纸面 · 机制: 指令与乐谱, 开放参与
+- 核心想法: 给每个人同一本书、同一段耳边的声音，让一屋子人同步翻页这件事本身成为演出。
+- 作品内容: 一场没有演员的演出：每位观众拿到一本摄影书，跟着由旁白、声音和指令组成的声轨翻页。书中由 AI 生成的图像讲述一群访客参观自动化配送中心，直到一次停电让机器停下。这是 Hampton 的 Time Based Editions 系列第四部，2026 年 11 月在 IDFA DocLab 全球首演。
+- 协议: 由 Ant Hampton 撰写并剪辑，Emanuele Dainotti 负责图像，Alice De Crais 配音，Roland Brauchli 设计书籍。用制作方的话说，这本书既是舞台也是乐谱：一条同步的声轨告诉每个人何时翻页、看向哪里、做什么，全程约 70 分钟。集体版中，全体观众与一位表演者在同一个房间里一起跟随声轨；个人版中，一位观众戴着耳机独自跟随。
+- 群体做了什么: 作品的雏形以 Every Second of Downtime 为名，先后在波鸿的 Fidena 艺术节（2026 年 5 月）和格罗宁根的 Noorderzon 艺术节（2026 年 8 月）上演，后者的介绍语是“书是舞台，你是演员”。在 IDFA DocLab，集体版于 2026 年 11 月 15 日演出两场，均售罄；个人版于 11 月 13 日至 22 日在展览中开放。据 DutchNews 报道，作品获得 DocLab 数字叙事奖。声音与图像靠观众手中的书连接起来，他们不动，什么都不会发生。
+- 图片: https://my.idfa.nl/image-transforms/a11571b9-530a-4f4e-9f69-cdab5c774afa/2500.jpeg https://kanal.b-cdn.net/sites/default/files/sparklink/a0wSm0000058bh3IAA.jpg?crop=5416%2C2834%2C0%2C388&width=1200
+- 项目主页: https://festival.idfa.nl/en/film/2dd6030a-753a-4d83-a661-98714977239f/all-the-downtime-(collective-experience)/
 
 #### Hooked on a Book — Rimini Protokoll (2026)
 - 类型: 乐谱与指令集 · 载体: 文本与纸面 · 机制: 指令与乐谱, 开放参与
@@ -2805,6 +2814,15 @@ https://protocolized.reality.design · 2026-11-24 · 314 位创作者 · 541 件
 - 图片: https://www.thedrive.com/wp-content/uploads/2025/05/Screenshot-2025-05-13-092520-copy.jpg?quality=85&w=2002 https://techcrunch.com/wp-content/uploads/2025/05/Screenshot-2025-05-16-at-5.29.07PM.png?w=1024
 - 项目主页: https://neal.fun/internet-roadtrip/
 
+#### Network Maintenance — Jonas Lund (2025)
+- 类型: 艺术作品 · 载体: 互联网与平台 · 机制: 契约与证书, 时间、衰变与死亡, 开放参与
+- 核心想法: 让“拥有作品”变成一种照料的义务，并让每位藏家的疏忽显示在其他所有藏家的墙上。
+- 作品内容: 一组限量的壁挂装置，各有屏幕和按钮，每一台都是同一个共享网络中的节点。持有者必须让装置保持联网并定期照料；疏于照料时，这台装置的画面会衰败，也会拖累其他所有装置的健康。
+- 协议: 由 Jonas Lund 写成《所有权条款》，每位买家都须接受，转售时须交给下一任持有者。装置必须通电、连上 Wi-Fi 并挂在看得见的地方；持有者要按屏幕的提示定期操作，管理五种资源（算力、内存、带宽、共振、包裹）并处理故障。不操作或断网会让画面衰败，并可能损害整个网络，条款写明这是作品有意为之的功能，而非缺陷。新的持有者继承这台装置此前的照料记录。艺术家承诺网络至少运行十年；如果活跃的装置太少，网络会进入休眠，直到足够多的装置回来。结果由艺术家的服务器统一结算。
+- 群体做了什么: 只有持有者持续各尽其责，作品才存在：短暂的操作稳住自己的节点，持有者之间约好的协同时段积累共享的储备，用收集到的包裹换来的升级让整个网络更有韧性。这个系列现在有两代硬件，运行在同一个网络里；2026 年 3 月由 Office Impart 在香港巴塞尔艺术展的 Zero 10 单元展出。版数和网络目前的状态没有公开。
+- 图片: https://network-maintenance.com/images/device/OfficeImpart_JonasLund_MBP-3.jpg https://network-maintenance.com/images/screenshots/01.jpg https://network-maintenance.com/images/device/OfficeImpart_JonasLund_MBP-1.jpg
+- 项目主页: https://network-maintenance.com/
+
 #### One Million Chessboards — Nolen Royalty (2025)
 - 类型: 游戏与实验 · 载体: 互联网与平台 · 机制: 开放参与, 规则与约束
 - 核心想法: 拿掉国际象棋的回合和归属，看看人群还会保留哪些规则。
@@ -3499,6 +3517,16 @@ https://protocolized.reality.design · 2026-11-24 · 314 位创作者 · 541 件
 - 项目主页: https://melancholia.figure31.com/
 - 合约: https://etherscan.io/address/0x26f609Db4b517cEDEcFc9422cB85dEBd16dA883E
 
+#### Tall Grass (Hidden From View) — 0xfff (2026)
+- 类型: 艺术作品 · 载体: 以太坊与二层网络 · 机制: 规则与约束, 开放参与, 流转与传递
+- 核心想法: 写一套规则，让一群人可以一起玩、互相验证对方的行动，而每个人的位置和所持之物始终不被看见。
+- 作品内容: 以太坊上的一片隐藏地景，加上一百枚黄铜 Game Boy 卡带，2026 年 12 月在迈阿密海滩巴塞尔艺术展的 Zero 10 单元发布。藏家借助零知识证明在地景中寻找隐藏的生物，没有人能看到他们走过哪里；每枚卡带里封存着一只来自艺术家童年宝可梦游戏的生物，主人可以照料它，却永远看不到它。
+- 协议: 由 0xfff 写成以太坊智能合约与零知识证明，并为卡带编写了专用软件。参与者在地景中移动、收集生物时，提交的是“自己的行动符合规则”的证明，位置和路线都不公开。100 枚卡带（另有 10 枚艺术家自留版）各存一只加密的生物，连艺术家本人也不知道哪只在哪枚里。两枚卡带用连接线相连时，以密码学方式比较两只生物的属性，双方都不暴露；这次相遇的证明可以带回地景。随附的 NFT 只有凭卡带的签名才能转让。
+- 群体做了什么: 作品由 Office Impart 于 2026 年 12 月 4 日至 6 日在 Zero 10 展出，观众用改装过的 Game Boy 探索这片地景；卡带自 11 月 26 日起预售。用作品网站的话说，这一百只生物只能通过彼此被认识，而无法就其自身被认识：关于它们的任何了解，都要靠持有者相遇、比较才会出现。画廊对 The Art Newspaper 的说法是：人人都知道你在那里，却没有人知道你走过的路。
+- 文本: https://www.theartnewspaper.com/2026/12/02/art-basels-zero-10-sector-takes-digital-art-back-to-the-future (The Art Newspaper)
+- 图片: https://tallgrass.0xfff.love/og.jpg https://tallgrass.0xfff.love/img/studio-cart-float-lit.jpg https://tallgrass.0xfff.love/stills/0.webp
+- 项目主页: https://tallgrass.0xfff.love/
+
 ### 可编程与共同创作的作品
 
 图层、参数或世界由持有者和在其上继续创作的社区写成的作品。
@@ -4047,6 +4075,16 @@ https://protocolized.reality.design · 2026-11-24 · 314 位创作者 · 541 件
 - 图片: https://production-cms-bucket.s3.us-east-1.amazonaws.com/final3_snowfro_33b51be92c.png https://media-proxy.artblocks.io/1/0xababababab20053426ad1c782de9ea8444358070/5004656.png https://production-cms-bucket.s3.us-east-1.amazonaws.com/gif_721defca7b.gif
 - 项目主页: https://www.artblocks.io/collection/sendreceive-by-snowfro
 - 合约: https://etherscan.io/address/0xababababab20053426ad1c782de9ea8444358070
+
+#### Cash — Jack Butcher (2026)
+- 类型: 系列与合集 · 载体: 以太坊与二层网络 · 机制: 货币与价值, 共同创作与衍生, 时间、衰变与死亡
+- 核心想法: 让藏家自己印钞，把自己的脸印上去，并让每张钞票的面值取决于同一天里有多少人一起参与。
+- 作品内容: 建立在 BALANCE（Jack Butcher 的 Exchange 中的代币）之上的第二件作品：在 2026 年 12 月 4 日至 5 日的一天之内，用 Credits 做成的钞票。每张钞票上有一张脸，或随机生成，或由制作者扫描自己的脸绘成；钞票里存着 BALANCE，票面印出它所持有的数额：80、800、8,000 或 80,000。
+- 协议: 由 Jack Butcher（Visualize Value）写成以太坊合约。钞票只能在 2026 年 12 月 4 日 UTC 17:00 起的 24 小时内制作，此后不再发行。每张钞票至少要放入一个 Credit，由合约收走；还可以加入 Bars 和 BALANCE，放入的 Bar 会被立即熔掉。每 80 个放进钞票的 Credit 组成一版（sheet）；任何人都可以把凑满的一版合成，它随即变成一个 Statement 并兑换为 BALANCE，各张钞票按自己 Credit 的评分分得份额。票面印出它所持有的 BALANCE 中最大的一档：80、800、8,000 或 80,000；余下的是找零，持有者可以随时领取，钞票转手时找零会付给转出的钱包。持有者可以销毁钞票，取回其中的全部数额。截止时最后一版若不满 80 个，其中的 Credit 退还给钞票的主人。脸在制作时确定，不能更改，并画在链上。
+- 群体做了什么: 2026 年 12 月 5 日、这一天结束约两小时后读取合约，共制作了 324 张钞票，放入了 745 个 Credit。它们凑满了 9 版，每版 80 个；余下的 25 个落在没有凑满的第十版上，按规则退还给这些钞票的主人。每张钞票最终能印出多少，事先没有人知道：这取决于 Credit 的评分，也取决于截止前还有多少人把 Credit 放进钞票。
+- 图片: https://jack.art/exchange/clients/cash-share.png
+- 项目主页: https://jack.art/exchange/cash
+- 合约: https://etherscan.io/address/0x44Bb2740535fe14d233Ad3EE060200F9730597A5
 
 #### Know Your Collector — Jack Butcher (2026)
 - 类型: 系列与合集 · 载体: 以太坊与二层网络 · 机制: 共同创作与衍生, 开放参与
@@ -5369,8 +5407,8 @@ https://protocolized.reality.design · 2026-11-24 · 314 位创作者 · 541 件
 ## 创作者
 
 - **Rhea Myers** (17) — 艺术家、作家、黑客. 艺术家、黑客与作家，自 2011 年起创作区块链艺术，包括早期的智能合约作品以及关于价值与所有权的观念作品。 https://rhea.art/
-- **Jonas Lund** (13) — 艺术家. 瑞典艺术家（1984 年生），创作关于权力、优化与艺术市场的系统、契约和游戏，从装有 GPS 追踪器的画作，到让股东投票决定他艺术生涯的代币。 https://jonaslund.com
-- **Jack Butcher** (11) — 观念艺术家，Visualize Value 创始人. 艺术家，Visualize Value 创始人，作品常由简单符号构成（对勾、收据、商标符号）。自 2023 年起，他常与开发者 Jalil Wahdatehagh 合作，做出一系列由藏家改变图像与供应量的版数作品。 https://jack.art
+- **Jonas Lund** (14) — 艺术家. 瑞典艺术家（1984 年生），创作关于权力、优化与艺术市场的系统、契约和游戏，从装有 GPS 追踪器的画作，到让股东投票决定他艺术生涯的代币。 https://jonaslund.com
+- **Jack Butcher** (12) — 观念艺术家，Visualize Value 创始人. 艺术家，Visualize Value 创始人，作品常由简单符号构成（对勾、收据、商标符号）。自 2023 年起，他常与开发者 Jalil Wahdatehagh 合作，做出一系列由藏家改变图像与供应量的版数作品。 https://jack.art
 - **Mat Dryhurst** (11) — 艺术家、音乐人、研究者. 艺术家与研究者，与 Holly Herndon 合作 Holly+ 等 AI 与声音项目，并联合创办 Spawning，为 AI 训练数据开发授权同意工具。
 - **Sol LeWitt** (11) — 观念艺术家. 美国艺术家（1928—2007），观念艺术的奠基者之一。自 1968 年起创作约 1350 件墙绘，它们以文字指令和示意图的形式存在，由他人画到墙上。 https://www.cahiersdartinstitute.org/catalogues/sol-lewitt-wall-drawings/description
 - **Holly Herndon** (10) — 作曲家、艺术家. 常驻柏林的美国作曲家与艺术家，毕业于斯坦福大学 CCRMA（博士）。她与 Mat Dryhurst 合作关于 AI、声音和集体训练数据的作品，包括 PROTO、Holly+、xhairymutantx 和 The Call。 https://holly.plus
@@ -5394,6 +5432,7 @@ https://protocolized.reality.design · 2026-11-24 · 314 位创作者 · 541 件
 - **Rimini Protokoll** (5) — 剧场与艺术团体. 德国—瑞士艺术团体，2000 年由 Helgard Haug、Stefan Kaegi 与 Daniel Wetzel 创立，以与非职业的“日常生活专家”合作的剧场，以及由观众来表演的形式闻名。 https://www.rimini-protokoll.de/
 - **Snark.art** (5) — 区块链艺术工作室. 2018 年初由 Andrey Alekhin 和 Misha Libman 在纽约布鲁克林创立的技术工作室，与艺术家合作制作基于区块链的作品；第一个项目是 Eve Sussman 的《89 Seconds Atomized》。 https://snark.art
 - **Steve Pikelny** (5) — 以金钱、骗局和金融工具为题材的艺术家与程序员. Steve Pikelny（steviep）制作网站、代币和智能合约，借用金融的各种形式：假 ICO、交易所交易基金、预测市场、金字塔骗局。他说自己关注的是金钱、骗局和冷僻金融工具的美学。 https://steviep.xyz/
+- **0xfff** (4) — 匿名艺术家与策展人. 活跃于以太坊艺术领域的匿名艺术家与策展人，策划了合约展 World Computer Sculpture Garden（2024）。 https://www.0xfff.love/
 - **Blast Theory** (4) — 艺术团体（Matt Adams、Ju Row Farr、Nick Tandavanitj）. 常驻布莱顿的艺术团体，创作互动表演、游戏和应用，许多作品与诺丁汉大学混合现实实验室合作开发。 https://www.blasttheory.co.uk
 - **Ed Fornieles** (4) — 艺术家. 英国艺术家（1983 年生），曾在伦敦、洛杉矶和蒙特利尔生活和工作，以网络与现场角色扮演作品闻名，例如 Dorm Daze：一场在 Facebook 上进行的表演，参与者扮演美国大学生的个人主页。
 - **George Brecht** (4) — 艺术家. 美国艺术家（1926—2008），原为化学家，在约翰·凯奇的课上发明了“事件乐谱”，后定居德国。
@@ -5405,7 +5444,6 @@ https://protocolized.reality.design · 2026-11-24 · 314 位创作者 · 541 件
 - **Marina Abramović** (4) — 行为艺术家. 出生于塞尔维亚的行为艺术家，自 1970 年代初起以耐力、身体以及表演者与观众的关系为创作核心。
 - **OMSK Social Club** (4) — 艺术团体. 艺术团体，自 2017 年起发展“Real Game Play”方法，一种源自真人角色扮演的集体沉浸与推想式世界构建；作品曾在 Gropius Bau、世界文化之家（HKW）和巴塞尔电子艺术之家（HEK）展出，并于 2021 年联合策划第七届雅典双年展。 https://omsksocial.club/
 - **Ruth Catlow** (4) — 艺术家、策展人，Furtherfield 联合创办人. 英国艺术家与策展人，Furtherfield 联合创办人及联合艺术总监，是区块链、DAO 与艺术领域的重要研究者。 https://ruthcatlow.net/
-- **0xfff** (3) — 匿名艺术家与策展人. 活跃于以太坊艺术领域的匿名艺术家与策展人，策划了合约展 World Computer Sculpture Garden（2024）。 https://www.0xfff.love/
 - **Agnieszka Kurant** (3) — 观念艺术家. 1978 年生于波兰罗兹的艺术家，创作涉及系统、雕塑和影像，处在艺术、科学与技术的交汇处。2016–18 年任麻省理工学院艺术、科学与技术中心驻留艺术家，2015 年受委托为纽约所罗门·R·古根海姆美术馆的外立面创作项目。
 - **Alison Knowles** (3) — 艺术家、作曲家. 美国艺术家（生于 1933 年），激浪派创始成员之一，以食物、豆子等日常材料创作事件乐谱、艺术家书和声音作品。
 - **Aram Bartholl** (3) — 观念艺术家. 德国艺术家，生于 1972 年，把互联网基础设施搬进公共空间：墙里的 U 盘、离线网络、网吧里的展览。 https://arambartholl.com/
@@ -5490,6 +5528,7 @@ https://protocolized.reality.design · 2026-11-24 · 314 位创作者 · 541 件
 - **Anika Meier** (1) — 策展人、作者. 关注数字艺术的策展人与作者，为 SLEEK 杂志采访艺术家。
 - **Anil Dash** (1) — 技术专家、作家. 技术专家与作家，2014 年在 Rhizome 的 Seven on Seven 活动中与 Kevin McCoy 共同创建 Monegraph。 https://anildash.com
 - **Anna Halprin** (1) — 舞者、编舞家. 美国舞者和编舞家（1920–2021），发展了社区舞蹈仪式，并与劳伦斯·哈尔普林一起提出“RSVP 循环”记谱方法。 https://www.annahalprin.org/
+- **Ant Hampton** (1) — 艺术家、作者与表演创作者. Ant Hampton 创作的演出由观众自己完成：他们按照录音里的指令行动，他把这种形式称为 Autoteatro，与 Tim Etchells 合写的 The Quiet Volume 就是其中之一。他还出版 Time Based Editions 系列艺术家书，读者跟着同步的声轨翻阅，可以独自读，也可以和一屋子人一起读。 https://www.anthampton.com/
 - **Anton Vidokle** (1) — 艺术家；e-flux 创始人. 出生于俄罗斯的艺术家，1998 年创立 e-flux，组织过 unitednationsplaza、e-flux journal 等项目。 https://www.e-flux.com/
 - **Antoni Muntadas** (1) — 媒体艺术家. 西班牙艺术家，生于 1942 年，自 70 年代起研究媒体、公共空间与审查。
 - **BasePaint** (1) — BasePaint 每日画布的创作团队. 2023 年 8 月在 Base 网络上推出 BasePaint 的小团队，合约主要由开发者 w1nt3r 编写。每天，陌生人共同在同一块像素画布上作画，画完后以开放版数出售。 https://basepaint.xyz
