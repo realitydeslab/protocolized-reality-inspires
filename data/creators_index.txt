@@ -46,7 +46,7 @@ carey-young | Carey Young | 1 works
 casey-pugh | Casey Pugh | 1 works
 chenoe-hart | Chenoe Hart | 1 works
 chris-milk | Chris Milk | 2 works
-christian-falsnaes | Christian Falsnaes | 6 works
+christian-falsnaes | Christian Falsnaes | 7 works
 christian-marclay | Christian Marclay | 3 works
 christian-wolff | Christian Wolff | 1 works
 cildo-meireles | Cildo Meireles | 1 works
@@ -280,7 +280,7 @@ spawning | Spawning | 3 works
 spencer-chang | Spencer Chang | 3 works
 stelarc | Stelarc | 1 works
 stephen-willats | Stephen Willats | 1 works
-steve-pikelny | Steve Pikelny | 5 works
+steve-pikelny | Steve Pikelny | 7 works
 summer-of-protocols | Summer of Protocols | 6 works
 superflex | Superflex | 6 works
 suum-cuique-labs | Suum Cuique Labs | 1 works

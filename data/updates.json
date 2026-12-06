@@ -1,5 +1,14 @@
 [
   {
+    "id": "latest-2026-12-06",
+    "date": "2026-12-06",
+    "title_en": "6 December 2026: three works from the leads queue",
+    "title_zh": "2026 年 12 月 6 日：从线索队列补入三件作品",
+    "note_en": "Three works: Christian Falsnaes's Influence (2012), in which an unprepared audience follows his orders at an art festival and a Bavarian celebration; and two contract works by Steve Pikelny, Free (2022), free tokens each locked behind its own condition, and FastCashMoneyPlus.biz (2018), a parody ICO with a real token.",
+    "note_zh": "三件作品：Christian Falsnaes 的 Influence（2012），一群毫无准备的观众在艺术节和巴伐利亚节庆上听从他的指令；以及 Steve Pikelny 的两件合约作品——Free（2022），每一枚免费代币都锁在各自的条件之后；FastCashMoneyPlus.biz（2018），一场代币是真的戏仿 ICO。",
+    "batches": ["latest-2026-12-06"]
+  },
+  {
     "id": "latest-2026-12",
     "date": "2026-12-05",
     "title_en": "Early December 2026: Miami Art Week and IDFA DocLab",

@@ -2,7 +2,7 @@
 
 协议艺术作品目录：艺术家或设计师写下一个协议——指令、乐谱、契约、游戏或智能合约——它塑造一群人的行为，而这群人的行为就是作品。从 1920 年代的指令、激浪派乐谱，到智能合约艺术与 DAO，由 Reality Design Lab 整理，作为灵感素材。每件作品都列出核心想法、规则、群体做了什么，以及图片、视频、文本和合约链接。
 
-https://protocolized.reality.design · 2026-12-05 · 315 位创作者 · 545 件作品
+https://protocolized.reality.design · 2026-12-06 · 315 位创作者 · 548 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -1558,6 +1558,16 @@ https://protocolized.reality.design · 2026-12-05 · 315 位创作者 · 545 件
 - 视频: https://www.youtube.com/watch?v=m5V2fHB2sFk
 - 项目主页: https://www.guggenheim.org/exhibition/tino-sehgal
 
+#### Influence — Christian Falsnaes (2012)
+- 类型: 艺术作品 · 载体: 身体与空间 · 机制: 指令与乐谱, 开放参与
+- 核心想法: 向一群并非来表演的人下达指令，他们跟随到什么程度，就显示出权威在现场如何运作。
+- 作品内容: Christian Falsnaes 带领一群毫无准备的观众完成一连串动作的表演，先在一个当代艺术节上，随后在巴伐利亚当地的一场节庆上；作品以一段 12 分钟的录像留存下来。
+- 协议: 艺术家直接对在场的人说话，一步一步告诉他们该做什么；观众事先没有排练，可以照做，也可以拒绝。同一套做法在两种不同的社交场合各进行一次：一个艺术节和一场巴伐利亚民俗节庆。
+- 群体做了什么: 两地的观众都做出了他要求的动作，录像记下了一群陌生人如何变成一个听令而动的整体。艺术家称这件作品探讨的是等级结构与社会动态；把两种场合放在一起看，可以看出同样的指令落在艺术圈观众和当地节庆人群身上有何不同。
+- 视频: https://www.youtube.com/watch?v=CtjR5Diz4nU
+- 图片: https://images.squarespace-cdn.com/content/v1/59a43ac09f8dceb4db9b5d52/1504368124131-C81R81Y9HKIEMXOMUI8N/christian_falsnaes_influence_1.jpg https://images.squarespace-cdn.com/content/v1/59a43ac09f8dceb4db9b5d52/1504368143550-DUL8QUVFPXG2681XW308/christian_falsnaes_influence_3.jpg
+- 项目主页: https://www.christianfalsnaes.com/influence/
+
 #### The Abramović Method — Marina Abramović (2012)
 - 类型: 乐谱与指令集 · 载体: 身体与空间 · 机制: 指令与乐谱, 开放参与, 时间、衰变与死亡
 - 核心想法: 交换角色：观众成为表演者并被观看，只靠几条关于专注的简单规则引导。
@@ -3024,6 +3034,17 @@ https://protocolized.reality.design · 2026-12-05 · 315 位创作者 · 545 件
 - 图片: https://storage.ghost.io/c/4a/16/4a16e4ac-7c9f-43c4-b46a-9b2a3e00a0e2/content/images/2024/05/_MG_0109.jpg https://assets.rcs-cdn.com/img/cefeb78f-ace3-4750-a3f9-ac0d4d0c1e88/df344ef803e1b5b3?w=1600&f=auto&sig=953f236a8db68b0fd4151579b9156be9 https://assets.rcs-cdn.com/img/242b9476-71fb-43d6-852d-ddee20a56223/2bc0ae4fa9ae87e8?w=1280&f=auto&sig=77cd541d5a38ff240db0b4b13f56c280
 - 项目主页: https://www.rightclicksave.com/article/the-aesthetic-of-a-protocol
 
+#### FastCashMoneyPlus.biz — Steve Pikelny (2018)
+- 类型: 艺术作品 · 载体: 以太坊与二层网络 · 机制: 货币与价值, 市场与交换, 时间、衰变与死亡
+- 核心想法: 把炒作、拉人头奖励和不断上涨的价格写进合约，让买家自己去分辨这是一个玩笑还是一项投资。
+- 作品内容: 一场假 ICO，代币却是真的：一个全大写、快速致富风格的网站，配有白皮书、钱包和周边商品，围绕 FastCash——一种 ERC-20 货币，从“中央银行”买入的价格每周上涨，买家拉朋友入场还能拿到奖励。
+- 协议: 由 Steve Pikelny 于 2018 年 1 月部署的以太坊合约。总量固定为一百万枚 FastCash。任何人都可以付 ETH 从合约的“银行”买入；价格自部署起按固定比例每周上涨（网站承诺每周涨 20%，持续 71 周）。买家可以登记一个简短的“路由码”来收款；买入时填写了谁的路由码作为推荐人，谁就能得到所购 FastCash 10% 的奖励。一个“中央银行家”地址可以修改代币符号、推荐奖励比例和美元锚定值。
+- 群体做了什么: 人们买入 FastCash、转发推荐链接、相互交易，配合一个自称骗局的计划演下去。作品的运作方式和它所戏仿的 ICO 热潮完全相同，因此每个买家的动机——是反讽还是投机——都藏在一模一样的交易里。Pikelny 后来把 FastCash 用作其他作品的材料，这枚代币也就继续在他的藏家之间流转。
+- 图片: https://fastcashmoneyplus.biz/d2204191420623bdc88b447397cc03bf.png
+- 项目主页: https://fastcashmoneyplus.biz
+- 合约: https://etherscan.io/address/0xca5228d1fe52d22db85e02ca305cddd9e573d752#code
+- 代码: https://github.com/scyclow/fcmp-ico
+
 #### Burn Before Reading (The Oracle of Mr. Fox) — Snark.art (2020)
 - 类型: 系列与合集 · 载体: 以太坊与二层网络 · 机制: 销毁, 供应与稀缺, 偶然与随机
 - 核心想法: 让每位持有者在“读作品”和“保住价格”之间二选一，由所有人的选择共同决定这一版数的稀缺程度。
@@ -3817,6 +3838,17 @@ https://protocolized.reality.design · 2026-12-05 · 315 位创作者 · 545 件
 - 图片: https://www.artrights.me/wp-content/uploads/2022/02/Censored-By-Pak-Announcement-Website.jpeg https://www.cryptoblogs.io/wp-content/uploads/2024/02/Pak-was-here-Website.jpg
 - 项目主页: https://www.artrights.me/en/censored-the-nft-project-by-pak-in-collaboration-with-julian-assange/
 - 合约: https://etherscan.io/address/0xDa22422592Ee3623c8d3c40Fe0059CdEcF30CA79
+
+#### Free — Steve Pikelny (2022)
+- 类型: 系列与合集 · 载体: 以太坊与二层网络 · 机制: 规则与约束, 流转与传递, 共同创作与衍生
+- 核心想法: 让免费之物的代价变成人们必须一起跳过的圈：“免费”由一条条越来越长的规则来定义。
+- 作品内容: 一组铸造免费、采用 CC0 的代币，每一件都以一句关于“自由/免费”的俗语为题（“Buy one get one free”“Free-for-all”“There's no such thing as a free lunch”）。Free 0 任何人都能领取；之后的每一件，只有满足写在各自铸造合约里的条件才能领取。
+- 协议: 由 Steve Pikelny 写成一个基础合约，每件 Free 配一个铸造合约。每次领取都需要领取人持有一枚 Free 0，而每枚 Free 0 在每件 Free 上只能用一次，用过后会作为属性记在它身上。其余条件各不相同：Free 1 上限 1,000 枚；Free 2 需要一张已经铸出过 Negative Value Certificate 的 IOU，以及一枚已经领过 Free 1 的 Free 0；Free 3 需要在规定的区块窗口内先后两次质押 ETH；Free 5 需要同时持有他在 Art Blocks 上的 CryptoGodKing、I Saw It in a Dream 和 Fake Internet Money 各一件；Free 7 需要一枚已经领过 Free 1 至 6 的 Free 0，再加另一枚同样条件的 Free 0 作“支持”；持有 Maps of Nothing 的人领不了 Free 8；Free 14 要求领取人用自己的 Instructions for Defacement 代币换走合约当下持有的那一枚；Free 19 的领取权任何人都可以指派给任何地址，被指派者只有在整整一天内没有人改派时才能领取。
+- 群体做了什么: 藏家一件一件地去满足这些条件，于是每枚 Free 0 身上都公开记着它解锁过哪些 Free。有几项条件只能靠别人才能达成：Free 7 需要另一位藏家用遍了的 Free 0；Free 14 让一枚 Instructions for Defacement 代币在一个个领取人之间传递；Free 19 变成一场争夺，任何人都可以把最近被指派者的计时清零。项目网站列出了 Free 0 至 33，以及一件附赠作品 Three Balls Grid。
+- 图片: https://steviep.xyz/free/images/0.jpg https://steviep.xyz/free/images/19.jpg
+- 项目主页: https://steviep.xyz/free
+- 合约: https://etherscan.io/address/0x30b541f1182ef19c56a39634b2fdaca5a0f2a741#code
+- 代码: https://github.com/scyclow/free
 
 #### Friendship Bracelets — Alexis André (2022)
 - 类型: 系列与合集 · 载体: 以太坊与二层网络 · 机制: 流转与传递, 指令与乐谱, 开放参与
@@ -5418,10 +5450,11 @@ https://protocolized.reality.design · 2026-12-05 · 315 位创作者 · 545 件
 - **Pak** (8) — 匿名数字艺术家、系统设计者. 匿名数字创作者，2014 年做过图像策展机器人 Archillect。2020 至 2022 年间，Pak 在 Nifty Gateway、苏富比和自建网站上接连推出一系列发售与合约：开放版数、ASH 销毁代币、Lost Poets、Merge 和 Censored。
 - **terra0** (8) — 艺术与研究小组（Paul Seidler、Paul Kolling、Max Hampshire）. 2015–2016 年由 Paul Seidler 与 Paul Kolling 在柏林艺术大学 Joachim Sauter 的新媒体课上创立，之后 Max Hampshire 加入。小组用智能合约、传感器和法律结构，让森林和植物成为经济主体。 https://terra0.org
 - **Allan Kaprow** (7) — 艺术家、教师. 美国艺术家（1927–2006），1959 年提出“偶发艺术”（happening）一词，后来转向为两人或小组编写的小规模“活动”乐谱。
+- **Christian Falsnaes** (7) — 行为艺术家. 生活在柏林的丹麦艺术家，他的表演由他本人或一段录音向观众发出的指令构成，观众随之绘画、搭建、移动和表演。 https://www.christianfalsnaes.com/
 - **Primavera De Filippi** (7) — 法学学者、艺术家. 巴黎法国国家科学研究中心（CNRS）研究员、哈佛 Berkman Klein 中心研究员，研究区块链治理，并创作了基于区块链的机械花 Plantoid 等作品。
 - **Simon de la Rouviere** (7) — 艺术家、作家、机制设计者. 软件开发者、小说作者和艺术家，参与过早期以太坊代币标准，提出了代币联合曲线（bonding curve）与策展市场。通过 Untitled Frontier 发表配有链上艺术的故事。 https://home.simondlr.com
+- **Steve Pikelny** (7) — 以金钱、骗局和金融工具为题材的艺术家与程序员. Steve Pikelny（steviep）制作网站、代币和智能合约，借用金融的各种形式：假 ICO、交易所交易基金、预测市场、金字塔骗局。他说自己关注的是金钱、骗局和冷僻金融工具的美学。 https://steviep.xyz/
 - **Aaron Koblin** (6) — 艺术家、设计师、程序员. 曾领导 Google Data Arts Team，后联合创办 VR 工作室 Within。早期作品通过 Amazon Mechanical Turk 和网页工具向成千上万人征集绘画与录音。 https://www.aaronkoblin.com/
-- **Christian Falsnaes** (6) — 行为艺术家. 生活在柏林的丹麦艺术家，他的表演由他本人或一段录音向观众发出的指令构成，观众随之绘画、搭建、移动和表演。 https://www.christianfalsnaes.com/
 - **Francis Alÿs** (6) — 艺术家. 出生于比利时，1986 年起定居墨西哥城。他以行走、行动和影像创作，常与志愿者、士兵、儿童或城市工人一同完成。 https://francisalys.com/
 - **Rafael Lozano-Hemmer** (6) — 媒体艺术家. 墨西哥裔加拿大艺术家，生于 1967 年，在公共空间制作大型互动装置，并把其中一个系列称为“关系建筑”。 https://www.lozano-hemmer.com/
 - **Summer of Protocols** (6) — 协议研究计划. 由以太坊基金会于 2022 年底委托发起的研究计划，把研究者、艺术家和工程师聚在一起跨领域研究协议，2023 至 2025 年每年举办一季。 https://summerofprotocols.com/
@@ -5431,7 +5464,6 @@ https://protocolized.reality.design · 2026-12-05 · 315 位创作者 · 545 件
 - **Nolen Royalty** (5) — 软件工程师，游戏制作者. 美国工程师，以 eieio.games 为名发布小型多人网页游戏，比如与陌生人比赛瞪眼、玩石头剪刀布。 https://eieio.games/
 - **Rimini Protokoll** (5) — 剧场与艺术团体. 德国—瑞士艺术团体，2000 年由 Helgard Haug、Stefan Kaegi 与 Daniel Wetzel 创立，以与非职业的“日常生活专家”合作的剧场，以及由观众来表演的形式闻名。 https://www.rimini-protokoll.de/
 - **Snark.art** (5) — 区块链艺术工作室. 2018 年初由 Andrey Alekhin 和 Misha Libman 在纽约布鲁克林创立的技术工作室，与艺术家合作制作基于区块链的作品；第一个项目是 Eve Sussman 的《89 Seconds Atomized》。 https://snark.art
-- **Steve Pikelny** (5) — 以金钱、骗局和金融工具为题材的艺术家与程序员. Steve Pikelny（steviep）制作网站、代币和智能合约，借用金融的各种形式：假 ICO、交易所交易基金、预测市场、金字塔骗局。他说自己关注的是金钱、骗局和冷僻金融工具的美学。 https://steviep.xyz/
 - **0xfff** (4) — 匿名艺术家与策展人. 活跃于以太坊艺术领域的匿名艺术家与策展人，策划了合约展 World Computer Sculpture Garden（2024）。 https://www.0xfff.love/
 - **Blast Theory** (4) — 艺术团体（Matt Adams、Ju Row Farr、Nick Tandavanitj）. 常驻布莱顿的艺术团体，创作互动表演、游戏和应用，许多作品与诺丁汉大学混合现实实验室合作开发。 https://www.blasttheory.co.uk
 - **Ed Fornieles** (4) — 艺术家. 英国艺术家（1983 年生），曾在伦敦、洛杉矶和蒙特利尔生活和工作，以网络与现场角色扮演作品闻名，例如 Dorm Daze：一场在 Facebook 上进行的表演，参与者扮演美国大学生的个人主页。

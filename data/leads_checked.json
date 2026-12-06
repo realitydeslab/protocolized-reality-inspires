@@ -352,6 +352,38 @@
   "batch": "herndon-dryhurst"
  },
  {
+  "name": "Christian Falsnaes, Influence (2012)",
+  "why": "christian-falsnaes--influence",
+  "link": "https://www.christianfalsnaes.com/influence/",
+  "found_via": "christian-falsnaes",
+  "status": "covered",
+  "batch": "latest-2026-12-06"
+ },
+ {
+  "name": "Steve Pikelny, Free (2022)",
+  "why": "steve-pikelny--free",
+  "link": "https://steviep.xyz/free",
+  "found_via": "steve-pikelny",
+  "status": "covered",
+  "batch": "latest-2026-12-06"
+ },
+ {
+  "name": "Steve Pikelny, FastCashMoneyPlus.biz (2018)",
+  "why": "steve-pikelny--fastcashmoneyplus",
+  "link": "https://fastcashmoneyplus.biz",
+  "found_via": "steve-pikelny",
+  "status": "covered",
+  "batch": "latest-2026-12-06"
+ },
+ {
+  "name": "Luke Shannon, For You (Zero 10, Art Basel Miami Beach, December 2026)",
+  "why": "Visitors lend their phones so a camera-and-scroller loop steers their feeds; the phone's algorithm, not the group's behaviour, makes the work.",
+  "link": "https://www.artbasel.com/stories/digital-artists-zero-10-shaping-art-basel-miami-beach-2026",
+  "found_via": "",
+  "status": "off_topic",
+  "batch": "latest-2026-12-06"
+ },
+ {
   "name": "Jonas Lund, Network Maintenance (2025)",
   "why": "Now in the gallery as jonas-lund--network-maintenance.",
   "link": "https://network-maintenance.com/",

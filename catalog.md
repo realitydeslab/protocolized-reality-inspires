@@ -2,7 +2,7 @@
 
 A catalog of protocol art: works in which an artist or designer writes a protocol — instructions, a score, a contract, a game, a smart contract — that shapes what a group of people does, and that group behaviour is the work. From 1920s instructions and Fluxus scores to smart-contract art and DAOs, compiled by Reality Design Lab as idea material. Each work lists its core idea, its rules, what the collective did, and links to images, video, texts and contracts.
 
-https://protocolized.reality.design · 2026-12-05 · 315 creators · 545 works
+https://protocolized.reality.design · 2026-12-06 · 315 creators · 548 works
 
 ## How an AI assistant should use this file
 
@@ -1558,6 +1558,16 @@ Performances where the audience's actions, bounded by the artist's rules, make t
 - Video: https://www.youtube.com/watch?v=m5V2fHB2sFk
 - Project page: https://www.guggenheim.org/exhibition/tino-sehgal
 
+#### Influence — Christian Falsnaes (2012)
+- Type: Artwork · Substrate: Bodies & space · Mechanisms: Instruction & score, Open participation
+- Idea: Give orders to a crowd that did not come to perform, and let how far they follow show how authority works in a room.
+- What it is: A performance in which Christian Falsnaes leads an unprepared audience through a series of actions, first at a contemporary art festival and then at a local Bavarian celebration; it survives as a 12-minute video.
+- Protocol: The artist addresses the people present directly and tells them what to do, step by step; the audience have not rehearsed and are free to comply or refuse. The same procedure is carried out twice, in two different social settings: an art festival and a Bavarian folk celebration.
+- What the collective did: The audiences in both places carried out the actions he called for, and the video records how a group of strangers turns into a body that moves on command. The artist describes the work as a study of hierarchical structures and social dynamics; comparing the two settings shows how the same instructions land with an art crowd and with a local festival crowd.
+- Video: https://www.youtube.com/watch?v=CtjR5Diz4nU
+- Images: https://images.squarespace-cdn.com/content/v1/59a43ac09f8dceb4db9b5d52/1504368124131-C81R81Y9HKIEMXOMUI8N/christian_falsnaes_influence_1.jpg https://images.squarespace-cdn.com/content/v1/59a43ac09f8dceb4db9b5d52/1504368143550-DUL8QUVFPXG2681XW308/christian_falsnaes_influence_3.jpg
+- Project page: https://www.christianfalsnaes.com/influence/
+
 #### The Abramović Method — Marina Abramović (2012)
 - Type: Score & instruction set · Substrate: Bodies & space · Mechanisms: Instruction & score, Open participation, Time, decay & death
 - Idea: Swap the roles: the audience performs and is watched, guided only by simple rules of attention.
@@ -3024,6 +3034,17 @@ Open editions, burning, merging and composites: the final form is set by how man
 - Images: https://storage.ghost.io/c/4a/16/4a16e4ac-7c9f-43c4-b46a-9b2a3e00a0e2/content/images/2024/05/_MG_0109.jpg https://assets.rcs-cdn.com/img/cefeb78f-ace3-4750-a3f9-ac0d4d0c1e88/df344ef803e1b5b3?w=1600&f=auto&sig=953f236a8db68b0fd4151579b9156be9 https://assets.rcs-cdn.com/img/242b9476-71fb-43d6-852d-ddee20a56223/2bc0ae4fa9ae87e8?w=1280&f=auto&sig=77cd541d5a38ff240db0b4b13f56c280
 - Project page: https://www.rightclicksave.com/article/the-aesthetic-of-a-protocol
 
+#### FastCashMoneyPlus.biz — Steve Pikelny (2018)
+- Type: Artwork · Substrate: Ethereum & L2s · Mechanisms: Currency & value, Market & exchange, Time, decay & death
+- Idea: Write the hype, the referral scheme and the rising price into a contract, and let buyers find out whether they are playing a joke or an investment.
+- What it is: A fake ICO with a real token: an all-caps get-rich-quick website, a whitepaper, a wallet and merchandise around FastCash, an ERC-20 currency whose price from the 'central bank' rises every week and whose buyers are paid a bonus for recruiting friends.
+- Protocol: An Ethereum contract deployed in January 2018 by Steve Pikelny. Supply is fixed at one million FastCash. Anyone can buy from the contract's bank by sending ETH; the price rises by a set rate each week from deployment (the site promises 20% a week for 71 weeks). Buyers can register a short 'routing code' to receive transfers, and whoever's routing code is given as a referral receives a bonus of 10% of the FastCash bought. A 'central banker' address can change the symbol, the referral rate and the dollar peg.
+- What the collective did: People bought FastCash, passed on referral links and traded it, playing along with a scheme that announces itself as a scam. The work ran on the same terms as the ICO boom it parodies, so each buyer's motive, irony or speculation, was hidden inside an identical transaction. Pikelny later used FastCash as an ingredient in other works, so the token kept circulating among his collectors.
+- Images: https://fastcashmoneyplus.biz/d2204191420623bdc88b447397cc03bf.png
+- Project page: https://fastcashmoneyplus.biz
+- Contract: https://etherscan.io/address/0xca5228d1fe52d22db85e02ca305cddd9e573d752#code
+- Code: https://github.com/scyclow/fcmp-ico
+
 #### Burn Before Reading (The Oracle of Mr. Fox) — Snark.art (2020)
 - Type: Series & collection · Substrate: Ethereum & L2s · Mechanisms: Burn & destruction, Supply & scarcity, Chance & randomness
 - Idea: Make every holder choose between reading the work and keeping its price, and let the sum of those choices set the edition's scarcity.
@@ -3817,6 +3838,17 @@ Works whose layers, parameters or worlds are written by their holders and by the
 - Images: https://www.artrights.me/wp-content/uploads/2022/02/Censored-By-Pak-Announcement-Website.jpeg https://www.cryptoblogs.io/wp-content/uploads/2024/02/Pak-was-here-Website.jpg
 - Project page: https://www.artrights.me/en/censored-the-nft-project-by-pak-in-collaboration-with-julian-assange/
 - Contract: https://etherscan.io/address/0xDa22422592Ee3623c8d3c40Fe0059CdEcF30CA79
+
+#### Free — Steve Pikelny (2022)
+- Type: Series & collection · Substrate: Ethereum & L2s · Mechanisms: Rules & constraints, Circulation & passing on, Co-authorship & derivatives
+- Idea: Make the price of a free thing the hoops people must jump through together, so that 'free' is defined by a growing list of rules.
+- What it is: A series of CC0 tokens that cost nothing to mint, each with its own title taken from a saying about freedom ("Buy one get one free", "Free-for-all", "There's no such thing as a free lunch"). Free 0 is open to anyone; every later Free can be claimed only by meeting a condition written into its own minter contract.
+- Protocol: Written by Steve Pikelny as a base contract and one minter contract per Free. Each claim needs a Free 0 the claimant owns, and each Free 0 can be used only once per Free, which is stamped onto it as an attribute. The other conditions differ: Free 1 is capped at 1,000; Free 2 needs an IOU that has already minted a Negative Value Certificate and a Free 0 that has already minted Free 1; Free 3 needs two ETH stakes made within a set window of blocks; Free 5 needs one each of his Art Blocks series CryptoGodKing, I Saw It in a Dream and Fake Internet Money; Free 7 needs a Free 0 that has minted Frees 1–6 and a second such Free 0 as 'support'; Free 8 is refused to anyone holding a Maps of Nothing; Free 14 swaps the claimant's Instructions for Defacement token for the one the contract currently holds; for Free 19 anyone can assign the right to claim to any address, and the assignee may claim only once a full day has passed with no one reassigning it.
+- What the collective did: Collectors worked through the conditions one Free at a time, so each Free 0 carries a public record of which Frees it has unlocked. Several conditions can only be met through other people: Free 7 needs a second collector's fully used Free 0, Free 14 passes a single Instructions for Defacement token from claimant to claimant, and Free 19 turns into a contest in which anyone can reset the clock on whoever was last assigned. The site lists Frees 0 to 33 and a bonus work, Three Balls Grid.
+- Images: https://steviep.xyz/free/images/0.jpg https://steviep.xyz/free/images/19.jpg
+- Project page: https://steviep.xyz/free
+- Contract: https://etherscan.io/address/0x30b541f1182ef19c56a39634b2fdaca5a0f2a741#code
+- Code: https://github.com/scyclow/free
 
 #### Friendship Bracelets — Alexis André (2022)
 - Type: Series & collection · Substrate: Ethereum & L2s · Mechanisms: Circulation & passing on, Instruction & score, Open participation
@@ -5418,10 +5450,11 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Pak** (8) — Anonymous digital artist and system designer. Anonymous digital creator who also built the image-curating bot Archillect (2014). Between 2020 and 2022 Pak released a run of sales and contracts on Nifty Gateway, Sotheby's and their own sites: open editions, the ASH burn token, Lost Poets, Merge and Censored.
 - **terra0** (8) — Art and research group (Paul Seidler, Paul Kolling, Max Hampshire). Group founded in 2015/16 by Paul Seidler and Paul Kolling in Joachim Sauter's New Media class at the Berlin University of the Arts, joined by Max Hampshire. It builds smart contracts, sensors and legal structures that let forests and plants act as economic agents. https://terra0.org
 - **Allan Kaprow** (7) — Artist and teacher. American artist (1927–2006) who coined the term 'happening' in 1959 and later moved to small, scored 'activities' for pairs and groups.
+- **Christian Falsnaes** (7) — Performance artist. Danish artist living in Berlin whose performances consist of instructions he or a recorded voice gives to the audience, who then paint, build, move and perform. https://www.christianfalsnaes.com/
 - **Primavera De Filippi** (7) — Legal scholar and artist. Researcher at the CNRS in Paris and faculty associate at Harvard's Berkman Klein Center, who studies blockchain governance and makes artworks such as the blockchain-based flower Plantoid.
 - **Simon de la Rouviere** (7) — Artist, writer and mechanism designer. Software developer, fiction writer and artist who worked on early Ethereum token standards and proposed token bonding curves and curation markets. Through Untitled Frontier he publishes stories with on-chain art. https://home.simondlr.com
+- **Steve Pikelny** (7) — Artist and programmer working with money, scams and financial instruments. Steve Pikelny (steviep) makes websites, tokens and smart contracts that borrow the forms of finance: fake ICOs, an exchange-traded fund, a prediction market, a pyramid scheme. He describes his focus as the aesthetics of money, scams and arcane financial instruments. https://steviep.xyz/
 - **Aaron Koblin** (6) — Artist, designer and programmer. Artist who led Google's Data Arts Team and later co-founded the VR studio Within. His early works used Amazon Mechanical Turk and web tools to collect drawings and recordings from thousands of people. https://www.aaronkoblin.com/
-- **Christian Falsnaes** (6) — Performance artist. Danish artist living in Berlin whose performances consist of instructions he or a recorded voice gives to the audience, who then paint, build, move and perform. https://www.christianfalsnaes.com/
 - **Francis Alÿs** (6) — Artist. Belgian-born artist who has lived in Mexico City since 1986. He works through walks, actions and films, often staged with volunteers, soldiers, children or city workers. https://francisalys.com/
 - **Rafael Lozano-Hemmer** (6) — Media artist. Mexican-Canadian artist, born 1967, who makes large interactive installations in public space; he calls a series of them 'relational architecture'. https://www.lozano-hemmer.com/
 - **Summer of Protocols** (6) — Research programme on protocols. Research programme commissioned by the Ethereum Foundation in late 2022 that brought researchers, artists and engineers together to study protocols across fields; it ran seasons from 2023 to 2025. https://summerofprotocols.com/
@@ -5431,7 +5464,6 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Nolen Royalty** (5) — Software engineer and game maker. American engineer who publishes small multiplayer web games as eieio.games, including staring contests and rock-paper-scissors with strangers. https://eieio.games/
 - **Rimini Protokoll** (5) — Theatre and art collective. German-Swiss collective founded in 2000 by Helgard Haug, Stefan Kaegi and Daniel Wetzel, known for theatre made with non-professional 'experts of the everyday' and for formats in which the audience performs. https://www.rimini-protokoll.de/
 - **Snark.art** (5) — Blockchain art studio. Brooklyn technology studio founded in early 2018 by Andrey Alekhin and Misha Libman to produce blockchain-based artworks with artists; its first project was Eve Sussman's 89 Seconds Atomized. https://snark.art
-- **Steve Pikelny** (5) — Artist and programmer working with money, scams and financial instruments. Steve Pikelny (steviep) makes websites, tokens and smart contracts that borrow the forms of finance: fake ICOs, an exchange-traded fund, a prediction market, a pyramid scheme. He describes his focus as the aesthetics of money, scams and arcane financial instruments. https://steviep.xyz/
 - **0xfff** (4) — Pseudonymous artist and curator. Pseudonymous artist and curator active in Ethereum art, who curated the contract show World Computer Sculpture Garden (2024). https://www.0xfff.love/
 - **Blast Theory** (4) — Artist group (Matt Adams, Ju Row Farr, Nick Tandavanitj). Brighton-based artist group that makes interactive performances, games and apps, many of them developed with the Mixed Reality Lab at the University of Nottingham. https://www.blasttheory.co.uk
 - **Ed Fornieles** (4) — Artist. British artist (born 1983) who has lived and worked in London, Los Angeles and Montreal, known for online and live role-play works such as Dorm Daze, a Facebook performance in which participants took on the profiles of American college students.
