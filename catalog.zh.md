@@ -2,7 +2,7 @@
 
 协议艺术作品目录：艺术家或设计师写下一个协议——指令、乐谱、契约、游戏或智能合约——它塑造一群人的行为，而这群人的行为就是作品。从 1920 年代的指令、激浪派乐谱，到智能合约艺术与 DAO，由 Reality Design Lab 整理，作为灵感素材。每件作品都列出核心想法、规则、群体做了什么，以及图片、视频、文本和合约链接。
 
-https://protocolized.reality.design · 2026-12-06 · 315 位创作者 · 548 件作品
+https://protocolized.reality.design · 2026-12-09 · 318 位创作者 · 552 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -606,6 +606,15 @@ https://protocolized.reality.design · 2026-12-06 · 315 位创作者 · 548 件
 - 图片: https://res.cloudinary.com/mplustms/image/upload/w_1000/v1645416311/v2/prod/small/005501_006000/005861_013.jpg https://camstl.org/wp-content/uploads/2018/01/Yoko-Ono_1.jpg
 - 项目主页: https://www.mplus.org.hk/en/collection/objects/play-it-by-trust-2015571/
 
+#### Zero to Infinity — Rasheed Araeen (1968)
+- 类型: 艺术作品 · 载体: 身体与空间 · 机制: 开放参与, 偶然与随机, 规则与约束
+- 核心想法: 从一个完美的网格开始，然后把它交给公众：艺术家退场之后，人们搭出的每一种排列都是这件雕塑。
+- 作品内容: 艺术家先把一批涂成鲜艳颜色的格构立方体摆成极简主义的网格，随后邀请观众打破这种对称，搭出新的组合。作品最初构想于 1968 年，至今已有十三个以上的版本，规模最大的一次是 2023 年在泰特现代美术馆涡轮大厅用了 400 个立方体。
+- 协议: 艺术家把相同的镂空格构立方体排成规整的网格（2012–13 年在泰特是 10×10 的 100 个；2023 年是红黄绿蓝四色的 400 个）。在场的任何人都可以触摸、移动、堆叠、倾斜和平衡这些立方体；没有预定的目标形态，作品在整个展期内都保持可变。
+- 群体做了什么: 各个年龄的观众把网格拆开，重新搭成塔、墙和零散的堆，所以这件雕塑每个小时都不一样；泰特称 2023 年的展出是公众持续进行的一场表演。艺术家本人的排列只存在于开幕的那一刻。
+- 图片: https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/UNIQLO_Tate_Play_Rasheed_Araeen_Zero_to_Infini.width-600.jpg
+- 项目主页: https://www.tate.org.uk/press/press-releases/uniqlo-tate-play-rasheed-araeen-opens
+
 #### A Scratch Orchestra: Draft Constitution — Cornelius Cardew (1969)
 - 类型: DAO 与组织 · 载体: 身体与空间 · 机制: 开放参与, 投票与治理, 指令与乐谱
 - 核心想法: 把乐团章程当作乐谱来写：成员资格、活动类别，以及由谁提议下一场音乐会。
@@ -652,6 +661,16 @@ https://protocolized.reality.design · 2026-12-06 · 315 位创作者 · 548 件
 - 群体做了什么: 泰特现代美术馆、洛杉矶 MAK 中心和许多其他场馆的观众都执行过这些指令，每个身体都做出一个不同的、短暂的版本；沃姆也把匿名参与者拍成摄影作品。
 - 图片: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/One_Minute_Sculpture%2C_Be_a_dog%2C_Erwin_Wurm.jpg/960px-One_Minute_Sculpture%2C_Be_a_dog%2C_Erwin_Wurm.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/One_Minute_Sculpture%2C_Hold_your_breath_and_think_of_Spinoza%2C_Erwin_Wurm.jpg/960px-One_Minute_Sculpture%2C_Hold_your_breath_and_think_of_Spinoza%2C_Erwin_Wurm.jpg https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_d3p677p.jpg
 - 项目主页: https://www.tate.org.uk/visit/tate-modern/display/performer-and-participant/erwin-wurm
+
+#### The Obliteration Room — Yayoi Kusama (2002)
+- 类型: 艺术作品 · 载体: 身体与空间 · 机制: 指令与乐谱, 开放参与, 时间、衰变与死亡
+- 核心想法: 把艺术家的标记和一个空白房间交给公众，作品就成了每一个经过的人留下的记录。
+- 作品内容: 一间家居室内，墙面、地面和每件家具都刷成白色。每位观众领到一张彩色圆点贴纸，可以随意贴在任何地方，于是在展出的几周里，房间渐渐消失在圆点之下。作品最初于 2002 年在昆士兰美术馆的亚太三年展上为儿童而作，此后多次重新布展，包括 2022 年在泰特现代美术馆。
+- 协议: 艺术家布置房间（白色家具，对应当下的家庭陈设），并规定贴纸的颜色、表面质感和尺寸。每位观众领到一张贴纸（2002 年版每张 28 枚），并被告知可以按任何图案贴在房间的任何地方；工作人员负责发放贴纸，在展期内让房间一直开放。
+- 群体做了什么: 观众（其中许多是孩子）把房间贴得密密麻麻，墙面和家具都化成一片色彩；房间只能由人群来完成，每次展出结束时的样子都不相同。在最初的版本里，孩子们还把圆点贴在自己身上，贴在外墙上草间弥生的署名之上。泰特称，几周之内，成千上万个圆点就盖满了所有能贴的表面。
+- 视频: https://www.youtube.com/watch?v=-xNzr-fJHQw
+- 图片: https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/obliteration_BIWZ0e2.width-600.png
+- 项目主页: https://www.tate.org.uk/art/artists/yayoi-kusama-8094/yayoi-kusamas-obliteration-room
 
 #### My Mummy Was Beautiful — Yoko Ono (2004)
 - 类型: 艺术作品 · 载体: 文本与纸面 · 机制: 指令与乐谱, 开放参与
@@ -764,6 +783,15 @@ https://protocolized.reality.design · 2026-12-06 · 315 位创作者 · 548 件
 - 群体做了什么: 这份乐谱最初是 Seibert 在耶鲁线上舞蹈史课上的练习，随后提供给报纸读者；文章配图是摄影师 Julieta Cervantes 与伴侣和小狗在家中表演的照片。
 - 图片: https://artdaily.cc/imagenes/2020/03/25/adance-2.jpg
 - 项目主页: https://artdaily.com/news/122049/A-dance-for-the-socially-isolated
+
+#### Mega Please Draw Freely — Ei Arakawa-Nash (2021)
+- 类型: 艺术作品 · 载体: 身体与空间 · 机制: 指令与乐谱, 开放参与, 共同创作与衍生
+- 核心想法: 把一条历史上的指令放大重演，公众的涂画就成了由成千上万只手写成的致敬。
+- 作品内容: Ei Arakawa 把吉原治良 1956 年的具体派作品 Please Draw Freely（一块任何人都可以在上面画画的板子）放大到泰特现代美术馆涡轮大厅的整片地面（2021 年 7 月 24 日至 8 月 29 日），四周是布景式的松树林；泰晤士河边还复制了一块吉原的原版画板。
+- 协议: 只有一条取自吉原的指令：请自由地画。地面铺上临时涂层，免费发放绘画材料；任何人都可以在任何地方画，也可以画在别人的痕迹之上。每天的工作坊集体制作横幅，每周一挂到天花板上；在野餐周末，由孩子带领艺术家和其他参与者跳舞，在地面上画出一个集体的圆。
+- 群体做了什么: 据泰特介绍，在六周里，成千上万的观众用涂鸦、素描和随手的线条盖满了涡轮大厅的地面，一层压着一层；悬挂的横幅和孩子们带领画出的圆，又在其上叠加了集体作品。结果是一片没有任何一个人单独画出的地面。
+- 图片: https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/uniqlo_tate_play_-_mega_please_draw_freely_ins.width-600_y90R1vQ.jpg
+- 项目主页: https://www.tate.org.uk/press/press-releases/join-living-work-art-uniqlo-tate-play-opens-tate-modern
 
 #### Exit to Protocol — Shuya Gong (2024)
 - 类型: 乐谱与指令集 · 载体: 文本与纸面 · 机制: 指令与乐谱, 开放参与
@@ -1306,6 +1334,15 @@ https://protocolized.reality.design · 2026-12-06 · 315 位创作者 · 548 件
 - 群体做了什么: 一周以各团队推想未来的趣味揭晓作结。
 - 图片: https://summerofprotocols.com/wp-content/uploads/2024/06/2024-06-05-10.44.02-jpg.webp
 - 项目主页: https://summerofprotocols.com/protocol-week
+
+#### The flooded garden — Oscar Murillo (2024)
+- 类型: 艺术作品 · 载体: 身体与空间 · 机制: 指令与乐谱, 开放参与, 共同创作与衍生
+- 核心想法: 让一群人在彼此的痕迹上反复画同一个母题——波浪，就会出现一幅不属于任何一只手的画。
+- 作品内容: 泰特现代美术馆涡轮大厅里一座由高耸画布墙围成的弧形结构（2024 年 7 月 20 日至 8 月 26 日），画布上已有此前各国观众留下的数百条手写留言和涂画；公众受邀在上面画水和波浪。完成的画布随后挂在大厅的脚手架上展出。
+- 协议: Murillo 设定画面、调色（深蓝、亮黄和粉色）和母题——取自莫奈的《睡莲》和他自己的 Surge 系列：各个年龄的观众拿起画笔，在画布上一层层画出波浪般的笔触，盖过早先的留言，也盖过彼此的痕迹。
+- 群体做了什么: 五周里，观众用相互交叠的笔触“淹没”了画布，底下的留言沉入其中，形成泰特所说的一幅规模宏大的合作绘画；画布一直在涡轮大厅展出，也有评论者追问：在这个结果里，Murillo 本人在哪里。
+- 图片: https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Oscar_Murillo_The_flooded_garden_Tate_Modern_2.width-600.jpg https://backend.artreview.com/wp-content/uploads/2024/07/ff14-UNIQLO-Tate-Play-Oscar-Murillo-The-flooded-garden.-Photo-by-Tim-Bowditch-courtesy-the-artist.-Copyright-Oscar-Murillo.-2-1230x692.jpg
+- 项目主页: https://www.tate.org.uk/press/press-releases/uniqlo-tate-play-oscar-murillo-the-flooded-garden
 
 #### CHIMERIA — Shin Hanagata (2025)
 - 类型: 艺术作品 · 载体: 身体与空间 · 机制: 规则与约束, 开放参与
@@ -5510,6 +5547,7 @@ https://protocolized.reality.design · 2026-12-06 · 315 位创作者 · 548 件
 - **Distributed Gallery** (2) — 艺术家团体. 由艺术家、木匠和黑客组成的团体，2017 年起源于一群探索以太坊的朋友；作品包括 Ready-Made Token、Chaos Machine 点唱机、One Arm Crypto Bandit 和时间锁协议 [aside]。
 - **Dom Hofmann** (2) — 软件开发者、艺术家；Vine 联合创始人. Vine 的联合创始人。2021 年他发布了由社区混编的像素艺术合集 Blitmap，以及 Loot：八千份存储在链上的冒险者装备文字清单，不附图像，也不附任何规则。 https://www.lootproject.com
 - **Earle Brown** (2) — 作曲家. 美国作曲家（1926—2002），与约翰·凯奇、莫顿·费尔德曼、克里斯蒂安·沃尔夫同属纽约乐派，以图形记谱和开放形式作品闻名。
+- **Ei Arakawa-Nash** (2) — 表演艺术家. 日裔美国酷儿表演艺术家（1977 年生于福岛），群体表演改写具体派、激浪派、偶发艺术和贾德森舞蹈剧场的传统；任教于帕萨迪纳艺术中心设计学院研究生艺术项目。
 - **Gene Kogan** (2) — 艺术家、程序员. 艺术家与程序员，长期教授面向艺术家的机器学习（ml4a），自 2019 年起主持 Abraham：一个建造自治人工艺术家的开放项目。 https://abraham.ai
 - **Guy Debord** (2) — 作家、电影人、情境主义国际创始人. 法国理论家（1931–1994），字母主义国际与情境主义国际（1957–1972）的创始人，著有《景观社会》。
 - **Hans Ulrich Obrist** (2) — 策展人. 瑞士策展人，伦敦蛇形画廊艺术总监，1993 年与克里斯蒂安·波尔坦斯基、贝尔特朗·拉维耶一起发起指令展览 do it。
@@ -5599,7 +5637,6 @@ https://protocolized.reality.design · 2026-12-06 · 315 位创作者 · 548 件
 - **Drew Austin** (1) — 作家. 2023 年首届 Summer of Protocols 的研究者。他撰写关于城市与技术的通讯 Kneeling Bus。 https://kneelingbus.net/
 - **Eduardo Kac** (1) — 远程临场与生物艺术家. 巴西裔美国艺术家，生于 1962 年，以远程临场、全息诗和生物艺术闻名，代表作包括荧光兔 GFP Bunny。 https://www.ekac.org/
 - **Egor Kraft** (1) — 艺术家、研究者. 生于圣彼得堡、在瑞典长大的艺术家，现居维也纳和东京；创作融合媒介理论、计算机科学、批判设计与电影。 http://kraft.studio/
-- **Ei Arakawa-Nash** (1) — 表演艺术家. 日裔美国酷儿表演艺术家（1977 年生于福岛），群体表演改写具体派、激浪派、偶发艺术和贾德森舞蹈剧场的传统；任教于帕萨迪纳艺术中心设计学院研究生艺术项目。
 - **ElevenYellow** (1) — 软件团体. 与 Mario Klingemann 共同开发 Botto 的软件团体，搭建了它的代币、投票与拍卖基础设施。
 - **Elliott Cost** (1) — 艺术家、网络社群组织者. 把网络当作媒介与材料来创作的艺术家和组织者；他运营 Bell Kiosk、Special Fish 和 HTML Energy，并制作小而富有诗意的网站。 https://elliott.computer/
 - **Eric Whitacre** (1) — 作曲家，指挥家. 美国作曲家与指挥家，生于 1970 年，以合唱作品和 2010 年开始的“虚拟合唱团”系列闻名。 https://ericwhitacre.com/
@@ -5693,6 +5730,7 @@ https://protocolized.reality.design · 2026-12-06 · 315 位创作者 · 548 件
 - **Olia Lialina** (1) — 网络艺术家，理论家. 俄罗斯网络艺术家与理论家，1971 年生于莫斯科，90 年代 net.art 的先驱，任教于斯图加特 Merz Akademie，并共同运营 One Terabyte of Kilobyte Age 档案。 https://art.teleportacia.org/
 - **Olivia Steiert** (1) — 研究者. 2023 年首届 Summer of Protocols 的研究者。 https://www.linkedin.com/in/olivia-steiert/
 - **Ontroerend Goed** (1) — 剧团. 设在根特的弗拉芒剧团；作品 Handle with Care 由 Alexander Devriendt、Karolien De Bleser、Samir Veen、Leonore Spee 和 Charlotte De Bruyne 共同构思。 https://ontroerendgoed.be/
+- **Oscar Murillo** (1) — 艺术家. 哥伦比亚艺术家（1986 年生），创作涵盖绘画、装置与表演，常与社群和合作者一起工作；2019 年特纳奖共同得主之一。
 - **Pablo Helguera** (1) — 艺术家与教育者. 艺术家、表演者、作家与教育者；2007 至 2020 年任纽约现代艺术博物馆成人与学术项目主任。
 - **Paul Ramírez Jonas** (1) — 艺术家. 生于加州、在洪都拉斯长大的艺术家，他的公共作品以钥匙、誓词、公开发言等公民仪式为材料。
 - **Paul Seidler** (1) — 艺术家、开发者. 德国艺术家与开发者，terra0 团体的联合创始人，编写智能合约与链上游戏，也有个人项目，如《Real Abstraction (A Line Made by Proofs)》。 https://plsdlr.net/
@@ -5705,6 +5743,7 @@ https://protocolized.reality.design · 2026-12-06 · 315 位创作者 · 548 件
 - **Rafael Fernández** (1) — 作家、研究者. 2023 年首届 Summer of Protocols 的研究者。 https://rafael.fyi/
 - **Rafael Lima** (1) — 开发者、Hic et Nunc 创始人. 来自巴西利亚的前社会科学研究者，在 Tezos 上构建了 Hic et Nunc，称之为“社会实验室”；2021 年 11 月 11 日关闭了其网站。
 - **Rare Pepe Directory** (1) — Counterparty 上的策展登记处. 自称“Rare Pepe 科学家”的团队，自 2016 年起认证用户制作、以 Counterparty 资产发行的 Pepe 卡牌，并把它们推送到 Pepe 钱包中。 http://rarepepedirectory.com
+- **Rasheed Araeen** (1) — 艺术家、作者、策展人. 1935 年生于卡拉奇，学土木工程出身，1964 年移居伦敦，是英国极简主义雕塑的先驱之一；创办期刊 Third Text，并策划了 1989 年的展览 The Other Story。
 - **Ray Johnson** (1) — 拼贴与通信艺术家. 美国艺术家（1927–1995），拼贴艺术家，纽约通信学校的创始人，这个邮件艺术网络由他从 1950 年代末一直经营到去世。 https://www.rayjohnsonestate.com/
 - **Raymond Queneau** (1) — 作家. 法国小说家、诗人（1903–1976），1960 年与弗朗索瓦·勒利奥内共同创立“潜在文学工场”（Oulipo）。
 - **Rich McDowell** (1) — 治理研究者. 2024 年 Summer of Protocols 计划的资助者。
@@ -5744,6 +5783,7 @@ https://protocolized.reality.design · 2026-12-06 · 315 位创作者 · 548 件
 - **Vera List Center for Art and Politics** (1) — 新学院下属研究中心. 纽约新学院（The New School）下属的研究与公共项目中心，以分季主题研究艺术与政治的关系。 https://www.veralistcenter.org/
 - **William Entriken** (1) — 开发者. 开发者，ERC-721 标准的主要作者，2018 年推出 Su Squares：以太坊上可个性化的 10,000 个方格。 https://tenthousandsu.com
 - **Wolfgang Staehle** (1) — 艺术家，The Thing 创办者. 德国出生、居于纽约的艺术家，生于 1950 年，1991 年创办 The Thing，后来创作长时段的网络摄像头直播作品。 https://the.thing.net/
+- **Yayoi Kusama** (1) — 艺术家. 日本艺术家（1929 年生），创作涵盖绘画、雕塑、装置和表演，自 1950 年代末起以满布的圆点、网纹和镜面无限房间为人所知。 https://yayoi-kusama.jp/
 - **Yisi Liu** (1) — 技术专家. Mask Network 联合创始人兼 CTO，中国美术学院网络社会研究所研究员；2024 年 Summer of Protocols 资助者。 https://x.com/TheYisiLiu
 - **Yuemin Huang** (1) — 设计师. 2024 年 Summer of Protocols 计划的资助者。 https://www.yueminh.com/
 - **Yves Klein** (1) — 艺术家. 法国艺术家（1928–1962），新现实主义成员，以国际克莱因蓝、《人体测量》和出售“非物质”区域著称。

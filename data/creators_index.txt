@@ -82,7 +82,7 @@ eboy | eBoy | 1 works
 ed-fornieles | Ed Fornieles | 4 works
 eduardo-kac | Eduardo Kac | 1 works
 egor-kraft | Egor Kraft | 1 works
-ei-arakawa-nash | Ei Arakawa-Nash | 1 works
+ei-arakawa-nash | Ei Arakawa-Nash | 2 works
 elevenyellow | ElevenYellow | 1 works
 elliott-cost | Elliott Cost | 1 works
 eric-whitacre | Eric Whitacre | 1 works
@@ -224,6 +224,7 @@ olia-lialina | Olia Lialina | 1 works
 olivia-steiert | Olivia Steiert | 1 works
 omsk-social-club | OMSK Social Club | 4 works
 ontroerend-goed | Ontroerend Goed | 1 works
+oscar-murillo | Oscar Murillo | 1 works
 pablo-helguera | Pablo Helguera | 1 works
 pak | Pak | 8 works
 paul-ramirez-jonas | Paul Ramírez Jonas | 1 works
@@ -241,6 +242,7 @@ rafael-fernandez | Rafael Fernández | 1 works
 rafael-lima | Rafael Lima | 1 works
 rafael-lozano-hemmer | Rafael Lozano-Hemmer | 6 works
 rare-pepe-directory | Rare Pepe Directory | 1 works
+rasheed-araeen | Rasheed Araeen | 1 works
 ray-johnson | Ray Johnson | 1 works
 raymond-queneau | Raymond Queneau | 1 works
 reddit | Reddit | 2 works
@@ -308,6 +310,7 @@ vera-list-center | Vera List Center for Art and Politics | 1 works
 walter-de-maria | Walter De Maria | 2 works
 william-entriken | William Entriken | 1 works
 wolfgang-staehle | Wolfgang Staehle | 1 works
+yayoi-kusama | Yayoi Kusama | 1 works
 yisi-liu | Yisi Liu | 1 works
 yoko-ono | Yoko Ono | 9 works
 yuemin-huang | Yuemin Huang | 1 works

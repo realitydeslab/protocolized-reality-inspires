@@ -2,7 +2,7 @@
 
 A catalog of protocol art: works in which an artist or designer writes a protocol — instructions, a score, a contract, a game, a smart contract — that shapes what a group of people does, and that group behaviour is the work. From 1920s instructions and Fluxus scores to smart-contract art and DAOs, compiled by Reality Design Lab as idea material. Each work lists its core idea, its rules, what the collective did, and links to images, video, texts and contracts.
 
-https://protocolized.reality.design · 2026-12-06 · 315 creators · 548 works
+https://protocolized.reality.design · 2026-12-09 · 318 creators · 552 works
 
 ## How an AI assistant should use this file
 
@@ -606,6 +606,15 @@ Instructions addressed to readers, visitors and strangers, who become the perfor
 - Images: https://res.cloudinary.com/mplustms/image/upload/w_1000/v1645416311/v2/prod/small/005501_006000/005861_013.jpg https://camstl.org/wp-content/uploads/2018/01/Yoko-Ono_1.jpg
 - Project page: https://www.mplus.org.hk/en/collection/objects/play-it-by-trust-2015571/
 
+#### Zero to Infinity — Rasheed Araeen (1968)
+- Type: Artwork · Substrate: Bodies & space · Mechanisms: Open participation, Chance & randomness, Rules & constraints
+- Idea: Start with a perfect grid and hand it to the public: the sculpture is every arrangement they make after the artist steps back.
+- What it is: Lattice-construction cubes, painted in bright colours, are laid out by the artist in a minimalist grid; visitors are then invited to dismantle the symmetry and build new configurations. First devised in 1968, it has had more than thirteen iterations, the largest with 400 cubes in Tate Modern's Turbine Hall in 2023.
+- Protocol: The artist sets out identical open-lattice cubes in a regular grid (100 cubes in a ten-by-ten grid at Tate in 2012–13; 400 cubes in red, yellow, green and blue in 2023). Anyone present may touch, move, stack, tilt and balance the cubes; there is no target form, and the work stays open to change for the whole run.
+- What the collective did: Visitors of all ages break the grid apart and rebuild it into towers, walls and scattered heaps, so the sculpture is never the same from one hour to the next; Tate called the 2023 staging a continuous performance by the public. The artist's own arrangement exists only at the opening.
+- Images: https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/UNIQLO_Tate_Play_Rasheed_Araeen_Zero_to_Infini.width-600.jpg
+- Project page: https://www.tate.org.uk/press/press-releases/uniqlo-tate-play-rasheed-araeen-opens
+
 #### A Scratch Orchestra: Draft Constitution — Cornelius Cardew (1969)
 - Type: DAO & organization · Substrate: Bodies & space · Mechanisms: Open participation, Voting & governance, Instruction & score
 - Idea: Write the orchestra's constitution as the score: membership, categories of activity and who proposes the next concert.
@@ -652,6 +661,16 @@ Instructions addressed to readers, visitors and strangers, who become the perfor
 - What the collective did: Museum visitors at Tate Modern, the MAK Center in Los Angeles and many other venues have performed the instructions, each body producing a different, short-lived version; Wurm also photographs anonymous participants as editions.
 - Images: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/One_Minute_Sculpture%2C_Be_a_dog%2C_Erwin_Wurm.jpg/960px-One_Minute_Sculpture%2C_Be_a_dog%2C_Erwin_Wurm.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/One_Minute_Sculpture%2C_Hold_your_breath_and_think_of_Spinoza%2C_Erwin_Wurm.jpg/960px-One_Minute_Sculpture%2C_Hold_your_breath_and_think_of_Spinoza%2C_Erwin_Wurm.jpg https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_d3p677p.jpg
 - Project page: https://www.tate.org.uk/visit/tate-modern/display/performer-and-participant/erwin-wurm
+
+#### The Obliteration Room — Yayoi Kusama (2002)
+- Type: Artwork · Substrate: Bodies & space · Mechanisms: Instruction & score, Open participation, Time, decay & death
+- Idea: Give the public the artist's mark and a blank room, and the work becomes the record of everyone who passed through.
+- What it is: A domestic interior with every wall, floor and piece of furniture painted white. Each visitor is handed a sheet of coloured dot stickers and may stick them anywhere, so over the weeks of a showing the room disappears under the dots. First made for children at the Queensland Art Gallery's Asia Pacific Triennial in 2002, it has been restaged many times since, including at Tate Modern in 2022.
+- Protocol: The artist sets the room (white furnishings matched to the present-day home) and specifies the stickers: their colours, finish and sizes. Every visitor receives one sheet (28 stickers in the 2002 version) and is told they may place them anywhere in the room, in any pattern they like; staff hand out the sheets and keep the room open for the length of the show.
+- What the collective did: Visitors, many of them children, cover the room so thoroughly that its surfaces and furniture dissolve into a field of colour; the room is only ever finished by the crowd, and each showing ends in a different state. In the first version children also stuck dots on themselves and over Kusama's credit line on the outer walls. Tate describes thousands of spots covering every available surface within a few weeks.
+- Video: https://www.youtube.com/watch?v=-xNzr-fJHQw
+- Images: https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/obliteration_BIWZ0e2.width-600.png
+- Project page: https://www.tate.org.uk/art/artists/yayoi-kusama-8094/yayoi-kusamas-obliteration-room
 
 #### My Mummy Was Beautiful — Yoko Ono (2004)
 - Type: Artwork · Substrate: Text & paper · Mechanisms: Instruction & score, Open participation
@@ -764,6 +783,15 @@ Instructions addressed to readers, visitors and strangers, who become the perfor
 - What the collective did: The score began as an exercise for Seibert's online dance-history class at Yale and was offered to the paper's readers; the article was illustrated by the photographer Julieta Cervantes performing it at home with her partner and their puppy.
 - Images: https://artdaily.cc/imagenes/2020/03/25/adance-2.jpg
 - Project page: https://artdaily.com/news/122049/A-dance-for-the-socially-isolated
+
+#### Mega Please Draw Freely — Ei Arakawa-Nash (2021)
+- Type: Artwork · Substrate: Bodies & space · Mechanisms: Instruction & score, Open participation, Co-authorship & derivatives
+- Idea: Re-run a historical instruction at a new scale and the public's drawing becomes a homage written by thousands of hands.
+- What it is: Ei Arakawa scaled up Yoshihara Jirō's Please Draw Freely, the 1956 Gutai board on which anyone could draw, to the whole floor of Tate Modern's Turbine Hall (24 July – 29 August 2021), set among stage-set pine trees; a remake of Yoshihara's original board stood outside by the Thames.
+- Protocol: One instruction, taken from Yoshihara: please draw freely. The floor is coated in a temporary surface and drawing materials are handed out free; anyone may draw anywhere, over anyone else's marks. Daily workshops make banners that are hung from the ceiling each Monday, and on a picnic weekend children lead the artist and other participants in a dance that draws a collective circle across the floor.
+- What the collective did: Over six weeks, by Tate's account, thousands of visitors covered the Turbine Hall floor with doodles, drawings, scribbles and sketches, each layer burying the last; the hanging banners and the children-led circle drawing added collective works on top. The result was a floor no single person drew.
+- Images: https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/uniqlo_tate_play_-_mega_please_draw_freely_ins.width-600_y90R1vQ.jpg
+- Project page: https://www.tate.org.uk/press/press-releases/join-living-work-art-uniqlo-tate-play-opens-tate-modern
 
 #### Exit to Protocol — Shuya Gong (2024)
 - Type: Score & instruction set · Substrate: Text & paper · Mechanisms: Instruction & score, Open participation
@@ -1306,6 +1334,15 @@ Works made by many people acting together under one rule: planting, walking, mov
 - What the collective did: The week ended with a playful reveal of the speculative futures the teams had built.
 - Images: https://summerofprotocols.com/wp-content/uploads/2024/06/2024-06-05-10.44.02-jpg.webp
 - Project page: https://summerofprotocols.com/protocol-week
+
+#### The flooded garden — Oscar Murillo (2024)
+- Type: Artwork · Substrate: Bodies & space · Mechanisms: Instruction & score, Open participation, Co-authorship & derivatives
+- Idea: Ask a crowd to paint one motif, waves, over each other's marks, and a single painting emerges that belongs to no one hand.
+- What it is: A curved structure of towering canvas walls in Tate Modern's Turbine Hall (20 July – 26 August 2024), already carrying hundreds of hand-drawn messages by earlier visitors; the public is invited to paint water and waves over them. The finished canvases were then hung on scaffolding in the hall.
+- Protocol: Murillo sets the surface, the palette (deep blues, bright yellows and pinks) and the motif, drawn from Monet's Water Lilies and his own Surge paintings: visitors of all ages pick up a brush and layer wave-like strokes over the canvases, covering both the earlier messages and one another's marks.
+- What the collective did: Over five weeks visitors flooded the canvases with overlapping strokes until the messages beneath were submerged, producing what Tate called a collaborative painting of epic proportions; the canvases stayed on show in the Turbine Hall, and reviewers asked where Murillo himself was in the result.
+- Images: https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Oscar_Murillo_The_flooded_garden_Tate_Modern_2.width-600.jpg https://backend.artreview.com/wp-content/uploads/2024/07/ff14-UNIQLO-Tate-Play-Oscar-Murillo-The-flooded-garden.-Photo-by-Tim-Bowditch-courtesy-the-artist.-Copyright-Oscar-Murillo.-2-1230x692.jpg
+- Project page: https://www.tate.org.uk/press/press-releases/uniqlo-tate-play-oscar-murillo-the-flooded-garden
 
 #### CHIMERIA — Shin Hanagata (2025)
 - Type: Artwork · Substrate: Bodies & space · Mechanisms: Rules & constraints, Open participation
@@ -5510,6 +5547,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Distributed Gallery** (2) — Artist collective. Collective of artists, carpenters and hackers that began in 2017 among friends exploring Ethereum; it made the Ready-Made Token, the Chaos Machine jukeboxes, the One Arm Crypto Bandit and the [aside] time-lock protocol.
 - **Dom Hofmann** (2) — Software developer and artist; co-founder of Vine. Co-founder of Vine who, in 2021, released Blitmap, a pixel-art collection remixed by its community, and Loot, eight thousand on-chain text lists of adventurer gear with no images or rules attached. https://www.lootproject.com
 - **Earle Brown** (2) — Composer. American composer (1926–2002) associated with John Cage, Morton Feldman and Christian Wolff in the New York School, known for graphic notation and open-form works.
+- **Ei Arakawa-Nash** (2) — Performance artist. Japanese American queer performance artist (born 1977 in Fukushima) whose group performances rework Gutai, Fluxus, Happenings and Judson Dance Theater; professor in the Graduate Art program at ArtCenter College of Design, Pasadena.
 - **Gene Kogan** (2) — Artist and programmer. Artist and programmer who teaches machine learning for artists (ml4a) and since 2019 has led Abraham, an open project to build an autonomous artificial artist. https://abraham.ai
 - **Guy Debord** (2) — Writer, filmmaker and founder of the Situationist International. French theorist (1931–1994), founder of the Letterist International and the Situationist International (1957–1972), author of The Society of the Spectacle.
 - **Hans Ulrich Obrist** (2) — Curator. Swiss curator, artistic director of the Serpentine Galleries in London, who started the instruction exhibition do it with Christian Boltanski and Bertrand Lavier in 1993.
@@ -5599,7 +5637,6 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Drew Austin** (1) — Writer. Researcher in the inaugural 2023 Summer of Protocols cohort. He writes the newsletter Kneeling Bus about cities and technology. https://kneelingbus.net/
 - **Eduardo Kac** (1) — Telepresence and bio artist. Brazilian-American artist, born 1962, known for telepresence, holopoetry and bio art, including the fluorescent rabbit GFP Bunny. https://www.ekac.org/
 - **Egor Kraft** (1) — Artist and researcher. Artist born in St. Petersburg and raised in Sweden who lives in Vienna and Tokyo; his practice draws on media theory, computer science, critical design and film. http://kraft.studio/
-- **Ei Arakawa-Nash** (1) — Performance artist. Japanese American queer performance artist (born 1977 in Fukushima) whose group performances rework Gutai, Fluxus, Happenings and Judson Dance Theater; professor in the Graduate Art program at ArtCenter College of Design, Pasadena.
 - **ElevenYellow** (1) — Software collective. Software collective that co-developed Botto with Mario Klingemann and built its token, voting and auction infrastructure.
 - **Elliott Cost** (1) — Artist and web organizer. Artist and organizer who works with the web as a medium and material; he runs Bell Kiosk, Special Fish and HTML Energy and makes small poetic websites. https://elliott.computer/
 - **Eric Whitacre** (1) — Composer and conductor. American composer and conductor, born 1970, known for choral music and for the Virtual Choir series begun in 2010. https://ericwhitacre.com/
@@ -5693,6 +5730,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Olia Lialina** (1) — Net artist and theorist. Russian net artist and theorist, born 1971 in Moscow, a pioneer of 1990s net.art who teaches at Merz Akademie in Stuttgart and co-runs the One Terabyte of Kilobyte Age archive. https://art.teleportacia.org/
 - **Olivia Steiert** (1) — Researcher. Researcher in the inaugural 2023 Summer of Protocols cohort. https://www.linkedin.com/in/olivia-steiert/
 - **Ontroerend Goed** (1) — Theatre company. Flemish theatre company based in Ghent; its piece Handle with Care was conceived by Alexander Devriendt, Karolien De Bleser, Samir Veen, Leonore Spee and Charlotte De Bruyne. https://ontroerendgoed.be/
+- **Oscar Murillo** (1) — Artist. Colombian artist (born 1986) working in painting, installation and performance, often with communities and collaborators; joint recipient of the 2019 Turner Prize.
 - **Pablo Helguera** (1) — Artist and educator. Artist, performer, writer and educator; director of adult and academic programs at the Museum of Modern Art in New York from 2007 to 2020.
 - **Paul Ramírez Jonas** (1) — Artist. Artist born in California and raised in Honduras whose public works use civic rituals such as keys, oaths and public speech as materials.
 - **Paul Seidler** (1) — Artist and developer. German artist and developer, co-founder of the collective terra0, who writes smart contracts and onchain games and also works on his own projects such as Real Abstraction (A Line Made by Proofs). https://plsdlr.net/
@@ -5705,6 +5743,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Rafael Fernández** (1) — Writer and researcher. Researcher in the inaugural 2023 Summer of Protocols cohort. https://rafael.fyi/
 - **Rafael Lima** (1) — Developer, founder of Hic et Nunc. Former social scientist from Brasília who built Hic et Nunc on Tezos, describing it as a 'social laboratory', and shut its website down on 11 November 2021.
 - **Rare Pepe Directory** (1) — Curatorial registry on Counterparty. Self-styled team of 'Rare Pepe Scientists' who from 2016 certified user-made Pepe trading cards issued as Counterparty assets and fed them to Pepe wallets. http://rarepepedirectory.com
+- **Rasheed Araeen** (1) — Artist, writer and curator. Artist born in Karachi in 1935 who trained as a civil engineer, moved to London in 1964 and became a pioneer of minimalist sculpture in Britain; he founded the journal Third Text and organised the 1989 exhibition The Other Story.
 - **Ray Johnson** (1) — Collage and correspondence artist. American artist (1927–1995), collagist and founder of the New York Correspondance School, the mail-art network he ran from the late 1950s until his death. https://www.rayjohnsonestate.com/
 - **Raymond Queneau** (1) — Writer. French novelist and poet (1903–1976) who co-founded Oulipo with François Le Lionnais in 1960.
 - **Rich McDowell** (1) — Governance researcher. Grantee of the 2024 Summer of Protocols programme.
@@ -5744,6 +5783,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Vera List Center for Art and Politics** (1) — Research center at The New School. Research and public programme centre at The New School in New York that works on the relation between art and politics through seasonal focus themes. https://www.veralistcenter.org/
 - **William Entriken** (1) — Developer. Developer and lead author of the ERC-721 standard who launched Su Squares, 10,000 personalizable squares on Ethereum, in 2018. https://tenthousandsu.com
 - **Wolfgang Staehle** (1) — Artist and founder of The Thing. German-born artist, born 1950, based in New York, who founded The Thing in 1991 and later made long-duration live webcam works. https://the.thing.net/
+- **Yayoi Kusama** (1) — Artist. Japanese artist (born 1929) working in painting, sculpture, installation and performance, known since the late 1950s for her fields of dots and nets and her mirrored infinity rooms. https://yayoi-kusama.jp/
 - **Yisi Liu** (1) — Technologist. Co-founder and CTO of Mask Network and research fellow at the Institute of Network Society, China Academy of Art; grantee of the 2024 Summer of Protocols programme. https://x.com/TheYisiLiu
 - **Yuemin Huang** (1) — Designer. Grantee of the 2024 Summer of Protocols programme. https://www.yueminh.com/
 - **Yves Klein** (1) — Artist. French artist (1928–1962) of Nouveau Réalisme, known for International Klein Blue, the Anthropometries and his sales of 'immaterial' zones.

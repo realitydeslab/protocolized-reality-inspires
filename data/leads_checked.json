@@ -384,6 +384,22 @@
   "batch": "latest-2026-12-06"
  },
  {
+  "name": "Yayoi Kusama, The Obliteration Room (2002–)",
+  "why": "covered: yayoi-kusama--the-obliteration-room",
+  "link": "https://www.tate.org.uk/art/artists/yayoi-kusama-8094/yayoi-kusamas-obliteration-room",
+  "found_via": "lina-lapelyte",
+  "status": "covered",
+  "batch": "latest-2026-12-09"
+ },
+ {
+  "name": "UNIQLO Tate Play commissions: Ei Arakawa, Mega Please Draw Freely (2021); Rasheed Araeen, Zero to Infinity (Tate 2023); Oscar Murillo, The flooded garden (2024)",
+  "why": "covered: ei-arakawa-nash--mega-please-draw-freely, rasheed-araeen--zero-to-infinity, oscar-murillo--the-flooded-garden",
+  "link": "https://www.tate.org.uk/visit/tate-modern/uniqlo-tate-play/past-events",
+  "found_via": "lina-lapelyte",
+  "status": "covered",
+  "batch": "latest-2026-12-09"
+ },
+ {
   "name": "Jonas Lund, Network Maintenance (2025)",
   "why": "Now in the gallery as jonas-lund--network-maintenance.",
   "link": "https://network-maintenance.com/",

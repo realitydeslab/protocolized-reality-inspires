@@ -7387,5 +7387,50 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "video:youtube:-xNzr-fJHQw": {
+  "url": "https://www.youtube.com/watch?v=-xNzr-fJHQw",
+  "ok": true,
+  "platform": "youtube",
+  "id": "-xNzr-fJHQw",
+  "title": "Yayoi Kusama's Obliteration Room | TateShots",
+  "author": "Tate",
+  "thumbnail": "https://i.ytimg.com/vi/-xNzr-fJHQw/hqdefault.jpg"
+ },
+ "img:https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/obliteration_BIWZ0e2.width-600.png": {
+  "url": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/obliteration_BIWZ0e2.width-600.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/UNIQLO_Tate_Play_Rasheed_Araeen_Zero_to_Infini.width-600.jpg": {
+  "url": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/UNIQLO_Tate_Play_Rasheed_Araeen_Zero_to_Infini.width-600.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/uniqlo_tate_play_-_mega_please_draw_freely_ins.width-600_y90R1vQ.jpg": {
+  "url": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/uniqlo_tate_play_-_mega_please_draw_freely_ins.width-600_y90R1vQ.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Oscar_Murillo_The_flooded_garden_Tate_Modern_2.width-600.jpg": {
+  "url": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Oscar_Murillo_The_flooded_garden_Tate_Modern_2.width-600.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://backend.artreview.com/wp-content/uploads/2024/07/ff14-UNIQLO-Tate-Play-Oscar-Murillo-The-flooded-garden.-Photo-by-Tim-Bowditch-courtesy-the-artist.-Copyright-Oscar-Murillo.-2-1230x692.jpg": {
+  "url": "https://backend.artreview.com/wp-content/uploads/2024/07/ff14-UNIQLO-Tate-Play-Oscar-Murillo-The-flooded-garden.-Photo-by-Tim-Bowditch-courtesy-the-artist.-Copyright-Oscar-Murillo.-2-1230x692.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:-xNzr-fJHQw": {
+  "url": "https://i.ytimg.com/vi/-xNzr-fJHQw/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }

@@ -2,7 +2,7 @@
 
 > A catalog of protocol art: works in which an artist or designer writes a protocol — instructions, a score, a contract, a game, a smart contract — that shapes what a group of people does, and that group behaviour is the work. From 1920s instructions and Fluxus scores to smart-contract art and DAOs, compiled by Reality Design Lab as idea material. Each work lists its core idea, its rules, what the collective did, and links to images, video, texts and contracts.
 
-315 creators, 548 works (Scores & Instructions (106), Social Protocols & Economies (110), Network & Crowd Protocols (94), Smart-Contract Art (132), Autonomous Entities & DAOs (37), Theory & Texts (69)), 79 with a contract link, updated 2026-12-06. Bilingual (English / Simplified Chinese).
+318 creators, 552 works (Scores & Instructions (109), Social Protocols & Economies (111), Network & Crowd Protocols (94), Smart-Contract Art (132), Autonomous Entities & DAOs (37), Theory & Texts (69)), 79 with a contract link, updated 2026-12-09. Bilingual (English / Simplified Chinese).
 
 ## Full catalog
 

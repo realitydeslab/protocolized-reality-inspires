@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-09",
  "taxonomy": {
   "fields": [
    {
@@ -734,6 +734,64 @@
    "based_zh": "柏林，德国 / 美国",
    "discovered_via": "mat-dryhurst",
    "work_count": 3
+  },
+  {
+   "id": "yayoi-kusama",
+   "links": {
+    "site": "https://yayoi-kusama.jp/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Yayoi_Kusama"
+   },
+   "connected_to": [],
+   "name": "Yayoi Kusama",
+   "kind": "person",
+   "role": "Artist",
+   "based": "Tokyo, JP",
+   "bio": "Japanese artist (born 1929) working in painting, sculpture, installation and performance, known since the late 1950s for her fields of dots and nets and her mirrored infinity rooms.",
+   "why": "The Obliteration Room hands her signature dot to the public: visitors, not the artist, cover a white room with stickers until it disappears.",
+   "role_zh": "艺术家",
+   "based_zh": "东京，日本",
+   "bio_zh": "日本艺术家（1929 年生），创作涵盖绘画、雕塑、装置和表演，自 1950 年代末起以满布的圆点、网纹和镜面无限房间为人所知。",
+   "why_zh": "在 The Obliteration Room 里，她把自己标志性的圆点交给公众：由观众而不是艺术家本人用贴纸覆盖一个白色房间，直到它消失。",
+   "discovered_via": "lina-lapelyte",
+   "work_count": 1
+  },
+  {
+   "id": "rasheed-araeen",
+   "links": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Rasheed_Araeen"
+   },
+   "connected_to": [],
+   "name": "Rasheed Araeen",
+   "kind": "person",
+   "role": "Artist, writer and curator",
+   "based": "London, UK",
+   "bio": "Artist born in Karachi in 1935 who trained as a civil engineer, moved to London in 1964 and became a pioneer of minimalist sculpture in Britain; he founded the journal Third Text and organised the 1989 exhibition The Other Story.",
+   "why": "He turned the minimalist grid into something the public takes apart: Zero to Infinity begins as an orderly arrangement of cubes that visitors are invited to rebuild.",
+   "role_zh": "艺术家、作者、策展人",
+   "based_zh": "伦敦，英国",
+   "bio_zh": "1935 年生于卡拉奇，学土木工程出身，1964 年移居伦敦，是英国极简主义雕塑的先驱之一；创办期刊 Third Text，并策划了 1989 年的展览 The Other Story。",
+   "why_zh": "他把极简主义的网格变成公众动手拆解的东西：Zero to Infinity 从一组排列整齐的立方体开始，邀请观众把它重新搭建。",
+   "discovered_via": "lina-lapelyte",
+   "work_count": 1
+  },
+  {
+   "id": "oscar-murillo",
+   "links": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Oscar_Murillo"
+   },
+   "connected_to": [],
+   "name": "Oscar Murillo",
+   "kind": "person",
+   "role": "Artist",
+   "based": "London, UK",
+   "bio": "Colombian artist (born 1986) working in painting, installation and performance, often with communities and collaborators; joint recipient of the 2019 Turner Prize.",
+   "why": "His long-running projects hand the mark-making to other people, from schoolchildren's desk canvases in Frequencies to the visitors who painted The flooded garden.",
+   "role_zh": "艺术家",
+   "based_zh": "伦敦，英国",
+   "bio_zh": "哥伦比亚艺术家（1986 年生），创作涵盖绘画、装置与表演，常与社群和合作者一起工作；2019 年特纳奖共同得主之一。",
+   "why_zh": "他长期的项目把落笔交给别人：从 Frequencies 里学生课桌上的画布，到在 The flooded garden 里作画的观众。",
+   "discovered_via": "lina-lapelyte",
+   "work_count": 1
   },
   {
    "id": "ant-hampton",
@@ -3425,7 +3483,7 @@
    "bio_zh": "日裔美国酷儿表演艺术家（1977 年生于福岛），群体表演改写具体派、激浪派、偶发艺术和贾德森舞蹈剧场的传统；任教于帕萨迪纳艺术中心设计学院研究生艺术项目。",
    "why_zh": "他们的表演依赖众多参与者；在 2026 年日本馆中，作品里的照护动作由观众亲自完成。",
    "discovered_via": "seed",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "rimini-protokoll",
@@ -12370,6 +12428,52 @@
    "added": "2026-09-28"
   },
   {
+   "id": "oscar-murillo--the-flooded-garden",
+   "creator_ids": [
+    "oscar-murillo"
+   ],
+   "title": "The flooded garden",
+   "year": 2024,
+   "field": "social",
+   "sub": "collective-action",
+   "also": [
+    "score"
+   ],
+   "mechanisms": [
+    "instruction",
+    "participation",
+    "co-authorship"
+   ],
+   "substrate": "body",
+   "kind": "artwork",
+   "description": "A curved structure of towering canvas walls in Tate Modern's Turbine Hall (20 July – 26 August 2024), already carrying hundreds of hand-drawn messages by earlier visitors; the public is invited to paint water and waves over them. The finished canvases were then hung on scaffolding in the hall.",
+   "description_zh": "泰特现代美术馆涡轮大厅里一座由高耸画布墙围成的弧形结构（2024 年 7 月 20 日至 8 月 26 日），画布上已有此前各国观众留下的数百条手写留言和涂画；公众受邀在上面画水和波浪。完成的画布随后挂在大厅的脚手架上展出。",
+   "idea_en": "Ask a crowd to paint one motif, waves, over each other's marks, and a single painting emerges that belongs to no one hand.",
+   "idea_zh": "让一群人在彼此的痕迹上反复画同一个母题——波浪，就会出现一幅不属于任何一只手的画。",
+   "protocol": "Murillo sets the surface, the palette (deep blues, bright yellows and pinks) and the motif, drawn from Monet's Water Lilies and his own Surge paintings: visitors of all ages pick up a brush and layer wave-like strokes over the canvases, covering both the earlier messages and one another's marks.",
+   "protocol_zh": "Murillo 设定画面、调色（深蓝、亮黄和粉色）和母题——取自莫奈的《睡莲》和他自己的 Surge 系列：各个年龄的观众拿起画笔，在画布上一层层画出波浪般的笔触，盖过早先的留言，也盖过彼此的痕迹。",
+   "collective": "Over five weeks visitors flooded the canvases with overlapping strokes until the messages beneath were submerged, producing what Tate called a collaborative painting of epic proportions; the canvases stayed on show in the Turbine Hall, and reviewers asked where Murillo himself was in the result.",
+   "collective_zh": "五周里，观众用相互交叠的笔触“淹没”了画布，底下的留言沉入其中，形成泰特所说的一幅规模宏大的合作绘画；画布一直在涡轮大厅展出，也有评论者追问：在这个结果里，Murillo 本人在哪里。",
+   "keywords": [
+    "Oscar Murillo",
+    "The flooded garden",
+    "Surge",
+    "Monet",
+    "Water Lilies",
+    "Turbine Hall",
+    "UNIQLO Tate Play",
+    "collaborative painting"
+   ],
+   "images": [
+    "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Oscar_Murillo_The_flooded_garden_Tate_Modern_2.width-600.jpg",
+    "https://backend.artreview.com/wp-content/uploads/2024/07/ff14-UNIQLO-Tate-Play-Oscar-Murillo-The-flooded-garden.-Photo-by-Tim-Bowditch-courtesy-the-artist.-Copyright-Oscar-Murillo.-2-1230x692.jpg"
+   ],
+   "source_url": "https://www.tate.org.uk/press/press-releases/uniqlo-tate-play-oscar-murillo-the-flooded-garden",
+   "video": {},
+   "paper": {},
+   "added": "2026-12-09"
+  },
+  {
    "id": "andy-ayrey--truth-terminal",
    "creator_ids": [
     "andy-ayrey"
@@ -15838,6 +15942,50 @@
    "paper": {},
    "also": [],
    "added": "2026-09-28"
+  },
+  {
+   "id": "ei-arakawa-nash--mega-please-draw-freely",
+   "creator_ids": [
+    "ei-arakawa-nash"
+   ],
+   "title": "Mega Please Draw Freely",
+   "year": 2021,
+   "field": "score",
+   "sub": "public-instructions",
+   "also": [
+    "social"
+   ],
+   "mechanisms": [
+    "instruction",
+    "participation",
+    "co-authorship"
+   ],
+   "substrate": "body",
+   "kind": "artwork",
+   "description": "Ei Arakawa scaled up Yoshihara Jirō's Please Draw Freely, the 1956 Gutai board on which anyone could draw, to the whole floor of Tate Modern's Turbine Hall (24 July – 29 August 2021), set among stage-set pine trees; a remake of Yoshihara's original board stood outside by the Thames.",
+   "description_zh": "Ei Arakawa 把吉原治良 1956 年的具体派作品 Please Draw Freely（一块任何人都可以在上面画画的板子）放大到泰特现代美术馆涡轮大厅的整片地面（2021 年 7 月 24 日至 8 月 29 日），四周是布景式的松树林；泰晤士河边还复制了一块吉原的原版画板。",
+   "idea_en": "Re-run a historical instruction at a new scale and the public's drawing becomes a homage written by thousands of hands.",
+   "idea_zh": "把一条历史上的指令放大重演，公众的涂画就成了由成千上万只手写成的致敬。",
+   "protocol": "One instruction, taken from Yoshihara: please draw freely. The floor is coated in a temporary surface and drawing materials are handed out free; anyone may draw anywhere, over anyone else's marks. Daily workshops make banners that are hung from the ceiling each Monday, and on a picnic weekend children lead the artist and other participants in a dance that draws a collective circle across the floor.",
+   "protocol_zh": "只有一条取自吉原的指令：请自由地画。地面铺上临时涂层，免费发放绘画材料；任何人都可以在任何地方画，也可以画在别人的痕迹之上。每天的工作坊集体制作横幅，每周一挂到天花板上；在野餐周末，由孩子带领艺术家和其他参与者跳舞，在地面上画出一个集体的圆。",
+   "collective": "Over six weeks, by Tate's account, thousands of visitors covered the Turbine Hall floor with doodles, drawings, scribbles and sketches, each layer burying the last; the hanging banners and the children-led circle drawing added collective works on top. The result was a floor no single person drew.",
+   "collective_zh": "据泰特介绍，在六周里，成千上万的观众用涂鸦、素描和随手的线条盖满了涡轮大厅的地面，一层压着一层；悬挂的横幅和孩子们带领画出的圆，又在其上叠加了集体作品。结果是一片没有任何一个人单独画出的地面。",
+   "keywords": [
+    "Ei Arakawa",
+    "Mega Please Draw Freely",
+    "Gutai",
+    "Yoshihara Jirō",
+    "Please Draw Freely",
+    "Turbine Hall",
+    "UNIQLO Tate Play"
+   ],
+   "images": [
+    "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/uniqlo_tate_play_-_mega_please_draw_freely_ins.width-600_y90R1vQ.jpg"
+   ],
+   "source_url": "https://www.tate.org.uk/press/press-releases/join-living-work-art-uniqlo-tate-play-opens-tate-modern",
+   "video": {},
+   "paper": {},
+   "added": "2026-12-09"
   },
   {
    "id": "pak--merge",
@@ -25089,6 +25237,56 @@
    "added": "2026-09-28"
   },
   {
+   "id": "yayoi-kusama--the-obliteration-room",
+   "creator_ids": [
+    "yayoi-kusama"
+   ],
+   "title": "The Obliteration Room",
+   "year": 2002,
+   "field": "score",
+   "sub": "public-instructions",
+   "also": [
+    "social"
+   ],
+   "mechanisms": [
+    "instruction",
+    "participation",
+    "time"
+   ],
+   "substrate": "body",
+   "kind": "artwork",
+   "description": "A domestic interior with every wall, floor and piece of furniture painted white. Each visitor is handed a sheet of coloured dot stickers and may stick them anywhere, so over the weeks of a showing the room disappears under the dots. First made for children at the Queensland Art Gallery's Asia Pacific Triennial in 2002, it has been restaged many times since, including at Tate Modern in 2022.",
+   "description_zh": "一间家居室内，墙面、地面和每件家具都刷成白色。每位观众领到一张彩色圆点贴纸，可以随意贴在任何地方，于是在展出的几周里，房间渐渐消失在圆点之下。作品最初于 2002 年在昆士兰美术馆的亚太三年展上为儿童而作，此后多次重新布展，包括 2022 年在泰特现代美术馆。",
+   "idea_en": "Give the public the artist's mark and a blank room, and the work becomes the record of everyone who passed through.",
+   "idea_zh": "把艺术家的标记和一个空白房间交给公众，作品就成了每一个经过的人留下的记录。",
+   "protocol": "The artist sets the room (white furnishings matched to the present-day home) and specifies the stickers: their colours, finish and sizes. Every visitor receives one sheet (28 stickers in the 2002 version) and is told they may place them anywhere in the room, in any pattern they like; staff hand out the sheets and keep the room open for the length of the show.",
+   "protocol_zh": "艺术家布置房间（白色家具，对应当下的家庭陈设），并规定贴纸的颜色、表面质感和尺寸。每位观众领到一张贴纸（2002 年版每张 28 枚），并被告知可以按任何图案贴在房间的任何地方；工作人员负责发放贴纸，在展期内让房间一直开放。",
+   "collective": "Visitors, many of them children, cover the room so thoroughly that its surfaces and furniture dissolve into a field of colour; the room is only ever finished by the crowd, and each showing ends in a different state. In the first version children also stuck dots on themselves and over Kusama's credit line on the outer walls. Tate describes thousands of spots covering every available surface within a few weeks.",
+   "collective_zh": "观众（其中许多是孩子）把房间贴得密密麻麻，墙面和家具都化成一片色彩；房间只能由人群来完成，每次展出结束时的样子都不相同。在最初的版本里，孩子们还把圆点贴在自己身上，贴在外墙上草间弥生的署名之上。泰特称，几周之内，成千上万个圆点就盖满了所有能贴的表面。",
+   "keywords": [
+    "Yayoi Kusama",
+    "The Obliteration Room",
+    "stickers",
+    "Queensland Art Gallery",
+    "Asia Pacific Triennial",
+    "UNIQLO Tate Play",
+    "children"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=-xNzr-fJHQw",
+    "platform": "youtube",
+    "id": "-xNzr-fJHQw",
+    "thumbnail": "https://i.ytimg.com/vi/-xNzr-fJHQw/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/obliteration_BIWZ0e2.width-600.png"
+   ],
+   "source_url": "https://www.tate.org.uk/art/artists/yayoi-kusama-8094/yayoi-kusamas-obliteration-room",
+   "paper": {},
+   "added": "2026-12-09"
+  },
+  {
    "id": "mark-napier--net-flag",
    "creator_ids": [
     "mark-napier"
@@ -29151,6 +29349,49 @@
    "added": "2026-09-28"
   },
   {
+   "id": "rasheed-araeen--zero-to-infinity",
+   "creator_ids": [
+    "rasheed-araeen"
+   ],
+   "title": "Zero to Infinity",
+   "year": 1968,
+   "field": "score",
+   "sub": "public-instructions",
+   "also": [
+    "social"
+   ],
+   "mechanisms": [
+    "participation",
+    "chance",
+    "constraint"
+   ],
+   "substrate": "body",
+   "kind": "artwork",
+   "description": "Lattice-construction cubes, painted in bright colours, are laid out by the artist in a minimalist grid; visitors are then invited to dismantle the symmetry and build new configurations. First devised in 1968, it has had more than thirteen iterations, the largest with 400 cubes in Tate Modern's Turbine Hall in 2023.",
+   "description_zh": "艺术家先把一批涂成鲜艳颜色的格构立方体摆成极简主义的网格，随后邀请观众打破这种对称，搭出新的组合。作品最初构想于 1968 年，至今已有十三个以上的版本，规模最大的一次是 2023 年在泰特现代美术馆涡轮大厅用了 400 个立方体。",
+   "idea_en": "Start with a perfect grid and hand it to the public: the sculpture is every arrangement they make after the artist steps back.",
+   "idea_zh": "从一个完美的网格开始，然后把它交给公众：艺术家退场之后，人们搭出的每一种排列都是这件雕塑。",
+   "protocol": "The artist sets out identical open-lattice cubes in a regular grid (100 cubes in a ten-by-ten grid at Tate in 2012–13; 400 cubes in red, yellow, green and blue in 2023). Anyone present may touch, move, stack, tilt and balance the cubes; there is no target form, and the work stays open to change for the whole run.",
+   "protocol_zh": "艺术家把相同的镂空格构立方体排成规整的网格（2012–13 年在泰特是 10×10 的 100 个；2023 年是红黄绿蓝四色的 400 个）。在场的任何人都可以触摸、移动、堆叠、倾斜和平衡这些立方体；没有预定的目标形态，作品在整个展期内都保持可变。",
+   "collective": "Visitors of all ages break the grid apart and rebuild it into towers, walls and scattered heaps, so the sculpture is never the same from one hour to the next; Tate called the 2023 staging a continuous performance by the public. The artist's own arrangement exists only at the opening.",
+   "collective_zh": "各个年龄的观众把网格拆开，重新搭成塔、墙和零散的堆，所以这件雕塑每个小时都不一样；泰特称 2023 年的展出是公众持续进行的一场表演。艺术家本人的排列只存在于开幕的那一刻。",
+   "keywords": [
+    "Rasheed Araeen",
+    "Zero to Infinity",
+    "minimalism",
+    "cubes",
+    "Turbine Hall",
+    "UNIQLO Tate Play"
+   ],
+   "images": [
+    "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/UNIQLO_Tate_Play_Rasheed_Araeen_Zero_to_Infini.width-600.jpg"
+   ],
+   "source_url": "https://www.tate.org.uk/press/press-releases/uniqlo-tate-play-rasheed-araeen-opens",
+   "video": {},
+   "paper": {},
+   "added": "2026-12-09"
+  },
+  {
    "id": "allan-kaprow--fluids",
    "creator_ids": [
     "allan-kaprow"
@@ -32745,6 +32986,25 @@
   ]
  },
  "updates": [
+  {
+   "id": "latest-2026-12-09",
+   "date": "2026-12-09",
+   "title_en": "9 December 2026: four works made by museum crowds",
+   "title_zh": "2026 年 12 月 9 日：四件由美术馆人群完成的作品",
+   "note_en": "Four works from the leads queue, each finished by visitors under one rule: Yayoi Kusama's The Obliteration Room (2002–), a white room covered with dot stickers; Rasheed Araeen's Zero to Infinity (1968–), a grid of cubes the public rebuilds; and two Turbine Hall commissions at Tate Modern, Ei Arakawa's Mega Please Draw Freely (2021) and Oscar Murillo's The flooded garden (2024).",
+   "note_zh": "从线索队列补入四件作品，每一件都由观众按一条规则完成：草间弥生的 The Obliteration Room（2002–），一个被圆点贴纸盖满的白色房间；Rasheed Araeen 的 Zero to Infinity（1968–），一组由公众重新搭建的立方体网格；以及泰特现代美术馆涡轮大厅的两件委托作品——Ei Arakawa 的 Mega Please Draw Freely（2021）和 Oscar Murillo 的 The flooded garden（2024）。",
+   "work_ids": [
+    "oscar-murillo--the-flooded-garden",
+    "ei-arakawa-nash--mega-please-draw-freely",
+    "yayoi-kusama--the-obliteration-room",
+    "rasheed-araeen--zero-to-infinity"
+   ],
+   "creator_ids": [
+    "oscar-murillo",
+    "rasheed-araeen",
+    "yayoi-kusama"
+   ]
+  },
   {
    "id": "latest-2026-12-06",
    "date": "2026-12-06",
