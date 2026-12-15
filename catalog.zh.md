@@ -2,7 +2,7 @@
 
 协议艺术作品目录：艺术家或设计师写下一个协议——指令、乐谱、契约、游戏或智能合约——它塑造一群人的行为，而这群人的行为就是作品。从 1920 年代的指令、激浪派乐谱，到智能合约艺术与 DAO，由 Reality Design Lab 整理，作为灵感素材。每件作品都列出核心想法、规则、群体做了什么，以及图片、视频、文本和合约链接。
 
-https://protocolized.reality.design · 2026-12-09 · 318 位创作者 · 552 件作品
+https://protocolized.reality.design · 2026-12-15 · 321 位创作者 · 558 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -700,6 +700,15 @@ https://protocolized.reality.design · 2026-12-09 · 318 位创作者 · 552 件
 - 图片: https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/romanmeasuringuniverse.width-600.jpg
 - 项目主页: https://www.tate.org.uk/research/publications/performance-at-tate/case-studies/roman-ondak-measuring-universe
 
+#### Fungus Series — Luna Maurer, Moniker (2008)
+- 类型: 系列与合集 · 载体: 身体与空间 · 机制: 指令与乐谱, 开放参与, 规则与约束
+- 核心想法: 给每位观众四枚贴纸和三条规则，地上的图案就由所有来过的人一起画成。
+- 作品内容: 一组随展期不断生长的贴纸装置。每位观众领到一张四枚贴纸和几条简短的规则，把贴纸接着已有的贴纸贴在地面或墙上。Luna Maurer 于 2008 年为阿姆斯特丹市立博物馆的展览 Deep Screen 做了第一件 Blue Fungus；此后又有希洪的 Red（2010）、纽约的 Green Grass（2011）、迈阿密海滩的 Ultramarine（2014，后由 Walker Art Center 收藏）和海尔伦的 Mint（2016）。
+- 协议: 每位参与者领到一张四枚基本形状的贴纸（Red Fungus 用的是两种尺寸的线条和圆）以及该版本的规则。Red Fungus 有三条：贴纸必须接在地面已有的贴纸上；可以接在任何位置，但不能相互交叉；不允许留下开放的线头，每条线都要接到另一条线或一个圆上。贴在哪里、朝哪个方向，由观众自己决定。
+- 群体做了什么: 在几天、几周或几个月里，观众一张接一张地把图案延伸出去，它像菌类一样在地面铺开或爬上墙面。没有人规划结果：人们先看前面的人怎么贴，再据此接下去，于是出现了分支、团块和路径，每个版本最后的形状都不一样。现有资料没有给出参与人数。
+- 图片: https://studiomoniker.com/thumbs/projects/fungus/intro/blue-2-1280x800-q85.jpg https://studiomoniker.com/thumbs/projects/fungus/intro/red-2-1280x800-q85.jpg https://studiomoniker.com/thumbs/projects/fungus/ultramarine/action_2-1280x800-q85.jpg
+- 项目主页: https://studiomoniker.com/projects/fungus
+
 #### 241543903 — David Horvitz (2009)
 - 类型: 艺术作品 · 载体: 互联网与平台 · 机制: 指令与乐谱, 开放参与, 流转与传递
 - 核心想法: 一个无意义的数字变成一个共享地址，让人群的照片聚集在一起。
@@ -718,6 +727,16 @@ https://protocolized.reality.design · 2026-12-09 · 318 位创作者 · 552 件
 - 视频: https://www.youtube.com/watch?v=QNXsafA10eo
 - 图片: https://i.ytimg.com/vi/QNXsafA10eo/hqdefault.jpg
 - 项目主页: https://whitney.org/exhibitions/christian-marclay
+
+#### Your Line or Mine — Moniker (2013)
+- 类型: 艺术作品 · 载体: 文本与纸面 · 机制: 指令与乐谱, 开放参与, 共同创作与衍生
+- 核心想法: 把每位观众的画变成一帧，只要展览还开着，这部影片就一直被人群重画。
+- 作品内容: 阿姆斯特丹市立博物馆委托的装置，2013 至 2014 年间在馆内展出九个月：三部完全由观众画成的动画。每位观众填完一张指令纸并扫描，这张画就成为展厅里投影的某一部动画中的一帧。
+- 协议: 观众从彩色纸堆里取一张 A4 纸。每张纸上印着黑点、一条说明怎样连线的简短指令（其中一张写着：“把所有的点与所有的点相连。用直线。”）和一个条形码。画完后扫描，系统读取条形码，把这张画放进其中一部影片对应的那一帧。项目网站上的影片每天更新。
+- 群体做了什么: 据 Moniker 统计，观众贡献了五万多张画，三部影片在整个展期里一直在变。许多人严格照着指令画；也有人留下留言、异议和求婚，或者想办法绕过系统：把纸揉皱，或把一张蓝色的纸混进黄色的影片。Luna Maurer 把这类项目比作合唱：工作室准备乐谱，装置担任指挥，而大家唱成什么样，要到上线之后才知道。
+- 视频: https://studiomoniker.com/videos/direct/373901016.hd.mp4
+- 图片: https://studiomoniker.com/thumbs/projects/your-line-or-mine/space/03-projections-1280x800-q85.jpg https://studiomoniker.com/thumbs/projects/your-line-or-mine/sheet-1280x1820-q85.jpg https://studiomoniker.com/thumbs/projects/your-line-or-mine/space/02-inside-1280x800-q85.jpg
+- 项目主页: https://studiomoniker.com/projects/your-line-or-mine
 
 #### Front — Christian Falsnaes (2014)
 - 类型: 艺术作品 · 载体: 身体与空间 · 机制: 指令与乐谱, 开放参与
@@ -1021,6 +1040,16 @@ https://protocolized.reality.design · 2026-12-09 · 318 位创作者 · 552 件
 - 群体做了什么: 音乐家们据此即兴演奏，例如钢琴家玛丽琳·克里斯佩尔 2010 年 8 月 6 日在惠特尼美术馆、低音单簧管演奏家加雷斯·戴维斯 2024 年 9 月 23 日在 Fondazione Antonio Dalle Nogare 与 Transart 合办的活动中；每一次抽牌都产生不同的顺序。
 - 图片: https://store.aperture.org/cdn/shop/files/9781597110389.jpg?v=1772649688&width=2048
 - 项目主页: https://aperture.org/shop/shuffle/
+
+#### Conditional Design — Luna Maurer, Edo Paulus, Jonathan Puckey, Roel Wouters (2008)
+- 类型: 乐谱与指令集 · 载体: 文本与纸面 · 机制: 规则与约束, 指令与乐谱, 共同创作与衍生
+- 核心想法: 设计条件，而不是设计形式：把规则写得足够清楚，让一组人照着做，画面就是他们一轮轮动作累积出来的结果。
+- 作品内容: 2008 年由四位阿姆斯特丹的设计师和艺术家写下的宣言与工作方法，他们每周二在 Luna Maurer 家的厨房餐桌旁碰面。每次由其中一人提出一套规则，四人各执一支彩色笔，在同一张纸上一起执行；宣言、规则和画出的结果都发布在他们的网站上。Conditional Design Workbook（Valiz，2013）把这些周二的内容整理成读者可以自己动手玩的练习。
+- 协议: 宣言定下原则：过程就是成品；用清晰可懂的规则设计条件；避免任意的随机；把规则当作约束；输入来自外部。每个练习则是一小套规则，由四个人轮流执行。The Perfect Circle（2009 年 3 月 4 日）只有一条规则：“每一轮都以一个比上一个更大的完美的圆结束”，每轮一分钟，共执行 60 次。在 Knots（2009 年 7 月 7 日）里，每人把自己的线从两端延长，让它从另一种颜色的线的上方和下方绕过，不能绕自己的线，也不能绕上一轮绕过的那条线。
+- 群体做了什么: 小组的网站存档了二十多次周二练习，其中有 Hatching、Kaleidoscope、The Beach 和 4 Long Lines，还有学生和其他团体按同样方法进行的工作坊。每一张画都是参与者一轮轮动作的记录。Workbook 的纸质版印了 1700 册，已经售罄，现在仍有电子版出售；据作者自述，这份宣言已被世界各地的设计教师采用。
+- 文本: https://conditionaldesign.org/manifesto/ (conditionaldesign.org, 2008)
+- 图片: https://conditionaldesign.org/workshops/knots/resources/knots.jpg https://studiomoniker.com/thumbs/projects/conditional-design-workbook/book/img_0015-1280x853-q85.jpg
+- 项目主页: https://conditionaldesign.org/
 
 #### Composable Life: Us and Our Island — Fangting (2024)
 - 类型: 游戏与实验 · 载体: 文本与纸面 · 机制: 共同创作与衍生, 偶然与随机, 开放参与
@@ -1679,6 +1708,24 @@ https://protocolized.reality.design · 2026-12-09 · 318 位创作者 · 552 件
 - 群体做了什么: 展期内共有 129916 名观众参与。Abramović 在每日日记中写到，观众被中央平台吸引，直到上面再无立足之地。
 - 图片: https://d37zoqglehb9o7.cloudfront.net/uploads/2020/04/Anelli_IMG_1321_1-scaled.jpg
 - 项目主页: https://www.serpentinegalleries.org/whats-on/marina-abramovic-512-hours/
+
+#### Does This Soup Taste Ambivalent? — Ei Arakawa-Nash (2014)
+- 类型: 艺术作品 · 载体: 身体与空间 · 机制: 开放参与, 市场与交换
+- 核心想法: 端出一样经检测安全、却让许多人害怕的东西，不多作保证，每个人接受还是拒绝的决定就成了作品。
+- 作品内容: United Brothers（Ei Arakawa-Nash 与兄弟 Tomoo Arakawa）和母亲 Miwako Arakawa 共同完成的表演，2014 年 10 月 14 日至 18 日在伦敦 Frieze 艺博会 Frieze Live 单元的 Green Tea Gallery 展位进行。母亲用福岛种植的蔬菜煮汤，免费端给艺博会的观众；福岛是 Arakawa-Nash 的出生地，也是 2011 年核事故的发生地。自 2026 年 12 月 12 日起，它是汉诺威 Kestner Gesellschaft 展览 Four Participatory Works 中的一件作品。
+- 协议: 汤由艺术家的母亲在现场煮好，免费递给来到展位的任何人。蔬菜（Cool Hunting 提到有白萝卜和香菇）经日本的农民协会（Japanese Farmers' Association）认证安全，未检出放射性，产地也公开说明。标题把信任的问题留给观众：吃还是不吃，由每个人自己决定。
+- 群体做了什么: 观众排队领汤，坐在展位里铺开的垫子上喝，或者谢绝；开展前，Frieze 联合创始人 Matthew Slotover 对《卫报》说，他还没决定自己吃不吃。Cool Hunting 报道说，许多人面对这碗汤时心里有一道坎，连艺术家的母亲也对把汤端给年轻的客人感到不安。Kestner Gesellschaft 写道：喝下这碗汤，观众就成了这个两难处境的一部分。
+- 图片: https://cdn.contemporaryartlibrary.org/store/image/15679/imagefile/large-beb0b70d35481eef30c400ab89ac76d7.jpg https://cdn.contemporaryartlibrary.org/store/image/15662/imagefile/large-04310fc2bbcf2ab7447b4aec95455b31.jpg https://cdn.contemporaryartlibrary.org/store/image/15656/imagefile/large-471225fd13f99c7c9b0d5742a9e90095.jpg
+- 项目主页: https://www.contemporaryartlibrary.org/project/united-brothers-with-miwako-arakawa-1391
+
+#### Red Follows Yellow Follows Blue Follows Red — Moniker (2015)
+- 类型: 艺术作品 · 载体: 身体与空间 · 机制: 指令与乐谱, 开放参与, 规则与约束
+- 核心想法: 给三组人一套首尾相追的规则，人群就会自己编出舞来，而没有一个人看得到全貌。
+- 作品内容: 一场由观众担任演员的参与式表演。每个人领到一副耳机和一件红、蓝或黄色的斗篷，并被告知如何相对于其他颜色移动。2015 年 11 月 19 日，它为阿姆斯特丹 IDFA DocLab 的 Seamless Reality 单元揭幕；一部 11 分钟的影片记录了奥地利费尔德基希 Montforter Zwischentöne 音乐节的观众完成的一场演出，现场音乐由 Klanglabor 演奏。
+- 协议: 斗篷的颜色决定一个人要执行哪些指令，而指令都是关系式的：穿红色的人被要求“跟随黄色、避开蓝色”，穿蓝色的人被要求“跟随红色、避开黄色”。演出过程中指令不断变化，要求参与者穿过舞台，以不同的方式与其他人互动。
+- 群体做了什么: 参与者各自的反应叠加在一起，形成不断变化的队形：在影片的俯拍镜头里，人群先聚成一圈圈同色的同心环，又散成混杂的一团。Moniker 说，这件作品在秩序与混乱之间、在归属的愿望与保持个性的需要之间来回摆动。
+- 图片: https://studiomoniker.com/thumbs/projects/red-follows-yellow-follows-blue-follows-red/images/moniker-red-follows-yellow-follows-blue-3840x2160px-02-graded-1280x720-q85.jpg https://studiomoniker.com/thumbs/projects/red-follows-yellow-follows-blue-follows-red/images/moniker-red-follows-yellow-follows-blue-3840x2160px-15-graded-1280x720-q85.jpg
+- 项目主页: https://studiomoniker.com/projects/red-follows-yellow-follows-blue-follows-red
 
 #### World Poll — Hans Haacke (2015)
 - 类型: 艺术作品 · 载体: 身体与空间 · 机制: 开放参与, 投票与治理
@@ -2459,6 +2506,16 @@ https://protocolized.reality.design · 2026-12-09 · 318 位创作者 · 552 件
 - 视频: https://vimeo.com/45472189
 - 图片: https://www.aaronkoblin.com/wp-content/uploads/2015/08/hero-image2.jpg https://www.aaronkoblin.com/wp-content/uploads/2015/08/tef-01.jpg
 - 项目主页: https://www.aaronkoblin.com/project/this-exquisite-forest/
+
+#### Do Not Touch — Moniker (2013)
+- 类型: 艺术作品 · 载体: 互联网与平台 · 机制: 指令与乐谱, 开放参与, 共同创作与衍生
+- 核心想法: 记录每位观众的光标，再放给下一位观众看，一支音乐录像就有了数百万互不相识的演员。
+- 作品内容: 为乐队 Light Light 的曲目 Kilo 制作的互动音乐录像，2013 年 4 月上线，以纪念电脑指针诞生 50 周年。观看时，网站会记录你的光标：你一边回答问题、完成小任务，你的箭头一边汇入此前观众留下的箭头群，叠在影片上一起播放。
+- 协议: 录像一开始就告诉观众：你的指针正在被记录。随后画面上的提示会提问（“你来自哪里？”），也会布置任务（“抓住绿点”“组成一张面具”“弹贝斯”“不要碰模特”），每位观众移动放大的光标来作答。每一次记录都被保存下来，在之后的观看中重放；据 Moniker 介绍，录像每小时重新渲染一次。
+- 群体做了什么: 据 Moniker 的数据，已有四百多万人参与，录像被渲染了 17,500 多次。大多数光标随大流，合力拼出提示要求的形状；也有一些偏离了大家走的路线，这两种行为都留在片中。作品获得 2013 年 UK Music Video Awards 最佳互动录像和 2013 年 Dutch Design Awards 最佳动态设计。
+- 视频: https://studiomoniker.com/videos/cloudfront/donottouch3.mp4
+- 图片: https://studiomoniker.com/thumbs/projects/do-not-touch/donottouch-1280x800-q85.jpg
+- 项目主页: https://studiomoniker.com/projects/do-not-touch
 
 #### NaNoGenMo (National Novel Generation Month) — Darius Kazemi (2013)
 - 类型: 平台与协议 · 载体: 互联网与平台 · 机制: 指令与乐谱, 规则与约束, 开放参与
@@ -5511,6 +5568,7 @@ https://protocolized.reality.design · 2026-12-09 · 318 位创作者 · 552 件
 - **Lauren Lee McCarthy** (4) — 艺术家，p5.js 创建者. 美国艺术家、加州大学洛杉矶分校教授，表演作品探讨监控、自动化与照护；开源库 p5.js 的创建者。 https://lauren-mccarthy.com/
 - **Lee Mingwei** (4) — 艺术家. 台裔美国艺术家，他的参与式装置建立在陌生人之间的礼物、饭食、信件和对话之上。
 - **Marina Abramović** (4) — 行为艺术家. 出生于塞尔维亚的行为艺术家，自 1970 年代初起以耐力、身体以及表演者与观众的关系为创作核心。
+- **Moniker** (4) — 互动设计工作室. 2012 年由 Luna Maurer、Roel Wouters 和 Jonathan Puckey 在阿姆斯特丹创立的互动设计工作室，Puckey 于 2016 年离开。工作室的项目涵盖网站、印刷品、影像、装置和表演，2023 年由 Maurer 和 Wouters 结束。 https://studiomoniker.com
 - **OMSK Social Club** (4) — 艺术团体. 艺术团体，自 2017 年起发展“Real Game Play”方法，一种源自真人角色扮演的集体沉浸与推想式世界构建；作品曾在 Gropius Bau、世界文化之家（HKW）和巴塞尔电子艺术之家（HEK）展出，并于 2021 年联合策划第七届雅典双年展。 https://omsksocial.club/
 - **Ruth Catlow** (4) — 艺术家、策展人，Furtherfield 联合创办人. 英国艺术家与策展人，Furtherfield 联合创办人及联合艺术总监，是区块链、DAO 与艺术领域的重要研究者。 https://ruthcatlow.net/
 - **Agnieszka Kurant** (3) — 观念艺术家. 1978 年生于波兰罗兹的艺术家，创作涉及系统、雕塑和影像，处在艺术、科学与技术的交汇处。2016–18 年任麻省理工学院艺术、科学与技术中心驻留艺术家，2015 年受委托为纽约所罗门·R·古根海姆美术馆的外立面创作项目。
@@ -5522,6 +5580,7 @@ https://protocolized.reality.design · 2026-12-09 · 318 位创作者 · 552 件
 - **Botto** (3) — 由 BottoDAO 治理的去中心化自治艺术家. 2021 年由 Mario Klingemann 与 ElevenYellow 发起的 AI 艺术家。它的艺术引擎每周生成图像，$BOTTO 代币持有者对其投票，BottoDAO 决定这位艺术家及其收入如何管理。 https://botto.com
 - **Christian Marclay** (3) — 艺术家、作曲家. 瑞士裔美国视觉艺术家、作曲家，创作了许多交给音乐家演绎的图形乐谱和现成乐谱。
 - **Cornelius Cardew** (3) — 作曲家. 英国作曲家（1936—1981），曾任施托克豪森的助手，即兴团体 AMM 成员，Scratch Orchestra 的联合创办人。
+- **Ei Arakawa-Nash** (3) — 表演艺术家. 日裔美国酷儿表演艺术家（1977 年生于福岛），群体表演改写具体派、激浪派、偶发艺术和贾德森舞蹈剧场的传统；任教于帕萨迪纳艺术中心设计学院研究生艺术项目。
 - **Felix Gonzalez-Torres** (3) — 艺术家. 古巴出生的美国艺术家（1957–1996），以糖果堆和纸堆作品闻名：观众可以从中拿走，收藏者必须补充。 https://www.felixgonzalez-torresfoundation.org/
 - **Furtherfield** (3) — 艺术画廊、实验室与线上社群. 1996 年由 Ruth Catlow 与 Marc Garrett 创立的艺术机构，在伦敦芬斯伯里公园设有画廊和公地实验室，运营去中心化艺术实验室 DECAL，并长期开展关于 DAO、投票与跨物种治理的项目。 https://www.furtherfield.org
 - **George Maciunas** (3) — 艺术家、设计师、激浪派组织者. 立陶宛裔美国艺术家、设计师（1931—1978），为激浪派命名并组织其活动，设计了它的出版物、盒子和套装。
@@ -5529,6 +5588,7 @@ https://protocolized.reality.design · 2026-12-09 · 318 位创作者 · 552 件
 - **Jeremy Deller** (3) — 艺术家. 英国艺术家，2004 年特纳奖得主，以大量非专业参与者组织游行、历史重演和公共事件。 https://www.jeremydeller.org/
 - **Kevin Abosch** (3) — 观念艺术家. 爱尔兰观念艺术家，创作涉及摄影、区块链、雕塑与人工智能；现居巴黎，任教于维也纳应用艺术大学。 https://kevinabosch.com
 - **Kevin McCoy** (3) — 艺术家. 长期与 Jennifer McCoy 合作媒体装置的艺术家；2014 年在 Rhizome 的 Seven on Seven 活动中与 Anil Dash 一起搭建 Monegraph，并在 Namecoin 上铸造了 Quantum。 https://www.kevinmccoy.net
+- **Luna Maurer** (3) — 艺术家、电影作者. 与 Roel Wouters 合作的艺术家；两人共同编导了 Deep Soup（2025），影片用物质世界来对照毫无摩擦的数字系统。
 - **Roy Ascott** (3) — 艺术家，远程通信艺术理论家. 英国艺术家，自 20 世纪 60 年代起研究控制论与电信，并提出“远程通信艺术”（telematic art）。著有《Telematic Embrace》，创办 Planetary Collegium。
 - **Santiago Sierra** (3) — 艺术家. 西班牙艺术家，长期在墨西哥城工作，以市场最低价雇人执行无用或有辱人格的任务，暴露雇佣劳动的条件。
 - **Songcamp** (3) — 链上音乐艺术团体与工作室. 艺术团体和创意工作室，举办线上词曲创作“营”，并通过定制的链上合集发行营中产生的音乐；2021 年从 Camp Genesis 和 Camp Elektra 起步。 https://paragraph.com/@songcamp
@@ -5547,7 +5607,6 @@ https://protocolized.reality.design · 2026-12-09 · 318 位创作者 · 552 件
 - **Distributed Gallery** (2) — 艺术家团体. 由艺术家、木匠和黑客组成的团体，2017 年起源于一群探索以太坊的朋友；作品包括 Ready-Made Token、Chaos Machine 点唱机、One Arm Crypto Bandit 和时间锁协议 [aside]。
 - **Dom Hofmann** (2) — 软件开发者、艺术家；Vine 联合创始人. Vine 的联合创始人。2021 年他发布了由社区混编的像素艺术合集 Blitmap，以及 Loot：八千份存储在链上的冒险者装备文字清单，不附图像，也不附任何规则。 https://www.lootproject.com
 - **Earle Brown** (2) — 作曲家. 美国作曲家（1926—2002），与约翰·凯奇、莫顿·费尔德曼、克里斯蒂安·沃尔夫同属纽约乐派，以图形记谱和开放形式作品闻名。
-- **Ei Arakawa-Nash** (2) — 表演艺术家. 日裔美国酷儿表演艺术家（1977 年生于福岛），群体表演改写具体派、激浪派、偶发艺术和贾德森舞蹈剧场的传统；任教于帕萨迪纳艺术中心设计学院研究生艺术项目。
 - **Gene Kogan** (2) — 艺术家、程序员. 艺术家与程序员，长期教授面向艺术家的机器学习（ml4a），自 2019 年起主持 Abraham：一个建造自治人工艺术家的开放项目。 https://abraham.ai
 - **Guy Debord** (2) — 作家、电影人、情境主义国际创始人. 法国理论家（1931–1994），字母主义国际与情境主义国际（1957–1972）的创始人，著有《景观社会》。
 - **Hans Ulrich Obrist** (2) — 策展人. 瑞士策展人，伦敦蛇形画廊艺术总监，1993 年与克里斯蒂安·波尔坦斯基、贝尔特朗·拉维耶一起发起指令展览 do it。
@@ -5573,6 +5632,7 @@ https://protocolized.reality.design · 2026-12-09 · 318 位创作者 · 552 件
 - **Peter Bauman** (2) — 编辑与作者. 数字艺术收藏与出版平台 Le Random 的主编，也以 Monk Antony 为笔名写作，常就协议艺术与世界构建采访艺术家。 https://lerandom.art/
 - **Reddit** (2) — 社交平台，r/place 各届的发布方. 以子版块组织的在线社区平台。其团队在 2022 年和 2023 年以更大的画布和新规则重新举办了 Josh Wardle 的 Place。 https://www.reddit.com/
 - **Robert Filliou** (2) — 激浪派艺术家与诗人. 法国艺术家（1926–1987），与激浪派关系密切，曾与乔治·布雷希特合办店铺兼画廊“微笑的软音符”，提出“永久创造”和“永恒网络”的观念。
+- **Roel Wouters** (2) — 艺术家、电影作者. 与 Luna Maurer 合作的艺术家；两人共同编导了 Deep Soup（2025）；他的项目还包括宣言项目 Designing Friction。 https://roelwouters.com/
 - **Sam Spratt** (2) — 画家、数字艺术家. 数字画家，其 LUCI 系列（十幅画作、613 个面具及配套诗篇）通过藏家在故事中参与的游戏不断生长。 https://samspratt.com
 - **Sarah Meyohas** (2) — 艺术家. 作品关注价值、投机与系统的艺术家；2015 年推出可兑换其摄影作品的货币 Bitchcoin，2017 年创作 Cloud of Petals。 https://www.sarahmeyohas.com
 - **Seth Siegelaub** (2) — 策展人、出版人与画商. 美国策展人（1941–2013），以书籍和图录形式组织了多场关键的观念艺术展览，后来转向传播史和纺织史研究。
@@ -5635,6 +5695,7 @@ https://protocolized.reality.design · 2026-12-09 · 318 位创作者 · 552 件
 - **Dorian Taylor** (1) — 信息架构师. 2023 年首届 Summer of Protocols 的研究者。 https://doriantaylor.com/
 - **Douglas Davis** (1) — 艺术家，评论家. 美国艺术家与评论家（1933–2014），用电视直播、卫星转播和早期网络制作互动与参与式作品。
 - **Drew Austin** (1) — 作家. 2023 年首届 Summer of Protocols 的研究者。他撰写关于城市与技术的通讯 Kneeling Bus。 https://kneelingbus.net/
+- **Edo Paulus** (1) — 艺术家. 艺术家，曾在乌得勒支艺术学院学习声音设计，创作多围绕生成式过程，常以声音装置呈现。 https://www.eude.nl
 - **Eduardo Kac** (1) — 远程临场与生物艺术家. 巴西裔美国艺术家，生于 1962 年，以远程临场、全息诗和生物艺术闻名，代表作包括荧光兔 GFP Bunny。 https://www.ekac.org/
 - **Egor Kraft** (1) — 艺术家、研究者. 生于圣彼得堡、在瑞典长大的艺术家，现居维也纳和东京；创作融合媒介理论、计算机科学、批判设计与电影。 http://kraft.studio/
 - **ElevenYellow** (1) — 软件团体. 与 Mario Klingemann 共同开发 Botto 的软件团体，搭建了它的代币、投票与拍卖基础设施。
@@ -5675,6 +5736,7 @@ https://protocolized.reality.design · 2026-12-09 · 318 位创作者 · 552 件
 - **John Baldessari** (1) — 艺术家. 美国观念艺术家（1931–2020），用照片、文字和雇来的制作者质疑绘画中的作者身份。
 - **John Menick** (1) — 艺术家. 从事影像、声音、表演和技术系统创作的艺术家，作品曾在第 13 届卡塞尔文献展和 MoMA PS1 的 Greater New York 展出。 https://johnmenick.com/
 - **Jonah Brucker-Cohen** (1) — 艺术家，研究者. 美国艺术家，纽约城市大学莱曼学院教授，作品改写邮件列表、Wi-Fi 等日常网络工具的规则。 https://www.coin-operated.com/
+- **Jonathan Puckey** (1) — 设计师、开发者. 设计师，2006 年毕业于 Gerrit Rietveld Academie 平面设计专业，参与撰写 Conditional Design 宣言，2012 年共同创立 Moniker，2016 年离开。他现在主持 Studio Puckey，项目包括 Radio Garden 和 Pointer Pointer。 https://puckey.studio
 - **Joon Yeon Park** (1) — 艺术家. 来自首尔、现居柏林的艺术家，作品建立在挪用和她对剪贴画的长期兴趣之上。她以 Meisterschülerin 身份毕业于法兰克福施泰德美术学院，并获纽约视觉艺术学院美术学士学位。
 - **Joseph Kosuth** (1) — 观念艺术家. 美国观念艺术家（1945 年生），自 1965 年起把物件、照片和词典释义并置，追问什么是艺术作品；他还写了文章《哲学之后的艺术》（1969）。
 - **Joseph Santarromana** (1) — 录像与装置艺术家. 加州大学尔湾分校的艺术家，90 年代以录像装置闻名，与 Ken Goldberg 共同主持 Telegarden。
@@ -5695,7 +5757,6 @@ https://protocolized.reality.design · 2026-12-09 · 318 位创作者 · 552 件
 - **Ling Tan** (1) — 艺术家、设计师. 艺术家、设计师（新加坡 / 英国），Low Carbon Chinatown 项目的发起人，该项目以海外华人的饮食为入口来谈气候科学。
 - **Lizz Thabet** (1) — 艺术家、游戏创作者. 2024 年 Summer of Protocols 计划的资助者。 https://lizz.website/about
 - **Lucy R. Lippard** (1) — 作家、评论家、策展人. 美国作家、评论家和策展人（1937 年生），最早论述观念艺术中艺术对象“去物质化”的作者之一，在《六年》一书中记录了这段历史，也是女性主义艺术的早期倡导者。
-- **Luna Maurer** (1) — 艺术家、电影作者. 与 Roel Wouters 合作的艺术家；两人共同编导了 Deep Soup（2025），影片用物质世界来对照毫无摩擦的数字系统。
 - **Luther Blissett Project** (1) — 共用同一个笔名的活动家与艺术家网络（1994–1999）. 1994 年在博洛尼亚发起的网络，推广并使用“多人共用名” Luther Blissett 进行媒体恶作剧、写书和行动。1999 年意大利成员以象征性的“切腹”结束了这一计划，其中五人随后成立了写作团体 Wu Ming。
 - **Lygia Pape** (1) — 艺术家. 巴西艺术家（1927—2004），里约热内卢新具体主义运动的成员，从抽象版画和书籍转向让人穿戴、穿行和表演的作品。
 - **László Moholy-Nagy** (1) — 画家、摄影师、包豪斯教师. 匈牙利出生的艺术家（1895—1946），1923 年起在包豪斯任教，后在芝加哥创办新包豪斯。创作横跨绘画、摄影、电影、字体设计和光雕塑。
@@ -5751,7 +5812,6 @@ https://protocolized.reality.design · 2026-12-09 · 318 位创作者 · 552 件
 - **Rithikha Rajamohan** (1) — 作家. 2023 年首届 Summer of Protocols 的研究者。 https://www.linkedin.com/in/rithikha
 - **Robert Adrian X** (1) — 广播与电信艺术家. 加拿大艺术家（1935–2015），1972 年起定居维也纳，组织过多个使用电话、传真、慢扫描电视和 ARTEX 计算机网络的电信艺术项目。
 - **Robert Projansky** (1) — 律师. 纽约律师，1971 年与塞斯·西格劳布一起起草了《艺术家保留权利转让与销售协议》，起草前征询了数百位艺术家、画商和藏家。
-- **Roel Wouters** (1) — 艺术家、电影作者. 与 Luna Maurer 合作的艺术家；两人共同编导了 Deep Soup（2025）；他的项目还包括宣言项目 Designing Friction。 https://roelwouters.com/
 - **Roman Ondák** (1) — 艺术家. 斯洛伐克艺术家（1966 年生），他的装置和表演常常依靠美术馆工作人员和观众执行的指令。
 - **Saffron Huang** (1) — 研究者. 2023 年首届 Summer of Protocols 的研究者。 https://saffronhuang.com/
 - **Scott Kildall** (1) — 观念与新媒体艺术家. 美国艺术家，生于 1969 年，创作涉及虚拟世界、数据雕塑与网络艺术；Second Life 表演团体 Second Front 的创始成员之一。 https://www.kildall.com/

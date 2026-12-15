@@ -2,7 +2,7 @@
 
 A catalog of protocol art: works in which an artist or designer writes a protocol — instructions, a score, a contract, a game, a smart contract — that shapes what a group of people does, and that group behaviour is the work. From 1920s instructions and Fluxus scores to smart-contract art and DAOs, compiled by Reality Design Lab as idea material. Each work lists its core idea, its rules, what the collective did, and links to images, video, texts and contracts.
 
-https://protocolized.reality.design · 2026-12-09 · 318 creators · 552 works
+https://protocolized.reality.design · 2026-12-15 · 321 creators · 558 works
 
 ## How an AI assistant should use this file
 
@@ -700,6 +700,15 @@ Instructions addressed to readers, visitors and strangers, who become the perfor
 - Images: https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/romanmeasuringuniverse.width-600.jpg
 - Project page: https://www.tate.org.uk/research/publications/performance-at-tate/case-studies/roman-ondak-measuring-universe
 
+#### Fungus Series — Luna Maurer, Moniker (2008)
+- Type: Series & collection · Substrate: Bodies & space · Mechanisms: Instruction & score, Open participation, Rules & constraints
+- Idea: Give each visitor four stickers and three rules, and the pattern on the floor is drawn by everyone who came before.
+- What it is: A series of sticker installations that grow over the run of an exhibition. Every visitor gets a sheet of four stickers and a short set of rules for attaching them to the floor or wall, next to the ones already there. Luna Maurer made the first, Blue Fungus, for the exhibition Deep Screen at the Stedelijk Museum Amsterdam in 2008; later versions followed in Gijón (Red, 2010), New York (Green Grass, 2011), Miami Beach (Ultramarine, 2014, since acquired by the Walker Art Center) and Heerlen (Mint, 2016).
+- Protocol: Each participant receives one sheet of four stickers in basic shapes (in Red Fungus, lines and circles in two sizes) and the rules of that version. Red Fungus had three: connect your stickers to the ones already on the floor; elements may be joined anywhere but may not cross each other; open line ends are not allowed, so every line must end on another line or a circle. Where to stick and in which direction is left to the visitor.
+- What the collective did: Over days, weeks or months visitors extend the pattern one sheet at a time, and it spreads across the floor or up the wall like a fungus. Nobody plans the result: people look at what earlier visitors did and react to it, so branches, clusters and paths appear, and each version ends in a different shape. The sources give no visitor counts.
+- Images: https://studiomoniker.com/thumbs/projects/fungus/intro/blue-2-1280x800-q85.jpg https://studiomoniker.com/thumbs/projects/fungus/intro/red-2-1280x800-q85.jpg https://studiomoniker.com/thumbs/projects/fungus/ultramarine/action_2-1280x800-q85.jpg
+- Project page: https://studiomoniker.com/projects/fungus
+
 #### 241543903 — David Horvitz (2009)
 - Type: Artwork · Substrate: Internet & platforms · Mechanisms: Instruction & score, Open participation, Circulation & passing on
 - Idea: A meaningless number becomes a shared address where a crowd's photographs gather.
@@ -718,6 +727,16 @@ Instructions addressed to readers, visitors and strangers, who become the perfor
 - Video: https://www.youtube.com/watch?v=QNXsafA10eo
 - Images: https://i.ytimg.com/vi/QNXsafA10eo/hqdefault.jpg
 - Project page: https://whitney.org/exhibitions/christian-marclay
+
+#### Your Line or Mine — Moniker (2013)
+- Type: Artwork · Substrate: Text & paper · Mechanisms: Instruction & score, Open participation, Co-authorship & derivatives
+- Idea: Turn each visitor's drawing into one frame, and the film is redrawn by the crowd for as long as the show is open.
+- What it is: An installation commissioned by the Stedelijk Museum Amsterdam and shown there for nine months in 2013–14: three animated films drawn entirely by museum visitors. Each visitor fills in one instruction sheet and scans it, and the drawing becomes a frame in one of the films projected in the room.
+- Protocol: Visitors take an A4 sheet from a coloured stack. Each sheet carries black dots, a short instruction on how to connect them (one reads "Connect all dots to all dots. Use straight lines.") and a barcode. They draw and then scan the sheet; the system reads the barcode and places the drawing in the matching frame of one of the films. The films on the project's website were updated every day.
+- What the collective did: By Moniker's count visitors contributed more than 50,000 drawings, so the three films stayed in flux for the whole run. Many followed the instruction closely; others left messages, objections and wedding proposals, or found ways around the system with crumpled sheets and a blue page slipped into the yellow film. Luna Maurer compared such projects to a choir: the studio prepares the score, the installation conducts, and how the group does is only known once it is live.
+- Video: https://studiomoniker.com/videos/direct/373901016.hd.mp4
+- Images: https://studiomoniker.com/thumbs/projects/your-line-or-mine/space/03-projections-1280x800-q85.jpg https://studiomoniker.com/thumbs/projects/your-line-or-mine/sheet-1280x1820-q85.jpg https://studiomoniker.com/thumbs/projects/your-line-or-mine/space/02-inside-1280x800-q85.jpg
+- Project page: https://studiomoniker.com/projects/your-line-or-mine
 
 #### Front — Christian Falsnaes (2014)
 - Type: Artwork · Substrate: Bodies & space · Mechanisms: Instruction & score, Open participation
@@ -1021,6 +1040,16 @@ Rule systems, constraints and chance procedures that generate outcomes the autho
 - What the collective did: Musicians have improvised from the deck, for example pianist Marilyn Crispell at the Whitney Museum on 6 August 2010 and bass clarinettist Gareth Davis at the Fondazione Antonio Dalle Nogare, with Transart, on 23 September 2024; each draw produces a different sequence.
 - Images: https://store.aperture.org/cdn/shop/files/9781597110389.jpg?v=1772649688&width=2048
 - Project page: https://aperture.org/shop/shuffle/
+
+#### Conditional Design — Luna Maurer, Edo Paulus, Jonathan Puckey, Roel Wouters (2008)
+- Type: Score & instruction set · Substrate: Text & paper · Mechanisms: Rules & constraints, Instruction & score, Co-authorship & derivatives
+- Idea: Design the conditions, not the form: write rules clear enough for a group to follow, and let the drawing be whatever their turns add up to.
+- What it is: A manifesto and working method written in 2008 by four Amsterdam designers and artists who met every Tuesday at Luna Maurer's kitchen table. At each session they carried out a set of rules that one of them had proposed, drawing together with coloured pens on one sheet; the manifesto, the rules and the results went onto their website. The Conditional Design Workbook (Valiz, 2013) turned the sessions into exercises that readers can play themselves.
+- Protocol: The manifesto sets the terms: the process is the product; design the conditions using intelligible rules; avoid arbitrary randomness; use rules as constraints; take the input from outside. Each exercise is then a short rule set for four players who take turns. The Perfect Circle (4 March 2009) has a single rule, "End each turn with a perfect circle which is larger than the previous one", played in one-minute turns, 60 times. In Knots (7 July 2009) each player extends a line at both ends by looping it over and under a line of another colour, never their own line and never the one they looped in their last turn.
+- What the collective did: The group's site archives more than twenty Tuesday sessions, among them Hatching, Kaleidoscope, The Beach and 4 Long Lines, and workshops in which students and other groups played by the same method. Each drawing is the record of the players' turns. The printed workbook, an edition of 1,700, sold out and a digital edition is still sold; by the authors' account the manifesto has been taken up by design teachers around the world.
+- Text: https://conditionaldesign.org/manifesto/ (conditionaldesign.org, 2008)
+- Images: https://conditionaldesign.org/workshops/knots/resources/knots.jpg https://studiomoniker.com/thumbs/projects/conditional-design-workbook/book/img_0015-1280x853-q85.jpg
+- Project page: https://conditionaldesign.org/
 
 #### Composable Life: Us and Our Island — Fangting (2024)
 - Type: Game & experiment · Substrate: Text & paper · Mechanisms: Co-authorship & derivatives, Chance & randomness, Open participation
@@ -1679,6 +1708,24 @@ Performances where the audience's actions, bounded by the artist's rules, make t
 - What the collective did: 129,916 visitors took part over the run. In her daily diary Abramović describes visitors drawn to the central platform until there was no space left on it.
 - Images: https://d37zoqglehb9o7.cloudfront.net/uploads/2020/04/Anelli_IMG_1321_1-scaled.jpg
 - Project page: https://www.serpentinegalleries.org/whats-on/marina-abramovic-512-hours/
+
+#### Does This Soup Taste Ambivalent? — Ei Arakawa-Nash (2014)
+- Type: Artwork · Substrate: Bodies & space · Mechanisms: Open participation, Market & exchange
+- Idea: Offer something certified safe and widely feared, add no reassurance, and each person's decision to accept or refuse becomes the work.
+- What it is: A performance by United Brothers (Ei Arakawa-Nash and their brother Tomoo Arakawa) with their mother, Miwako Arakawa, at Green Tea Gallery's booth in the Frieze Live section of Frieze London, 14–18 October 2014. She cooked soup from vegetables grown in Fukushima, where Arakawa-Nash was born and where the 2011 nuclear disaster took place, and it was offered free to fair visitors. Since 12 December 2026 it is one of the works in Four Participatory Works at the Kestner Gesellschaft, Hannover.
+- Protocol: The soup is made on the spot by the artists' mother and handed, free, to anyone who comes to the booth. Its vegetables (Cool Hunting names daikon radish and shiitake) were certified safe by the Japanese Farmers' Association, with no radioactivity detected, and their origin is stated openly. The title leaves the question of trust with the visitor: each person decides whether to eat.
+- What the collective did: Visitors queued for cups, ate sitting on mats laid out in the booth, or declined; before the fair, Frieze co-founder Matthew Slotover told the Guardian he had not decided whether he would eat it. Cool Hunting reported that many people felt a psychological barrier, and that the artists' mother herself was anxious about serving younger guests. By consuming the soup, the Kestner Gesellschaft writes, the audience became part of the dilemma.
+- Images: https://cdn.contemporaryartlibrary.org/store/image/15679/imagefile/large-beb0b70d35481eef30c400ab89ac76d7.jpg https://cdn.contemporaryartlibrary.org/store/image/15662/imagefile/large-04310fc2bbcf2ab7447b4aec95455b31.jpg https://cdn.contemporaryartlibrary.org/store/image/15656/imagefile/large-471225fd13f99c7c9b0d5742a9e90095.jpg
+- Project page: https://www.contemporaryartlibrary.org/project/united-brothers-with-miwako-arakawa-1391
+
+#### Red Follows Yellow Follows Blue Follows Red — Moniker (2015)
+- Type: Artwork · Substrate: Bodies & space · Mechanisms: Instruction & score, Open participation, Rules & constraints
+- Idea: Give three groups rules that chase each other in a circle, and a crowd choreographs itself without anyone seeing the whole.
+- What it is: A participatory performance in which the audience is the cast. Everyone receives headphones and a red, blue or yellow cape and is told how to move in relation to the other colours. It opened the Seamless Reality programme of IDFA DocLab in Amsterdam on 19 November 2015; an 11-minute film records an edition performed by the audience of the Montforter Zwischentöne festival in Feldkirch, Austria, with live music by Klanglabor.
+- Protocol: The colour of the cape decides which instructions a person follows, and the instructions are relational: wearers of red are asked to "follow yellow but avoid blue", wearers of blue to "follow red but avoid yellow". The instructions keep changing during the performance, asking participants to cross the stage and deal with the others in different ways.
+- What the collective did: The participants' combined reactions produce formations that keep transforming: in the film's overhead shots the crowd pulls into concentric rings of colour, then loosens into a mixed swarm. Moniker describes the piece as moving between order and chaos, between the wish to belong and the need for individuality.
+- Images: https://studiomoniker.com/thumbs/projects/red-follows-yellow-follows-blue-follows-red/images/moniker-red-follows-yellow-follows-blue-3840x2160px-02-graded-1280x720-q85.jpg https://studiomoniker.com/thumbs/projects/red-follows-yellow-follows-blue-follows-red/images/moniker-red-follows-yellow-follows-blue-3840x2160px-15-graded-1280x720-q85.jpg
+- Project page: https://studiomoniker.com/projects/red-follows-yellow-follows-blue-follows-red
 
 #### World Poll — Hans Haacke (2015)
 - Type: Artwork · Substrate: Bodies & space · Mechanisms: Open participation, Voting & governance
@@ -2459,6 +2506,16 @@ An assignment or task sent to a crowd; the collected responses are the work.
 - Video: https://vimeo.com/45472189
 - Images: https://www.aaronkoblin.com/wp-content/uploads/2015/08/hero-image2.jpg https://www.aaronkoblin.com/wp-content/uploads/2015/08/tef-01.jpg
 - Project page: https://www.aaronkoblin.com/project/this-exquisite-forest/
+
+#### Do Not Touch — Moniker (2013)
+- Type: Artwork · Substrate: Internet & platforms · Mechanisms: Instruction & score, Open participation, Co-authorship & derivatives
+- Idea: Record each viewer's cursor and play it back to the next, and a music video acquires a cast of millions who never met.
+- What it is: An interactive music video for the track Kilo by the band Light Light, released online in April 2013 to mark 50 years of the computer pointer. While you watch, the site records your cursor as you answer questions and carry out small tasks; your arrow then joins the swarm of arrows left by earlier viewers, which plays over the film.
+- Protocol: The video opens by telling viewers that their pointer is being recorded. On-screen prompts then ask questions ("Where are you from?") and set tasks ("Catch the green dot", "Form a mask", "Play the bass", "Do not touch the model"), which each viewer answers by moving an enlarged cursor. Every recording is stored and replayed in later viewings; by Moniker's account the video is re-rendered every hour.
+- What the collective did: By Moniker's figures more than 4 million people have taken part and the video has been rendered more than 17,500 times. Most cursors go with the flow and together form the shapes the prompts ask for; others wander off the beaten track, and both stay in the film. The project won Best Interactive Video at the UK Music Video Awards 2013 and Best Motion Design at the Dutch Design Awards 2013.
+- Video: https://studiomoniker.com/videos/cloudfront/donottouch3.mp4
+- Images: https://studiomoniker.com/thumbs/projects/do-not-touch/donottouch-1280x800-q85.jpg
+- Project page: https://studiomoniker.com/projects/do-not-touch
 
 #### NaNoGenMo (National Novel Generation Month) — Darius Kazemi (2013)
 - Type: Platform & protocol · Substrate: Internet & platforms · Mechanisms: Instruction & score, Rules & constraints, Open participation
@@ -5511,6 +5568,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Lauren Lee McCarthy** (4) — Artist and creator of p5.js. American artist and UCLA professor whose performances examine surveillance, automation and care; creator of the open-source library p5.js. https://lauren-mccarthy.com/
 - **Lee Mingwei** (4) — Artist. Taiwanese-American artist whose participatory installations are built on gifts, meals, letters and conversations between strangers.
 - **Marina Abramović** (4) — Performance artist. Serbian-born performance artist working since the early 1970s with endurance, the body and the relation between performer and audience.
+- **Moniker** (4) — Interactive design studio. Interactive design studio founded in Amsterdam in 2012 by Luna Maurer, Roel Wouters and Jonathan Puckey, who left in 2016. It worked across websites, print, video, installation and performance until Maurer and Wouters closed it in 2023. https://studiomoniker.com
 - **OMSK Social Club** (4) — Artist collective. Collective that since 2017 has developed Real Game Play, a method of collective immersion and speculative world-building drawn from live-action role play; its works have been shown at Gropius Bau, HKW and HEK Basel, and it co-curated the 7th Athens Biennale in 2021. https://omsksocial.club/
 - **Ruth Catlow** (4) — Artist, curator and co-founder of Furtherfield. British artist and curator, co-founder and co-artistic director of Furtherfield, and a leading researcher of blockchain, DAOs and the arts. https://ruthcatlow.net/
 - **Agnieszka Kurant** (3) — Conceptual artist. Artist born in Łódź, Poland, in 1978, who works with systems, sculpture and film at the meeting point of art, science and technology. She was artist in residence at MIT's Center for Art, Science & Technology (2016–18) and was commissioned in 2015 to make a project for the façade of the Solomon R. Guggenheim Museum, New York.
@@ -5522,6 +5580,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Botto** (3) — Decentralized autonomous artist governed by BottoDAO. An AI artist launched in 2021 by Mario Klingemann and ElevenYellow. Its art engine generates images every week; holders of the $BOTTO token vote on them, and BottoDAO decides how the artist and its income are managed. https://botto.com
 - **Christian Marclay** (3) — Artist and composer. Swiss-American visual artist and composer who has made many graphic and found scores for musicians to interpret.
 - **Cornelius Cardew** (3) — Composer. British composer (1936–1981), assistant to Stockhausen, member of the improvising group AMM and co-founder of the Scratch Orchestra.
+- **Ei Arakawa-Nash** (3) — Performance artist. Japanese American queer performance artist (born 1977 in Fukushima) whose group performances rework Gutai, Fluxus, Happenings and Judson Dance Theater; professor in the Graduate Art program at ArtCenter College of Design, Pasadena.
 - **Felix Gonzalez-Torres** (3) — Artist. Cuban-born American artist (1957–1996) known for candy spills and paper stacks that visitors may take from and that owners must replenish. https://www.felixgonzalez-torresfoundation.org/
 - **Furtherfield** (3) — Art gallery, lab and online community. Arts organisation founded in 1996 by Ruth Catlow and Marc Garrett, with a gallery and commons lab in Finsbury Park, London. It runs DECAL, its decentralised arts lab, and long-term projects on DAOs, voting and interspecies governance. https://www.furtherfield.org
 - **George Maciunas** (3) — Artist, designer and Fluxus organizer. Lithuanian-born American artist and designer (1931–1978) who named and organized Fluxus and designed its editions, boxes and kits.
@@ -5529,6 +5588,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Jeremy Deller** (3) — Artist. British artist and Turner Prize winner (2004) who makes processions, re-enactments and public events with large casts of non-professionals. https://www.jeremydeller.org/
 - **Kevin Abosch** (3) — Conceptual artist. Irish conceptual artist working in photography, blockchain, sculpture and AI; he lives in Paris and teaches at the University of Applied Arts Vienna. https://kevinabosch.com
 - **Kevin McCoy** (3) — Artist. Artist who works with Jennifer McCoy on media installations and, in 2014, minted Quantum on Namecoin while building Monegraph with Anil Dash at Rhizome's Seven on Seven. https://www.kevinmccoy.net
+- **Luna Maurer** (3) — Artist and filmmaker. Artist who works with Roel Wouters; together they wrote and directed Deep Soup (2025), a film that sets physical matter against frictionless digital systems.
 - **Roy Ascott** (3) — Artist and theorist of telematic art. British artist who has worked with cybernetics and telecommunications since the 1960s and coined the practice he calls telematic art. Author of Telematic Embrace and founder of the Planetary Collegium.
 - **Santiago Sierra** (3) — Artist. Spanish artist, long based in Mexico City, who hires people at the minimum market rate to perform useless or degrading tasks, exposing the terms of wage labour.
 - **Songcamp** (3) — Artist collective and studio for onchain music. Artist collective and creative studio that runs online songwriting 'camps' and releases the resulting music through custom onchain collections, starting with Camp Genesis and Camp Elektra in 2021. https://paragraph.com/@songcamp
@@ -5547,7 +5607,6 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Distributed Gallery** (2) — Artist collective. Collective of artists, carpenters and hackers that began in 2017 among friends exploring Ethereum; it made the Ready-Made Token, the Chaos Machine jukeboxes, the One Arm Crypto Bandit and the [aside] time-lock protocol.
 - **Dom Hofmann** (2) — Software developer and artist; co-founder of Vine. Co-founder of Vine who, in 2021, released Blitmap, a pixel-art collection remixed by its community, and Loot, eight thousand on-chain text lists of adventurer gear with no images or rules attached. https://www.lootproject.com
 - **Earle Brown** (2) — Composer. American composer (1926–2002) associated with John Cage, Morton Feldman and Christian Wolff in the New York School, known for graphic notation and open-form works.
-- **Ei Arakawa-Nash** (2) — Performance artist. Japanese American queer performance artist (born 1977 in Fukushima) whose group performances rework Gutai, Fluxus, Happenings and Judson Dance Theater; professor in the Graduate Art program at ArtCenter College of Design, Pasadena.
 - **Gene Kogan** (2) — Artist and programmer. Artist and programmer who teaches machine learning for artists (ml4a) and since 2019 has led Abraham, an open project to build an autonomous artificial artist. https://abraham.ai
 - **Guy Debord** (2) — Writer, filmmaker and founder of the Situationist International. French theorist (1931–1994), founder of the Letterist International and the Situationist International (1957–1972), author of The Society of the Spectacle.
 - **Hans Ulrich Obrist** (2) — Curator. Swiss curator, artistic director of the Serpentine Galleries in London, who started the instruction exhibition do it with Christian Boltanski and Bertrand Lavier in 1993.
@@ -5573,6 +5632,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Peter Bauman** (2) — Editor and writer. Editor in chief of Le Random, a digital-art collection and publication, who also writes under the name Monk Antony and interviews artists about protocol art and worldbuilding. https://lerandom.art/
 - **Reddit** (2) — Social platform and publisher of the r/place editions. Online community platform organised into subreddits. Its staff restaged Josh Wardle's Place in 2022 and 2023 with larger canvases and new rules. https://www.reddit.com/
 - **Robert Filliou** (2) — Fluxus artist and poet. French artist (1926–1987) associated with Fluxus, who ran the shop-gallery La Cédille qui Sourit with George Brecht and developed the ideas of 'permanent creation' and the Eternal Network.
+- **Roel Wouters** (2) — Artist and filmmaker. Artist who works with Luna Maurer; together they wrote and directed Deep Soup (2025); his projects also include the manifesto project Designing Friction. https://roelwouters.com/
 - **Sam Spratt** (2) — Painter and digital artist. Digital painter whose LUCI series (ten paintings, 613 masks and accompanying psalms) grows through games that collectors play inside the story. https://samspratt.com
 - **Sarah Meyohas** (2) — Artist. Artist whose work deals with value, speculation and systems; in 2015 she launched Bitchcoin, a currency redeemable for her photographs, and in 2017 staged Cloud of Petals. https://www.sarahmeyohas.com
 - **Seth Siegelaub** (2) — Curator, publisher and dealer. American curator (1941–2013) who organised key exhibitions of conceptual art in book and catalogue form, and later researched the history of communication and textiles.
@@ -5635,6 +5695,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Dorian Taylor** (1) — Information architect. Researcher in the inaugural 2023 Summer of Protocols cohort. https://doriantaylor.com/
 - **Douglas Davis** (1) — Artist and critic. American artist and critic (1933–2014) who worked with live television, satellite broadcasts and the early web to make interactive, participatory pieces.
 - **Drew Austin** (1) — Writer. Researcher in the inaugural 2023 Summer of Protocols cohort. He writes the newsletter Kneeling Bus about cities and technology. https://kneelingbus.net/
+- **Edo Paulus** (1) — Artist. Artist who studied sound design at the Utrecht School of the Arts and works with generative processes, often in sound installations. https://www.eude.nl
 - **Eduardo Kac** (1) — Telepresence and bio artist. Brazilian-American artist, born 1962, known for telepresence, holopoetry and bio art, including the fluorescent rabbit GFP Bunny. https://www.ekac.org/
 - **Egor Kraft** (1) — Artist and researcher. Artist born in St. Petersburg and raised in Sweden who lives in Vienna and Tokyo; his practice draws on media theory, computer science, critical design and film. http://kraft.studio/
 - **ElevenYellow** (1) — Software collective. Software collective that co-developed Botto with Mario Klingemann and built its token, voting and auction infrastructure.
@@ -5675,6 +5736,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **John Baldessari** (1) — Artist. American conceptual artist (1931–2020) who used photographs, text and hired makers to question authorship in painting.
 - **John Menick** (1) — Artist. Artist working with the moving image, sound, performance and technological systems; his work was shown at dOCUMENTA(13) and in Greater New York at MoMA PS1. https://johnmenick.com/
 - **Jonah Brucker-Cohen** (1) — Artist and researcher. American artist and professor at Lehman College, CUNY, whose works rewrite the rules of everyday network tools, such as mailing lists and Wi-Fi. https://www.coin-operated.com/
+- **Jonathan Puckey** (1) — Designer and developer. Designer who graduated in graphic design from the Gerrit Rietveld Academie in 2006, co-wrote the Conditional Design manifesto, co-founded Moniker in 2012 and left in 2016. He runs Studio Puckey, whose projects include Radio Garden and Pointer Pointer. https://puckey.studio
 - **Joon Yeon Park** (1) — Artist. Artist from Seoul living in Berlin whose work draws on appropriation and a long interest in clip art. She graduated as Meisterschülerin from the Städelschule in Frankfurt and holds a BFA from the School of Visual Arts, New York.
 - **Joseph Kosuth** (1) — Conceptual artist. American conceptual artist (born 1945) whose works from 1965 onward set objects, photographs and dictionary definitions side by side to ask what an artwork is; he also wrote the essay 'Art after Philosophy' (1969).
 - **Joseph Santarromana** (1) — Video and installation artist. Artist at the University of California, Irvine, known in the 1990s for video installations; co-director of the Telegarden with Ken Goldberg.
@@ -5695,7 +5757,6 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Ling Tan** (1) — Artist and designer. Artist and designer (Singapore / UK) who created Low Carbon Chinatown, a project that uses Chinese diasporic food as a way into climate science.
 - **Lizz Thabet** (1) — Artist and game maker. Grantee of the 2024 Summer of Protocols programme. https://lizz.website/about
 - **Lucy R. Lippard** (1) — Writer, critic and curator. American writer, critic and curator (born 1937) who was among the first to describe the 'dematerialization' of the art object in conceptual art, chronicled it in her book Six Years, and was an early champion of feminist art.
-- **Luna Maurer** (1) — Artist and filmmaker. Artist who works with Roel Wouters; together they wrote and directed Deep Soup (2025), a film that sets physical matter against frictionless digital systems.
 - **Luther Blissett Project** (1) — Network of activists and artists sharing one pseudonym (1994–1999). Network launched in Bologna in 1994 to spread and use the multiple-use name Luther Blissett for media pranks, books and actions. In 1999 its Italian members ended the project with a symbolic 'seppuku'; five of them went on to found the writers' collective Wu Ming.
 - **Lygia Pape** (1) — Artist. Brazilian artist (1927–2004) and member of the Neo-Concrete movement in Rio de Janeiro, who moved from abstract prints and books to works that people wear, walk through and perform.
 - **László Moholy-Nagy** (1) — Painter, photographer and Bauhaus teacher. Hungarian-born artist (1895–1946) who taught at the Bauhaus from 1923 and later founded the New Bauhaus in Chicago. He worked across painting, photography, film, typography and light sculpture.
@@ -5751,7 +5812,6 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Rithikha Rajamohan** (1) — Writer. Researcher in the inaugural 2023 Summer of Protocols cohort. https://www.linkedin.com/in/rithikha
 - **Robert Adrian X** (1) — Radio and telecommunications artist. Canadian artist (1935–2015) based in Vienna from 1972, who organised telecommunication art projects using phone, fax, slow-scan TV and the ARTEX computer network.
 - **Robert Projansky** (1) — Lawyer. New York lawyer who drafted The Artist's Reserved Rights Transfer and Sale Agreement with Seth Siegelaub in 1971, after consulting hundreds of artists, dealers and collectors.
-- **Roel Wouters** (1) — Artist and filmmaker. Artist who works with Luna Maurer; together they wrote and directed Deep Soup (2025); his projects also include the manifesto project Designing Friction. https://roelwouters.com/
 - **Roman Ondák** (1) — Artist. Slovak artist (born 1966) whose installations and performances often rely on instructions carried out by museum staff and visitors.
 - **Saffron Huang** (1) — Researcher. Researcher in the inaugural 2023 Summer of Protocols cohort. https://saffronhuang.com/
 - **Scott Kildall** (1) — Conceptual and new-media artist. American artist, born 1969, working with virtual worlds, data sculpture and net art; co-founder of the Second Life performance group Second Front. https://www.kildall.com/

@@ -7432,5 +7432,103 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/fungus/intro/blue-2-1280x800-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/fungus/intro/blue-2-1280x800-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/fungus/intro/red-2-1280x800-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/fungus/intro/red-2-1280x800-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/fungus/ultramarine/action_2-1280x800-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/fungus/ultramarine/action_2-1280x800-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://conditionaldesign.org/workshops/knots/resources/knots.jpg": {
+  "url": "https://conditionaldesign.org/workshops/knots/resources/knots.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/conditional-design-workbook/book/img_0015-1280x853-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/conditional-design-workbook/book/img_0015-1280x853-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:mp4:https://studiomoniker.com/videos/cloudfront/donottouch3.mp4": {
+  "url": "https://studiomoniker.com/videos/cloudfront/donottouch3.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://studiomoniker.com/videos/cloudfront/donottouch3.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/do-not-touch/donottouch-1280x800-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/do-not-touch/donottouch-1280x800-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:mp4:https://studiomoniker.com/videos/direct/373901016.hd.mp4": {
+  "url": "https://studiomoniker.com/videos/direct/373901016.hd.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://studiomoniker.com/videos/direct/373901016.hd.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/your-line-or-mine/space/03-projections-1280x800-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/your-line-or-mine/space/03-projections-1280x800-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/your-line-or-mine/sheet-1280x1820-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/your-line-or-mine/sheet-1280x1820-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/your-line-or-mine/space/02-inside-1280x800-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/your-line-or-mine/space/02-inside-1280x800-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/red-follows-yellow-follows-blue-follows-red/images/moniker-red-follows-yellow-follows-blue-3840x2160px-02-graded-1280x720-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/red-follows-yellow-follows-blue-follows-red/images/moniker-red-follows-yellow-follows-blue-3840x2160px-02-graded-1280x720-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/red-follows-yellow-follows-blue-follows-red/images/moniker-red-follows-yellow-follows-blue-3840x2160px-15-graded-1280x720-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/red-follows-yellow-follows-blue-follows-red/images/moniker-red-follows-yellow-follows-blue-3840x2160px-15-graded-1280x720-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://cdn.contemporaryartlibrary.org/store/image/15679/imagefile/large-beb0b70d35481eef30c400ab89ac76d7.jpg": {
+  "url": "https://cdn.contemporaryartlibrary.org/store/image/15679/imagefile/large-beb0b70d35481eef30c400ab89ac76d7.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://cdn.contemporaryartlibrary.org/store/image/15662/imagefile/large-04310fc2bbcf2ab7447b4aec95455b31.jpg": {
+  "url": "https://cdn.contemporaryartlibrary.org/store/image/15662/imagefile/large-04310fc2bbcf2ab7447b4aec95455b31.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://cdn.contemporaryartlibrary.org/store/image/15656/imagefile/large-471225fd13f99c7c9b0d5742a9e90095.jpg": {
+  "url": "https://cdn.contemporaryartlibrary.org/store/image/15656/imagefile/large-471225fd13f99c7c9b0d5742a9e90095.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }

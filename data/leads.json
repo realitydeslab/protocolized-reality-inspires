@@ -8,6 +8,38 @@
   "batch": "latest-2026-12-09"
  },
  {
+  "name": "Moniker, further participatory works (Out of Line, Place a Stone, Painted Earth, Dance Tonite, Puff Up Club, Paperstorm.it, Touch for Luck, Sculpture Cam, Neuhaus)",
+  "why": "Listed under 'participation' on the studio's site and not yet researched: a music video viewers draw on, a participatory memorial on Dam Square, a collaborative VR dance for LCD Soundsystem and several multiplayer web works.",
+  "link": "https://studiomoniker.com/projects",
+  "found_via": "moniker",
+  "status": "open",
+  "batch": "latest-2026-12-15"
+ },
+ {
+  "name": "Ei Arakawa-Nash, DON'T GIVE UP (2022)",
+  "why": "Installation built on the artist's interviews with artist-parents, shown in Four Participatory Works at the Kestner Gesellschaft (12 December 2026 – 28 February 2027); the exhibition text does not say what visitors do in it.",
+  "link": "https://kestnergesellschaft.de/en/exhibition/113",
+  "found_via": "ei-arakawa-nash",
+  "status": "open",
+  "batch": "latest-2026-12-15"
+ },
+ {
+  "name": "Lance Weiler, Shar Simpson, Nick Fortugno & Josh Corn, Assemblage (Sundance New Frontier, 21–30 January 2027)",
+  "why": "World premiere announced on 3 December 2026: masked audience members receive personalised instructions through networked phones and shape one another's actions as workers in an automated system. Not yet performed; research after the festival.",
+  "link": "https://www.sundance.org/blogs/2027-sundance-film-festival-announces-new-frontier-program",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-15"
+ },
+ {
+  "name": "Lucas Rizzotto, Escape the Internet (Sundance New Frontier, 21–30 January 2027)",
+  "why": "World premiere announced on 3 December 2026: a theatre of strangers works together through their phones in interactive set pieces. Not yet performed; check whether the rules are published.",
+  "link": "https://www.sundance.org/blogs/2027-sundance-film-festival-announces-new-frontier-program",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-15"
+ },
+ {
   "name": "Ant Hampton, earlier Autoteatro works and Time Based Editions (Etiquette, The Quiet Volume with Tim Etchells, Borderline Visible)",
   "why": "Instruction-led performances carried out by the audience; The Quiet Volume and Borderline Visible are listed on his site, the latter with a collective version (IDFA DocLab special jury award 2023). Not researched in this pass.",
   "link": "https://www.anthampton.com/menu.html",
@@ -140,14 +172,6 @@
   "why": "Visitors pick one of nearly 500 printed poems and photographs from a circle on the floor, bring it to a rotating 12-seat table and answer 'Why did you bring this?'; a hanko stamp closes each sitting. Passes the test on paper, but the only opened source is a Cool Hunting preview of 13 October 2026 and another outlet describes a lobby banner display; confirm with the museum's page that it ran as described.",
   "link": "https://coolhunting.com/culture/what-season-is-it-america-bring-your-answer-to-the-table/",
   "found_via": "",
-  "status": "open",
-  "batch": "pass5-new-participatory-theory"
- },
- {
-  "name": "Luna Maurer & Roel Wouters / Moniker, earlier participatory web works",
-  "why": "Search results say the two ran the studio Moniker before Deep Soup; its crowd-made web films and games were not opened in this pass and none are in the gallery.",
-  "link": "https://roelwouters.com/projects",
-  "found_via": "luna-maurer",
   "status": "open",
   "batch": "pass5-new-participatory-theory"
  },

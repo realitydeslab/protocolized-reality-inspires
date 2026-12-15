@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-15",
  "taxonomy": {
   "fields": [
    {
@@ -791,6 +791,76 @@
    "bio_zh": "哥伦比亚艺术家（1986 年生），创作涵盖绘画、装置与表演，常与社群和合作者一起工作；2019 年特纳奖共同得主之一。",
    "why_zh": "他长期的项目把落笔交给别人：从 Frequencies 里学生课桌上的画布，到在 The flooded garden 里作画的观众。",
    "discovered_via": "lina-lapelyte",
+   "work_count": 1
+  },
+  {
+   "id": "moniker",
+   "links": {
+    "site": "https://studiomoniker.com"
+   },
+   "connected_to": [
+    "jonathan-puckey",
+    "luna-maurer",
+    "roel-wouters"
+   ],
+   "name": "Moniker",
+   "kind": "studio",
+   "role": "Interactive design studio",
+   "based": "Amsterdam, NL",
+   "bio": "Interactive design studio founded in Amsterdam in 2012 by Luna Maurer, Roel Wouters and Jonathan Puckey, who left in 2016. It worked across websites, print, video, installation and performance until Maurer and Wouters closed it in 2023.",
+   "why": "Its projects hand a simple task to a crowd, online or in a museum, and show what the crowd does with it: cursors in a music video, visitors' drawings as film frames, an audience steered through headphones.",
+   "role_zh": "互动设计工作室",
+   "based_zh": "阿姆斯特丹，荷兰",
+   "bio_zh": "2012 年由 Luna Maurer、Roel Wouters 和 Jonathan Puckey 在阿姆斯特丹创立的互动设计工作室，Puckey 于 2016 年离开。工作室的项目涵盖网站、印刷品、影像、装置和表演，2023 年由 Maurer 和 Wouters 结束。",
+   "why_zh": "它的项目把一个简单的任务交给人群——在网上，或在美术馆里——再把人群的做法呈现出来：音乐录像里的光标、变成动画帧的观众涂画、被耳机指令带动的观众。",
+   "discovered_via": "luna-maurer",
+   "work_count": 4
+  },
+  {
+   "id": "jonathan-puckey",
+   "links": {
+    "site": "https://puckey.studio"
+   },
+   "connected_to": [
+    "edo-paulus",
+    "luna-maurer",
+    "moniker",
+    "roel-wouters"
+   ],
+   "name": "Jonathan Puckey",
+   "kind": "person",
+   "role": "Designer and developer",
+   "based": "Amsterdam, NL",
+   "bio": "Designer who graduated in graphic design from the Gerrit Rietveld Academie in 2006, co-wrote the Conditional Design manifesto, co-founded Moniker in 2012 and left in 2016. He runs Studio Puckey, whose projects include Radio Garden and Pointer Pointer.",
+   "why": "One of the four authors of Conditional Design, and the developer behind the cursor recording of Moniker's Do Not Touch.",
+   "role_zh": "设计师、开发者",
+   "based_zh": "阿姆斯特丹，荷兰",
+   "bio_zh": "设计师，2006 年毕业于 Gerrit Rietveld Academie 平面设计专业，参与撰写 Conditional Design 宣言，2012 年共同创立 Moniker，2016 年离开。他现在主持 Studio Puckey，项目包括 Radio Garden 和 Pointer Pointer。",
+   "why_zh": "Conditional Design 的四位作者之一，也是 Moniker 的 Do Not Touch 中光标记录技术的开发者。",
+   "discovered_via": "luna-maurer",
+   "work_count": 1
+  },
+  {
+   "id": "edo-paulus",
+   "links": {
+    "site": "https://www.eude.nl"
+   },
+   "connected_to": [
+    "jonathan-puckey",
+    "luna-maurer",
+    "roel-wouters"
+   ],
+   "name": "Edo Paulus",
+   "kind": "person",
+   "role": "Artist",
+   "based": "Amsterdam, NL",
+   "bio": "Artist who studied sound design at the Utrecht School of the Arts and works with generative processes, often in sound installations.",
+   "why": "One of the four people who wrote the Conditional Design manifesto and carried out its weekly rule-based drawing sessions.",
+   "role_zh": "艺术家",
+   "based_zh": "阿姆斯特丹，荷兰",
+   "bio_zh": "艺术家，曾在乌得勒支艺术学院学习声音设计，创作多围绕生成式过程，常以声音装置呈现。",
+   "why_zh": "Conditional Design 宣言的四位作者之一，也参与了每周按规则进行的集体绘画。",
+   "discovered_via": "luna-maurer",
    "work_count": 1
   },
   {
@@ -3483,7 +3553,7 @@
    "bio_zh": "日裔美国酷儿表演艺术家（1977 年生于福岛），群体表演改写具体派、激浪派、偶发艺术和贾德森舞蹈剧场的传统；任教于帕萨迪纳艺术中心设计学院研究生艺术项目。",
    "why_zh": "他们的表演依赖众多参与者；在 2026 年日本馆中，作品里的照护动作由观众亲自完成。",
    "discovered_via": "seed",
-   "work_count": 2
+   "work_count": 3
   },
   {
    "id": "rimini-protokoll",
@@ -4181,7 +4251,7 @@
    "bio_zh": "与 Roel Wouters 合作的艺术家；两人共同编导了 Deep Soup（2025），影片用物质世界来对照毫无摩擦的数字系统。",
    "why_zh": "她与 Roel Wouters 用许多人按同一份要求提交的素材来构成作品。",
    "discovered_via": "seed",
-   "work_count": 1
+   "work_count": 3
   },
   {
    "id": "roel-wouters",
@@ -4202,7 +4272,7 @@
    "bio_zh": "与 Luna Maurer 合作的艺术家；两人共同编导了 Deep Soup（2025）；他的项目还包括宣言项目 Designing Friction。",
    "why_zh": "他与 Luna Maurer 用许多人按同一份要求提交的素材来构成作品。",
    "discovered_via": "luna-maurer",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "ling-tan",
@@ -20312,6 +20382,52 @@
    "added": "2026-09-28"
   },
   {
+   "id": "moniker--red-follows-yellow-follows-blue-follows-red",
+   "creator_ids": [
+    "moniker"
+   ],
+   "title": "Red Follows Yellow Follows Blue Follows Red",
+   "year": 2015,
+   "field": "social",
+   "sub": "performance",
+   "also": [
+    "score"
+   ],
+   "mechanisms": [
+    "instruction",
+    "participation",
+    "constraint"
+   ],
+   "substrate": "body",
+   "kind": "artwork",
+   "description": "A participatory performance in which the audience is the cast. Everyone receives headphones and a red, blue or yellow cape and is told how to move in relation to the other colours. It opened the Seamless Reality programme of IDFA DocLab in Amsterdam on 19 November 2015; an 11-minute film records an edition performed by the audience of the Montforter Zwischentöne festival in Feldkirch, Austria, with live music by Klanglabor.",
+   "description_zh": "一场由观众担任演员的参与式表演。每个人领到一副耳机和一件红、蓝或黄色的斗篷，并被告知如何相对于其他颜色移动。2015 年 11 月 19 日，它为阿姆斯特丹 IDFA DocLab 的 Seamless Reality 单元揭幕；一部 11 分钟的影片记录了奥地利费尔德基希 Montforter Zwischentöne 音乐节的观众完成的一场演出，现场音乐由 Klanglabor 演奏。",
+   "idea_en": "Give three groups rules that chase each other in a circle, and a crowd choreographs itself without anyone seeing the whole.",
+   "idea_zh": "给三组人一套首尾相追的规则，人群就会自己编出舞来，而没有一个人看得到全貌。",
+   "protocol": "The colour of the cape decides which instructions a person follows, and the instructions are relational: wearers of red are asked to \"follow yellow but avoid blue\", wearers of blue to \"follow red but avoid yellow\". The instructions keep changing during the performance, asking participants to cross the stage and deal with the others in different ways.",
+   "protocol_zh": "斗篷的颜色决定一个人要执行哪些指令，而指令都是关系式的：穿红色的人被要求“跟随黄色、避开蓝色”，穿蓝色的人被要求“跟随红色、避开黄色”。演出过程中指令不断变化，要求参与者穿过舞台，以不同的方式与其他人互动。",
+   "collective": "The participants' combined reactions produce formations that keep transforming: in the film's overhead shots the crowd pulls into concentric rings of colour, then loosens into a mixed swarm. Moniker describes the piece as moving between order and chaos, between the wish to belong and the need for individuality.",
+   "collective_zh": "参与者各自的反应叠加在一起，形成不断变化的队形：在影片的俯拍镜头里，人群先聚成一圈圈同色的同心环，又散成混杂的一团。Moniker 说，这件作品在秩序与混乱之间、在归属的愿望与保持个性的需要之间来回摆动。",
+   "keywords": [
+    "Moniker",
+    "Red Follows Yellow Follows Blue Follows Red",
+    "IDFA DocLab",
+    "Seamless Reality",
+    "Montforter Zwischentöne",
+    "Klanglabor",
+    "headphones",
+    "crowd behaviour"
+   ],
+   "images": [
+    "https://studiomoniker.com/thumbs/projects/red-follows-yellow-follows-blue-follows-red/images/moniker-red-follows-yellow-follows-blue-3840x2160px-02-graded-1280x720-q85.jpg",
+    "https://studiomoniker.com/thumbs/projects/red-follows-yellow-follows-blue-follows-red/images/moniker-red-follows-yellow-follows-blue-3840x2160px-15-graded-1280x720-q85.jpg"
+   ],
+   "source_url": "https://studiomoniker.com/projects/red-follows-yellow-follows-blue-follows-red",
+   "video": {},
+   "paper": {},
+   "added": "2026-12-15"
+  },
+  {
    "id": "scarab-experiment--scarab",
    "creator_ids": [
     "scarab-experiment"
@@ -20701,6 +20817,53 @@
    "video": {},
    "paper": {},
    "added": "2026-09-28"
+  },
+  {
+   "id": "ei-arakawa-nash--does-this-soup-taste-ambivalent",
+   "creator_ids": [
+    "ei-arakawa-nash"
+   ],
+   "title": "Does This Soup Taste Ambivalent?",
+   "year": 2014,
+   "field": "social",
+   "sub": "performance",
+   "mechanisms": [
+    "participation",
+    "exchange"
+   ],
+   "substrate": "body",
+   "kind": "artwork",
+   "description": "A performance by United Brothers (Ei Arakawa-Nash and their brother Tomoo Arakawa) with their mother, Miwako Arakawa, at Green Tea Gallery's booth in the Frieze Live section of Frieze London, 14–18 October 2014. She cooked soup from vegetables grown in Fukushima, where Arakawa-Nash was born and where the 2011 nuclear disaster took place, and it was offered free to fair visitors. Since 12 December 2026 it is one of the works in Four Participatory Works at the Kestner Gesellschaft, Hannover.",
+   "description_zh": "United Brothers（Ei Arakawa-Nash 与兄弟 Tomoo Arakawa）和母亲 Miwako Arakawa 共同完成的表演，2014 年 10 月 14 日至 18 日在伦敦 Frieze 艺博会 Frieze Live 单元的 Green Tea Gallery 展位进行。母亲用福岛种植的蔬菜煮汤，免费端给艺博会的观众；福岛是 Arakawa-Nash 的出生地，也是 2011 年核事故的发生地。自 2026 年 12 月 12 日起，它是汉诺威 Kestner Gesellschaft 展览 Four Participatory Works 中的一件作品。",
+   "idea_en": "Offer something certified safe and widely feared, add no reassurance, and each person's decision to accept or refuse becomes the work.",
+   "idea_zh": "端出一样经检测安全、却让许多人害怕的东西，不多作保证，每个人接受还是拒绝的决定就成了作品。",
+   "protocol": "The soup is made on the spot by the artists' mother and handed, free, to anyone who comes to the booth. Its vegetables (Cool Hunting names daikon radish and shiitake) were certified safe by the Japanese Farmers' Association, with no radioactivity detected, and their origin is stated openly. The title leaves the question of trust with the visitor: each person decides whether to eat.",
+   "protocol_zh": "汤由艺术家的母亲在现场煮好，免费递给来到展位的任何人。蔬菜（Cool Hunting 提到有白萝卜和香菇）经日本的农民协会（Japanese Farmers' Association）认证安全，未检出放射性，产地也公开说明。标题把信任的问题留给观众：吃还是不吃，由每个人自己决定。",
+   "collective": "Visitors queued for cups, ate sitting on mats laid out in the booth, or declined; before the fair, Frieze co-founder Matthew Slotover told the Guardian he had not decided whether he would eat it. Cool Hunting reported that many people felt a psychological barrier, and that the artists' mother herself was anxious about serving younger guests. By consuming the soup, the Kestner Gesellschaft writes, the audience became part of the dilemma.",
+   "collective_zh": "观众排队领汤，坐在展位里铺开的垫子上喝，或者谢绝；开展前，Frieze 联合创始人 Matthew Slotover 对《卫报》说，他还没决定自己吃不吃。Cool Hunting 报道说，许多人面对这碗汤时心里有一道坎，连艺术家的母亲也对把汤端给年轻的客人感到不安。Kestner Gesellschaft 写道：喝下这碗汤，观众就成了这个两难处境的一部分。",
+   "keywords": [
+    "Ei Arakawa-Nash",
+    "United Brothers",
+    "Tomoo Arakawa",
+    "Miwako Arakawa",
+    "Green Tea Gallery",
+    "Frieze Live",
+    "Frieze London",
+    "Fukushima",
+    "soup",
+    "Kestner Gesellschaft",
+    "Four Participatory Works"
+   ],
+   "images": [
+    "https://cdn.contemporaryartlibrary.org/store/image/15679/imagefile/large-beb0b70d35481eef30c400ab89ac76d7.jpg",
+    "https://cdn.contemporaryartlibrary.org/store/image/15662/imagefile/large-04310fc2bbcf2ab7447b4aec95455b31.jpg",
+    "https://cdn.contemporaryartlibrary.org/store/image/15656/imagefile/large-471225fd13f99c7c9b0d5742a9e90095.jpg"
+   ],
+   "source_url": "https://www.contemporaryartlibrary.org/project/united-brothers-with-miwako-arakawa-1391",
+   "video": {},
+   "paper": {},
+   "also": [],
+   "added": "2026-12-15"
   },
   {
    "id": "joel-simon--fb-graffiti",
@@ -21258,6 +21421,56 @@
    "added": "2026-10-18"
   },
   {
+   "id": "moniker--do-not-touch",
+   "creator_ids": [
+    "moniker"
+   ],
+   "title": "Do Not Touch",
+   "year": 2013,
+   "field": "network",
+   "sub": "crowdsourced",
+   "mechanisms": [
+    "instruction",
+    "participation",
+    "co-authorship"
+   ],
+   "substrate": "network",
+   "kind": "artwork",
+   "description": "An interactive music video for the track Kilo by the band Light Light, released online in April 2013 to mark 50 years of the computer pointer. While you watch, the site records your cursor as you answer questions and carry out small tasks; your arrow then joins the swarm of arrows left by earlier viewers, which plays over the film.",
+   "description_zh": "为乐队 Light Light 的曲目 Kilo 制作的互动音乐录像，2013 年 4 月上线，以纪念电脑指针诞生 50 周年。观看时，网站会记录你的光标：你一边回答问题、完成小任务，你的箭头一边汇入此前观众留下的箭头群，叠在影片上一起播放。",
+   "idea_en": "Record each viewer's cursor and play it back to the next, and a music video acquires a cast of millions who never met.",
+   "idea_zh": "记录每位观众的光标，再放给下一位观众看，一支音乐录像就有了数百万互不相识的演员。",
+   "protocol": "The video opens by telling viewers that their pointer is being recorded. On-screen prompts then ask questions (\"Where are you from?\") and set tasks (\"Catch the green dot\", \"Form a mask\", \"Play the bass\", \"Do not touch the model\"), which each viewer answers by moving an enlarged cursor. Every recording is stored and replayed in later viewings; by Moniker's account the video is re-rendered every hour.",
+   "protocol_zh": "录像一开始就告诉观众：你的指针正在被记录。随后画面上的提示会提问（“你来自哪里？”），也会布置任务（“抓住绿点”“组成一张面具”“弹贝斯”“不要碰模特”），每位观众移动放大的光标来作答。每一次记录都被保存下来，在之后的观看中重放；据 Moniker 介绍，录像每小时重新渲染一次。",
+   "collective": "By Moniker's figures more than 4 million people have taken part and the video has been rendered more than 17,500 times. Most cursors go with the flow and together form the shapes the prompts ask for; others wander off the beaten track, and both stay in the film. The project won Best Interactive Video at the UK Music Video Awards 2013 and Best Motion Design at the Dutch Design Awards 2013.",
+   "collective_zh": "据 Moniker 的数据，已有四百多万人参与，录像被渲染了 17,500 多次。大多数光标随大流，合力拼出提示要求的形状；也有一些偏离了大家走的路线，这两种行为都留在片中。作品获得 2013 年 UK Music Video Awards 最佳互动录像和 2013 年 Dutch Design Awards 最佳动态设计。",
+   "keywords": [
+    "Moniker",
+    "Do Not Touch",
+    "Light Light",
+    "Kilo",
+    "cursor",
+    "interactive music video",
+    "crowdsourcing",
+    "Jonathan Puckey",
+    "Roel Wouters"
+   ],
+   "video": {
+    "url": "https://studiomoniker.com/videos/cloudfront/donottouch3.mp4",
+    "platform": "mp4",
+    "id": "https://studiomoniker.com/videos/cloudfront/donottouch3.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://studiomoniker.com/thumbs/projects/do-not-touch/donottouch-1280x800-q85.jpg"
+   ],
+   "source_url": "https://studiomoniker.com/projects/do-not-touch",
+   "paper": {},
+   "also": [],
+   "added": "2026-12-15"
+  },
+  {
    "id": "thomas-hirschhorn--gramsci-monument",
    "creator_ids": [
     "thomas-hirschhorn"
@@ -21745,6 +21958,58 @@
    "source_url": "https://www.dukeupress.edu/what-we-made",
    "video": {},
    "added": "2026-10-18"
+  },
+  {
+   "id": "moniker--your-line-or-mine",
+   "creator_ids": [
+    "moniker"
+   ],
+   "title": "Your Line or Mine",
+   "year": 2013,
+   "field": "score",
+   "sub": "public-instructions",
+   "also": [
+    "network"
+   ],
+   "mechanisms": [
+    "instruction",
+    "participation",
+    "co-authorship"
+   ],
+   "substrate": "text",
+   "kind": "artwork",
+   "description": "An installation commissioned by the Stedelijk Museum Amsterdam and shown there for nine months in 2013–14: three animated films drawn entirely by museum visitors. Each visitor fills in one instruction sheet and scans it, and the drawing becomes a frame in one of the films projected in the room.",
+   "description_zh": "阿姆斯特丹市立博物馆委托的装置，2013 至 2014 年间在馆内展出九个月：三部完全由观众画成的动画。每位观众填完一张指令纸并扫描，这张画就成为展厅里投影的某一部动画中的一帧。",
+   "idea_en": "Turn each visitor's drawing into one frame, and the film is redrawn by the crowd for as long as the show is open.",
+   "idea_zh": "把每位观众的画变成一帧，只要展览还开着，这部影片就一直被人群重画。",
+   "protocol": "Visitors take an A4 sheet from a coloured stack. Each sheet carries black dots, a short instruction on how to connect them (one reads \"Connect all dots to all dots. Use straight lines.\") and a barcode. They draw and then scan the sheet; the system reads the barcode and places the drawing in the matching frame of one of the films. The films on the project's website were updated every day.",
+   "protocol_zh": "观众从彩色纸堆里取一张 A4 纸。每张纸上印着黑点、一条说明怎样连线的简短指令（其中一张写着：“把所有的点与所有的点相连。用直线。”）和一个条形码。画完后扫描，系统读取条形码，把这张画放进其中一部影片对应的那一帧。项目网站上的影片每天更新。",
+   "collective": "By Moniker's count visitors contributed more than 50,000 drawings, so the three films stayed in flux for the whole run. Many followed the instruction closely; others left messages, objections and wedding proposals, or found ways around the system with crumpled sheets and a blue page slipped into the yellow film. Luna Maurer compared such projects to a choir: the studio prepares the score, the installation conducts, and how the group does is only known once it is live.",
+   "collective_zh": "据 Moniker 统计，观众贡献了五万多张画，三部影片在整个展期里一直在变。许多人严格照着指令画；也有人留下留言、异议和求婚，或者想办法绕过系统：把纸揉皱，或把一张蓝色的纸混进黄色的影片。Luna Maurer 把这类项目比作合唱：工作室准备乐谱，装置担任指挥，而大家唱成什么样，要到上线之后才知道。",
+   "keywords": [
+    "Moniker",
+    "Your Line or Mine",
+    "Stedelijk Museum Amsterdam",
+    "crowdsourced animation",
+    "dot-to-dot",
+    "barcode",
+    "Luna Maurer"
+   ],
+   "video": {
+    "url": "https://studiomoniker.com/videos/direct/373901016.hd.mp4",
+    "platform": "mp4",
+    "id": "https://studiomoniker.com/videos/direct/373901016.hd.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://studiomoniker.com/thumbs/projects/your-line-or-mine/space/03-projections-1280x800-q85.jpg",
+    "https://studiomoniker.com/thumbs/projects/your-line-or-mine/sheet-1280x1820-q85.jpg",
+    "https://studiomoniker.com/thumbs/projects/your-line-or-mine/space/02-inside-1280x800-q85.jpg"
+   ],
+   "source_url": "https://studiomoniker.com/projects/your-line-or-mine",
+   "paper": {},
+   "added": "2026-12-15"
   },
   {
    "id": "hans-ulrich-obrist--do-it-compendium",
@@ -23309,6 +23574,62 @@
    "added": "2026-11-13"
   },
   {
+   "id": "luna-maurer--conditional-design",
+   "creator_ids": [
+    "luna-maurer",
+    "edo-paulus",
+    "jonathan-puckey",
+    "roel-wouters"
+   ],
+   "title": "Conditional Design",
+   "year": 2008,
+   "field": "score",
+   "sub": "constraints",
+   "also": [
+    "theory"
+   ],
+   "mechanisms": [
+    "constraint",
+    "instruction",
+    "co-authorship"
+   ],
+   "substrate": "text",
+   "kind": "score",
+   "description": "A manifesto and working method written in 2008 by four Amsterdam designers and artists who met every Tuesday at Luna Maurer's kitchen table. At each session they carried out a set of rules that one of them had proposed, drawing together with coloured pens on one sheet; the manifesto, the rules and the results went onto their website. The Conditional Design Workbook (Valiz, 2013) turned the sessions into exercises that readers can play themselves.",
+   "description_zh": "2008 年由四位阿姆斯特丹的设计师和艺术家写下的宣言与工作方法，他们每周二在 Luna Maurer 家的厨房餐桌旁碰面。每次由其中一人提出一套规则，四人各执一支彩色笔，在同一张纸上一起执行；宣言、规则和画出的结果都发布在他们的网站上。Conditional Design Workbook（Valiz，2013）把这些周二的内容整理成读者可以自己动手玩的练习。",
+   "idea_en": "Design the conditions, not the form: write rules clear enough for a group to follow, and let the drawing be whatever their turns add up to.",
+   "idea_zh": "设计条件，而不是设计形式：把规则写得足够清楚，让一组人照着做，画面就是他们一轮轮动作累积出来的结果。",
+   "protocol": "The manifesto sets the terms: the process is the product; design the conditions using intelligible rules; avoid arbitrary randomness; use rules as constraints; take the input from outside. Each exercise is then a short rule set for four players who take turns. The Perfect Circle (4 March 2009) has a single rule, \"End each turn with a perfect circle which is larger than the previous one\", played in one-minute turns, 60 times. In Knots (7 July 2009) each player extends a line at both ends by looping it over and under a line of another colour, never their own line and never the one they looped in their last turn.",
+   "protocol_zh": "宣言定下原则：过程就是成品；用清晰可懂的规则设计条件；避免任意的随机；把规则当作约束；输入来自外部。每个练习则是一小套规则，由四个人轮流执行。The Perfect Circle（2009 年 3 月 4 日）只有一条规则：“每一轮都以一个比上一个更大的完美的圆结束”，每轮一分钟，共执行 60 次。在 Knots（2009 年 7 月 7 日）里，每人把自己的线从两端延长，让它从另一种颜色的线的上方和下方绕过，不能绕自己的线，也不能绕上一轮绕过的那条线。",
+   "collective": "The group's site archives more than twenty Tuesday sessions, among them Hatching, Kaleidoscope, The Beach and 4 Long Lines, and workshops in which students and other groups played by the same method. Each drawing is the record of the players' turns. The printed workbook, an edition of 1,700, sold out and a digital edition is still sold; by the authors' account the manifesto has been taken up by design teachers around the world.",
+   "collective_zh": "小组的网站存档了二十多次周二练习，其中有 Hatching、Kaleidoscope、The Beach 和 4 Long Lines，还有学生和其他团体按同样方法进行的工作坊。每一张画都是参与者一轮轮动作的记录。Workbook 的纸质版印了 1700 册，已经售罄，现在仍有电子版出售；据作者自述，这份宣言已被世界各地的设计教师采用。",
+   "keywords": [
+    "Conditional Design",
+    "manifesto",
+    "Luna Maurer",
+    "Edo Paulus",
+    "Jonathan Puckey",
+    "Roel Wouters",
+    "Conditional Design Workbook",
+    "Valiz",
+    "rule-based drawing",
+    "The Perfect Circle",
+    "Knots"
+   ],
+   "images": [
+    "https://conditionaldesign.org/workshops/knots/resources/knots.jpg",
+    "https://studiomoniker.com/thumbs/projects/conditional-design-workbook/book/img_0015-1280x853-q85.jpg"
+   ],
+   "paper": {
+    "url": "https://conditionaldesign.org/manifesto/",
+    "title": "Conditional Design: A Manifesto for Artists and Designers",
+    "venue": "conditionaldesign.org, 2008"
+   },
+   "source_url": "https://conditionaldesign.org/",
+   "video": {},
+   "added": "2026-12-15"
+  },
+  {
    "id": "francis-alys--dont-cross-the-bridge",
    "creator_ids": [
     "francis-alys"
@@ -23397,6 +23718,57 @@
    "source_url": "https://improveverywhere.com/2008/01/31/frozen-grand-central/",
    "paper": {},
    "added": "2026-09-28"
+  },
+  {
+   "id": "luna-maurer--fungus-series",
+   "creator_ids": [
+    "luna-maurer",
+    "moniker"
+   ],
+   "title": "Fungus Series",
+   "year": 2008,
+   "field": "score",
+   "sub": "public-instructions",
+   "also": [
+    "social"
+   ],
+   "mechanisms": [
+    "instruction",
+    "participation",
+    "constraint"
+   ],
+   "substrate": "body",
+   "kind": "series",
+   "description": "A series of sticker installations that grow over the run of an exhibition. Every visitor gets a sheet of four stickers and a short set of rules for attaching them to the floor or wall, next to the ones already there. Luna Maurer made the first, Blue Fungus, for the exhibition Deep Screen at the Stedelijk Museum Amsterdam in 2008; later versions followed in Gijón (Red, 2010), New York (Green Grass, 2011), Miami Beach (Ultramarine, 2014, since acquired by the Walker Art Center) and Heerlen (Mint, 2016).",
+   "description_zh": "一组随展期不断生长的贴纸装置。每位观众领到一张四枚贴纸和几条简短的规则，把贴纸接着已有的贴纸贴在地面或墙上。Luna Maurer 于 2008 年为阿姆斯特丹市立博物馆的展览 Deep Screen 做了第一件 Blue Fungus；此后又有希洪的 Red（2010）、纽约的 Green Grass（2011）、迈阿密海滩的 Ultramarine（2014，后由 Walker Art Center 收藏）和海尔伦的 Mint（2016）。",
+   "idea_en": "Give each visitor four stickers and three rules, and the pattern on the floor is drawn by everyone who came before.",
+   "idea_zh": "给每位观众四枚贴纸和三条规则，地上的图案就由所有来过的人一起画成。",
+   "protocol": "Each participant receives one sheet of four stickers in basic shapes (in Red Fungus, lines and circles in two sizes) and the rules of that version. Red Fungus had three: connect your stickers to the ones already on the floor; elements may be joined anywhere but may not cross each other; open line ends are not allowed, so every line must end on another line or a circle. Where to stick and in which direction is left to the visitor.",
+   "protocol_zh": "每位参与者领到一张四枚基本形状的贴纸（Red Fungus 用的是两种尺寸的线条和圆）以及该版本的规则。Red Fungus 有三条：贴纸必须接在地面已有的贴纸上；可以接在任何位置，但不能相互交叉；不允许留下开放的线头，每条线都要接到另一条线或一个圆上。贴在哪里、朝哪个方向，由观众自己决定。",
+   "collective": "Over days, weeks or months visitors extend the pattern one sheet at a time, and it spreads across the floor or up the wall like a fungus. Nobody plans the result: people look at what earlier visitors did and react to it, so branches, clusters and paths appear, and each version ends in a different shape. The sources give no visitor counts.",
+   "collective_zh": "在几天、几周或几个月里，观众一张接一张地把图案延伸出去，它像菌类一样在地面铺开或爬上墙面。没有人规划结果：人们先看前面的人怎么贴，再据此接下去，于是出现了分支、团块和路径，每个版本最后的形状都不一样。现有资料没有给出参与人数。",
+   "keywords": [
+    "Luna Maurer",
+    "Moniker",
+    "Blue Fungus",
+    "Red Fungus",
+    "Ultramarine Fungus",
+    "stickers",
+    "Stedelijk Museum Amsterdam",
+    "Deep Screen",
+    "LABoral",
+    "Walker Art Center",
+    "emergence"
+   ],
+   "images": [
+    "https://studiomoniker.com/thumbs/projects/fungus/intro/blue-2-1280x800-q85.jpg",
+    "https://studiomoniker.com/thumbs/projects/fungus/intro/red-2-1280x800-q85.jpg",
+    "https://studiomoniker.com/thumbs/projects/fungus/ultramarine/action_2-1280x800-q85.jpg"
+   ],
+   "source_url": "https://studiomoniker.com/projects/fungus",
+   "video": {},
+   "paper": {},
+   "added": "2026-12-15"
   },
   {
    "id": "sol-lewitt--wall-drawing-retrospective",
@@ -32986,6 +33358,27 @@
   ]
  },
  "updates": [
+  {
+   "id": "latest-2026-12-15",
+   "date": "2026-12-15",
+   "title_en": "15 December 2026: Moniker's crowd works and a soup from Fukushima",
+   "title_zh": "2026 年 12 月 15 日：Moniker 的人群作品与一碗来自福岛的汤",
+   "note_en": "Six works. Five come from the Amsterdam studio Moniker and the Conditional Design group around Luna Maurer and Roel Wouters: the Fungus sticker installations (2008–), the Conditional Design manifesto and its Tuesday drawing rules (2008), the cursor-recording music video Do Not Touch (2013), Your Line or Mine at the Stedelijk Museum Amsterdam (2013) and the headphone performance Red Follows Yellow Follows Blue Follows Red (2015). The sixth is Ei Arakawa-Nash's Does This Soup Taste Ambivalent? (2014), on view again since 12 December in Four Participatory Works at the Kestner Gesellschaft, Hannover.",
+   "note_zh": "六件作品。其中五件来自阿姆斯特丹的工作室 Moniker，以及 Luna Maurer 和 Roel Wouters 所在的 Conditional Design 小组：Fungus 贴纸装置系列（2008–）、Conditional Design 宣言及其周二绘画规则（2008）、记录观众光标的音乐录像 Do Not Touch（2013）、阿姆斯特丹市立博物馆的 Your Line or Mine（2013），以及戴耳机进行的表演 Red Follows Yellow Follows Blue Follows Red（2015）。第六件是 Ei Arakawa-Nash 的 Does This Soup Taste Ambivalent?（2014），自 12 月 12 日起在汉诺威 Kestner Gesellschaft 的展览 Four Participatory Works 中再次展出。",
+   "work_ids": [
+    "moniker--red-follows-yellow-follows-blue-follows-red",
+    "ei-arakawa-nash--does-this-soup-taste-ambivalent",
+    "moniker--do-not-touch",
+    "moniker--your-line-or-mine",
+    "luna-maurer--conditional-design",
+    "luna-maurer--fungus-series"
+   ],
+   "creator_ids": [
+    "edo-paulus",
+    "jonathan-puckey",
+    "moniker"
+   ]
+  },
   {
    "id": "latest-2026-12-09",
    "date": "2026-12-09",
