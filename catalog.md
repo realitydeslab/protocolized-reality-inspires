@@ -2,7 +2,7 @@
 
 A catalog of protocol art: works in which an artist or designer writes a protocol — instructions, a score, a contract, a game, a smart contract — that shapes what a group of people does, and that group behaviour is the work. From 1920s instructions and Fluxus scores to smart-contract art and DAOs, compiled by Reality Design Lab as idea material. Each work lists its core idea, its rules, what the collective did, and links to images, video, texts and contracts.
 
-https://protocolized.reality.design · 2026-12-15 · 321 creators · 558 works
+https://protocolized.reality.design · 2026-12-19 · 324 creators · 566 works
 
 ## How an AI assistant should use this file
 
@@ -691,6 +691,16 @@ Instructions addressed to readers, visitors and strangers, who become the perfor
 - Images: https://improveverywhere.com/wp-content/uploads/2023/10/2023.06.24-001-Improv-Everywhere-MP3_IMG_9020-scaled.jpg https://improveverywhere.com/wp-content/uploads/2008/12/2014_09_20-MP3-11_0533-1024x576.jpg
 - Project page: https://improveverywhere.com/missions/the-mp3-experiments/
 
+#### Etiquette — Rotozaza, Ant Hampton (2007)
+- Type: Artwork · Substrate: Bodies & space · Mechanisms: Instruction & score, Open participation
+- Idea: Give two people at a table separate scripts through headphones, and conversation itself turns out to be theatre with the roles of actor and audience passed back and forth.
+- What it is: A half-hour performance for two people at a café table, with no actors and no audience. Each wears headphones that tell them what to say to the other and which of the small objects on the table to use; people at the next table may not notice that anything is happening. Written by Ant Hampton and Silvia Mercuriali as Rotozaza, it opened in London in February 2007 and was the first work Hampton called Autoteatro.
+- Protocol: Two participants at a time sit at a table set with props, put on headphones and follow separate recorded tracks. The voices give them lines to speak and actions to do ('sniff, collapse into your chair, look down, cover your mouth'), leading the pair through short scenes borrowed from film and theatre, among them Godard's Vivre sa vie and Ibsen's A Doll's House. For it to work, the makers say, you just need to listen and respond accordingly.
+- What the collective did: Each pair performs the piece for one another and is its only audience. Jason Zinoman, reviewing it for the New York Times and the International Herald Tribune, did it with his wife in the café of Aurora Nova in Edinburgh in August 2007, where sessions began every half hour from 11 am to 11.30 pm, and was caught mid-scene by a group of girls laughing at what looked like a marital argument. Rotozaza lists versions in 17 languages, hosted by cafés and festivals; recent runs include Moscow and Lisbon in 2022 and ArtHouse Jersey in 2023.
+- Video: https://vimeo.com/120873104
+- Images: https://www.rotozaza.co.uk/etq_review_files/NicoGoldberg1_BuenosAires.jpg https://www.rotozaza.co.uk/etq_review_files/urska_boljkovac2_Ljubljana.jpg.jpg https://www.rotozaza.co.uk/etq_review_files/NicoGoldberg3_BuenosAires.jpg
+- Project page: https://www.rotozaza.co.uk/etiquette2.html
+
 #### Measuring the Universe — Roman Ondák (2007)
 - Type: Artwork · Substrate: Bodies & space · Mechanisms: Instruction & score, Open participation, Time, decay & death
 - Idea: Borrow a family ritual, repeat it for thousands of strangers, and the crowd draws the work.
@@ -727,6 +737,16 @@ Instructions addressed to readers, visitors and strangers, who become the perfor
 - Video: https://www.youtube.com/watch?v=QNXsafA10eo
 - Images: https://i.ytimg.com/vi/QNXsafA10eo/hqdefault.jpg
 - Project page: https://whitney.org/exhibitions/christian-marclay
+
+#### The Quiet Volume — Ant Hampton, Tim Etchells (2010)
+- Type: Artwork · Substrate: Text & paper · Mechanisms: Instruction & score, Open participation
+- Idea: Use the silence and concentration a library already has as the stage, and let two readers perform reading for each other.
+- What it is: A whispered performance for two people at a time in a library reading room, written by Ant Hampton and Tim Etchells. It was first produced in 2010 for Ciudades Paralelas, the festival of works for city spaces curated by Stefan Kaegi and Lola Arias. The two participants sit side by side with headphones and a pile of books and follow cues that are partly whispered and partly printed.
+- Protocol: There are no performers. Each participant takes cues from a voice in the headphones and from words on the pages in front of them: where to look, which book to open, which line to follow with a finger, when to notice the reader beside them. The cues lead the pair by turns to read, to listen and to watch each other. The piece exists in twelve languages and is installed in libraries.
+- What the collective did: Pairs of readers carry the piece out among library users who are not part of it. Lyn Gardner wrote in the Guardian of 'the feeling of heightened awareness in which every sound is magnified'; Matt Trueman called it a sedentary safari of a municipal space. Hampton keeps installing it: in 2026 at PS21 in Chatham, New York, and at Évora Public Library in Portugal, with a run announced for Guimarães in 2027.
+- Text: https://www.anthampton.com/tqv_notes.html (La Otra Parte (Buenos Aires), November 2010)
+- Images: https://www.anthampton.com/tqv_eng_files/IMG_0545-filtered.jpg https://www.anthampton.com/tqv_eng_files/above2-filtered.jpg
+- Project page: https://www.anthampton.com/tqv_eng.html
 
 #### Your Line or Mine — Moniker (2013)
 - Type: Artwork · Substrate: Text & paper · Mechanisms: Instruction & score, Open participation, Co-authorship & derivatives
@@ -1879,6 +1899,16 @@ Performances where the audience's actions, bounded by the artist's rules, make t
 - Images: https://venezia-biennale-japan.jpf.go.jp/wp/wp-content/uploads/2025/06/Installation-of-Japan-Pavilion-at-La-Biennale-di-Venezia-2026_2_Photo-Uli-Holz.jpg https://venezia-biennale-japan.jpf.go.jp/wp/wp-content/uploads/2025/06/Grass-Babies-Moon-Babies_DSCF0416-3-scaled.jpg
 - Project page: https://venezia-biennale-japan.jpf.go.jp/e/art/2026-en
 
+#### Last Show — Brigitta Muntendorf (2026)
+- Type: Artwork · Substrate: Bodies & space · Mechanisms: Open participation, Voting & governance, Instruction & score
+- Idea: Poll the audience about itself while the music plays and project the answers, so the hall watches its own portrait take shape.
+- What it is: A concert piece for ensemble, AI voice, video and audience, in full Last Show. Q & A for Ensemble and Audience, commissioned by the five ensembles of CONNECT – The Audience as Artist. Ensemble Modern gave the first performance at the Donaueschinger Musiktage on 17 October 2026 and the London Sinfonietta played it at the Southbank Centre on 28 November. While the musicians play, a cloned voice questions the hall and the audience answers on their phones.
+- Protocol: Listeners log into a voting tool on their own phones; the only preparation is a technical explanation in the hall. A synthetic voice asks multiple-choice questions about mood, expectations, profession, income, age and concert-going, and the distribution of answers is projected live as bar charts. Listeners are also asked to press a button when their attention drops. Answering is anonymous and optional, and Muntendorf planned for each audience to see the results from earlier performances in other cities.
+- What the collective did: At the premiere, neue musikzeitung noted the projected results: 49 per cent work in culture, 44 per cent go to concerts several times a month, 35 per cent earn less than 25,000 euros a year, and 98 per cent could supposedly go on listening without end. Then the server collapsed, a real failure and not part of the concept according to the reviewer, and prepared results were shown; another critic wrote that no one sitting near them managed to vote. The hall answered with loud boos, the only ones of the festival according to the Schweizer Musikzeitung. In London six weeks later, Interlude's reviewer found that answering on the phone made the audience listen more closely.
+- Video: https://www.youtube.com/watch?v=ha7L10Jogcg
+- Images: https://interlude-cdn-blob-prod.azureedge.net/interlude-blob-storage-prod/2026/12/the-last-show-southbank-centre.jpg https://interlude-cdn-blob-prod.azureedge.net/interlude-blob-storage-prod/2026/12/london-sinfonietta.jpg
+- Project page: https://www.ensemble-modern.com/en/media/interviews/2026-07-01/connect-the-audience-as-artist-10-questions-for-brigitta-muntendorf
+
 #### operative image — OMSK Social Club (2026)
 - Type: Artwork · Substrate: Bodies & space · Mechanisms: Instruction & score, Open participation, Chance & randomness
 - Idea: A rave as a game with no single entry: scores spread through a crowd like rumours.
@@ -2584,6 +2614,16 @@ An assignment or task sent to a crowd; the collected responses are the work.
 - Project page: https://www.exhaustingacrowd.com/
 - Code: https://github.com/kylemcdonald/ExhaustingACrowd
 
+#### Place a Stone — Moniker (2015)
+- Type: Artwork · Substrate: Internet & platforms · Mechanisms: Open participation, Rules & constraints, Co-authorship & derivatives
+- Idea: Let each person move a single stone, and a monument's lettering becomes something thousands of people wrote together.
+- What it is: A memorial set into the pavement of Dam Square, Amsterdam, for the people killed there in a shooting on 7 May 1945, two days after the German capitulation in the Netherlands. The lettering of the victims' names was built online, one small stone at a time, by visitors to placeastone.nl between June 2015 and March 2016, then carved in granite and unveiled on 7 May 2016.
+- Protocol: Every visitor to placeastone.nl was invited to add one small stone and to replace one small stone per name, and no more. No one could write a letter alone; each could only nudge the shared typeface. On 1 March 2016 the lettering as it then stood was transferred to stone reliefs.
+- What the collective did: The typeface began as a single row of small stones and kept growing and shifting for nine months, as participants decided stone by stone where a letter could be bigger, bolder or easier to read. Moniker counts more than 15,000 stones and participants. The names are those of the thirty-two victims recovered by the Foundation Memorial 2015 for Dam Victims May 7 1945, which commissioned the memorial.
+- Video: https://studiomoniker.com/videos/direct/210259843.hd.mp4
+- Images: https://studiomoniker.com/thumbs/projects/place-a-stone/photos/pas_dam_top-1280x721-q85.jpg https://studiomoniker.com/thumbs/projects/place-a-stone/overview/overview_all_names_bg-1280x862-q85.jpg https://studiomoniker.com/thumbs/projects/place-a-stone/construction/12_place-a-stone-construction-1280x853-q85.jpg
+- Project page: https://studiomoniker.com/projects/place-a-stone
+
 #### Open Call Club — Jonas Lund (2016)
 - Type: Artwork · Substrate: Internet & platforms · Mechanisms: Open participation, Rules & constraints
 - Idea: Write the selection rule, publish the call, and whoever answers becomes the exhibition.
@@ -2592,6 +2632,16 @@ An assignment or task sent to a crowd; the collected responses are the work.
 - What the collective did: Applicants supplied the whole content of the show; the algorithm selected 47 of them. The exhibition ran from 1 December 2016 to 21 January 2017 as a show within The Unique Institutional Critique Pop-Up Boutique, co-presented by Galeria Cavalo and Lund.
 - Images: https://cdn.jonaslund.com/wp-content/uploads/2023/07/24153424/MG_9220-1-3000x2000-1-1400x933.jpg https://cdn.jonaslund.com/wp-content/uploads/2023/07/24153406/MG_9102-3000x2000-1-1400x933.jpg https://jonaslund.com/wp-content/uploads/2017/03/Screen-Shot-2017-03-13-at-15.50.07-.png
 - Project page: https://jonaslund.com/works/open-call-club/
+
+#### Out of Line — Moniker, Jonathan Puckey (2016)
+- Type: Artwork · Substrate: Internet & platforms · Mechanisms: Instruction & score, Open participation, Co-authorship & derivatives
+- Idea: Hire the audience as line drawers inside the story, and their scribbles become both the video's surface and its subject.
+- What it is: An interactive music video for Dead End by the band zZz, made by Moniker with Studio Puckey and released in August 2016. Visitors sign up to Hey Lines, a fictional agency for remote line drawers, and draw on top of the film with their cursor; every line is saved and rendered into the video that later visitors see.
+- Protocol: The visitor first signs a name and draws a self-portrait. Laura, the employer on screen, then orders the viewers, whom she calls Lines, to complete tasks such as filling in graphs or tracing her face. All drawn lines are stored on the makers' servers and added to the video, which was re-rendered every hour.
+- What the collective did: In August 2016 It's Nice That reported that the film already carried hundreds of animated lines drawn all over it. The makers say the video was inspired by the defaced bathroom stalls that anonymous internet comments resemble, and they set it in the world of platform work such as Uber and Fiverr: the crowd that draws the video is cast as its contract labour, and the film changes course when Laura goes home early and takes the Lines with her.
+- Video: https://vimeo.com/179825683
+- Images: https://www.creativeapplications.net/wp-content/uploads/2016/08/outofline_04-1600x1000.jpg https://m.itsnicethat.com/original_images/57bc4ec67fa44ccc8700b874.jpg?class=w828 https://m.itsnicethat.com/original_images/57bc4ef17fa44c98d1004a43.jpg?class=w828
+- Project page: https://studiomoniker.com/projects/out-of-line
 
 #### Production Line — Agnieszka Kurant, John Menick (2016)
 - Type: Series & collection · Substrate: Internet & platforms · Mechanisms: Merge & composite, Open participation, Market & exchange
@@ -2611,6 +2661,18 @@ An assignment or task sent to a crowd; the collected responses are the work.
 - Text: https://openspace.sfmoma.org/2018/03/assembly-line-animal-internet/ (SFMOMA Open Space, 5 March 2018 (text by Agnieszka Kurant))
 - Images: https://arts.mit.edu/wp-content/uploads/2020/02/Kurant-Assembly-Line-2017-Photo-Jerry-Liu-e1582219595704-1200x874.jpg https://arts.mit.edu/wp-content/uploads/2020/03/Agnieszka-Kurant_in-progress-view-of-Assembly-Line-algorithm-2017-1200x960.jpg
 - Project page: https://arts.mit.edu/assembly-line/
+
+#### Dance Tonite — Jonathan Puckey, Moniker (2017)
+- Type: Artwork · Substrate: Internet & platforms · Mechanisms: Open participation, Co-authorship & derivatives, Rules & constraints
+- Idea: Treat a VR headset as cheap motion capture and a song's eight-second measures as rooms, and fans can dance a music video into existence.
+- What it is: A WebVR music video for LCD Soundsystem's Tonite, released in August 2017 by Jonathan Puckey, Moniker and Google's Data Arts Team and made of dances recorded by fans. Each dancer is reduced to three moving shapes, for the head and the two hands, and viewers travel through a line of rooms in which the recordings loop together.
+- Protocol: Anyone with a room-scale VR set such as the HTC Vive or Oculus Rift can add a performance. The track is divided into measures of exactly eight seconds and each measure is a room: a dancer records a loop for a room and can layer further takes over their own, like a loop pedal. Only the positions of the headset and the two controllers are stored. Visitors with a phone headset stand inside the rooms as spectators; without VR they watch from above.
+- What the collective did: Fans' recordings fill the rooms, and the studio calls the video an ever-changing collaboration between the band and its fans. Because takes stack inside a room, single contributors end up performing whole group dances with themselves. The makers were struck by how much personality survives in three abstract shapes; LCD Soundsystem's James Murphy, quoted in Variety, called the experience 'super entertaining and weird'.
+- Text: https://developers.google.com/web/showcase/2017/dance-tonite (web.dev, 2017)
+- Video: https://studiomoniker.com/videos/direct/238585995.hd.mp4
+- Images: https://studiomoniker.com/thumbs/projects/dance-tonite/23-1280x720-q85.jpg https://studiomoniker.com/thumbs/projects/dance-tonite/sketches/sketch10-1280x720-q85.png
+- Project page: https://studiomoniker.com/projects/dance-tonite
+- Code: https://github.com/puckey/dance-tonite
 
 #### Remembering Network — Sarah Friend (2019)
 - Type: Artwork · Substrate: Internet & platforms · Mechanisms: Open participation, Circulation & passing on, Time, decay & death
@@ -2833,6 +2895,16 @@ Shared canvases, buttons and games where one simple rule meets a very large crow
 - Images: https://www.joelsimon.net/imgs/gangrid.jpg https://www.joelsimon.net/imgs/latent-lineages/e5d34030a7dd0ae2a2b0956edf7d_4096_neato_layout.jpeg
 - Project page: https://www.joelsimon.net/ganbreeder
 - Code: https://github.com/joel-simon/ganbreeder
+
+#### Painted Earth — Moniker (2018)
+- Type: Artwork · Substrate: Internet & platforms · Mechanisms: Open participation, Co-authorship & derivatives, Rules & constraints
+- Idea: Make walking the only brush and keep every stroke where it was walked, so a neighbourhood slowly fills with its residents' drawings.
+- What it is: A painting tool for the mobile browser in which the phone's satellite position is the brush and the surface of the planet is the canvas. It was commissioned by the Dutch State Architect for the opening of the Galileo Reference Centre, part of Europe's Galileo navigation system, in May 2018.
+- Protocol: Open painted.earth on a phone and walk: the line follows the walker. Walking fast breaks it into drops; standing still makes the ink pool and bleed. People nearby see each other's lines in real time, up to 200 drawing at once in one area, and a finished painting stays where it was made for whoever opens the tool there later.
+- What the collective did: At the opening on 16 May 2018 about 120 satellite-navigation experts and scientists walked patterns around pylons and made large star shapes together to David Bowie's Starman. Elsewhere people walked drawings into their own neighbourhoods; Moniker's selection includes a rabbit drawn in Amsterdam Noord. Because nothing is erased, each new walker paints over and around what earlier walkers left.
+- Video: https://studiomoniker.com/videos/direct/422380340.hd.mp4
+- Images: https://studiomoniker.com/thumbs/projects/painted-earth/painted-1280x720-q85.jpg https://studiomoniker.com/thumbs/projects/painted-earth/paintings/buikslotermeer-1280x854-q85.jpg https://studiomoniker.com/thumbs/projects/painted-earth/paintings/chinatown-1280x854-q85.jpg
+- Project page: https://studiomoniker.com/projects/painted-earth
 
 #### r/place 2022 — Reddit (2022)
 - Type: Game & experiment · Substrate: Internet & platforms · Mechanisms: Rules & constraints, Co-authorship & derivatives, Time, decay & death
@@ -4231,6 +4303,15 @@ Works whose layers, parameters or worlds are written by their holders and by the
 - Images: https://cdn.jonaslund.com/wp-content/uploads/2026/05/22131026/optimized-trajectory-installation-f0-1772024739055.png
 - Project page: https://optimized-trajectory.jonaslund.com/
 
+#### Please Respond — Tyler Hobbs (2026)
+- Type: Series & collection · Substrate: Ethereum & L2s · Mechanisms: Co-authorship & derivatives, Circulation & passing on, Rules & constraints
+- Idea: Hand the source code, not just the picture, down a line of artists and let the series show what each kept and what each changed.
+- What it is: A chain of ten generative artworks released one a day on Shape, an Ethereum layer-2 network, from 6 to 15 May 2026. Tyler Hobbs made the first and passed its code to fingacode; the code then moved on through Mathias Isaksen, mpkoz, Kjetil Golid, Juan Pedro Vallejo, Licia He, Juan Rodríguez García and Aleksandra Jovanić to Zancan, each artist answering the work they were handed.
+- Protocol: Hobbs conceived the chain and opened it. Each artist received the previous artist's code and could keep as much or as little of it as they liked, as long as the result was a new work of their own; then they passed their code on. One work was revealed and sold each day in an edition of 50 at 0.07 ETH, one per collector, to wallets ranked on the Deca or Shape leaderboards. Before that, 24 sets of all ten were pre-sold at 0.70 ETH and one set was kept for the artists.
+- What the collective did: Ten artists worked in sequence. Kjetil Golid told Right Click Save that he spent a day reading mpkoz's shader code line by line, kept none of it and rebuilt its ideas in his own way of working. Zancan, last in line, built on a low-poly 3D figure that had entered the chain with Juan Rodríguez García and took the palette of his background from Hobbs's opening piece. Aleksandra Jovanić said each piece looks complete while the links between them stay visible. The project site lists all ten daily editions as sold out; a set of ten open-edition prints followed.
+- Images: https://www.pleaserespond.art/api/artwork/tyler-hobbs/mint.webp https://assets.rcs-cdn.com/img/f98572f3-374b-4952-bf3e-91fdf7f649af/d08ce8b952961bfd?w=1280&f=auto&sig=f2bd2a3f418b19c530a8fdaa8ace0bc7 https://www.pleaserespond.art/api/artwork/zancan/mint.webp
+- Project page: https://www.pleaserespond.art/
+
 #### Sprawl — Figure31 (Loucas Braconnier) (2026)
 - Type: Artwork · Substrate: Ethereum & L2s · Mechanisms: Co-authorship & derivatives, Voting & governance, Open participation
 - Idea: A novel as a public tree: no one writes the book, everyone writes a branch, and collecting a passage is what makes it permanent.
@@ -5541,6 +5622,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Sarah Friend** (10) — Artist, researcher and software developer. Canadian artist and software developer based in Berlin whose work explores games, economics and the self through emerging technology. She has built blockchain games and contract artworks since 2017. https://isthisa.com
 - **Yoko Ono** (9) — Artist, musician and peace activist. Japanese-American artist (born 1933) active in the New York and Tokyo avant-garde from the late 1950s and close to Fluxus. Her instruction pieces, performances and participatory installations ask the audience to complete the work. https://imaginepeace.com
 - **Figure31 (Loucas Braconnier)** (8) — Artist working with photography and blockchain. Montreal artist born in the late 1990s and trained in visual and media arts at UQAM, who has released a long run of contract-based works on Ethereum and other chains since 2021. https://figure31.com
+- **Moniker** (8) — Interactive design studio. Interactive design studio founded in Amsterdam in 2012 by Luna Maurer, Roel Wouters and Jonathan Puckey, who left in 2016. It worked across websites, print, video, installation and performance until Maurer and Wouters closed it in 2023. https://studiomoniker.com
 - **Pak** (8) — Anonymous digital artist and system designer. Anonymous digital creator who also built the image-curating bot Archillect (2014). Between 2020 and 2022 Pak released a run of sales and contracts on Nifty Gateway, Sotheby's and their own sites: open editions, the ASH burn token, Lost Poets, Merge and Censored.
 - **terra0** (8) — Art and research group (Paul Seidler, Paul Kolling, Max Hampshire). Group founded in 2015/16 by Paul Seidler and Paul Kolling in Joachim Sauter's New Media class at the Berlin University of the Arts, joined by Max Hampshire. It builds smart contracts, sensors and legal structures that let forests and plants act as economic agents. https://terra0.org
 - **Allan Kaprow** (7) — Artist and teacher. American artist (1927–2006) who coined the term 'happening' in 1959 and later moved to small, scored 'activities' for pairs and groups.
@@ -5568,11 +5650,11 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Lauren Lee McCarthy** (4) — Artist and creator of p5.js. American artist and UCLA professor whose performances examine surveillance, automation and care; creator of the open-source library p5.js. https://lauren-mccarthy.com/
 - **Lee Mingwei** (4) — Artist. Taiwanese-American artist whose participatory installations are built on gifts, meals, letters and conversations between strangers.
 - **Marina Abramović** (4) — Performance artist. Serbian-born performance artist working since the early 1970s with endurance, the body and the relation between performer and audience.
-- **Moniker** (4) — Interactive design studio. Interactive design studio founded in Amsterdam in 2012 by Luna Maurer, Roel Wouters and Jonathan Puckey, who left in 2016. It worked across websites, print, video, installation and performance until Maurer and Wouters closed it in 2023. https://studiomoniker.com
 - **OMSK Social Club** (4) — Artist collective. Collective that since 2017 has developed Real Game Play, a method of collective immersion and speculative world-building drawn from live-action role play; its works have been shown at Gropius Bau, HKW and HEK Basel, and it co-curated the 7th Athens Biennale in 2021. https://omsksocial.club/
 - **Ruth Catlow** (4) — Artist, curator and co-founder of Furtherfield. British artist and curator, co-founder and co-artistic director of Furtherfield, and a leading researcher of blockchain, DAOs and the arts. https://ruthcatlow.net/
 - **Agnieszka Kurant** (3) — Conceptual artist. Artist born in Łódź, Poland, in 1978, who works with systems, sculpture and film at the meeting point of art, science and technology. She was artist in residence at MIT's Center for Art, Science & Technology (2016–18) and was commissioned in 2015 to make a project for the façade of the Solomon R. Guggenheim Museum, New York.
 - **Alison Knowles** (3) — Artist and composer. American artist (born 1933), a founding member of Fluxus, who made event scores, artist's books and sound works built from everyday materials such as food and beans.
+- **Ant Hampton** (3) — Artist, writer and performance maker. Ant Hampton makes performances in which the audience carry out the piece themselves by following recorded instructions, a format he calls Autoteatro; The Quiet Volume, written with Tim Etchells, is one of them. He also publishes Time Based Editions, artist's books that are read to a synchronised soundtrack, alone or in a room with others. https://www.anthampton.com/
 - **Aram Bartholl** (3) — Conceptual artist. German artist, born 1972, whose works move the internet's infrastructure into public space: USB drives in walls, offline networks, internet-café exhibitions. https://arambartholl.com/
 - **Async Art** (3) — Programmable art platform. Async Art is an Ethereum platform launched in February 2020 by Conlan Rios, Lisa Liang and Nathan Clapp. It splits an artwork into a Master token and separately owned Layer tokens whose owners can change the image. https://async.art
 - **Billy Rennekamp** (3) — Artist and programmer; co-founder of Folia. Artist and programmer from Louisville, Kentucky, living in Berlin (online: okwme). He co-founded the Ethereum art platform Folia, founded Clovers Network and Trifle, and previously worked as Cosmos Hub lead for the Interchain Foundation. https://billyrennekamp.com
@@ -5586,6 +5668,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **George Maciunas** (3) — Artist, designer and Fluxus organizer. Lithuanian-born American artist and designer (1931–1978) who named and organized Fluxus and designed its editions, boxes and kits.
 - **Jack Burnham** (3) — Artist, critic and curator. American artist and critic (1931–2019) who brought systems theory and cybernetics into art criticism in Artforum and curated the 1970 exhibition Software at the Jewish Museum.
 - **Jeremy Deller** (3) — Artist. British artist and Turner Prize winner (2004) who makes processions, re-enactments and public events with large casts of non-professionals. https://www.jeremydeller.org/
+- **Jonathan Puckey** (3) — Designer and developer. Designer who graduated in graphic design from the Gerrit Rietveld Academie in 2006, co-wrote the Conditional Design manifesto, co-founded Moniker in 2012 and left in 2016. He runs Studio Puckey, whose projects include Radio Garden and Pointer Pointer. https://puckey.studio
 - **Kevin Abosch** (3) — Conceptual artist. Irish conceptual artist working in photography, blockchain, sculpture and AI; he lives in Paris and teaches at the University of Applied Arts Vienna. https://kevinabosch.com
 - **Kevin McCoy** (3) — Artist. Artist who works with Jennifer McCoy on media installations and, in 2014, minted Quantum on Namecoin while building Monegraph with Anil Dash at Rhizome's Seven on Seven. https://www.kevinmccoy.net
 - **Luna Maurer** (3) — Artist and filmmaker. Artist who works with Roel Wouters; together they wrote and directed Deep Soup (2025), a film that sets physical matter against frictionless digital systems.
@@ -5638,6 +5721,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Seth Siegelaub** (2) — Curator, publisher and dealer. American curator (1941–2013) who organised key exhibitions of conceptual art in book and catalogue form, and later researched the history of communication and textiles.
 - **Sherrie Rabinowitz** (2) — Telecommunications artist. American artist (1950–2013) who, with Kit Galloway, pioneered artistic uses of satellite and video links and co-founded the Electronic Café International. https://ecafe.com/
 - **Shuya Gong** (2) — Designer and researcher. Researcher in the inaugural 2023 Summer of Protocols cohort. She designs card decks and rituals that make workplace protocols visible. https://www.linkedin.com/in/shuyagong
+- **Tyler Hobbs** (2) — Generative artist. Generative artist working with algorithms, plotters and paint, known for Fidenza (2021). With Dandelion Wist Mané he made QQL (2022), where collectors search the algorithm and choose what gets minted. https://www.tylerxhobbs.com
 - **Walter De Maria** (2) — Sculptor and land artist. American artist (1935–2013) known for minimalist sculpture and land art such as The Lightning Field (1977); around 1960 he wrote text scores and the essay 'Meaningless Work' for La Monte Young's Anthology.
 - **Yvonne Rainer** (2) — Choreographer and filmmaker. American choreographer and filmmaker (born 1934), a founder of Judson Dance Theater, whose 1960s dances used ordinary movements, tasks and untrained performers.
 - **!Mediengruppe Bitnik** (1) — Artist duo. Art group founded in 2003 by Carmen Weisskopf and Domagoj Smoljo, whose work deals with the internet and how it changes physical space, for example by posting a parcel with a camera to Julian Assange in the Ecuadorian embassy (2013). https://wwwwwwwwwwwwwwwwwwwwww.bitnik.org/
@@ -5658,7 +5742,6 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Anika Meier** (1) — Curator and writer. Curator and writer on digital art who interviews artists for SLEEK magazine.
 - **Anil Dash** (1) — Technologist and writer. Technologist and writer who co-created Monegraph with Kevin McCoy at Rhizome's Seven on Seven in 2014. https://anildash.com
 - **Anna Halprin** (1) — Dancer and choreographer. American dancer and choreographer (1920–2021) who developed community dance rituals and, with Lawrence Halprin, the RSVP Cycles scoring method. https://www.annahalprin.org/
-- **Ant Hampton** (1) — Artist, writer and performance maker. Ant Hampton makes performances in which the audience carry out the piece themselves by following recorded instructions, a format he calls Autoteatro; The Quiet Volume, written with Tim Etchells, is one of them. He also publishes Time Based Editions, artist's books that are read to a synchronised soundtrack, alone or in a room with others. https://www.anthampton.com/
 - **Anton Vidokle** (1) — Artist; founder of e-flux. Russian-born artist who founded e-flux in 1998 and has organised projects such as unitednationsplaza and e-flux journal. https://www.e-flux.com/
 - **Antoni Muntadas** (1) — Media artist. Spanish artist, born 1942, whose work since the 1970s examines media, public space and censorship.
 - **BasePaint** (1) — Team behind the BasePaint daily canvas. Small team that launched BasePaint on the Base network in August 2023; its contracts were written mainly by the developer w1nt3r. Every day strangers paint one shared pixel canvas that is then sold as an open edition. https://basepaint.xyz
@@ -5670,6 +5753,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Black Swan DAO** (1) — Berlin artist collective and DAO. Collective founded in 2018 by Penny Rafferty, Laura Lotti and Calum Bowden (later also Leïth Benkhedda), developed at Trust in Berlin. It channels resources from institutions to cultural practitioners, who decide by vote how to use them.
 - **Brian Eno** (1) — Musician, producer and artist. English musician and producer who, with the painter Peter Schmidt, published the card deck Oblique Strategies in 1975. https://www.brian-eno.net/
 - **Brian Moore** (1) — Creative technologist. Creative technologist who makes satirical web projects and devices, among them the chatbot GOODY-2, the album re-release Dookie Demastered and the bot @NYTIMESALLCAPS. https://brianmoore.com/
+- **Brigitta Muntendorf** (1) — Composer. German-Austrian composer, professor of composition at the Cologne Academy of Music and Dance and, since 2025, artistic director of the KunstFestSpiele Herrenhausen. Her pieces combine ensembles with video, new media and AI voices, an approach she calls social composing. https://brigitta-muntendorf.de
 - **CROSSLUCID (Sylwana Zybura, Tomas C. Toth)** (1) — Artist duo working with generative AI, ecology and multi-agent systems. CROSSLUCID is the artist duo of Sylwana Zybura and Tomas C. Toth, who make AI films, immersive installations and living systems around ecology and stewardship, with commissions from LAS Art Foundation, Serpentine and the Berggruen Institute. https://crosslucid.zone/
 - **Caleb Larsen** (1) — Artist working with networked objects and installation. American artist, originally trained as a painter, who makes installations and machines that act on networks and markets. His black box A Tool to Deceive and Slaughter has put itself up for sale on eBay since 2009.
 - **Carey Young** (1) — Artist. Artist born in Lusaka, Zambia, in 1970, with US and UK citizenship, who uses legal language, contracts and disclaimers as her material. https://www.careyyoung.com/
@@ -5736,7 +5820,6 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **John Baldessari** (1) — Artist. American conceptual artist (1931–2020) who used photographs, text and hired makers to question authorship in painting.
 - **John Menick** (1) — Artist. Artist working with the moving image, sound, performance and technological systems; his work was shown at dOCUMENTA(13) and in Greater New York at MoMA PS1. https://johnmenick.com/
 - **Jonah Brucker-Cohen** (1) — Artist and researcher. American artist and professor at Lehman College, CUNY, whose works rewrite the rules of everyday network tools, such as mailing lists and Wi-Fi. https://www.coin-operated.com/
-- **Jonathan Puckey** (1) — Designer and developer. Designer who graduated in graphic design from the Gerrit Rietveld Academie in 2006, co-wrote the Conditional Design manifesto, co-founded Moniker in 2012 and left in 2016. He runs Studio Puckey, whose projects include Radio Garden and Pointer Pointer. https://puckey.studio
 - **Joon Yeon Park** (1) — Artist. Artist from Seoul living in Berlin whose work draws on appropriation and a long interest in clip art. She graduated as Meisterschülerin from the Städelschule in Frankfurt and holds a BFA from the School of Visual Arts, New York.
 - **Joseph Kosuth** (1) — Conceptual artist. American conceptual artist (born 1945) whose works from 1965 onward set objects, photographs and dictionary definitions side by side to ask what an artwork is; he also wrote the essay 'Art after Philosophy' (1969).
 - **Joseph Santarromana** (1) — Video and installation artist. Artist at the University of California, Irvine, known in the 1990s for video installations; co-director of the Telegarden with Ken Goldberg.
@@ -5813,6 +5896,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Robert Adrian X** (1) — Radio and telecommunications artist. Canadian artist (1935–2015) based in Vienna from 1972, who organised telecommunication art projects using phone, fax, slow-scan TV and the ARTEX computer network.
 - **Robert Projansky** (1) — Lawyer. New York lawyer who drafted The Artist's Reserved Rights Transfer and Sale Agreement with Seth Siegelaub in 1971, after consulting hundreds of artists, dealers and collectors.
 - **Roman Ondák** (1) — Artist. Slovak artist (born 1966) whose installations and performances often rely on instructions carried out by museum staff and visitors.
+- **Rotozaza** (1) — Performance company. London-based performance company founded in 1998 by Ant Hampton and Silvia Mercuriali and named after a sculpture by Jean Tinguely. Its stage works gave instructions to unrehearsed guest performers; Etiquette (2007), the last piece made under the name, handed the instructions to the audience. https://www.rotozaza.co.uk/home.html
 - **Saffron Huang** (1) — Researcher. Researcher in the inaugural 2023 Summer of Protocols cohort. https://saffronhuang.com/
 - **Scott Kildall** (1) — Conceptual and new-media artist. American artist, born 1969, working with virtual worlds, data sculpture and net art; co-founder of the Second Life performance group Second Front. https://www.kildall.com/
 - **Serpentine Arts Technologies** (1) — Research and production team at Serpentine, London. Team at the Serpentine galleries in London that commissions art with advanced technologies and runs Future Art Ecosystems, a research programme with annual briefings, R&D labs and a community of practitioners. https://futureartecosystems.org
@@ -5831,13 +5915,13 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **The Scarab Experiment (SCARAB)** (1) — Pseudonymous artist collective on Counterparty. Collective launched in 2015 around the SCARAB token on Counterparty and presented as a 'mass multi-user persona'. The token, which the project calls a work of art in itself, is credited to the pseudonymous artist S. Satoshi. https://www.thescarabexperiment.org/
 - **The Streamer (Twitch Plays Pokémon)** (1) — Anonymous programmer. Anonymous Australian programmer who wrote the chat-to-controller bot behind Twitch Plays Pokémon and has run the channel since 2014. https://www.twitch.tv/twitchplayspokemon
 - **Thomas Hirschhorn** (1) — Artist. Swiss artist who builds temporary structures from cheap materials, including a series of 'monuments' to philosophers built and run with residents of housing estates. https://www.thomashirschhorn.com/
+- **Tim Etchells** (1) — Artist and writer. English artist and writer, artistic director of Forced Entertainment, the experimental performance company founded in Sheffield in 1984. His work spans performance, video, photography, text projects, installation and fiction. https://timetchells.com
 - **Timber Stinson-Schroff** (1) — Researcher. Researcher in the inaugural 2023 Summer of Protocols cohort. He studies how safety protocols evolve as technologies mature. https://www.timberschroff.com/
 - **Toby Shorin** (1) — Writer and strategist. Researcher in the inaugural 2023 Summer of Protocols cohort. https://tobyshorin.com/
 - **Tom Finkelpearl** (1) — Curator, museum director and writer. American curator and former executive director of the Queens Museum, who served as New York City's Commissioner of Cultural Affairs from 2014 to 2019.
 - **Tom Marioni** (1) — Conceptual artist; founder of the Museum of Conceptual Art. American conceptual artist who founded the Museum of Conceptual Art (MOCA) in San Francisco in 1970, which he described as a large-scale social work of art. http://tommarioni.com/
 - **Tom Sachs** (1) — Sculptor. American sculptor known for hand-built replicas of space programmes and branded objects. Rocket Factory (2021) is his NFT project, in which collectors assemble rockets from parts that his studio then builds and launches. https://www.tomsachsrocketfactory.com
 - **Tommy Hartung** (1) — Artist working with video, sculpture and photography. Tommy Hartung (born 1979 in Akron, Ohio) makes stop-motion video, sculpture and photography on subjects such as the Bible and the history of colonialism. He was included in the 2017 Whitney Biennial and his work is in the collections of MoMA, the Whitney Museum and the Hammer Museum. https://snark.art/oldtestament/
-- **Tyler Hobbs** (1) — Generative artist. Generative artist working with algorithms, plotters and paint, known for Fidenza (2021). With Dandelion Wist Mané he made QQL (2022), where collectors search the algorithm and choose what gets minted. https://www.tylerxhobbs.com
 - **Ulises Carrión** (1) — Artist, writer and bookseller. Mexican artist and writer (1941–1989) who settled in Amsterdam, ran the artists' bookshop and gallery Other Books and So, and defined the artist's book in his manifesto The New Art of Making Books (1975).
 - **VALIE EXPORT** (1) — Artist and filmmaker. Austrian artist (1940–2026) and pioneer of feminist performance, Expanded Cinema and video, often working with Peter Weibel in the late 1960s.
 - **Vera List Center for Art and Politics** (1) — Research center at The New School. Research and public programme centre at The New School in New York that works on the relation between art and politics through seasonal focus themes. https://www.veralistcenter.org/

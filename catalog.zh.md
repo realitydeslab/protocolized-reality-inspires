@@ -2,7 +2,7 @@
 
 协议艺术作品目录：艺术家或设计师写下一个协议——指令、乐谱、契约、游戏或智能合约——它塑造一群人的行为，而这群人的行为就是作品。从 1920 年代的指令、激浪派乐谱，到智能合约艺术与 DAO，由 Reality Design Lab 整理，作为灵感素材。每件作品都列出核心想法、规则、群体做了什么，以及图片、视频、文本和合约链接。
 
-https://protocolized.reality.design · 2026-12-15 · 321 位创作者 · 558 件作品
+https://protocolized.reality.design · 2026-12-19 · 324 位创作者 · 566 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -691,6 +691,16 @@ https://protocolized.reality.design · 2026-12-15 · 321 位创作者 · 558 件
 - 图片: https://improveverywhere.com/wp-content/uploads/2023/10/2023.06.24-001-Improv-Everywhere-MP3_IMG_9020-scaled.jpg https://improveverywhere.com/wp-content/uploads/2008/12/2014_09_20-MP3-11_0533-1024x576.jpg
 - 项目主页: https://improveverywhere.com/missions/the-mp3-experiments/
 
+#### Etiquette — Rotozaza, Ant Hampton (2007)
+- 类型: 艺术作品 · 载体: 身体与空间 · 机制: 指令与乐谱, 开放参与
+- 核心想法: 通过耳机给同桌的两个人各一份台词，交谈本身就显出戏剧的样子：演员和观众的角色在两人之间来回交换。
+- 作品内容: 一场为两个人准备的半小时演出，地点是咖啡馆的一张桌子，没有演员，也没有观众。两人各戴一副耳机，耳机告诉他们该对对方说什么、该用桌上哪件小物件；邻桌的人可能根本不知道有事情在发生。作品由 Ant Hampton 和 Silvia Mercuriali 以 Rotozaza 的名义创作，2007 年 2 月在伦敦首演，是 Hampton 称为 Autoteatro 的第一件作品。
+- 协议: 每次两位参与者坐到一张摆好道具的桌子前，戴上耳机，各自跟随一条录好的声轨。声音给出要说的台词和要做的动作（“吸一下鼻子，瘫坐进椅子里，低头，捂住嘴”），带着两人演完一段段取自电影和戏剧的短场景，其中有戈达尔的 Vivre sa vie 和易卜生的 A Doll's House。制作者说，要让它成立，你只需要听，然后照着回应。
+- 群体做了什么: 每一对参与者演给彼此看，也是这场演出仅有的观众。为《纽约时报》和《国际先驱论坛报》撰写评论的 Jason Zinoman 在 2007 年 8 月和妻子一起，在爱丁堡 Aurora Nova 的咖啡馆里做了这件作品——那里从上午 11 点到晚上 11 点半每半小时开始一场——演到一半，被一群女孩撞见，她们以为是夫妻吵架，笑了起来。Rotozaza 列出了 17 种语言的版本，由各地的咖啡馆和艺术节承办；近年的演出包括 2022 年的莫斯科和里斯本，以及 2023 年的 ArtHouse Jersey。
+- 视频: https://vimeo.com/120873104
+- 图片: https://www.rotozaza.co.uk/etq_review_files/NicoGoldberg1_BuenosAires.jpg https://www.rotozaza.co.uk/etq_review_files/urska_boljkovac2_Ljubljana.jpg.jpg https://www.rotozaza.co.uk/etq_review_files/NicoGoldberg3_BuenosAires.jpg
+- 项目主页: https://www.rotozaza.co.uk/etiquette2.html
+
 #### Measuring the Universe — Roman Ondák (2007)
 - 类型: 艺术作品 · 载体: 身体与空间 · 机制: 指令与乐谱, 开放参与, 时间、衰变与死亡
 - 核心想法: 借用一个家庭仪式，对成千上万名陌生人重复它，人群就画出了作品。
@@ -727,6 +737,16 @@ https://protocolized.reality.design · 2026-12-15 · 321 位创作者 · 558 件
 - 视频: https://www.youtube.com/watch?v=QNXsafA10eo
 - 图片: https://i.ytimg.com/vi/QNXsafA10eo/hqdefault.jpg
 - 项目主页: https://whitney.org/exhibitions/christian-marclay
+
+#### The Quiet Volume — Ant Hampton, Tim Etchells (2010)
+- 类型: 艺术作品 · 载体: 文本与纸面 · 机制: 指令与乐谱, 开放参与
+- 核心想法: 把图书馆本来就有的安静与专注当作舞台，让两位读者把“阅读”演给彼此看。
+- 作品内容: 在图书馆阅览室里进行的一场低声的演出，每次两人参加，由 Ant Hampton 和 Tim Etchells 共同撰写。它最初是 2010 年为 Ciudades Paralelas 制作的——这是 Stefan Kaegi 与 Lola Arias 策划的、专为城市空间而作的艺术节。两位参与者并排坐下，戴着耳机，面前一摞书，跟随一部分耳语、一部分印在纸上的提示。
+- 协议: 没有表演者。每位参与者从耳机里的声音和眼前书页上的文字得到提示：看向哪里，翻开哪本书，用手指跟着哪一行，什么时候留意身边的那位读者。这些提示让两人轮流去读、去听、去看对方。作品有十二种语言的版本，装置在图书馆里进行。
+- 群体做了什么: 一对对读者在并未参与的图书馆读者中间完成这件作品。Lyn Gardner 在《卫报》上写到那种“感知被调高、每个声音都被放大”的感觉；Matt Trueman 把它形容为在一处市政空间里坐着进行的一次游猎。Hampton 仍在各地重新布置这件作品：2026 年在纽约州查塔姆的 PS21 和葡萄牙的埃武拉公共图书馆，2027 年还将在吉马良斯上演。
+- 文本: https://www.anthampton.com/tqv_notes.html (La Otra Parte (Buenos Aires), November 2010)
+- 图片: https://www.anthampton.com/tqv_eng_files/IMG_0545-filtered.jpg https://www.anthampton.com/tqv_eng_files/above2-filtered.jpg
+- 项目主页: https://www.anthampton.com/tqv_eng.html
 
 #### Your Line or Mine — Moniker (2013)
 - 类型: 艺术作品 · 载体: 文本与纸面 · 机制: 指令与乐谱, 开放参与, 共同创作与衍生
@@ -1879,6 +1899,16 @@ https://protocolized.reality.design · 2026-12-15 · 321 位创作者 · 558 件
 - 图片: https://venezia-biennale-japan.jpf.go.jp/wp/wp-content/uploads/2025/06/Installation-of-Japan-Pavilion-at-La-Biennale-di-Venezia-2026_2_Photo-Uli-Holz.jpg https://venezia-biennale-japan.jpf.go.jp/wp/wp-content/uploads/2025/06/Grass-Babies-Moon-Babies_DSCF0416-3-scaled.jpg
 - 项目主页: https://venezia-biennale-japan.jpf.go.jp/e/art/2026-en
 
+#### Last Show — Brigitta Muntendorf (2026)
+- 类型: 艺术作品 · 载体: 身体与空间 · 机制: 开放参与, 投票与治理, 指令与乐谱
+- 核心想法: 在音乐进行时向观众调查他们自己，并把答案投影出来，让全场看着自己的画像一点点成形。
+- 作品内容: 一部为室内乐团、AI 人声、影像和观众而写的音乐会作品，全名 Last Show. Q & A for Ensemble and Audience，由 CONNECT – The Audience as Artist 项目的五个乐团共同委约。Ensemble Modern 于 2026 年 10 月 17 日在多瑙艾辛根音乐节（Donaueschinger Musiktage）首演，London Sinfonietta 于 11 月 28 日在伦敦 Southbank Centre 演出。乐手演奏的同时，一个克隆出来的声音向全场提问，观众用手机作答。
+- 协议: 听众用自己的手机登录一个投票工具，事先只在音乐厅里讲解一下操作方法。一个合成的声音提出选择题，问到心情、期待、职业、收入、年龄和听音乐会的频率，答案的分布以柱状图实时投影出来。听众还被要求在注意力下降时按下一个按钮。作答匿名，也可以不答；按 Muntendorf 的设想，每个城市的观众都能看到此前其他城市演出时的投票结果。
+- 群体做了什么: 首演当晚，neue musikzeitung 记下了投影出来的结果：49% 的人在文化行业工作，44% 的人每月听好几场音乐会，35% 的人年收入不到 25,000 欧元，还有据称 98% 的人可以一直听下去。随后服务器崩溃——据这位评论者说，这是真实的故障，并非作品的设计——屏幕上换成了事先准备好的结果；另一位评论者写道，坐在周围的人没有一个投票成功。全场报以响亮的嘘声，据 Schweizer Musikzeitung 说，这是那届音乐节上唯一的一次。六周后在伦敦，Interlude 的评论者发现，用手机作答反而让观众听得更专注。
+- 视频: https://www.youtube.com/watch?v=ha7L10Jogcg
+- 图片: https://interlude-cdn-blob-prod.azureedge.net/interlude-blob-storage-prod/2026/12/the-last-show-southbank-centre.jpg https://interlude-cdn-blob-prod.azureedge.net/interlude-blob-storage-prod/2026/12/london-sinfonietta.jpg
+- 项目主页: https://www.ensemble-modern.com/en/media/interviews/2026-07-01/connect-the-audience-as-artist-10-questions-for-brigitta-muntendorf
+
 #### operative image — OMSK Social Club (2026)
 - 类型: 艺术作品 · 载体: 身体与空间 · 机制: 指令与乐谱, 开放参与, 偶然与随机
 - 核心想法: 把锐舞变成一场没有唯一入口的游戏：乐谱像流言一样在人群中传播。
@@ -2584,6 +2614,16 @@ https://protocolized.reality.design · 2026-12-15 · 321 位创作者 · 558 件
 - 项目主页: https://www.exhaustingacrowd.com/
 - 代码: https://github.com/kylemcdonald/ExhaustingACrowd
 
+#### Place a Stone — Moniker (2015)
+- 类型: 艺术作品 · 载体: 互联网与平台 · 机制: 开放参与, 规则与约束, 共同创作与衍生
+- 核心想法: 每个人只能动一颗石子，纪念碑上的字就成了几千人一起写下的东西。
+- 作品内容: 嵌在阿姆斯特丹达姆广场（Dam Square）地面上的一座纪念碑，纪念 1945 年 5 月 7 日——德军在荷兰投降两天之后——在这里的枪击中遇难的人。遇难者姓名的字形是 2015 年 6 月至 2016 年 3 月间由 placeastone.nl 的访客在网上一颗一颗小石子摆出来的，之后刻进花岗岩，于 2016 年 5 月 7 日揭幕。
+- 协议: placeastone.nl 的每位访客都受邀为每个名字添上一颗小石子，并挪动其中已有的一颗，仅此而已。没有人能独自写出一个字母，每个人只能把这套共用的字体稍稍推动一点。2016 年 3 月 1 日，当时的字形被原样转成石刻浮雕。
+- 群体做了什么: 字体起初只是一排小石子，在九个月里不断生长、变形：参与者一颗石子一颗石子地决定，哪个字母可以更大、更粗或更好认。Moniker 统计的石子和参与者超过 15,000。碑上是三十二位遇难者的名字，由委托建碑的基金会 Foundation Memorial 2015 for Dam Victims May 7 1945 查考确认。
+- 视频: https://studiomoniker.com/videos/direct/210259843.hd.mp4
+- 图片: https://studiomoniker.com/thumbs/projects/place-a-stone/photos/pas_dam_top-1280x721-q85.jpg https://studiomoniker.com/thumbs/projects/place-a-stone/overview/overview_all_names_bg-1280x862-q85.jpg https://studiomoniker.com/thumbs/projects/place-a-stone/construction/12_place-a-stone-construction-1280x853-q85.jpg
+- 项目主页: https://studiomoniker.com/projects/place-a-stone
+
 #### Open Call Club — Jonas Lund (2016)
 - 类型: 艺术作品 · 载体: 互联网与平台 · 机制: 开放参与, 规则与约束
 - 核心想法: 写好筛选规则、发出征集，回应的人就构成了展览。
@@ -2592,6 +2632,16 @@ https://protocolized.reality.design · 2026-12-15 · 321 位创作者 · 558 件
 - 群体做了什么: 申请者提供了展览的全部内容，算法从中选出 47 人。展览于 2016 年 12 月 1 日至 2017 年 1 月 21 日举行，是 Galeria Cavalo 与 Lund 联合呈现的群展 The Unique Institutional Critique Pop-Up Boutique 中的展中展。
 - 图片: https://cdn.jonaslund.com/wp-content/uploads/2023/07/24153424/MG_9220-1-3000x2000-1-1400x933.jpg https://cdn.jonaslund.com/wp-content/uploads/2023/07/24153406/MG_9102-3000x2000-1-1400x933.jpg https://jonaslund.com/wp-content/uploads/2017/03/Screen-Shot-2017-03-13-at-15.50.07-.png
 - 项目主页: https://jonaslund.com/works/open-call-club/
+
+#### Out of Line — Moniker, Jonathan Puckey (2016)
+- 类型: 艺术作品 · 载体: 互联网与平台 · 机制: 指令与乐谱, 开放参与, 共同创作与衍生
+- 核心想法: 在故事里把观众雇成画线工，他们的涂画既是录像的画面，也是录像要讲的事。
+- 作品内容: Moniker 与 Studio Puckey 为 zZz 乐队的歌曲 Dead End 制作的互动音乐录像，2016 年 8 月发布。访客先在 Hey Lines 注册——这是一家虚构的“远程画线员”中介——然后用光标在影片上画线；每一条线都被保存下来，渲染进后来的访客看到的录像里。
+- 协议: 访客先签下名字，画一张自画像。随后，画面里的雇主 Laura 向观众——她管他们叫 Lines——派活：填图表，或者描她的脸。所有画下的线都存在制作者的服务器上并加进录像，录像每小时重新渲染一次。
+- 群体做了什么: 2016 年 8 月，It's Nice That 报道说影片上已经画满了数百条会动的线。制作者说，录像的灵感来自匿名网络评论——它们就像被涂得乱七八糟的厕所隔间；故事则放在 Uber、Fiverr 这类平台零工的世界里：画出这支录像的人群，在片中扮演的正是它的外包劳动力，而当 Laura 提前下班、把这些 Lines 一起带回家时，影片也随之转向。
+- 视频: https://vimeo.com/179825683
+- 图片: https://www.creativeapplications.net/wp-content/uploads/2016/08/outofline_04-1600x1000.jpg https://m.itsnicethat.com/original_images/57bc4ec67fa44ccc8700b874.jpg?class=w828 https://m.itsnicethat.com/original_images/57bc4ef17fa44c98d1004a43.jpg?class=w828
+- 项目主页: https://studiomoniker.com/projects/out-of-line
 
 #### Production Line — Agnieszka Kurant, John Menick (2016)
 - 类型: 系列与合集 · 载体: 互联网与平台 · 机制: 合并与合成, 开放参与, 市场与交换
@@ -2611,6 +2661,18 @@ https://protocolized.reality.design · 2026-12-15 · 321 位创作者 · 558 件
 - 文本: https://openspace.sfmoma.org/2018/03/assembly-line-animal-internet/ (SFMOMA Open Space, 5 March 2018 (text by Agnieszka Kurant))
 - 图片: https://arts.mit.edu/wp-content/uploads/2020/02/Kurant-Assembly-Line-2017-Photo-Jerry-Liu-e1582219595704-1200x874.jpg https://arts.mit.edu/wp-content/uploads/2020/03/Agnieszka-Kurant_in-progress-view-of-Assembly-Line-algorithm-2017-1200x960.jpg
 - 项目主页: https://arts.mit.edu/assembly-line/
+
+#### Dance Tonite — Jonathan Puckey, Moniker (2017)
+- 类型: 艺术作品 · 载体: 互联网与平台 · 机制: 开放参与, 共同创作与衍生, 规则与约束
+- 核心想法: 把 VR 头显当成便宜的动作捕捉设备，把歌曲里每个八秒的小节当成一个房间，歌迷就能把一支音乐录像跳出来。
+- 作品内容: 为 LCD Soundsystem 的歌曲 Tonite 制作的 WebVR 音乐录像，2017 年 8 月由 Jonathan Puckey、Moniker 与 Google 的 Data Arts Team 发布，内容全部是歌迷录下的舞蹈。每位舞者被简化成三个移动的几何体，对应头和两只手；观看者穿过一连串房间，这些录像在房间里循环叠在一起。
+- 协议: 任何拥有 HTC Vive 或 Oculus Rift 这类房间级 VR 设备的人都可以加入一段表演。歌曲被切成一个个正好八秒的小节，每个小节是一个房间：舞者为某个房间录下一段循环，还可以像用循环踏板那样，在自己录过的动作上再叠一遍。系统只记录头显和两个手柄的位置。用手机头显的访客站在房间里当观众；没有 VR 设备的人则从上方俯看。
+- 群体做了什么: 歌迷的录像填满了一个个房间，工作室把这支录像称为乐队与歌迷之间一场不断变化的合作。由于同一个房间里的录制可以层层叠加，一个人往往和自己跳出了一整支群舞。制作者惊讶于三个抽象的几何体竟能保留这么多个性；Variety 引述 LCD Soundsystem 的 James Murphy 的话说，这个体验“特别好玩，也特别怪”。
+- 文本: https://developers.google.com/web/showcase/2017/dance-tonite (web.dev, 2017)
+- 视频: https://studiomoniker.com/videos/direct/238585995.hd.mp4
+- 图片: https://studiomoniker.com/thumbs/projects/dance-tonite/23-1280x720-q85.jpg https://studiomoniker.com/thumbs/projects/dance-tonite/sketches/sketch10-1280x720-q85.png
+- 项目主页: https://studiomoniker.com/projects/dance-tonite
+- 代码: https://github.com/puckey/dance-tonite
 
 #### Remembering Network — Sarah Friend (2019)
 - 类型: 艺术作品 · 载体: 互联网与平台 · 机制: 开放参与, 流转与传递, 时间、衰变与死亡
@@ -2833,6 +2895,16 @@ https://protocolized.reality.design · 2026-12-15 · 321 位创作者 · 558 件
 - 图片: https://www.joelsimon.net/imgs/gangrid.jpg https://www.joelsimon.net/imgs/latent-lineages/e5d34030a7dd0ae2a2b0956edf7d_4096_neato_layout.jpeg
 - 项目主页: https://www.joelsimon.net/ganbreeder
 - 代码: https://github.com/joel-simon/ganbreeder
+
+#### Painted Earth — Moniker (2018)
+- 类型: 艺术作品 · 载体: 互联网与平台 · 机制: 开放参与, 共同创作与衍生, 规则与约束
+- 核心想法: 让走路成为唯一的画笔，并把每一笔留在走过的地方，一个街区就会慢慢被居民的画填满。
+- 作品内容: 一个在手机浏览器里运行的绘画工具：手机的卫星定位是画笔，地球表面是画布。它由荷兰国家建筑师办公室委托，为 2018 年 5 月 Galileo Reference Centre（欧洲伽利略导航系统的一部分）的启用而作。
+- 协议: 在手机上打开 painted.earth，然后走路：线条跟着人走。走得快，线会断成一滴一滴；站着不动，墨水会积成一摊并晕开。附近的人能实时看到彼此的线，同一片区域最多可以有 200 人同时作画；画完的画留在原地，以后在那里打开工具的人都能看到。
+- 群体做了什么: 2018 年 5 月 16 日的启用仪式上，大约 120 位卫星导航专家和科学家绕着标志桩走出各种图案，伴着 David Bowie 的 Starman 一起走出了巨大的星形。在别处，人们把画走进了自己的街区；Moniker 挑选的作品里有一只画在阿姆斯特丹北区的兔子。因为什么都不会被擦掉，后来的人总是画在先前的人留下的痕迹之上和周围。
+- 视频: https://studiomoniker.com/videos/direct/422380340.hd.mp4
+- 图片: https://studiomoniker.com/thumbs/projects/painted-earth/painted-1280x720-q85.jpg https://studiomoniker.com/thumbs/projects/painted-earth/paintings/buikslotermeer-1280x854-q85.jpg https://studiomoniker.com/thumbs/projects/painted-earth/paintings/chinatown-1280x854-q85.jpg
+- 项目主页: https://studiomoniker.com/projects/painted-earth
 
 #### r/place 2022 — Reddit (2022)
 - 类型: 游戏与实验 · 载体: 互联网与平台 · 机制: 规则与约束, 共同创作与衍生, 时间、衰变与死亡
@@ -4231,6 +4303,15 @@ https://protocolized.reality.design · 2026-12-15 · 321 位创作者 · 558 件
 - 图片: https://cdn.jonaslund.com/wp-content/uploads/2026/05/22131026/optimized-trajectory-installation-f0-1772024739055.png
 - 项目主页: https://optimized-trajectory.jonaslund.com/
 
+#### Please Respond — Tyler Hobbs (2026)
+- 类型: 系列与合集 · 载体: 以太坊与二层网络 · 机制: 共同创作与衍生, 流转与传递, 规则与约束
+- 核心想法: 把源代码而不只是画面，沿着一排艺术家传下去，让整个系列呈现每个人留下了什么、改掉了什么。
+- 作品内容: 十件生成艺术作品组成的一条链，2026 年 5 月 6 日至 15 日在以太坊二层网络 Shape 上每天发布一件。Tyler Hobbs 做出第一件，把代码交给 fingacode；代码随后依次经过 Mathias Isaksen、mpkoz、Kjetil Golid、Juan Pedro Vallejo、Licia He、Juan Rodríguez García 和 Aleksandra Jovanić，最后到 Zancan 手里，每位艺术家都以自己的作品回应接到的那一件。
+- 协议: Hobbs 构想了这条链并做了第一件。每位艺术家拿到前一位的代码，保留多少、改动多少都由自己决定，只要最后是一件属于自己的新作品；完成后再把自己的代码交给下一位。作品每天揭晓并发售一件，每件 50 版，单价 0.07 ETH，每位藏家限购一版，购买资格限于 Deca 或 Shape 排行榜上的钱包。此前还预售了 24 套十件全集，每套 0.70 ETH，另有一套留给艺术家们。
+- 群体做了什么: 十位艺术家依次工作。Kjetil Golid 对 Right Click Save 说，他花了一整天逐行读 mpkoz 的着色器代码，最后一行也没保留，而是用自己的方式把其中的想法重写了一遍。排在最后的 Zancan 沿用了一个低多边形的三维人形，它是从 Juan Rodríguez García 那一件进入这条链的；他背景的配色则取自 Hobbs 的第一件。Aleksandra Jovanić 说，每一件看上去都是完整的作品，但彼此之间的联系清晰可见。项目网站显示十天的版数全部售罄，随后还发售了一套十张的开放版印刷品。
+- 图片: https://www.pleaserespond.art/api/artwork/tyler-hobbs/mint.webp https://assets.rcs-cdn.com/img/f98572f3-374b-4952-bf3e-91fdf7f649af/d08ce8b952961bfd?w=1280&f=auto&sig=f2bd2a3f418b19c530a8fdaa8ace0bc7 https://www.pleaserespond.art/api/artwork/zancan/mint.webp
+- 项目主页: https://www.pleaserespond.art/
+
 #### Sprawl — Figure31 (Loucas Braconnier) (2026)
 - 类型: 艺术作品 · 载体: 以太坊与二层网络 · 机制: 共同创作与衍生, 投票与治理, 开放参与
 - 核心想法: 把小说写成一棵公共的树：没有人写整本书，每个人写一根枝，而收藏某一段，才让它成为永久。
@@ -5541,6 +5622,7 @@ https://protocolized.reality.design · 2026-12-15 · 321 位创作者 · 558 件
 - **Sarah Friend** (10) — 艺术家、研究者、软件开发者. 加拿大艺术家与软件开发者，现居柏林，借助新兴技术探讨游戏、经济与自我。自 2017 年起创作区块链游戏和合约艺术。 https://isthisa.com
 - **Yoko Ono** (9) — 艺术家、音乐人、和平活动者. 日裔美国艺术家（1933 年生），自 1950 年代末活跃于纽约和东京的前卫艺术圈，与激浪派关系密切。她的指令作品、表演和参与式装置都请观众来完成作品。 https://imaginepeace.com
 - **Figure31 (Loucas Braconnier)** (8) — 从事摄影与区块链创作的艺术家. 蒙特利尔艺术家，生于 1990 年代末，在魁北克大学蒙特利尔分校（UQAM）学习视觉与媒体艺术；2021 年以来在以太坊及其他链上发布了一系列以合约为核心的作品。 https://figure31.com
+- **Moniker** (8) — 互动设计工作室. 2012 年由 Luna Maurer、Roel Wouters 和 Jonathan Puckey 在阿姆斯特丹创立的互动设计工作室，Puckey 于 2016 年离开。工作室的项目涵盖网站、印刷品、影像、装置和表演，2023 年由 Maurer 和 Wouters 结束。 https://studiomoniker.com
 - **Pak** (8) — 匿名数字艺术家、系统设计者. 匿名数字创作者，2014 年做过图像策展机器人 Archillect。2020 至 2022 年间，Pak 在 Nifty Gateway、苏富比和自建网站上接连推出一系列发售与合约：开放版数、ASH 销毁代币、Lost Poets、Merge 和 Censored。
 - **terra0** (8) — 艺术与研究小组（Paul Seidler、Paul Kolling、Max Hampshire）. 2015–2016 年由 Paul Seidler 与 Paul Kolling 在柏林艺术大学 Joachim Sauter 的新媒体课上创立，之后 Max Hampshire 加入。小组用智能合约、传感器和法律结构，让森林和植物成为经济主体。 https://terra0.org
 - **Allan Kaprow** (7) — 艺术家、教师. 美国艺术家（1927–2006），1959 年提出“偶发艺术”（happening）一词，后来转向为两人或小组编写的小规模“活动”乐谱。
@@ -5568,11 +5650,11 @@ https://protocolized.reality.design · 2026-12-15 · 321 位创作者 · 558 件
 - **Lauren Lee McCarthy** (4) — 艺术家，p5.js 创建者. 美国艺术家、加州大学洛杉矶分校教授，表演作品探讨监控、自动化与照护；开源库 p5.js 的创建者。 https://lauren-mccarthy.com/
 - **Lee Mingwei** (4) — 艺术家. 台裔美国艺术家，他的参与式装置建立在陌生人之间的礼物、饭食、信件和对话之上。
 - **Marina Abramović** (4) — 行为艺术家. 出生于塞尔维亚的行为艺术家，自 1970 年代初起以耐力、身体以及表演者与观众的关系为创作核心。
-- **Moniker** (4) — 互动设计工作室. 2012 年由 Luna Maurer、Roel Wouters 和 Jonathan Puckey 在阿姆斯特丹创立的互动设计工作室，Puckey 于 2016 年离开。工作室的项目涵盖网站、印刷品、影像、装置和表演，2023 年由 Maurer 和 Wouters 结束。 https://studiomoniker.com
 - **OMSK Social Club** (4) — 艺术团体. 艺术团体，自 2017 年起发展“Real Game Play”方法，一种源自真人角色扮演的集体沉浸与推想式世界构建；作品曾在 Gropius Bau、世界文化之家（HKW）和巴塞尔电子艺术之家（HEK）展出，并于 2021 年联合策划第七届雅典双年展。 https://omsksocial.club/
 - **Ruth Catlow** (4) — 艺术家、策展人，Furtherfield 联合创办人. 英国艺术家与策展人，Furtherfield 联合创办人及联合艺术总监，是区块链、DAO 与艺术领域的重要研究者。 https://ruthcatlow.net/
 - **Agnieszka Kurant** (3) — 观念艺术家. 1978 年生于波兰罗兹的艺术家，创作涉及系统、雕塑和影像，处在艺术、科学与技术的交汇处。2016–18 年任麻省理工学院艺术、科学与技术中心驻留艺术家，2015 年受委托为纽约所罗门·R·古根海姆美术馆的外立面创作项目。
 - **Alison Knowles** (3) — 艺术家、作曲家. 美国艺术家（生于 1933 年），激浪派创始成员之一，以食物、豆子等日常材料创作事件乐谱、艺术家书和声音作品。
+- **Ant Hampton** (3) — 艺术家、作者与表演创作者. Ant Hampton 创作的演出由观众自己完成：他们按照录音里的指令行动，他把这种形式称为 Autoteatro，与 Tim Etchells 合写的 The Quiet Volume 就是其中之一。他还出版 Time Based Editions 系列艺术家书，读者跟着同步的声轨翻阅，可以独自读，也可以和一屋子人一起读。 https://www.anthampton.com/
 - **Aram Bartholl** (3) — 观念艺术家. 德国艺术家，生于 1972 年，把互联网基础设施搬进公共空间：墙里的 U 盘、离线网络、网吧里的展览。 https://arambartholl.com/
 - **Async Art** (3) — 可编程艺术平台. Async Art 是 2020 年 2 月由 Conlan Rios、Lisa Liang 和 Nathan Clapp 推出的以太坊平台。它把一件作品拆成一个 Master 代币和多个分别持有的 Layer 代币，Layer 的持有者可以改变整幅图像。 https://async.art
 - **Billy Rennekamp** (3) — 艺术家、程序员；Folia 联合创始人. 来自肯塔基州路易斯维尔、现居柏林的艺术家和程序员（网名 okwme）。他联合创办了以太坊艺术平台 Folia，创办了 Clovers Network 和 Trifle，此前曾在 Interchain Foundation 担任 Cosmos Hub 负责人。 https://billyrennekamp.com
@@ -5586,6 +5668,7 @@ https://protocolized.reality.design · 2026-12-15 · 321 位创作者 · 558 件
 - **George Maciunas** (3) — 艺术家、设计师、激浪派组织者. 立陶宛裔美国艺术家、设计师（1931—1978），为激浪派命名并组织其活动，设计了它的出版物、盒子和套装。
 - **Jack Burnham** (3) — 艺术家、评论家与策展人. 美国艺术家与评论家（1931–2019），在《Artforum》上把系统论和控制论引入艺术批评，并于 1970 年在犹太博物馆策划展览 Software。
 - **Jeremy Deller** (3) — 艺术家. 英国艺术家，2004 年特纳奖得主，以大量非专业参与者组织游行、历史重演和公共事件。 https://www.jeremydeller.org/
+- **Jonathan Puckey** (3) — 设计师、开发者. 设计师，2006 年毕业于 Gerrit Rietveld Academie 平面设计专业，参与撰写 Conditional Design 宣言，2012 年共同创立 Moniker，2016 年离开。他现在主持 Studio Puckey，项目包括 Radio Garden 和 Pointer Pointer。 https://puckey.studio
 - **Kevin Abosch** (3) — 观念艺术家. 爱尔兰观念艺术家，创作涉及摄影、区块链、雕塑与人工智能；现居巴黎，任教于维也纳应用艺术大学。 https://kevinabosch.com
 - **Kevin McCoy** (3) — 艺术家. 长期与 Jennifer McCoy 合作媒体装置的艺术家；2014 年在 Rhizome 的 Seven on Seven 活动中与 Anil Dash 一起搭建 Monegraph，并在 Namecoin 上铸造了 Quantum。 https://www.kevinmccoy.net
 - **Luna Maurer** (3) — 艺术家、电影作者. 与 Roel Wouters 合作的艺术家；两人共同编导了 Deep Soup（2025），影片用物质世界来对照毫无摩擦的数字系统。
@@ -5638,6 +5721,7 @@ https://protocolized.reality.design · 2026-12-15 · 321 位创作者 · 558 件
 - **Seth Siegelaub** (2) — 策展人、出版人与画商. 美国策展人（1941–2013），以书籍和图录形式组织了多场关键的观念艺术展览，后来转向传播史和纺织史研究。
 - **Sherrie Rabinowitz** (2) — 电信艺术家. 美国艺术家（1950–2013），与 Kit Galloway 一起开创了卫星与视频连线的艺术用法，并共同创办 Electronic Café International。 https://ecafe.com/
 - **Shuya Gong** (2) — 设计师、研究者. 2023 年首届 Summer of Protocols 的研究者。她设计卡牌和仪式，让职场中的隐性协议显形。 https://www.linkedin.com/in/shuyagong
+- **Tyler Hobbs** (2) — 生成艺术家. 使用算法、绘图仪和颜料创作的生成艺术家，以 Fidenza（2021）闻名。他与 Dandelion Wist Mané 合作的 QQL（2022）让藏家亲自探索算法、决定铸造哪一幅。 https://www.tylerxhobbs.com
 - **Walter De Maria** (2) — 雕塑家、大地艺术家. 美国艺术家（1935—2013），以极简主义雕塑和大地艺术（如 1977 年的《闪电原野》）闻名；约 1960 年，他为拉蒙特·扬编的《偶然操作选集》写了文字乐谱和文章《无意义的工作》。
 - **Yvonne Rainer** (2) — 编舞家、电影人. 美国编舞家和电影人（1934 年生），贾德森舞蹈剧场的创始成员之一；她在 1960 年代的舞作使用日常动作、任务和未经训练的表演者。
 - **!Mediengruppe Bitnik** (1) — 艺术家二人组. 由 Carmen Weisskopf 和 Domagoj Smoljo 于 2003 年创立的艺术小组，作品关注互联网以及它如何改变物理空间，例如 2013 年把一个装有摄像头的包裹寄给身在厄瓜多尔大使馆的朱利安·阿桑奇。 https://wwwwwwwwwwwwwwwwwwwwww.bitnik.org/
@@ -5658,7 +5742,6 @@ https://protocolized.reality.design · 2026-12-15 · 321 位创作者 · 558 件
 - **Anika Meier** (1) — 策展人、作者. 关注数字艺术的策展人与作者，为 SLEEK 杂志采访艺术家。
 - **Anil Dash** (1) — 技术专家、作家. 技术专家与作家，2014 年在 Rhizome 的 Seven on Seven 活动中与 Kevin McCoy 共同创建 Monegraph。 https://anildash.com
 - **Anna Halprin** (1) — 舞者、编舞家. 美国舞者和编舞家（1920–2021），发展了社区舞蹈仪式，并与劳伦斯·哈尔普林一起提出“RSVP 循环”记谱方法。 https://www.annahalprin.org/
-- **Ant Hampton** (1) — 艺术家、作者与表演创作者. Ant Hampton 创作的演出由观众自己完成：他们按照录音里的指令行动，他把这种形式称为 Autoteatro，与 Tim Etchells 合写的 The Quiet Volume 就是其中之一。他还出版 Time Based Editions 系列艺术家书，读者跟着同步的声轨翻阅，可以独自读，也可以和一屋子人一起读。 https://www.anthampton.com/
 - **Anton Vidokle** (1) — 艺术家；e-flux 创始人. 出生于俄罗斯的艺术家，1998 年创立 e-flux，组织过 unitednationsplaza、e-flux journal 等项目。 https://www.e-flux.com/
 - **Antoni Muntadas** (1) — 媒体艺术家. 西班牙艺术家，生于 1942 年，自 70 年代起研究媒体、公共空间与审查。
 - **BasePaint** (1) — BasePaint 每日画布的创作团队. 2023 年 8 月在 Base 网络上推出 BasePaint 的小团队，合约主要由开发者 w1nt3r 编写。每天，陌生人共同在同一块像素画布上作画，画完后以开放版数出售。 https://basepaint.xyz
@@ -5670,6 +5753,7 @@ https://protocolized.reality.design · 2026-12-15 · 321 位创作者 · 558 件
 - **Black Swan DAO** (1) — 柏林艺术团体与 DAO. 2018 年由 Penny Rafferty、Laura Lotti 和 Calum Bowden 创立（后有 Leïth Benkhedda 加入），在柏林 Trust 孵化。它把机构的资源输送给文化从业者，由他们投票决定资源用途。
 - **Brian Eno** (1) — 音乐人、制作人、艺术家. 英国音乐人和制作人，1975 年与画家彼得·施密特合作出版卡片《迂回策略》。 https://www.brian-eno.net/
 - **Brian Moore** (1) — 创意技术人. 创意技术人，制作带讽刺意味的网页项目和装置，包括聊天机器人 GOODY-2、专辑重制项目 Dookie Demastered 和推特机器人 @NYTIMESALLCAPS。 https://brianmoore.com/
+- **Brigitta Muntendorf** (1) — 作曲家. 德奥籍作曲家，科隆音乐与舞蹈学院作曲教授，2025 年起担任 KunstFestSpiele Herrenhausen 艺术总监。她的作品把室内乐团与影像、新媒体和 AI 人声结合在一起，她把这种做法称为 social composing（社会性作曲）。 https://brigitta-muntendorf.de
 - **CROSSLUCID (Sylwana Zybura, Tomas C. Toth)** (1) — 以生成式人工智能、生态与多智能体系统为媒介的艺术二人组. CROSSLUCID 由 Sylwana Zybura 和 Tomas C. Toth 组成，围绕生态与守护创作人工智能影像、沉浸式装置和“活的”系统，曾受 LAS Art Foundation、Serpentine 和 Berggruen Institute 委托创作。 https://crosslucid.zone/
 - **Caleb Larsen** (1) — 以联网物件和装置创作的艺术家. 美国艺术家，最初学习绘画，创作在网络和市场上自行运作的装置与机器。他的黑盒子《欺骗与屠宰的工具》自 2009 年起一直在 eBay 上把自己挂出拍卖。
 - **Carey Young** (1) — 艺术家. 艺术家，1970 年生于赞比亚卢萨卡，拥有美国与英国双重国籍，以法律语言、合同和免责声明为创作材料。 https://www.careyyoung.com/
@@ -5736,7 +5820,6 @@ https://protocolized.reality.design · 2026-12-15 · 321 位创作者 · 558 件
 - **John Baldessari** (1) — 艺术家. 美国观念艺术家（1931–2020），用照片、文字和雇来的制作者质疑绘画中的作者身份。
 - **John Menick** (1) — 艺术家. 从事影像、声音、表演和技术系统创作的艺术家，作品曾在第 13 届卡塞尔文献展和 MoMA PS1 的 Greater New York 展出。 https://johnmenick.com/
 - **Jonah Brucker-Cohen** (1) — 艺术家，研究者. 美国艺术家，纽约城市大学莱曼学院教授，作品改写邮件列表、Wi-Fi 等日常网络工具的规则。 https://www.coin-operated.com/
-- **Jonathan Puckey** (1) — 设计师、开发者. 设计师，2006 年毕业于 Gerrit Rietveld Academie 平面设计专业，参与撰写 Conditional Design 宣言，2012 年共同创立 Moniker，2016 年离开。他现在主持 Studio Puckey，项目包括 Radio Garden 和 Pointer Pointer。 https://puckey.studio
 - **Joon Yeon Park** (1) — 艺术家. 来自首尔、现居柏林的艺术家，作品建立在挪用和她对剪贴画的长期兴趣之上。她以 Meisterschülerin 身份毕业于法兰克福施泰德美术学院，并获纽约视觉艺术学院美术学士学位。
 - **Joseph Kosuth** (1) — 观念艺术家. 美国观念艺术家（1945 年生），自 1965 年起把物件、照片和词典释义并置，追问什么是艺术作品；他还写了文章《哲学之后的艺术》（1969）。
 - **Joseph Santarromana** (1) — 录像与装置艺术家. 加州大学尔湾分校的艺术家，90 年代以录像装置闻名，与 Ken Goldberg 共同主持 Telegarden。
@@ -5813,6 +5896,7 @@ https://protocolized.reality.design · 2026-12-15 · 321 位创作者 · 558 件
 - **Robert Adrian X** (1) — 广播与电信艺术家. 加拿大艺术家（1935–2015），1972 年起定居维也纳，组织过多个使用电话、传真、慢扫描电视和 ARTEX 计算机网络的电信艺术项目。
 - **Robert Projansky** (1) — 律师. 纽约律师，1971 年与塞斯·西格劳布一起起草了《艺术家保留权利转让与销售协议》，起草前征询了数百位艺术家、画商和藏家。
 - **Roman Ondák** (1) — 艺术家. 斯洛伐克艺术家（1966 年生），他的装置和表演常常依靠美术馆工作人员和观众执行的指令。
+- **Rotozaza** (1) — 表演团体. 1998 年由 Ant Hampton 和 Silvia Mercuriali 在伦敦创立的表演团体，名字取自 Jean Tinguely 的一件雕塑。它的舞台作品让没有排练过的客座表演者按指令行动；2007 年的 Etiquette 是以这个名字发表的最后一件作品，把指令直接交给了观众。 https://www.rotozaza.co.uk/home.html
 - **Saffron Huang** (1) — 研究者. 2023 年首届 Summer of Protocols 的研究者。 https://saffronhuang.com/
 - **Scott Kildall** (1) — 观念与新媒体艺术家. 美国艺术家，生于 1969 年，创作涉及虚拟世界、数据雕塑与网络艺术；Second Life 表演团体 Second Front 的创始成员之一。 https://www.kildall.com/
 - **Serpentine Arts Technologies** (1) — 伦敦蛇形画廊的研究与制作团队. 伦敦蛇形画廊的团队，委托创作使用前沿技术的艺术，并运营“未来艺术生态”（Future Art Ecosystems）研究项目，包括年度简报、研发实验室和从业者社群。 https://futureartecosystems.org
@@ -5831,13 +5915,13 @@ https://protocolized.reality.design · 2026-12-15 · 321 位创作者 · 558 件
 - **The Scarab Experiment (SCARAB)** (1) — Counterparty 上的匿名艺术家集体. 2015 年围绕 Counterparty 上的 SCARAB 代币成立的集体，自称“大规模多用户人格”。这个被项目称为艺术品本身的代币，署名为化名艺术家 S. Satoshi。 https://www.thescarabexperiment.org/
 - **The Streamer (Twitch Plays Pokémon)** (1) — 匿名程序员. 一位匿名的澳大利亚程序员，编写了 Twitch Plays Pokémon 背后把聊天变成手柄输入的机器人程序，自 2014 年起运营该频道。 https://www.twitch.tv/twitchplayspokemon
 - **Thomas Hirschhorn** (1) — 艺术家. 瑞士艺术家，用廉价材料搭建临时结构，其中包括与公共住宅区居民一起建造和运营的一系列哲学家“纪念碑”。 https://www.thomashirschhorn.com/
+- **Tim Etchells** (1) — 艺术家、作家. 英国艺术家、作家，1984 年成立于谢菲尔德的实验表演团体 Forced Entertainment 的艺术总监。他的创作涵盖表演、影像、摄影、文字项目、装置和小说。 https://timetchells.com
 - **Timber Stinson-Schroff** (1) — 研究者. 2023 年首届 Summer of Protocols 的研究者。研究安全协议如何随技术成熟而演化。 https://www.timberschroff.com/
 - **Toby Shorin** (1) — 作家、策略师. 2023 年首届 Summer of Protocols 的研究者。 https://tobyshorin.com/
 - **Tom Finkelpearl** (1) — 策展人、博物馆馆长与作者. 美国策展人，曾任皇后区艺术博物馆执行馆长，2014 至 2019 年任纽约市文化事务专员。
 - **Tom Marioni** (1) — 观念艺术家；观念艺术博物馆创始人. 美国观念艺术家，1970 年在旧金山创立观念艺术博物馆（MOCA），并称之为一件大尺度的社会艺术作品。 http://tommarioni.com/
 - **Tom Sachs** (1) — 雕塑家. 美国雕塑家，以手工复制太空计划和品牌物件著称。Rocket Factory（2021）是他的 NFT 项目：藏家用零件拼装火箭，再由他的工作室把火箭造出来并发射。 https://www.tomsachsrocketfactory.com
 - **Tommy Hartung** (1) — 以影像、雕塑和摄影创作的艺术家. Tommy Hartung（1979 年生于俄亥俄州阿克伦）以定格动画影像、雕塑和摄影创作，题材包括《圣经》和殖民史。他参加过 2017 年惠特尼双年展，作品被 MoMA、惠特尼美术馆和 Hammer Museum 收藏。 https://snark.art/oldtestament/
-- **Tyler Hobbs** (1) — 生成艺术家. 使用算法、绘图仪和颜料创作的生成艺术家，以 Fidenza（2021）闻名。他与 Dandelion Wist Mané 合作的 QQL（2022）让藏家亲自探索算法、决定铸造哪一幅。 https://www.tylerxhobbs.com
 - **Ulises Carrión** (1) — 艺术家、作家、书店经营者. 墨西哥艺术家、作家（1941–1989），定居阿姆斯特丹，经营艺术家书店兼画廊 Other Books and So，并以宣言《The New Art of Making Books》（1975）界定了“艺术家书”。
 - **VALIE EXPORT** (1) — 艺术家与电影人. 奥地利艺术家（1940–2026），女性主义行为艺术、扩展电影和录像艺术的先驱，1960 年代末常与彼得·魏贝尔合作。
 - **Vera List Center for Art and Politics** (1) — 新学院下属研究中心. 纽约新学院（The New School）下属的研究与公共项目中心，以分季主题研究艺术与政治的关系。 https://www.veralistcenter.org/

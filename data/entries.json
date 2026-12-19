@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-19",
  "taxonomy": {
   "fields": [
    {
@@ -814,7 +814,7 @@
    "bio_zh": "2012 年由 Luna Maurer、Roel Wouters 和 Jonathan Puckey 在阿姆斯特丹创立的互动设计工作室，Puckey 于 2016 年离开。工作室的项目涵盖网站、印刷品、影像、装置和表演，2023 年由 Maurer 和 Wouters 结束。",
    "why_zh": "它的项目把一个简单的任务交给人群——在网上，或在美术馆里——再把人群的做法呈现出来：音乐录像里的光标、变成动画帧的观众涂画、被耳机指令带动的观众。",
    "discovered_via": "luna-maurer",
-   "work_count": 4
+   "work_count": 8
   },
   {
    "id": "jonathan-puckey",
@@ -838,7 +838,7 @@
    "bio_zh": "设计师，2006 年毕业于 Gerrit Rietveld Academie 平面设计专业，参与撰写 Conditional Design 宣言，2012 年共同创立 Moniker，2016 年离开。他现在主持 Studio Puckey，项目包括 Radio Garden 和 Pointer Pointer。",
    "why_zh": "Conditional Design 的四位作者之一，也是 Moniker 的 Do Not Touch 中光标记录技术的开发者。",
    "discovered_via": "luna-maurer",
-   "work_count": 1
+   "work_count": 3
   },
   {
    "id": "edo-paulus",
@@ -864,6 +864,68 @@
    "work_count": 1
   },
   {
+   "id": "brigitta-muntendorf",
+   "links": {
+    "site": "https://brigitta-muntendorf.de"
+   },
+   "connected_to": [],
+   "name": "Brigitta Muntendorf",
+   "kind": "person",
+   "role": "Composer",
+   "based": "Germany",
+   "bio": "German-Austrian composer, professor of composition at the Cologne Academy of Music and Dance and, since 2025, artistic director of the KunstFestSpiele Herrenhausen. Her pieces combine ensembles with video, new media and AI voices, an approach she calls social composing.",
+   "why": "In Last Show she makes the concert audience the subject of the piece by polling it live while the ensemble plays.",
+   "role_zh": "作曲家",
+   "based_zh": "德国",
+   "bio_zh": "德奥籍作曲家，科隆音乐与舞蹈学院作曲教授，2025 年起担任 KunstFestSpiele Herrenhausen 艺术总监。她的作品把室内乐团与影像、新媒体和 AI 人声结合在一起，她把这种做法称为 social composing（社会性作曲）。",
+   "why_zh": "在 Last Show 中，她在乐团演奏的同时现场向观众发问并公布结果，让音乐会的观众自己成为作品的主题。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "tim-etchells",
+   "links": {
+    "site": "https://timetchells.com",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tim_Etchells"
+   },
+   "connected_to": [
+    "ant-hampton"
+   ],
+   "name": "Tim Etchells",
+   "kind": "person",
+   "role": "Artist and writer",
+   "based": "Sheffield and London, UK",
+   "bio": "English artist and writer, artistic director of Forced Entertainment, the experimental performance company founded in Sheffield in 1984. His work spans performance, video, photography, text projects, installation and fiction.",
+   "why": "With Ant Hampton he wrote The Quiet Volume, in which printed and whispered text directs two readers in a library.",
+   "role_zh": "艺术家、作家",
+   "based_zh": "谢菲尔德与伦敦，英国",
+   "bio_zh": "英国艺术家、作家，1984 年成立于谢菲尔德的实验表演团体 Forced Entertainment 的艺术总监。他的创作涵盖表演、影像、摄影、文字项目、装置和小说。",
+   "why_zh": "他与 Ant Hampton 合写了 The Quiet Volume：印在纸上和耳边低语的文字，指挥两位读者在图书馆里完成演出。",
+   "discovered_via": "ant-hampton",
+   "work_count": 1
+  },
+  {
+   "id": "rotozaza",
+   "links": {
+    "site": "https://www.rotozaza.co.uk/home.html"
+   },
+   "connected_to": [
+    "ant-hampton"
+   ],
+   "name": "Rotozaza",
+   "kind": "collective",
+   "role": "Performance company",
+   "based": "London, UK",
+   "bio": "London-based performance company founded in 1998 by Ant Hampton and Silvia Mercuriali and named after a sculpture by Jean Tinguely. Its stage works gave instructions to unrehearsed guest performers; Etiquette (2007), the last piece made under the name, handed the instructions to the audience.",
+   "why": "Etiquette did away with actors and spectators alike: two people follow recorded instructions and perform for each other.",
+   "role_zh": "表演团体",
+   "based_zh": "伦敦，英国",
+   "bio_zh": "1998 年由 Ant Hampton 和 Silvia Mercuriali 在伦敦创立的表演团体，名字取自 Jean Tinguely 的一件雕塑。它的舞台作品让没有排练过的客座表演者按指令行动；2007 年的 Etiquette 是以这个名字发表的最后一件作品，把指令直接交给了观众。",
+   "why_zh": "Etiquette 同时取消了演员和旁观者：两个人按录音里的指令行动，演给彼此看。",
+   "discovered_via": "ant-hampton",
+   "work_count": 1
+  },
+  {
    "id": "ant-hampton",
    "links": {
     "site": "https://www.anthampton.com/",
@@ -879,7 +941,7 @@
    "bio_zh": "Ant Hampton 创作的演出由观众自己完成：他们按照录音里的指令行动，他把这种形式称为 Autoteatro，与 Tim Etchells 合写的 The Quiet Volume 就是其中之一。他还出版 Time Based Editions 系列艺术家书，读者跟着同步的声轨翻阅，可以独自读，也可以和一屋子人一起读。",
    "why_zh": "他的作品台上没有演员：一条指令声轨就是全部剧本，照着做的观众就是全部演员。",
    "discovered_via": "seed",
-   "work_count": 1
+   "work_count": 3
   },
   {
    "id": "kit-galloway",
@@ -1835,7 +1897,7 @@
    "why": "QQL moved curation of a generative algorithm from the artist to the collectors.",
    "why_zh": "QQL 把生成算法的策展权从艺术家手中交给了藏家。",
    "discovered_via": "seed",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "dandelion-wist-mane",
@@ -7468,6 +7530,60 @@
    "added": "2026-09-28"
   },
   {
+   "id": "brigitta-muntendorf--last-show",
+   "creator_ids": [
+    "brigitta-muntendorf"
+   ],
+   "title": "Last Show",
+   "year": 2026,
+   "field": "social",
+   "sub": "performance",
+   "also": [
+    "network"
+   ],
+   "mechanisms": [
+    "participation",
+    "governance",
+    "instruction"
+   ],
+   "substrate": "body",
+   "kind": "artwork",
+   "description": "A concert piece for ensemble, AI voice, video and audience, in full Last Show. Q & A for Ensemble and Audience, commissioned by the five ensembles of CONNECT – The Audience as Artist. Ensemble Modern gave the first performance at the Donaueschinger Musiktage on 17 October 2026 and the London Sinfonietta played it at the Southbank Centre on 28 November. While the musicians play, a cloned voice questions the hall and the audience answers on their phones.",
+   "description_zh": "一部为室内乐团、AI 人声、影像和观众而写的音乐会作品，全名 Last Show. Q & A for Ensemble and Audience，由 CONNECT – The Audience as Artist 项目的五个乐团共同委约。Ensemble Modern 于 2026 年 10 月 17 日在多瑙艾辛根音乐节（Donaueschinger Musiktage）首演，London Sinfonietta 于 11 月 28 日在伦敦 Southbank Centre 演出。乐手演奏的同时，一个克隆出来的声音向全场提问，观众用手机作答。",
+   "idea_en": "Poll the audience about itself while the music plays and project the answers, so the hall watches its own portrait take shape.",
+   "idea_zh": "在音乐进行时向观众调查他们自己，并把答案投影出来，让全场看着自己的画像一点点成形。",
+   "protocol": "Listeners log into a voting tool on their own phones; the only preparation is a technical explanation in the hall. A synthetic voice asks multiple-choice questions about mood, expectations, profession, income, age and concert-going, and the distribution of answers is projected live as bar charts. Listeners are also asked to press a button when their attention drops. Answering is anonymous and optional, and Muntendorf planned for each audience to see the results from earlier performances in other cities.",
+   "protocol_zh": "听众用自己的手机登录一个投票工具，事先只在音乐厅里讲解一下操作方法。一个合成的声音提出选择题，问到心情、期待、职业、收入、年龄和听音乐会的频率，答案的分布以柱状图实时投影出来。听众还被要求在注意力下降时按下一个按钮。作答匿名，也可以不答；按 Muntendorf 的设想，每个城市的观众都能看到此前其他城市演出时的投票结果。",
+   "collective": "At the premiere, neue musikzeitung noted the projected results: 49 per cent work in culture, 44 per cent go to concerts several times a month, 35 per cent earn less than 25,000 euros a year, and 98 per cent could supposedly go on listening without end. Then the server collapsed, a real failure and not part of the concept according to the reviewer, and prepared results were shown; another critic wrote that no one sitting near them managed to vote. The hall answered with loud boos, the only ones of the festival according to the Schweizer Musikzeitung. In London six weeks later, Interlude's reviewer found that answering on the phone made the audience listen more closely.",
+   "collective_zh": "首演当晚，neue musikzeitung 记下了投影出来的结果：49% 的人在文化行业工作，44% 的人每月听好几场音乐会，35% 的人年收入不到 25,000 欧元，还有据称 98% 的人可以一直听下去。随后服务器崩溃——据这位评论者说，这是真实的故障，并非作品的设计——屏幕上换成了事先准备好的结果；另一位评论者写道，坐在周围的人没有一个投票成功。全场报以响亮的嘘声，据 Schweizer Musikzeitung 说，这是那届音乐节上唯一的一次。六周后在伦敦，Interlude 的评论者发现，用手机作答反而让观众听得更专注。",
+   "keywords": [
+    "Brigitta Muntendorf",
+    "CONNECT – The Audience as Artist",
+    "Ensemble Modern",
+    "London Sinfonietta",
+    "Donaueschinger Musiktage",
+    "Southbank Centre",
+    "Art Mentor Foundation Lucerne",
+    "voting tool",
+    "AI voice clone",
+    "social composing"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ha7L10Jogcg",
+    "platform": "youtube",
+    "id": "ha7L10Jogcg",
+    "thumbnail": "https://i.ytimg.com/vi/ha7L10Jogcg/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://interlude-cdn-blob-prod.azureedge.net/interlude-blob-storage-prod/2026/12/the-last-show-southbank-centre.jpg",
+    "https://interlude-cdn-blob-prod.azureedge.net/interlude-blob-storage-prod/2026/12/london-sinfonietta.jpg"
+   ],
+   "source_url": "https://www.ensemble-modern.com/en/media/interviews/2026-07-01/connect-the-audience-as-artist-10-questions-for-brigitta-muntendorf",
+   "paper": {},
+   "added": "2026-12-19"
+  },
+  {
    "id": "primavera-de-filippi--living-aesthetics",
    "creator_ids": [
     "primavera-de-filippi",
@@ -7755,6 +7871,58 @@
    "source_url": "https://jonaslund.com/works/performance-review/",
    "paper": {},
    "added": "2026-10-18"
+  },
+  {
+   "id": "tyler-hobbs--please-respond",
+   "creator_ids": [
+    "tyler-hobbs"
+   ],
+   "title": "Please Respond",
+   "year": 2026,
+   "field": "onchain",
+   "sub": "co-authored",
+   "also": [
+    "score"
+   ],
+   "mechanisms": [
+    "co-authorship",
+    "circulation",
+    "constraint"
+   ],
+   "substrate": "ethereum",
+   "kind": "series",
+   "description": "A chain of ten generative artworks released one a day on Shape, an Ethereum layer-2 network, from 6 to 15 May 2026. Tyler Hobbs made the first and passed its code to fingacode; the code then moved on through Mathias Isaksen, mpkoz, Kjetil Golid, Juan Pedro Vallejo, Licia He, Juan Rodríguez García and Aleksandra Jovanić to Zancan, each artist answering the work they were handed.",
+   "description_zh": "十件生成艺术作品组成的一条链，2026 年 5 月 6 日至 15 日在以太坊二层网络 Shape 上每天发布一件。Tyler Hobbs 做出第一件，把代码交给 fingacode；代码随后依次经过 Mathias Isaksen、mpkoz、Kjetil Golid、Juan Pedro Vallejo、Licia He、Juan Rodríguez García 和 Aleksandra Jovanić，最后到 Zancan 手里，每位艺术家都以自己的作品回应接到的那一件。",
+   "idea_en": "Hand the source code, not just the picture, down a line of artists and let the series show what each kept and what each changed.",
+   "idea_zh": "把源代码而不只是画面，沿着一排艺术家传下去，让整个系列呈现每个人留下了什么、改掉了什么。",
+   "protocol": "Hobbs conceived the chain and opened it. Each artist received the previous artist's code and could keep as much or as little of it as they liked, as long as the result was a new work of their own; then they passed their code on. One work was revealed and sold each day in an edition of 50 at 0.07 ETH, one per collector, to wallets ranked on the Deca or Shape leaderboards. Before that, 24 sets of all ten were pre-sold at 0.70 ETH and one set was kept for the artists.",
+   "protocol_zh": "Hobbs 构想了这条链并做了第一件。每位艺术家拿到前一位的代码，保留多少、改动多少都由自己决定，只要最后是一件属于自己的新作品；完成后再把自己的代码交给下一位。作品每天揭晓并发售一件，每件 50 版，单价 0.07 ETH，每位藏家限购一版，购买资格限于 Deca 或 Shape 排行榜上的钱包。此前还预售了 24 套十件全集，每套 0.70 ETH，另有一套留给艺术家们。",
+   "collective": "Ten artists worked in sequence. Kjetil Golid told Right Click Save that he spent a day reading mpkoz's shader code line by line, kept none of it and rebuilt its ideas in his own way of working. Zancan, last in line, built on a low-poly 3D figure that had entered the chain with Juan Rodríguez García and took the palette of his background from Hobbs's opening piece. Aleksandra Jovanić said each piece looks complete while the links between them stay visible. The project site lists all ten daily editions as sold out; a set of ten open-edition prints followed.",
+   "collective_zh": "十位艺术家依次工作。Kjetil Golid 对 Right Click Save 说，他花了一整天逐行读 mpkoz 的着色器代码，最后一行也没保留，而是用自己的方式把其中的想法重写了一遍。排在最后的 Zancan 沿用了一个低多边形的三维人形，它是从 Juan Rodríguez García 那一件进入这条链的；他背景的配色则取自 Hobbs 的第一件。Aleksandra Jovanić 说，每一件看上去都是完整的作品，但彼此之间的联系清晰可见。项目网站显示十天的版数全部售罄，随后还发售了一套十张的开放版印刷品。",
+   "keywords": [
+    "Tyler Hobbs",
+    "fingacode",
+    "Mathias Isaksen",
+    "mpkoz",
+    "Kjetil Golid",
+    "Juan Pedro Vallejo",
+    "Licia He",
+    "Juan Rodríguez García",
+    "Aleksandra Jovanić",
+    "Zancan",
+    "Shape",
+    "exquisite corpse",
+    "generative art"
+   ],
+   "images": [
+    "https://www.pleaserespond.art/api/artwork/tyler-hobbs/mint.webp",
+    "https://assets.rcs-cdn.com/img/f98572f3-374b-4952-bf3e-91fdf7f649af/d08ce8b952961bfd?w=1280&f=auto&sig=f2bd2a3f418b19c530a8fdaa8ace0bc7",
+    "https://www.pleaserespond.art/api/artwork/zancan/mint.webp"
+   ],
+   "source_url": "https://www.pleaserespond.art/",
+   "video": {},
+   "paper": {},
+   "added": "2026-12-19"
   },
   {
    "id": "maia-chao--scores-for-the-museum-visitor",
@@ -18670,6 +18838,56 @@
    "added": "2026-09-28"
   },
   {
+   "id": "moniker--painted-earth",
+   "creator_ids": [
+    "moniker"
+   ],
+   "title": "Painted Earth",
+   "year": 2018,
+   "field": "network",
+   "sub": "collective-games",
+   "mechanisms": [
+    "participation",
+    "co-authorship",
+    "constraint"
+   ],
+   "substrate": "network",
+   "kind": "artwork",
+   "description": "A painting tool for the mobile browser in which the phone's satellite position is the brush and the surface of the planet is the canvas. It was commissioned by the Dutch State Architect for the opening of the Galileo Reference Centre, part of Europe's Galileo navigation system, in May 2018.",
+   "description_zh": "一个在手机浏览器里运行的绘画工具：手机的卫星定位是画笔，地球表面是画布。它由荷兰国家建筑师办公室委托，为 2018 年 5 月 Galileo Reference Centre（欧洲伽利略导航系统的一部分）的启用而作。",
+   "idea_en": "Make walking the only brush and keep every stroke where it was walked, so a neighbourhood slowly fills with its residents' drawings.",
+   "idea_zh": "让走路成为唯一的画笔，并把每一笔留在走过的地方，一个街区就会慢慢被居民的画填满。",
+   "protocol": "Open painted.earth on a phone and walk: the line follows the walker. Walking fast breaks it into drops; standing still makes the ink pool and bleed. People nearby see each other's lines in real time, up to 200 drawing at once in one area, and a finished painting stays where it was made for whoever opens the tool there later.",
+   "protocol_zh": "在手机上打开 painted.earth，然后走路：线条跟着人走。走得快，线会断成一滴一滴；站着不动，墨水会积成一摊并晕开。附近的人能实时看到彼此的线，同一片区域最多可以有 200 人同时作画；画完的画留在原地，以后在那里打开工具的人都能看到。",
+   "collective": "At the opening on 16 May 2018 about 120 satellite-navigation experts and scientists walked patterns around pylons and made large star shapes together to David Bowie's Starman. Elsewhere people walked drawings into their own neighbourhoods; Moniker's selection includes a rabbit drawn in Amsterdam Noord. Because nothing is erased, each new walker paints over and around what earlier walkers left.",
+   "collective_zh": "2018 年 5 月 16 日的启用仪式上，大约 120 位卫星导航专家和科学家绕着标志桩走出各种图案，伴着 David Bowie 的 Starman 一起走出了巨大的星形。在别处，人们把画走进了自己的街区；Moniker 挑选的作品里有一只画在阿姆斯特丹北区的兔子。因为什么都不会被擦掉，后来的人总是画在先前的人留下的痕迹之上和周围。",
+   "keywords": [
+    "Moniker",
+    "painted.earth",
+    "Galileo Reference Centre",
+    "GNSS",
+    "GPS drawing",
+    "State Architect",
+    "collaborative painting"
+   ],
+   "video": {
+    "url": "https://studiomoniker.com/videos/direct/422380340.hd.mp4",
+    "platform": "mp4",
+    "id": "https://studiomoniker.com/videos/direct/422380340.hd.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://studiomoniker.com/thumbs/projects/painted-earth/painted-1280x720-q85.jpg",
+    "https://studiomoniker.com/thumbs/projects/painted-earth/paintings/buikslotermeer-1280x854-q85.jpg",
+    "https://studiomoniker.com/thumbs/projects/painted-earth/paintings/chinatown-1280x854-q85.jpg"
+   ],
+   "source_url": "https://studiomoniker.com/projects/painted-earth",
+   "paper": {},
+   "also": [],
+   "added": "2026-12-19"
+  },
+  {
    "id": "terra0--premna-daemon",
    "creator_ids": [
     "terra0"
@@ -19300,6 +19518,62 @@
    "added": "2026-09-28"
   },
   {
+   "id": "jonathan-puckey--dance-tonite",
+   "creator_ids": [
+    "jonathan-puckey",
+    "moniker"
+   ],
+   "title": "Dance Tonite",
+   "year": 2017,
+   "field": "network",
+   "sub": "crowdsourced",
+   "mechanisms": [
+    "participation",
+    "co-authorship",
+    "constraint"
+   ],
+   "substrate": "network",
+   "kind": "artwork",
+   "description": "A WebVR music video for LCD Soundsystem's Tonite, released in August 2017 by Jonathan Puckey, Moniker and Google's Data Arts Team and made of dances recorded by fans. Each dancer is reduced to three moving shapes, for the head and the two hands, and viewers travel through a line of rooms in which the recordings loop together.",
+   "description_zh": "为 LCD Soundsystem 的歌曲 Tonite 制作的 WebVR 音乐录像，2017 年 8 月由 Jonathan Puckey、Moniker 与 Google 的 Data Arts Team 发布，内容全部是歌迷录下的舞蹈。每位舞者被简化成三个移动的几何体，对应头和两只手；观看者穿过一连串房间，这些录像在房间里循环叠在一起。",
+   "idea_en": "Treat a VR headset as cheap motion capture and a song's eight-second measures as rooms, and fans can dance a music video into existence.",
+   "idea_zh": "把 VR 头显当成便宜的动作捕捉设备，把歌曲里每个八秒的小节当成一个房间，歌迷就能把一支音乐录像跳出来。",
+   "protocol": "Anyone with a room-scale VR set such as the HTC Vive or Oculus Rift can add a performance. The track is divided into measures of exactly eight seconds and each measure is a room: a dancer records a loop for a room and can layer further takes over their own, like a loop pedal. Only the positions of the headset and the two controllers are stored. Visitors with a phone headset stand inside the rooms as spectators; without VR they watch from above.",
+   "protocol_zh": "任何拥有 HTC Vive 或 Oculus Rift 这类房间级 VR 设备的人都可以加入一段表演。歌曲被切成一个个正好八秒的小节，每个小节是一个房间：舞者为某个房间录下一段循环，还可以像用循环踏板那样，在自己录过的动作上再叠一遍。系统只记录头显和两个手柄的位置。用手机头显的访客站在房间里当观众；没有 VR 设备的人则从上方俯看。",
+   "collective": "Fans' recordings fill the rooms, and the studio calls the video an ever-changing collaboration between the band and its fans. Because takes stack inside a room, single contributors end up performing whole group dances with themselves. The makers were struck by how much personality survives in three abstract shapes; LCD Soundsystem's James Murphy, quoted in Variety, called the experience 'super entertaining and weird'.",
+   "collective_zh": "歌迷的录像填满了一个个房间，工作室把这支录像称为乐队与歌迷之间一场不断变化的合作。由于同一个房间里的录制可以层层叠加，一个人往往和自己跳出了一整支群舞。制作者惊讶于三个抽象的几何体竟能保留这么多个性；Variety 引述 LCD Soundsystem 的 James Murphy 的话说，这个体验“特别好玩，也特别怪”。",
+   "keywords": [
+    "Jonathan Puckey",
+    "Studio Puckey",
+    "Moniker",
+    "Google Data Arts Team",
+    "LCD Soundsystem",
+    "Tonite",
+    "WebVR",
+    "motion capture"
+   ],
+   "video": {
+    "url": "https://studiomoniker.com/videos/direct/238585995.hd.mp4",
+    "platform": "mp4",
+    "id": "https://studiomoniker.com/videos/direct/238585995.hd.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://studiomoniker.com/thumbs/projects/dance-tonite/23-1280x720-q85.jpg",
+    "https://studiomoniker.com/thumbs/projects/dance-tonite/sketches/sketch10-1280x720-q85.png"
+   ],
+   "paper": {
+    "url": "https://developers.google.com/web/showcase/2017/dance-tonite",
+    "title": "Dance Tonite in WebVR",
+    "venue": "web.dev, 2017"
+   },
+   "source_url": "https://studiomoniker.com/projects/dance-tonite",
+   "code_url": "https://github.com/puckey/dance-tonite",
+   "also": [],
+   "added": "2026-12-19"
+  },
+  {
    "id": "mitchell-f-chan--digital-zones",
    "creator_ids": [
     "mitchell-f-chan"
@@ -19695,6 +19969,57 @@
    "video": {},
    "paper": {},
    "added": "2026-10-18"
+  },
+  {
+   "id": "moniker--out-of-line",
+   "creator_ids": [
+    "moniker",
+    "jonathan-puckey"
+   ],
+   "title": "Out of Line",
+   "year": 2016,
+   "field": "network",
+   "sub": "crowdsourced",
+   "mechanisms": [
+    "instruction",
+    "participation",
+    "co-authorship"
+   ],
+   "substrate": "network",
+   "kind": "artwork",
+   "description": "An interactive music video for Dead End by the band zZz, made by Moniker with Studio Puckey and released in August 2016. Visitors sign up to Hey Lines, a fictional agency for remote line drawers, and draw on top of the film with their cursor; every line is saved and rendered into the video that later visitors see.",
+   "description_zh": "Moniker 与 Studio Puckey 为 zZz 乐队的歌曲 Dead End 制作的互动音乐录像，2016 年 8 月发布。访客先在 Hey Lines 注册——这是一家虚构的“远程画线员”中介——然后用光标在影片上画线；每一条线都被保存下来，渲染进后来的访客看到的录像里。",
+   "idea_en": "Hire the audience as line drawers inside the story, and their scribbles become both the video's surface and its subject.",
+   "idea_zh": "在故事里把观众雇成画线工，他们的涂画既是录像的画面，也是录像要讲的事。",
+   "protocol": "The visitor first signs a name and draws a self-portrait. Laura, the employer on screen, then orders the viewers, whom she calls Lines, to complete tasks such as filling in graphs or tracing her face. All drawn lines are stored on the makers' servers and added to the video, which was re-rendered every hour.",
+   "protocol_zh": "访客先签下名字，画一张自画像。随后，画面里的雇主 Laura 向观众——她管他们叫 Lines——派活：填图表，或者描她的脸。所有画下的线都存在制作者的服务器上并加进录像，录像每小时重新渲染一次。",
+   "collective": "In August 2016 It's Nice That reported that the film already carried hundreds of animated lines drawn all over it. The makers say the video was inspired by the defaced bathroom stalls that anonymous internet comments resemble, and they set it in the world of platform work such as Uber and Fiverr: the crowd that draws the video is cast as its contract labour, and the film changes course when Laura goes home early and takes the Lines with her.",
+   "collective_zh": "2016 年 8 月，It's Nice That 报道说影片上已经画满了数百条会动的线。制作者说，录像的灵感来自匿名网络评论——它们就像被涂得乱七八糟的厕所隔间；故事则放在 Uber、Fiverr 这类平台零工的世界里：画出这支录像的人群，在片中扮演的正是它的外包劳动力，而当 Laura 提前下班、把这些 Lines 一起带回家时，影片也随之转向。",
+   "keywords": [
+    "Moniker",
+    "Studio Puckey",
+    "zZz",
+    "Dead End",
+    "Hey Lines",
+    "interactive music video",
+    "platform labour"
+   ],
+   "video": {
+    "url": "https://vimeo.com/179825683",
+    "platform": "vimeo",
+    "id": "179825683",
+    "thumbnail": "https://i.vimeocdn.com/video/587846767-f2808b50622dee367e23e0416fccfd2a186ca14146e74c15a3e2f872878efc29-d?f=webp&amp;region=us",
+    "embeddable": true
+   },
+   "images": [
+    "https://www.creativeapplications.net/wp-content/uploads/2016/08/outofline_04-1600x1000.jpg",
+    "https://m.itsnicethat.com/original_images/57bc4ec67fa44ccc8700b874.jpg?class=w828",
+    "https://m.itsnicethat.com/original_images/57bc4ef17fa44c98d1004a43.jpg?class=w828"
+   ],
+   "source_url": "https://studiomoniker.com/projects/out-of-line",
+   "paper": {},
+   "also": [],
+   "added": "2026-12-19"
   },
   {
    "id": "ken-erwin--pixelmap",
@@ -20323,6 +20648,59 @@
    "video": {},
    "also": [],
    "added": "2026-10-18"
+  },
+  {
+   "id": "moniker--place-a-stone",
+   "creator_ids": [
+    "moniker"
+   ],
+   "title": "Place a Stone",
+   "year": 2015,
+   "field": "network",
+   "sub": "crowdsourced",
+   "also": [
+    "social"
+   ],
+   "mechanisms": [
+    "participation",
+    "constraint",
+    "co-authorship"
+   ],
+   "substrate": "network",
+   "kind": "artwork",
+   "description": "A memorial set into the pavement of Dam Square, Amsterdam, for the people killed there in a shooting on 7 May 1945, two days after the German capitulation in the Netherlands. The lettering of the victims' names was built online, one small stone at a time, by visitors to placeastone.nl between June 2015 and March 2016, then carved in granite and unveiled on 7 May 2016.",
+   "description_zh": "嵌在阿姆斯特丹达姆广场（Dam Square）地面上的一座纪念碑，纪念 1945 年 5 月 7 日——德军在荷兰投降两天之后——在这里的枪击中遇难的人。遇难者姓名的字形是 2015 年 6 月至 2016 年 3 月间由 placeastone.nl 的访客在网上一颗一颗小石子摆出来的，之后刻进花岗岩，于 2016 年 5 月 7 日揭幕。",
+   "idea_en": "Let each person move a single stone, and a monument's lettering becomes something thousands of people wrote together.",
+   "idea_zh": "每个人只能动一颗石子，纪念碑上的字就成了几千人一起写下的东西。",
+   "protocol": "Every visitor to placeastone.nl was invited to add one small stone and to replace one small stone per name, and no more. No one could write a letter alone; each could only nudge the shared typeface. On 1 March 2016 the lettering as it then stood was transferred to stone reliefs.",
+   "protocol_zh": "placeastone.nl 的每位访客都受邀为每个名字添上一颗小石子，并挪动其中已有的一颗，仅此而已。没有人能独自写出一个字母，每个人只能把这套共用的字体稍稍推动一点。2016 年 3 月 1 日，当时的字形被原样转成石刻浮雕。",
+   "collective": "The typeface began as a single row of small stones and kept growing and shifting for nine months, as participants decided stone by stone where a letter could be bigger, bolder or easier to read. Moniker counts more than 15,000 stones and participants. The names are those of the thirty-two victims recovered by the Foundation Memorial 2015 for Dam Victims May 7 1945, which commissioned the memorial.",
+   "collective_zh": "字体起初只是一排小石子，在九个月里不断生长、变形：参与者一颗石子一颗石子地决定，哪个字母可以更大、更粗或更好认。Moniker 统计的石子和参与者超过 15,000。碑上是三十二位遇难者的名字，由委托建碑的基金会 Foundation Memorial 2015 for Dam Victims May 7 1945 查考确认。",
+   "keywords": [
+    "Moniker",
+    "Dam Square",
+    "Amsterdam",
+    "7 May 1945",
+    "memorial",
+    "placeastone.nl",
+    "Ronald van Tienhoven",
+    "collaborative typeface"
+   ],
+   "video": {
+    "url": "https://studiomoniker.com/videos/direct/210259843.hd.mp4",
+    "platform": "mp4",
+    "id": "https://studiomoniker.com/videos/direct/210259843.hd.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://studiomoniker.com/thumbs/projects/place-a-stone/photos/pas_dam_top-1280x721-q85.jpg",
+    "https://studiomoniker.com/thumbs/projects/place-a-stone/overview/overview_all_names_bg-1280x862-q85.jpg",
+    "https://studiomoniker.com/thumbs/projects/place-a-stone/construction/12_place-a-stone-construction-1280x853-q85.jpg"
+   ],
+   "source_url": "https://studiomoniker.com/projects/place-a-stone",
+   "paper": {},
+   "added": "2026-12-19"
   },
   {
    "id": "primavera-de-filippi--plantoid",
@@ -22940,6 +23318,56 @@
    "added": "2026-09-28"
   },
   {
+   "id": "ant-hampton--the-quiet-volume",
+   "creator_ids": [
+    "ant-hampton",
+    "tim-etchells"
+   ],
+   "title": "The Quiet Volume",
+   "year": 2010,
+   "field": "score",
+   "sub": "public-instructions",
+   "also": [
+    "social"
+   ],
+   "mechanisms": [
+    "instruction",
+    "participation"
+   ],
+   "substrate": "text",
+   "kind": "artwork",
+   "description": "A whispered performance for two people at a time in a library reading room, written by Ant Hampton and Tim Etchells. It was first produced in 2010 for Ciudades Paralelas, the festival of works for city spaces curated by Stefan Kaegi and Lola Arias. The two participants sit side by side with headphones and a pile of books and follow cues that are partly whispered and partly printed.",
+   "description_zh": "在图书馆阅览室里进行的一场低声的演出，每次两人参加，由 Ant Hampton 和 Tim Etchells 共同撰写。它最初是 2010 年为 Ciudades Paralelas 制作的——这是 Stefan Kaegi 与 Lola Arias 策划的、专为城市空间而作的艺术节。两位参与者并排坐下，戴着耳机，面前一摞书，跟随一部分耳语、一部分印在纸上的提示。",
+   "idea_en": "Use the silence and concentration a library already has as the stage, and let two readers perform reading for each other.",
+   "idea_zh": "把图书馆本来就有的安静与专注当作舞台，让两位读者把“阅读”演给彼此看。",
+   "protocol": "There are no performers. Each participant takes cues from a voice in the headphones and from words on the pages in front of them: where to look, which book to open, which line to follow with a finger, when to notice the reader beside them. The cues lead the pair by turns to read, to listen and to watch each other. The piece exists in twelve languages and is installed in libraries.",
+   "protocol_zh": "没有表演者。每位参与者从耳机里的声音和眼前书页上的文字得到提示：看向哪里，翻开哪本书，用手指跟着哪一行，什么时候留意身边的那位读者。这些提示让两人轮流去读、去听、去看对方。作品有十二种语言的版本，装置在图书馆里进行。",
+   "collective": "Pairs of readers carry the piece out among library users who are not part of it. Lyn Gardner wrote in the Guardian of 'the feeling of heightened awareness in which every sound is magnified'; Matt Trueman called it a sedentary safari of a municipal space. Hampton keeps installing it: in 2026 at PS21 in Chatham, New York, and at Évora Public Library in Portugal, with a run announced for Guimarães in 2027.",
+   "collective_zh": "一对对读者在并未参与的图书馆读者中间完成这件作品。Lyn Gardner 在《卫报》上写到那种“感知被调高、每个声音都被放大”的感觉；Matt Trueman 把它形容为在一处市政空间里坐着进行的一次游猎。Hampton 仍在各地重新布置这件作品：2026 年在纽约州查塔姆的 PS21 和葡萄牙的埃武拉公共图书馆，2027 年还将在吉马良斯上演。",
+   "keywords": [
+    "Ant Hampton",
+    "Tim Etchells",
+    "Autoteatro",
+    "Ciudades Paralelas",
+    "library",
+    "reading",
+    "headphones",
+    "Vooruit"
+   ],
+   "images": [
+    "https://www.anthampton.com/tqv_eng_files/IMG_0545-filtered.jpg",
+    "https://www.anthampton.com/tqv_eng_files/above2-filtered.jpg"
+   ],
+   "paper": {
+    "url": "https://www.anthampton.com/tqv_notes.html",
+    "title": "Thoughts on Autoteatro and The Quiet Volume",
+    "venue": "La Otra Parte (Buenos Aires), November 2010"
+   },
+   "source_url": "https://www.anthampton.com/tqv_eng.html",
+   "video": {},
+   "added": "2026-12-19"
+  },
+  {
    "id": "tino-sehgal--this-progress",
    "creator_ids": [
     "tino-sehgal"
@@ -23956,6 +24384,60 @@
    "video": {},
    "paper": {},
    "added": "2026-11-13"
+  },
+  {
+   "id": "rotozaza--etiquette",
+   "creator_ids": [
+    "rotozaza",
+    "ant-hampton"
+   ],
+   "title": "Etiquette",
+   "year": 2007,
+   "field": "score",
+   "sub": "public-instructions",
+   "also": [
+    "social"
+   ],
+   "mechanisms": [
+    "instruction",
+    "participation"
+   ],
+   "substrate": "body",
+   "kind": "artwork",
+   "description": "A half-hour performance for two people at a café table, with no actors and no audience. Each wears headphones that tell them what to say to the other and which of the small objects on the table to use; people at the next table may not notice that anything is happening. Written by Ant Hampton and Silvia Mercuriali as Rotozaza, it opened in London in February 2007 and was the first work Hampton called Autoteatro.",
+   "description_zh": "一场为两个人准备的半小时演出，地点是咖啡馆的一张桌子，没有演员，也没有观众。两人各戴一副耳机，耳机告诉他们该对对方说什么、该用桌上哪件小物件；邻桌的人可能根本不知道有事情在发生。作品由 Ant Hampton 和 Silvia Mercuriali 以 Rotozaza 的名义创作，2007 年 2 月在伦敦首演，是 Hampton 称为 Autoteatro 的第一件作品。",
+   "idea_en": "Give two people at a table separate scripts through headphones, and conversation itself turns out to be theatre with the roles of actor and audience passed back and forth.",
+   "idea_zh": "通过耳机给同桌的两个人各一份台词，交谈本身就显出戏剧的样子：演员和观众的角色在两人之间来回交换。",
+   "protocol": "Two participants at a time sit at a table set with props, put on headphones and follow separate recorded tracks. The voices give them lines to speak and actions to do ('sniff, collapse into your chair, look down, cover your mouth'), leading the pair through short scenes borrowed from film and theatre, among them Godard's Vivre sa vie and Ibsen's A Doll's House. For it to work, the makers say, you just need to listen and respond accordingly.",
+   "protocol_zh": "每次两位参与者坐到一张摆好道具的桌子前，戴上耳机，各自跟随一条录好的声轨。声音给出要说的台词和要做的动作（“吸一下鼻子，瘫坐进椅子里，低头，捂住嘴”），带着两人演完一段段取自电影和戏剧的短场景，其中有戈达尔的 Vivre sa vie 和易卜生的 A Doll's House。制作者说，要让它成立，你只需要听，然后照着回应。",
+   "collective": "Each pair performs the piece for one another and is its only audience. Jason Zinoman, reviewing it for the New York Times and the International Herald Tribune, did it with his wife in the café of Aurora Nova in Edinburgh in August 2007, where sessions began every half hour from 11 am to 11.30 pm, and was caught mid-scene by a group of girls laughing at what looked like a marital argument. Rotozaza lists versions in 17 languages, hosted by cafés and festivals; recent runs include Moscow and Lisbon in 2022 and ArtHouse Jersey in 2023.",
+   "collective_zh": "每一对参与者演给彼此看，也是这场演出仅有的观众。为《纽约时报》和《国际先驱论坛报》撰写评论的 Jason Zinoman 在 2007 年 8 月和妻子一起，在爱丁堡 Aurora Nova 的咖啡馆里做了这件作品——那里从上午 11 点到晚上 11 点半每半小时开始一场——演到一半，被一群女孩撞见，她们以为是夫妻吵架，笑了起来。Rotozaza 列出了 17 种语言的版本，由各地的咖啡馆和艺术节承办；近年的演出包括 2022 年的莫斯科和里斯本，以及 2023 年的 ArtHouse Jersey。",
+   "keywords": [
+    "Rotozaza",
+    "Ant Hampton",
+    "Silvia Mercuriali",
+    "Autoteatro",
+    "headphones",
+    "café",
+    "Aurora Nova",
+    "Paul Bennun",
+    "unrehearsed performance"
+   ],
+   "video": {
+    "url": "https://vimeo.com/120873104",
+    "platform": "vimeo",
+    "id": "120873104",
+    "thumbnail": "https://i.vimeocdn.com/video/508868732-d4c6175710d23d8afee3e679966a5e50ce3ec3596cb5ba0d7f317d4080dfa48e-d?f=webp&amp;region=us",
+    "embeddable": true
+   },
+   "images": [
+    "https://www.rotozaza.co.uk/etq_review_files/NicoGoldberg1_BuenosAires.jpg",
+    "https://www.rotozaza.co.uk/etq_review_files/urska_boljkovac2_Ljubljana.jpg.jpg",
+    "https://www.rotozaza.co.uk/etq_review_files/NicoGoldberg3_BuenosAires.jpg"
+   ],
+   "source_url": "https://www.rotozaza.co.uk/etiquette2.html",
+   "paper": {},
+   "added": "2026-12-19"
   },
   {
    "id": "ai-weiwei--fairytale",
@@ -33358,6 +33840,29 @@
   ]
  },
  "updates": [
+  {
+   "id": "latest-2026-12-19",
+   "date": "2026-12-19",
+   "title_en": "19 December 2026: a code relay, a polled concert audience and theatre without actors",
+   "title_zh": "2026 年 12 月 19 日：代码接力、被问卷的音乐会观众与没有演员的剧场",
+   "note_en": "Eight works. Two are from 2026: Tyler Hobbs's Please Respond, a chain of ten artists who each reworked the code of the artist before them, and Brigitta Muntendorf's Last Show, a concert that polls its audience by phone, premiered at Donaueschingen in October and reviewed again on 13 December after its London performance. Six come from the leads queue: Moniker's Place a Stone (2015), Out of Line (2016), Dance Tonite (2017, with Jonathan Puckey) and Painted Earth (2018), and two Autoteatro pieces, Rotozaza's Etiquette (2007) and The Quiet Volume by Ant Hampton and Tim Etchells (2010).",
+   "note_zh": "八件作品。其中两件来自 2026 年：Tyler Hobbs 的 Please Respond，十位艺术家依次改写前一位的代码；以及 Brigitta Muntendorf 的 Last Show，一场用手机向观众做问卷的音乐会，10 月在多瑙艾辛根首演，伦敦演出之后于 12 月 13 日又有评论发表。另外六件来自线索队列：Moniker 的 Place a Stone（2015）、Out of Line（2016）、Dance Tonite（2017，与 Jonathan Puckey 合作）和 Painted Earth（2018），以及两件 Autoteatro 作品——Rotozaza 的 Etiquette（2007）和 Ant Hampton 与 Tim Etchells 的 The Quiet Volume（2010）。",
+   "work_ids": [
+    "brigitta-muntendorf--last-show",
+    "tyler-hobbs--please-respond",
+    "moniker--painted-earth",
+    "jonathan-puckey--dance-tonite",
+    "moniker--out-of-line",
+    "moniker--place-a-stone",
+    "ant-hampton--the-quiet-volume",
+    "rotozaza--etiquette"
+   ],
+   "creator_ids": [
+    "brigitta-muntendorf",
+    "rotozaza",
+    "tim-etchells"
+   ]
+  },
   {
    "id": "latest-2026-12-15",
    "date": "2026-12-15",

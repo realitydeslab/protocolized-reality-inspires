@@ -408,6 +408,46 @@
   "batch": "latest-2026-12-15"
  },
  {
+  "name": "Moniker, further participatory works (Out of Line, Place a Stone, Painted Earth, Dance Tonite, Puff Up Club, Paperstorm.it, Touch for Luck, Sculpture Cam, Neuhaus)",
+  "why": "covered: moniker--place-a-stone, moniker--out-of-line, jonathan-puckey--dance-tonite, moniker--painted-earth; the works not yet researched are carried in a new open lead.",
+  "link": "https://studiomoniker.com/projects",
+  "found_via": "moniker",
+  "status": "covered",
+  "batch": "latest-2026-12-19"
+ },
+ {
+  "name": "Ant Hampton, earlier Autoteatro works and Time Based Editions (Etiquette, The Quiet Volume with Tim Etchells, Borderline Visible)",
+  "why": "covered: rotozaza--etiquette, ant-hampton--the-quiet-volume; Borderline Visible is carried in a new open lead.",
+  "link": "https://www.anthampton.com/menu.html",
+  "found_via": "ant-hampton",
+  "status": "covered",
+  "batch": "latest-2026-12-19"
+ },
+ {
+  "name": "Brigitta Muntendorf, Last Show (CONNECT – The Audience as Artist, 2026)",
+  "why": "covered: brigitta-muntendorf--last-show",
+  "link": "https://www.ensemble-modern.com/en/media/interviews/2026-07-01/connect-the-audience-as-artist-10-questions-for-brigitta-muntendorf",
+  "found_via": "seed",
+  "status": "covered",
+  "batch": "latest-2026-12-19"
+ },
+ {
+  "name": "Botto at NODE Palo Alto (10–13 December 2026)",
+  "why": "Four-day show of its own work curated by Botto; NODE says visitors could vote on the work and put a question to Botto. This is the weekly vote of botto--decentralized-autonomous-artist tried out in a gallery, not a new rule.",
+  "link": "https://nodefoundation.com/program/botto",
+  "found_via": "botto",
+  "status": "duplicate",
+  "batch": "latest-2026-12-19"
+ },
+ {
+  "name": "NGV Triennial 2026 (NGV International, Melbourne, 13 December 2026 – 11 April 2027)",
+  "why": "Press on the opening names interactive works (Louise Paramor's giant chess set, Benedikte Bjerre's The Birds with helium penguins) but none in which visitors carry out an authored rule as the work.",
+  "link": "https://www.ngv.vic.gov.au/exhibition/triennial-2026/",
+  "found_via": "seed",
+  "status": "off_topic",
+  "batch": "latest-2026-12-19"
+ },
+ {
   "name": "Jonas Lund, Network Maintenance (2025)",
   "why": "Now in the gallery as jonas-lund--network-maintenance.",
   "link": "https://network-maintenance.com/",

@@ -7530,5 +7530,185 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "img:https://www.pleaserespond.art/api/artwork/tyler-hobbs/mint.webp": {
+  "url": "https://www.pleaserespond.art/api/artwork/tyler-hobbs/mint.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://assets.rcs-cdn.com/img/f98572f3-374b-4952-bf3e-91fdf7f649af/d08ce8b952961bfd?w=1280&f=auto&sig=f2bd2a3f418b19c530a8fdaa8ace0bc7": {
+  "url": "https://assets.rcs-cdn.com/img/f98572f3-374b-4952-bf3e-91fdf7f649af/d08ce8b952961bfd?w=1280&f=auto&sig=f2bd2a3f418b19c530a8fdaa8ace0bc7",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/avif"
+ },
+ "img:https://www.pleaserespond.art/api/artwork/zancan/mint.webp": {
+  "url": "https://www.pleaserespond.art/api/artwork/zancan/mint.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:youtube:ha7L10Jogcg": {
+  "url": "https://www.youtube.com/watch?v=ha7L10Jogcg",
+  "ok": true,
+  "platform": "youtube",
+  "id": "ha7L10Jogcg",
+  "title": "Side Walks – Ensemble Modern & Friends in Frankfurt | Brigitta Muntendorf & Rainer Römer",
+  "author": "Ensemble Modern",
+  "thumbnail": "https://i.ytimg.com/vi/ha7L10Jogcg/hqdefault.jpg"
+ },
+ "img:https://interlude-cdn-blob-prod.azureedge.net/interlude-blob-storage-prod/2026/12/the-last-show-southbank-centre.jpg": {
+  "url": "https://interlude-cdn-blob-prod.azureedge.net/interlude-blob-storage-prod/2026/12/the-last-show-southbank-centre.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://interlude-cdn-blob-prod.azureedge.net/interlude-blob-storage-prod/2026/12/london-sinfonietta.jpg": {
+  "url": "https://interlude-cdn-blob-prod.azureedge.net/interlude-blob-storage-prod/2026/12/london-sinfonietta.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:mp4:https://studiomoniker.com/videos/direct/210259843.hd.mp4": {
+  "url": "https://studiomoniker.com/videos/direct/210259843.hd.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://studiomoniker.com/videos/direct/210259843.hd.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/place-a-stone/photos/pas_dam_top-1280x721-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/place-a-stone/photos/pas_dam_top-1280x721-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/place-a-stone/overview/overview_all_names_bg-1280x862-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/place-a-stone/overview/overview_all_names_bg-1280x862-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/place-a-stone/construction/12_place-a-stone-construction-1280x853-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/place-a-stone/construction/12_place-a-stone-construction-1280x853-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:vimeo:179825683": {
+  "url": "https://vimeo.com/179825683",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "179825683",
+  "embeddable": true,
+  "title": "Out of Line – Crowd-sourced interactive music video by Moniker and Studio Puckey",
+  "thumbnail": "https://i.vimeocdn.com/video/587846767-f2808b50622dee367e23e0416fccfd2a186ca14146e74c15a3e2f872878efc29-d?f=webp&amp;region=us"
+ },
+ "img:https://www.creativeapplications.net/wp-content/uploads/2016/08/outofline_04-1600x1000.jpg": {
+  "url": "https://www.creativeapplications.net/wp-content/uploads/2016/08/outofline_04-1600x1000.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://m.itsnicethat.com/original_images/57bc4ec67fa44ccc8700b874.jpg?class=w828": {
+  "url": "https://m.itsnicethat.com/original_images/57bc4ec67fa44ccc8700b874.jpg?class=w828",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://m.itsnicethat.com/original_images/57bc4ef17fa44c98d1004a43.jpg?class=w828": {
+  "url": "https://m.itsnicethat.com/original_images/57bc4ef17fa44c98d1004a43.jpg?class=w828",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:mp4:https://studiomoniker.com/videos/direct/238585995.hd.mp4": {
+  "url": "https://studiomoniker.com/videos/direct/238585995.hd.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://studiomoniker.com/videos/direct/238585995.hd.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/dance-tonite/23-1280x720-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/dance-tonite/23-1280x720-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/dance-tonite/sketches/sketch10-1280x720-q85.png": {
+  "url": "https://studiomoniker.com/thumbs/projects/dance-tonite/sketches/sketch10-1280x720-q85.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:mp4:https://studiomoniker.com/videos/direct/422380340.hd.mp4": {
+  "url": "https://studiomoniker.com/videos/direct/422380340.hd.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://studiomoniker.com/videos/direct/422380340.hd.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/painted-earth/painted-1280x720-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/painted-earth/painted-1280x720-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/painted-earth/paintings/buikslotermeer-1280x854-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/painted-earth/paintings/buikslotermeer-1280x854-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/painted-earth/paintings/chinatown-1280x854-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/painted-earth/paintings/chinatown-1280x854-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:vimeo:120873104": {
+  "url": "https://vimeo.com/120873104",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "120873104",
+  "embeddable": true,
+  "title": "ETIQUETTE reviewed by New York Times",
+  "thumbnail": "https://i.vimeocdn.com/video/508868732-d4c6175710d23d8afee3e679966a5e50ce3ec3596cb5ba0d7f317d4080dfa48e-d?f=webp&amp;region=us"
+ },
+ "img:https://www.rotozaza.co.uk/etq_review_files/NicoGoldberg1_BuenosAires.jpg": {
+  "url": "https://www.rotozaza.co.uk/etq_review_files/NicoGoldberg1_BuenosAires.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://www.rotozaza.co.uk/etq_review_files/urska_boljkovac2_Ljubljana.jpg.jpg": {
+  "url": "https://www.rotozaza.co.uk/etq_review_files/urska_boljkovac2_Ljubljana.jpg.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://www.rotozaza.co.uk/etq_review_files/NicoGoldberg3_BuenosAires.jpg": {
+  "url": "https://www.rotozaza.co.uk/etq_review_files/NicoGoldberg3_BuenosAires.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://www.anthampton.com/tqv_eng_files/IMG_0545-filtered.jpg": {
+  "url": "https://www.anthampton.com/tqv_eng_files/IMG_0545-filtered.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://www.anthampton.com/tqv_eng_files/above2-filtered.jpg": {
+  "url": "https://www.anthampton.com/tqv_eng_files/above2-filtered.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:ha7L10Jogcg": {
+  "url": "https://i.ytimg.com/vi/ha7L10Jogcg/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }

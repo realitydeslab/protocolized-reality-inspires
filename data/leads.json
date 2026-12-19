@@ -8,14 +8,6 @@
   "batch": "latest-2026-12-09"
  },
  {
-  "name": "Moniker, further participatory works (Out of Line, Place a Stone, Painted Earth, Dance Tonite, Puff Up Club, Paperstorm.it, Touch for Luck, Sculpture Cam, Neuhaus)",
-  "why": "Listed under 'participation' on the studio's site and not yet researched: a music video viewers draw on, a participatory memorial on Dam Square, a collaborative VR dance for LCD Soundsystem and several multiplayer web works.",
-  "link": "https://studiomoniker.com/projects",
-  "found_via": "moniker",
-  "status": "open",
-  "batch": "latest-2026-12-15"
- },
- {
   "name": "Ei Arakawa-Nash, DON'T GIVE UP (2022)",
   "why": "Installation built on the artist's interviews with artist-parents, shown in Four Participatory Works at the Kestner Gesellschaft (12 December 2026 – 28 February 2027); the exhibition text does not say what visitors do in it.",
   "link": "https://kestnergesellschaft.de/en/exhibition/113",
@@ -40,12 +32,36 @@
   "batch": "latest-2026-12-15"
  },
  {
-  "name": "Ant Hampton, earlier Autoteatro works and Time Based Editions (Etiquette, The Quiet Volume with Tim Etchells, Borderline Visible)",
-  "why": "Instruction-led performances carried out by the audience; The Quiet Volume and Borderline Visible are listed on his site, the latter with a collective version (IDFA DocLab special jury award 2023). Not researched in this pass.",
+  "name": "Moniker, remaining participatory works (Puff Up Club, Paperstorm.it, Touch for Luck, Sculpture Cam, Neuhaus, My Inner Wolf, The Sweet Screen, Do Not Draw a Penis)",
+  "why": "Listed on the studio's site and not yet researched: multiplayer web works and installations, a leaflet tool made for Mozilla and two 'collaborative worldbuilding' music videos. Check each for a rule that shapes a shared result.",
+  "link": "https://studiomoniker.com/projects",
+  "found_via": "moniker",
+  "status": "open",
+  "batch": "latest-2026-12-19"
+ },
+ {
+  "name": "Ant Hampton, Borderline Visible (2023) and Not to Scale (with Tim Etchells, 2020)",
+  "why": "Borderline Visible is a Time Based Edition read to a soundtrack, alone or as a group (IDFA DocLab 2023, touring through 2027); Not to Scale is a further piece with Tim Etchells listed on his site in nine languages. Neither is researched yet.",
   "link": "https://www.anthampton.com/menu.html",
   "found_via": "ant-hampton",
   "status": "open",
-  "batch": "latest-2026-12"
+  "batch": "latest-2026-12-19"
+ },
+ {
+  "name": "CONNECT – The Audience as Artist, earlier commissions (Art Mentor Foundation Lucerne, 2016–)",
+  "why": "Three earlier rounds of the commission series in which listeners become performers, played by Ensemble Modern, London Sinfonietta and partner ensembles; composers and audience rules not yet researched.",
+  "link": "https://www.ensemble-modern.com/en/projects/connect-2016",
+  "found_via": "brigitta-muntendorf",
+  "status": "open",
+  "batch": "latest-2026-12-19"
+ },
+ {
+  "name": "Snowfro: Press Start (NODE Palo Alto, 22 January – 5 April 2027)",
+  "why": "Announced as an interactive show of Erick Calderon's art, code and play; not yet open on 19 December 2026. Check for works with rules for visitors or collectors.",
+  "link": "https://nodefoundation.com/program/snowfro",
+  "found_via": "snowfro",
+  "status": "open",
+  "batch": "latest-2026-12-19"
  },
  {
   "name": "Scores for Meeting Otherwise, ed. Aio Frei, Franziska Koch and Irene Revell (Silver Press, November 2026)",
@@ -158,14 +174,6 @@
   "found_via": "seed",
   "status": "open",
   "batch": "pass5-new-onchain-autonomous"
- },
- {
-  "name": "Brigitta Muntendorf, Last Show (CONNECT – The Audience as Artist, 2026)",
-  "why": "Commission by Ensemble Modern, London Sinfonietta, Het Muziek, Remix Ensemble and Ensemble intercontemporain: listeners answer questions about their affiliations and roles through a smartphone voting tool while the music plays, results shown live and comparable across cities. World premiere announced for 17 October 2026 at Donaueschinger Musiktage (Amsterdam on 3 December 2026); only the pre-premiere interview could be opened, so a review or documentation is needed before adding.",
-  "link": "https://www.ensemble-modern.com/en/media/interviews/2026-07-01/connect-the-audience-as-artist-10-questions-for-brigitta-muntendorf",
-  "found_via": "",
-  "status": "open",
-  "batch": "pass5-new-participatory-theory"
  },
  {
   "name": "Keith Yamashita, What Season Is It, America? (Brooklyn Museum, 21–25 October 2026)",
