@@ -2,7 +2,7 @@
 
 协议艺术作品目录：艺术家或设计师写下一个协议——指令、乐谱、契约、游戏或智能合约——它塑造一群人的行为，而这群人的行为就是作品。从 1920 年代的指令、激浪派乐谱，到智能合约艺术与 DAO，由 Reality Design Lab 整理，作为灵感素材。每件作品都列出核心想法、规则、群体做了什么，以及图片、视频、文本和合约链接。
 
-https://protocolized.reality.design · 2026-12-19 · 324 位创作者 · 566 件作品
+https://protocolized.reality.design · 2026-12-20 · 325 位创作者 · 574 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -814,6 +814,17 @@ https://protocolized.reality.design · 2026-12-19 · 324 位创作者 · 566 件
 - 图片: https://images.squarespace-cdn.com/content/v1/59a43ac09f8dceb4db9b5d52/1532675478624-BQY1Q4LNZA1DK47H6HXD/_MG_5735.jpg
 - 项目主页: https://www.christianfalsnaes.com/force/
 
+#### Repeat After Me — Moniker (2019)
+- 类型: 艺术作品 · 载体: 身体与空间 · 机制: 指令与乐谱, 开放参与, 共同创作与衍生
+- 核心想法: 请每一位独自站在电话亭里的访客重复几个声音，再把每个人的声音都加进同一个合唱。
+- 作品内容: 设在柏林世界文化宫（Haus der Kulturen der Welt）一间旧电话亭里的常设装置，2019 年 9 月 15 日由 Luna Maurer 和 Roel Wouters 介绍给公众。访客拿起听筒，就会被要求跟着重复一些词、句子和声音；录下的声音与此前访客的录音叠在一起，成为在电话亭里播放的一件声音作品。
+- 协议: 拿起听筒，作品就开始。一个预先录好的声音告诉访客要重复什么：一些词、短句，以及呼气、笑声、尖叫之类的声音。每一次重复都被录下，与此前访客的录音混在一起，在电话亭里回放；一个推特机器人 @SprichMirNach 还会发布其中的音频片段。
+- 群体做了什么: 从未见面的访客被汇成同一个声音。Dutch Design Awards 的介绍说，访客被邀请去“尖叫、呻吟、低语、哭泣和咳嗽，几乎什么都行，就是不要说话”，每个人都成为“一个有力的声音的组成部分”。Moniker 的页面上可以听到针对“I want to speak to you”“my voice”“oh yes”“stop”等提示收集来的声音样本，以及一段完整的集体声景。HKW 把这间电话亭与 Moniker 的另一件作品 Do Not Draw a Penis 一起留作常设装置。
+- 文本: https://archiv.hkw.de/en/programm/projekte/2019/repeat_after_me/repeat_after_me_sprich_mit_dem_algorithmus.php (Haus der Kulturen der Welt, 2019)
+- 视频: https://studiomoniker.com/videos/direct/373373386.sd.mp4
+- 图片: https://studiomoniker.com/thumbs/projects/repeat-after-me/slide/1small-1280x853-q85.jpg https://studiomoniker.com/thumbs/projects/repeat-after-me/slide/2small-1280x853-q85.jpg
+- 项目主页: https://studiomoniker.com/projects/repeat-after-me
+
 #### Passing and Jostling While Being Confined to a Small Apartment — Yvonne Rainer (2020)
 - 类型: 乐谱与指令集 · 载体: 身体与空间 · 机制: 指令与乐谱, 规则与约束
 - 核心想法: 一份 1963 年的任务乐谱，被改写给狭小的公寓，交到每位读报的人手中。
@@ -1323,6 +1334,16 @@ https://protocolized.reality.design · 2026-12-19 · 324 位创作者 · 566 件
 - 群体做了什么: 来自 50 多个国家的居民参与其中；公园如今有来自 50 多个国家的 100 多件物件。它与 BIG 和 Topotek1 共同设计，由哥本哈根市政府和 Realdania 委托。
 - 图片: https://superflex.net/superfleximages/1240w_Superkilen_11_1607951589.jpg
 - 项目主页: https://superflex.net/works/superkilen
+
+#### Frequencies — Oscar Murillo (2013)
+- 类型: 艺术作品 · 载体: 身体与空间 · 机制: 指令与乐谱, 开放参与, 共同创作与衍生
+- 核心想法: 把课桌蒙上画布，然后等待：一个班在没人要求的情况下留下的痕迹，就是某个地方、某一年的记录。
+- 作品内容: 一个长期项目，2013 年从哥伦比亚的几所学校开始，由 Oscar Murillo 与政治学者 Clara Dublanc 及他的家人共同推进。空白画布被固定在课桌上，一放就是几个月，10 到 16 岁的学生在上面随手画、随手写；之后画布被收回，汇入同一个档案。
+- 协议: 项目把未经处理的画布寄到学校，只有一个要求：画布固定在课桌上，照常上课，一直留在那里——Artangel 的说法是一个学期，其他说法是半年或一年。学生想画什么、写什么都可以。期满后画布被收回，归入档案。
+- 群体做了什么: 据 Artangel 介绍，到 2021 年，项目已进入 30 多个国家的 350 所学校，收回四万多块画布。学生们在上面留下涂鸦和图画、朋友的名字、球队和明星、爱心、商标和骷髅。2021 年夏天，整个档案第一次完整展出，地点是 Murillo 的母校、伦敦哈克尼区 Cardinal Pole Catholic School 的体育馆，画布成摞堆放、铺在桌上、出现在屏幕上；每周由一位嘉宾挑出 57 块画布陈列，其中一周的嘉宾是该校的一组学生。Murillo 还把档案里的画布缝进自己的绘画，即 Disrupted Frequencies 系列。
+- 视频: https://www.youtube.com/watch?v=n3heQDbkZnM
+- 图片: https://media.artangel.org.uk/images/2021f_20.width-1200.jpg https://media.artangel.org.uk/images/2021f_15_cropped.width-800.jpg https://media.artangel.org.uk/images/resize572a3757.width-800.jpg
+- 项目主页: https://www.artangel.org.uk/project/frequencies/
 
 #### Gramsci Monument — Thomas Hirschhorn (2013)
 - 类型: 艺术作品 · 载体: 身体与空间 · 机制: 开放参与, 时间、衰变与死亡, 市场与交换
@@ -1995,6 +2016,16 @@ https://protocolized.reality.design · 2026-12-19 · 324 位创作者 · 566 件
 - 群体做了什么: 每个展出地点的观众都在写信，大多写给逝者；Fabric Workshop 记录这件作品时，Lee 已保存约 15,000 封未寄出的信，数量仍在增长，他计划把这些信放在纸灯上点燃，让它们顺河漂走。
 - 图片: https://fabricworkshopandmuseum.org/wp-content/uploads/2018/06/Lee_Mingwei_004_LR.jpg
 - 项目主页: https://fabricworkshopandmuseum.org/?p=308
+
+#### Life Needs Internet — Jeroen van Loon (2010)
+- 类型: 系列与合集 · 载体: 文本与纸面 · 机制: 指令与乐谱, 开放参与, 共同创作与衍生
+- 核心想法: 用十五年只问一个问题，而且只收手写的回答——无论有没有网络，这是唯一都行得通的媒介。
+- 作品内容: 一个始于 2010 年的手写信长期档案，世界各地的人在信里写下互联网怎样影响自己的日常生活。Jeroen van Loon 在旅途中收集这些信，也接受任何愿意动笔的人寄来的信，每隔几年挑出一部分，配上写信人的影像肖像展出；到 2025 年，档案里已有 1,400 多封信。
+- 协议: 每位写信人用自己的语言、亲手写下对同一个问题的回答：互联网怎样影响你的日常生活，你对这种影响有什么感受？每封信注明写信人的姓名、年龄、所在地和职业，展出时附英文翻译。参与免费，也不需要联网；2025 年的装置里还设了一张写字桌，观众可以在那里写下自己的经历。
+- 群体做了什么: 写信的人里有西巴布亚一个没听说过互联网的村子里的部落成员，也有新加坡的工程师、阿富汗的学生和古巴的计算机工程师；2022 年新增的信来自印度、美国、委内瑞拉、津巴布韦和中国，多半在谈疫情。到 2022 年，档案里的信超过一千封，2025 年超过 1,400 封。Van Loon 先后在 2012、2017 和 2022 年用这些信做成装置，2025 年又在 IDFA DocLab 展出了这份十五年的档案，其中 140 封信分为八章陈列。
+- 文本: https://www.designboom.com/technology/jeroen-van-loon-life-needs-internet/ (designboom, 13 March 2012)
+- 图片: https://jeroenvanloon.com/wp-content/uploads/2025/12/LNI_2010-2025_13-1.jpg https://jeroenvanloon.com/wp-content/uploads/2025/12/LNI_2010-2025_1.jpg https://jeroenvanloon.com/wp-content/uploads/2025/12/LNI_2010-2025_11.jpg
+- 项目主页: https://jeroenvanloon.com/life-needs-internet-2010-2025/
 
 ### 契约、货币与交换
 
@@ -2674,6 +2705,28 @@ https://protocolized.reality.design · 2026-12-19 · 324 位创作者 · 566 件
 - 项目主页: https://studiomoniker.com/projects/dance-tonite
 - 代码: https://github.com/puckey/dance-tonite
 
+#### Sculpture Cam — Moniker (2018)
+- 类型: 游戏与实验 · 载体: 互联网与平台 · 机制: 指令与乐谱, 开放参与, 共同创作与衍生
+- 核心想法: 每位游客只需对准一个轮廓，公园里的所有游客合起来就成了一台扫描仪，把一件雕塑的每一面都看到。
+- 作品内容: 为英国 Yorkshire Sculpture Park 的游客做的网页应用，2017 年由公园与 The Space 共同委托，最迟在 2018 年 8 月上线。它给出一件雕塑从某个角度看过去的轮廓，请游客找到这个视角并拍下来；许多游客的照片连在一起，成为每件雕塑转动一圈的动画。
+- 协议: 公园里的十件雕塑——包括 Barbara Hepworth、Henry Moore 和 Sophie Ryder 的作品——各被拆成 120 个轮廓，合起来正好转一整圈。应用根据手机定位给游客指派附近的一件雕塑，并显示一个空白轮廓，游客必须用相机把它精确对上。每张提交的照片都会填进这件雕塑 360 度序列里对应的位置。
+- 群体做了什么: 动画由不同的人、不同的手机在不同的天气和光线下拍出的照片组成，Moniker 没有把这些差异抹平，而是让它们留在画面里。提交照片之后，游客会看到雕塑在所有人拍下的角度之间转动；全部照片还在公园博物馆的一块屏幕上展示。Eurisy 的一份案例研究称，应用有近 3,000 名使用者，网站访问量超过 25,000 次。
+- 文本: https://www.eurisy.eu/?p=1710 (Eurisy)
+- 视频: https://studiomoniker.com/videos/direct/275273689.hd.mp4
+- 图片: https://studiomoniker.com/thumbs/projects/a-social-game-in-the-park/sculpture_2-1280x720-q85.jpg https://studiomoniker.com/thumbs/projects/a-social-game-in-the-park/photo-1280x720-q85.png https://studiomoniker.com/thumbs/projects/a-social-game-in-the-park/large-two-forms_thumb-530x662-q85.png
+- 项目主页: https://studiomoniker.com/projects/a-social-game-in-the-park
+
+#### Neuhaus.world — Moniker (2019)
+- 类型: 艺术作品 · 载体: 互联网与平台 · 机制: 开放参与, 共同创作与衍生, 规则与约束
+- 核心想法: 让每一份贡献只保留到下一个人把它换掉为止，这样影片永远做不完，也不属于任何一个人。
+- 作品内容: 为鹿特丹音乐人 Jo Goes Hunting 的歌曲 Lake of Pavement 做的参与式音乐录影带，2019 年 4 月 24 日随 Het Nieuwe Instituut 的临时学院 Neuhaus 一同上线。画面是一幅拼贴，其中每个形状都由观众拍的照片填充，只要还有人往里添照片，它就一直在变。
+- 协议: 场景被分成许多形状。访客为其中一个形状拍一张照片；这张照片会一直留在影片里，直到别人为同一个形状拍下新的一张，把它覆盖掉。任何人都可以往不断变化的公开版本里添照片，一个封闭的小组也可以另开一个自己的私人版本。
+- 群体做了什么: 影片的内容完全依靠外来的照片，而且没有最终状态，因为每一张照片都是暂时的。Moniker 记录下了一个由 Jo Goes Hunting 的歌迷拍出来的版本。工作室还把同一套技术用在了 My Inner Wolf 上——一段用访客的照片拼成、讲述失神性癫痫发作的循环影像。
+- 文本: https://www.itsnicethat.com/news/studio-moniker-neuhaus-world-music-video-digital-240419 (It's Nice That, 24 April 2019)
+- 视频: https://studiomoniker.com/videos/direct/340860647.hd.mp4
+- 图片: https://studiomoniker.com/thumbs/projects/neuhaus/poster-1280x720-q85.jpg https://studiomoniker.com/thumbs/projects/neuhaus/development/thescene-1280x854-q85.png https://studiomoniker.com/thumbs/projects/neuhaus/campaign/billboard-1280x854-q85.jpg
+- 项目主页: https://studiomoniker.com/projects/neuhaus
+
 #### Remembering Network — Sarah Friend (2019)
 - 类型: 艺术作品 · 载体: 互联网与平台 · 机制: 开放参与, 流转与传递, 时间、衰变与死亡
 - 核心想法: 一座纪念碑，只要有足够多的人保存它的副本，它就一直存在。
@@ -2857,6 +2910,16 @@ https://protocolized.reality.design · 2026-12-19 · 324 位创作者 · 566 件
 - 群体做了什么: 超过一百万个账户参与，共记录 1,008,316 次按压。用户围绕标识颜色结成各种“教派”，从剩余时间最多时按下的紫色派，到坚持等到红色的人，直到 2015 年 6 月 5 日再无人按下。
 - 图片: https://upload.wikimedia.org/wikipedia/en/3/31/The_Button_%28Reddit%29.gif
 - 项目主页: https://en.wikipedia.org/wiki/The_Button_(Reddit)
+
+#### Puff Up Club — Moniker (2016)
+- 类型: 艺术作品 · 载体: 互联网与平台 · 机制: 开放参与, 规则与约束
+- 核心想法: 让一次点击几乎不起作用，只有一群人在同一时刻一起点，才能改变现实世界里的某样东西。
+- 作品内容: 2016 年为瑞士里恩/巴塞尔 Fondation Beyeler 的展览 Alexander Calder & Fischli/Weiss 而作的线上装置。访客在 puffup.club 上按下按钮，就往 Moniker 阿姆斯特丹工作室里的一只真气球吹一口气，并通过直播画面看着它一点点胀大，最后爆掉。
+- 协议: 网站上的任何人都可以按“puff”按钮。只有足够多的人同时吹气，气球才会胀起来，所以访客必须结伴行动，结果在直播画面里实时可见。每一只气球需要的吹气次数都比上一只多；按 Moniker 的记录，一共有 18 关。网站开放到 2016 年 6 月 17 日。
+- 群体做了什么: Moniker 公布的数字：前三关只用了 33 分钟；第 6 关时，人群每分钟吹气将近 10 万次；仅第 10 关就由 40,711 人吹了 800 万次。总计 180,310 名“puffer”吹了 4,100 万次。用工作室自己的话说，每只气球爆掉的那一刻，只有少数人在场见证。
+- 文本: https://www.itsnicethat.com/news/puff-up-club-moniker-310516 (It's Nice That, 31 May 2016)
+- 图片: https://studiomoniker.com/thumbs/projects/puff-up-club/states/installation-1280x848-q85.jpg https://studiomoniker.com/thumbs/projects/puff-up-club/levels/level10-1280x500-q85.jpg https://studiomoniker.com/thumbs/projects/puff-up-club/levels/level18-1280x500-q85.jpg
+- 项目主页: https://studiomoniker.com/projects/puff-up-club
 
 #### Critical Mass — Jonas Lund (2017)
 - 类型: 游戏与实验 · 载体: 互联网与平台 · 机制: 开放参与, 投票与治理, 规则与约束
@@ -3574,6 +3637,16 @@ https://protocolized.reality.design · 2026-12-19 · 324 位创作者 · 566 件
 - 项目主页: https://terra0.medium.com/two-degrees-nft-5af1263bfcc
 - 合约: https://etherscan.io/address/0xabf5c7c066a48a06524438f6f51bdceb6e670dad
 
+#### Receipt — 0xhaiku (2022)
+- 类型: 系列与合集 · 载体: 以太坊与二层网络 · 机制: 市场与交换, 流转与传递, 规则与约束
+- 核心想法: 让付款成为图画，让流转记录成为纸面：作品就是谁付了多少、又把它交给了谁的那份记录。
+- 作品内容: 以太坊上一个开放的链上“收据”系列，自 2022 年 12 月 16 日起开放铸造。藏家在一台铸造机里输入任意金额；付了多少钱，图像就是什么样子，此后代币每转手一次，收据上就多出一段记录。
+- 协议: 任何人都可以铸造，金额自定，最低 0.0001 ETH，精确到小数点后四位；合约根据这个金额在链上把收据画成一张 SVG。每个价格只能有一枚代币，所以藏家得找到一个还没人用过的金额。代币转给别人时，收据会变长，最多列出最近的 100 条记录，于是先前的持有者在转手之后仍留在上面。
+- 群体做了什么: 藏家已经铸造了 542 张收据，每张的价格都不一样，现由 297 个地址持有（Etherscan，2026 年 12 月 20 日）。0xhaiku 说，这件作品是为他在超市里看到的那些被随手扔掉的收据办的一场追思，而那笔交易本身就是藏家对这件艺术的参与。据艺术家说，Fingerprints DAO 于 2024 年收藏了 Receipt；他的网站上至今仍标注铸造开放。
+- 图片: https://0xhaiku.com/receipt-og.jpg
+- 项目主页: https://0xhaiku.com/receipt
+- 合约: https://etherscan.io/address/0xED42155a89A7495c4D66Ab1D88a48c6186C40846
+
 #### Wildcards — Sarah Friend (2022)
 - 类型: 系列与合集 · 载体: 以太坊与二层网络 · 机制: 规则与约束, 开放参与, 契约与证书
 - 核心想法: 把一个代币能否流通，锁在另一群人的合作上。
@@ -3613,6 +3686,17 @@ https://protocolized.reality.design · 2026-12-19 · 324 位创作者 · 566 件
 - 图片: https://pbs.twimg.com/media/FzLqIfPWYAAtqQn?format=jpg&name=large
 - 项目主页: https://reapersgambit.com/
 - 合约: https://etherscan.io/address/0x2C91D908E9fab2dD2441532a04182d791e590f2d
+
+#### Still Remember — 0xhaiku (2023)
+- 类型: 系列与合集 · 载体: 以太坊与二层网络 · 机制: 时间、衰变与死亡, 流转与传递, 开放参与
+- 核心想法: 不收钱，收一段记忆；然后让图像慢慢坏掉，除非持有者不断把它交到别人手里。
+- 作品内容: 以太坊上的一件“关系艺术”合约作品，核心是艺术家在海边度过的一个快乐时刻的照片，以 JPEG 的形式存在链上。2023 年 6 月的十二天里，任何人都可以附上代表自己某段快乐记忆的表情符号来铸造这张快照；此后，除非代币不断流转，图像会逐渐损坏。
+- 协议: 铸造时，交易里必须带上“记忆碎片”，也就是藏家自己选的表情符号；价格就是这段记忆加上 gas。铸造或转移之后的 180 天里，代币的图像逐渐损坏，损坏的方式由这些表情符号的哈希值决定。转移代币会让它恢复到初始状态，然后重新开始损坏。连续 1,095 天没有转移的代币，就再也无法修复。
+- 群体做了什么: 在开放版于 2023 年 6 月 26 日截止之前，共铸造了 343 枚代币，现由 231 个地址持有（Etherscan，2026 年 12 月 20 日）。每位铸造者交出一段私人的记忆，换来艺术家记忆的一个片段——0xhaiku 把这场交换称为一次仪式，也是作品的一部分。此后，持有者得自己决定要不要让代币一直流转下去：按照规则，从铸造起就没动过的代币，已在 2026 年 6 月超过三年的期限。作品入围了 2024 年 Lumen Prize 的 Futures Award。
+- 文本: https://lumenprize.com/futures-award-finalists-2024/0xhaiku (The Lumen Prize, Futures Award finalists 2024)
+- 图片: https://0xhaiku.com/sr/og.png https://static1.squarespace.com/static/65e7176a61627736e02f6c4a/66b0cb36508cbe041e49f511/66b0f63d0c70621367370f9e/1722873525658/Still+Remember+0xhaiku+1.png?format=1500w
+- 项目主页: https://0xhaiku.com/sr
+- 合约: https://etherscan.io/address/0xA28c917Ee42024106fca357769fbC1A7Af2835Fa
 
 #### Viper 사랑해 — Billy Rennekamp, Joon Yeon Park (2023)
 - 类型: 系列与合集 · 载体: 以太坊与二层网络 · 机制: 流转与传递, 时间、衰变与死亡, 契约与证书
@@ -5616,13 +5700,13 @@ https://protocolized.reality.design · 2026-12-19 · 324 位创作者 · 566 件
 - **Rhea Myers** (17) — 艺术家、作家、黑客. 艺术家、黑客与作家，自 2011 年起创作区块链艺术，包括早期的智能合约作品以及关于价值与所有权的观念作品。 https://rhea.art/
 - **Jonas Lund** (14) — 艺术家. 瑞典艺术家（1984 年生），创作关于权力、优化与艺术市场的系统、契约和游戏，从装有 GPS 追踪器的画作，到让股东投票决定他艺术生涯的代币。 https://jonaslund.com
 - **Jack Butcher** (12) — 观念艺术家，Visualize Value 创始人. 艺术家，Visualize Value 创始人，作品常由简单符号构成（对勾、收据、商标符号）。自 2023 年起，他常与开发者 Jalil Wahdatehagh 合作，做出一系列由藏家改变图像与供应量的版数作品。 https://jack.art
+- **Moniker** (12) — 互动设计工作室. 2012 年由 Luna Maurer、Roel Wouters 和 Jonathan Puckey 在阿姆斯特丹创立的互动设计工作室，Puckey 于 2016 年离开。工作室的项目涵盖网站、印刷品、影像、装置和表演，2023 年由 Maurer 和 Wouters 结束。 https://studiomoniker.com
 - **Mat Dryhurst** (11) — 艺术家、音乐人、研究者. 艺术家与研究者，与 Holly Herndon 合作 Holly+ 等 AI 与声音项目，并联合创办 Spawning，为 AI 训练数据开发授权同意工具。
 - **Sol LeWitt** (11) — 观念艺术家. 美国艺术家（1928—2007），观念艺术的奠基者之一。自 1968 年起创作约 1350 件墙绘，它们以文字指令和示意图的形式存在，由他人画到墙上。 https://www.cahiersdartinstitute.org/catalogues/sol-lewitt-wall-drawings/description
 - **Holly Herndon** (10) — 作曲家、艺术家. 常驻柏林的美国作曲家与艺术家，毕业于斯坦福大学 CCRMA（博士）。她与 Mat Dryhurst 合作关于 AI、声音和集体训练数据的作品，包括 PROTO、Holly+、xhairymutantx 和 The Call。 https://holly.plus
 - **Sarah Friend** (10) — 艺术家、研究者、软件开发者. 加拿大艺术家与软件开发者，现居柏林，借助新兴技术探讨游戏、经济与自我。自 2017 年起创作区块链游戏和合约艺术。 https://isthisa.com
 - **Yoko Ono** (9) — 艺术家、音乐人、和平活动者. 日裔美国艺术家（1933 年生），自 1950 年代末活跃于纽约和东京的前卫艺术圈，与激浪派关系密切。她的指令作品、表演和参与式装置都请观众来完成作品。 https://imaginepeace.com
 - **Figure31 (Loucas Braconnier)** (8) — 从事摄影与区块链创作的艺术家. 蒙特利尔艺术家，生于 1990 年代末，在魁北克大学蒙特利尔分校（UQAM）学习视觉与媒体艺术；2021 年以来在以太坊及其他链上发布了一系列以合约为核心的作品。 https://figure31.com
-- **Moniker** (8) — 互动设计工作室. 2012 年由 Luna Maurer、Roel Wouters 和 Jonathan Puckey 在阿姆斯特丹创立的互动设计工作室，Puckey 于 2016 年离开。工作室的项目涵盖网站、印刷品、影像、装置和表演，2023 年由 Maurer 和 Wouters 结束。 https://studiomoniker.com
 - **Pak** (8) — 匿名数字艺术家、系统设计者. 匿名数字创作者，2014 年做过图像策展机器人 Archillect。2020 至 2022 年间，Pak 在 Nifty Gateway、苏富比和自建网站上接连推出一系列发售与合约：开放版数、ASH 销毁代币、Lost Poets、Merge 和 Censored。
 - **terra0** (8) — 艺术与研究小组（Paul Seidler、Paul Kolling、Max Hampshire）. 2015–2016 年由 Paul Seidler 与 Paul Kolling 在柏林艺术大学 Joachim Sauter 的新媒体课上创立，之后 Max Hampshire 加入。小组用智能合约、传感器和法律结构，让森林和植物成为经济主体。 https://terra0.org
 - **Allan Kaprow** (7) — 艺术家、教师. 美国艺术家（1927–2006），1959 年提出“偶发艺术”（happening）一词，后来转向为两人或小组编写的小规模“活动”乐谱。
@@ -5652,6 +5736,7 @@ https://protocolized.reality.design · 2026-12-19 · 324 位创作者 · 566 件
 - **Marina Abramović** (4) — 行为艺术家. 出生于塞尔维亚的行为艺术家，自 1970 年代初起以耐力、身体以及表演者与观众的关系为创作核心。
 - **OMSK Social Club** (4) — 艺术团体. 艺术团体，自 2017 年起发展“Real Game Play”方法，一种源自真人角色扮演的集体沉浸与推想式世界构建；作品曾在 Gropius Bau、世界文化之家（HKW）和巴塞尔电子艺术之家（HEK）展出，并于 2021 年联合策划第七届雅典双年展。 https://omsksocial.club/
 - **Ruth Catlow** (4) — 艺术家、策展人，Furtherfield 联合创办人. 英国艺术家与策展人，Furtherfield 联合创办人及联合艺术总监，是区块链、DAO 与艺术领域的重要研究者。 https://ruthcatlow.net/
+- **0xhaiku** (3) — 艺术家，曾为软件开发者. 0xhaiku 是一位艺术家，做过软件开发者之后开始探究艺术在 Web3 中的可能性；他自述的研究主题是“开放系统艺术”和“Web3 中的关系艺术”。2024 年，他的作品 Receipt 被 Fingerprints DAO 收藏。 https://0xhaiku.com/
 - **Agnieszka Kurant** (3) — 观念艺术家. 1978 年生于波兰罗兹的艺术家，创作涉及系统、雕塑和影像，处在艺术、科学与技术的交汇处。2016–18 年任麻省理工学院艺术、科学与技术中心驻留艺术家，2015 年受委托为纽约所罗门·R·古根海姆美术馆的外立面创作项目。
 - **Alison Knowles** (3) — 艺术家、作曲家. 美国艺术家（生于 1933 年），激浪派创始成员之一，以食物、豆子等日常材料创作事件乐谱、艺术家书和声音作品。
 - **Ant Hampton** (3) — 艺术家、作者与表演创作者. Ant Hampton 创作的演出由观众自己完成：他们按照录音里的指令行动，他把这种形式称为 Autoteatro，与 Tim Etchells 合写的 The Quiet Volume 就是其中之一。他还出版 Time Based Editions 系列艺术家书，读者跟着同步的声轨翻阅，可以独自读，也可以和一屋子人一起读。 https://www.anthampton.com/
@@ -5711,6 +5796,7 @@ https://protocolized.reality.design · 2026-12-19 · 324 位创作者 · 566 件
 - **Neal Agarwal** (2) — 程序员，网页游戏设计者. 美国程序员、游戏设计者（1998 年生），2017 年起运营网站 neal.fun，以 The Password Game、Infinite Craft 等网页游戏闻名。 https://neal.fun/
 - **Nina Runa Essendrop** (2) — 真人角色扮演（larp）设计师. 丹麦真人角色扮演设计师，属于北欧 larp 社群，受过戏剧、舞蹈与表演研究训练；她的 larp 关注动作、感官以及身体行为的意义。 http://www.ninaessendrop.com/
 - **Olafur Eliasson** (2) — 艺术家. 丹麦—冰岛艺术家（1967 年生），1995 年在柏林创立 Studio Olafur Eliasson，以光、水、气温和公众参与创作装置。 https://olafureliasson.net
+- **Oscar Murillo** (2) — 艺术家. 哥伦比亚艺术家（1986 年生），创作涵盖绘画、装置与表演，常与社群和合作者一起工作；2019 年特纳奖共同得主之一。
 - **Penny Rafferty** (2) — 作家、研究者. 研究艺术、区块链与 DAO 的作家和研究者，与 Ruth Catlow 共同主编《Radical Friends》。
 - **Peter Bauman** (2) — 编辑与作者. 数字艺术收藏与出版平台 Le Random 的主编，也以 Monk Antony 为笔名写作，常就协议艺术与世界构建采访艺术家。 https://lerandom.art/
 - **Reddit** (2) — 社交平台，r/place 各届的发布方. 以子版块组织的在线社区平台。其团队在 2022 年和 2023 年以更大的画布和新规则重新举办了 Josh Wardle 的 Place。 https://www.reddit.com/
@@ -5725,7 +5811,6 @@ https://protocolized.reality.design · 2026-12-19 · 324 位创作者 · 566 件
 - **Walter De Maria** (2) — 雕塑家、大地艺术家. 美国艺术家（1935—2013），以极简主义雕塑和大地艺术（如 1977 年的《闪电原野》）闻名；约 1960 年，他为拉蒙特·扬编的《偶然操作选集》写了文字乐谱和文章《无意义的工作》。
 - **Yvonne Rainer** (2) — 编舞家、电影人. 美国编舞家和电影人（1934 年生），贾德森舞蹈剧场的创始成员之一；她在 1960 年代的舞作使用日常动作、任务和未经训练的表演者。
 - **!Mediengruppe Bitnik** (1) — 艺术家二人组. 由 Carmen Weisskopf 和 Domagoj Smoljo 于 2003 年创立的艺术小组，作品关注互联网以及它如何改变物理空间，例如 2013 年把一个装有摄像头的包裹寄给身在厄瓜多尔大使馆的朱利安·阿桑奇。 https://wwwwwwwwwwwwwwwwwwwwww.bitnik.org/
-- **0xhaiku** (1) — 艺术家，曾为软件开发者. 0xhaiku 是一位艺术家，做过软件开发者之后开始探究艺术在 Web3 中的可能性；他自述的研究主题是“开放系统艺术”和“Web3 中的关系艺术”。2024 年，他的作品 Receipt 被 Fingerprints DAO 收藏。 https://0xhaiku.com/
 - **Aaron Wright** (1) — 法学学者. 美国法学教授，任教于 Cardozo 法学院并主持其科技创业法律诊所，《Blockchain and the Law》合著者。
 - **Aaron Z. Lewis** (1) — 作家、设计师. 2023 年首届 Summer of Protocols 的研究者。研究修道院的记忆实践。 https://aaronzlewis.com/
 - **Agnes Cameron** (1) — 软件与硬件的设计者和制作者. Agnes Cameron 设计、制作并维护软件和硬件，尤其关注集体知识与基础设施系统。她在伦敦艺术大学 Creative Computing Institute 担任专业技师，也是研究工作室 Foreign Objects 的创始成员之一。 https://agnescameron.info/
@@ -5815,6 +5900,7 @@ https://protocolized.reality.design · 2026-12-19 · 324 位创作者 · 566 件
 - **Janet Echelman** (1) — 雕塑家. 美国雕塑家，以悬挂在城市上空的巨型网状雕塑闻名。 https://www.echelman.com/
 - **Janna Tay** (1) — 作家. 2023 年首届 Summer of Protocols 的研究者。 https://janna.netlify.app/
 - **Jennifer McCoy** (1) — 艺术家、艺术教授. 与 Kevin McCoy 以二人组合作的艺术家，创作互动媒体、电影、表演与装置，并在布鲁克林学院教授艺术。两人于 2002 年获得 Creative Capital 奖，2011 年获得古根海姆奖学金。
+- **Jeroen van Loon** (1) — 艺术家. 荷兰艺术家，1985 年生于斯海尔托亨博斯，从“短暂”与“永久”的角度研究数字文化。作品曾在蓬皮杜中心、transmediale 和 IDFA DocLab 展出。 https://jeroenvanloon.com/
 - **Jiordi Rosales** (1) — 艺术家、研究者. 2024 年 Summer of Protocols 计划的资助者。 https://www.instagram.com/jiordi.rosales/
 - **Joe Looney** (1) — 开发者. Counterparty 社群的开发者，基于自己的 BTCPAY Market 构建了 Rare Pepe Wallet，用于收藏、展示和交易 Rare Pepe。
 - **John Baldessari** (1) — 艺术家. 美国观念艺术家（1931–2020），用照片、文字和雇来的制作者质疑绘画中的作者身份。
@@ -5874,7 +5960,6 @@ https://protocolized.reality.design · 2026-12-19 · 324 位创作者 · 566 件
 - **Olia Lialina** (1) — 网络艺术家，理论家. 俄罗斯网络艺术家与理论家，1971 年生于莫斯科，90 年代 net.art 的先驱，任教于斯图加特 Merz Akademie，并共同运营 One Terabyte of Kilobyte Age 档案。 https://art.teleportacia.org/
 - **Olivia Steiert** (1) — 研究者. 2023 年首届 Summer of Protocols 的研究者。 https://www.linkedin.com/in/olivia-steiert/
 - **Ontroerend Goed** (1) — 剧团. 设在根特的弗拉芒剧团；作品 Handle with Care 由 Alexander Devriendt、Karolien De Bleser、Samir Veen、Leonore Spee 和 Charlotte De Bruyne 共同构思。 https://ontroerendgoed.be/
-- **Oscar Murillo** (1) — 艺术家. 哥伦比亚艺术家（1986 年生），创作涵盖绘画、装置与表演，常与社群和合作者一起工作；2019 年特纳奖共同得主之一。
 - **Pablo Helguera** (1) — 艺术家与教育者. 艺术家、表演者、作家与教育者；2007 至 2020 年任纽约现代艺术博物馆成人与学术项目主任。
 - **Paul Ramírez Jonas** (1) — 艺术家. 生于加州、在洪都拉斯长大的艺术家，他的公共作品以钥匙、誓词、公开发言等公民仪式为材料。
 - **Paul Seidler** (1) — 艺术家、开发者. 德国艺术家与开发者，terra0 团体的联合创始人，编写智能合约与链上游戏，也有个人项目，如《Real Abstraction (A Line Made by Proofs)》。 https://plsdlr.net/

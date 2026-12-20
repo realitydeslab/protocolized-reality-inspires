@@ -1,5 +1,5 @@
 0xfff | 0xfff | 4 works
-0xhaiku | 0xhaiku | 1 works
+0xhaiku | 0xhaiku | 3 works
 aaron-koblin | Aaron Koblin | 6 works
 aaron-wright | Aaron Wright | 1 works
 aaron-z-lewis | Aaron Z. Lewis | 1 works
@@ -134,6 +134,7 @@ janet-echelman | Janet Echelman | 1 works
 janna-tay | Janna Tay | 1 works
 jennifer-mccoy | Jennifer McCoy | 1 works
 jeremy-deller | Jeremy Deller | 3 works
+jeroen-van-loon | Jeroen van Loon | 1 works
 jiordi-rosales | Jiordi Rosales | 1 works
 joe-looney | Joe Looney | 1 works
 joel-simon | Joel Simon | 2 works
@@ -209,7 +210,7 @@ miranda-july | Miranda July | 1 works
 misha-de-ridder | misha de ridder | 1 works
 mitchell-f-chan | Mitchell F. Chan | 1 works
 moma | MoMA (The Museum of Modern Art) | 1 works
-moniker | Moniker | 8 works
+moniker | Moniker | 12 works
 moxie-marlinspike | Moxie Marlinspike | 2 works
 murilo-matsubara | Murilo Matsubara | 1 works
 nadia-asparouhova | Nadia Asparouhova | 1 works
@@ -228,7 +229,7 @@ olia-lialina | Olia Lialina | 1 works
 olivia-steiert | Olivia Steiert | 1 works
 omsk-social-club | OMSK Social Club | 4 works
 ontroerend-goed | Ontroerend Goed | 1 works
-oscar-murillo | Oscar Murillo | 1 works
+oscar-murillo | Oscar Murillo | 2 works
 pablo-helguera | Pablo Helguera | 1 works
 pak | Pak | 8 works
 paul-ramirez-jonas | Paul Ramírez Jonas | 1 works

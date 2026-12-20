@@ -7710,5 +7710,161 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "video:youtube:n3heQDbkZnM": {
+  "url": "https://www.youtube.com/watch?v=n3heQDbkZnM",
+  "ok": true,
+  "platform": "youtube",
+  "id": "n3heQDbkZnM",
+  "title": "Oscar Murillo in conversation with James Lingwood",
+  "author": "Artangel",
+  "thumbnail": "https://i.ytimg.com/vi/n3heQDbkZnM/hqdefault.jpg"
+ },
+ "img:https://media.artangel.org.uk/images/2021f_20.width-1200.jpg": {
+  "url": "https://media.artangel.org.uk/images/2021f_20.width-1200.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://media.artangel.org.uk/images/2021f_15_cropped.width-800.jpg": {
+  "url": "https://media.artangel.org.uk/images/2021f_15_cropped.width-800.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://media.artangel.org.uk/images/resize572a3757.width-800.jpg": {
+  "url": "https://media.artangel.org.uk/images/resize572a3757.width-800.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/puff-up-club/states/installation-1280x848-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/puff-up-club/states/installation-1280x848-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/puff-up-club/levels/level10-1280x500-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/puff-up-club/levels/level10-1280x500-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/puff-up-club/levels/level18-1280x500-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/puff-up-club/levels/level18-1280x500-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:mp4:https://studiomoniker.com/videos/direct/275273689.hd.mp4": {
+  "url": "https://studiomoniker.com/videos/direct/275273689.hd.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://studiomoniker.com/videos/direct/275273689.hd.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/a-social-game-in-the-park/sculpture_2-1280x720-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/a-social-game-in-the-park/sculpture_2-1280x720-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/a-social-game-in-the-park/photo-1280x720-q85.png": {
+  "url": "https://studiomoniker.com/thumbs/projects/a-social-game-in-the-park/photo-1280x720-q85.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/a-social-game-in-the-park/large-two-forms_thumb-530x662-q85.png": {
+  "url": "https://studiomoniker.com/thumbs/projects/a-social-game-in-the-park/large-two-forms_thumb-530x662-q85.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:mp4:https://studiomoniker.com/videos/direct/373373386.sd.mp4": {
+  "url": "https://studiomoniker.com/videos/direct/373373386.sd.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://studiomoniker.com/videos/direct/373373386.sd.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/repeat-after-me/slide/1small-1280x853-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/repeat-after-me/slide/1small-1280x853-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/repeat-after-me/slide/2small-1280x853-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/repeat-after-me/slide/2small-1280x853-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:mp4:https://studiomoniker.com/videos/direct/340860647.hd.mp4": {
+  "url": "https://studiomoniker.com/videos/direct/340860647.hd.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://studiomoniker.com/videos/direct/340860647.hd.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/neuhaus/poster-1280x720-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/neuhaus/poster-1280x720-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/neuhaus/development/thescene-1280x854-q85.png": {
+  "url": "https://studiomoniker.com/thumbs/projects/neuhaus/development/thescene-1280x854-q85.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://studiomoniker.com/thumbs/projects/neuhaus/campaign/billboard-1280x854-q85.jpg": {
+  "url": "https://studiomoniker.com/thumbs/projects/neuhaus/campaign/billboard-1280x854-q85.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://jeroenvanloon.com/wp-content/uploads/2025/12/LNI_2010-2025_13-1.jpg": {
+  "url": "https://jeroenvanloon.com/wp-content/uploads/2025/12/LNI_2010-2025_13-1.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://jeroenvanloon.com/wp-content/uploads/2025/12/LNI_2010-2025_1.jpg": {
+  "url": "https://jeroenvanloon.com/wp-content/uploads/2025/12/LNI_2010-2025_1.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://jeroenvanloon.com/wp-content/uploads/2025/12/LNI_2010-2025_11.jpg": {
+  "url": "https://jeroenvanloon.com/wp-content/uploads/2025/12/LNI_2010-2025_11.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://0xhaiku.com/receipt-og.jpg": {
+  "url": "https://0xhaiku.com/receipt-og.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://0xhaiku.com/sr/og.png": {
+  "url": "https://0xhaiku.com/sr/og.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://static1.squarespace.com/static/65e7176a61627736e02f6c4a/66b0cb36508cbe041e49f511/66b0f63d0c70621367370f9e/1722873525658/Still+Remember+0xhaiku+1.png?format=1500w": {
+  "url": "https://static1.squarespace.com/static/65e7176a61627736e02f6c4a/66b0cb36508cbe041e49f511/66b0f63d0c70621367370f9e/1722873525658/Still+Remember+0xhaiku+1.png?format=1500w",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "ytmax:n3heQDbkZnM": {
+  "url": "https://i.ytimg.com/vi/n3heQDbkZnM/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }

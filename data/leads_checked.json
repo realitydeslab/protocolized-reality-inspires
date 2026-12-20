@@ -416,6 +416,14 @@
   "batch": "latest-2026-12-19"
  },
  {
+  "name": "Moniker, remaining participatory works (Puff Up Club, Paperstorm.it, Touch for Luck, Sculpture Cam, Neuhaus, My Inner Wolf, The Sweet Screen, Do Not Draw a Penis)",
+  "why": "covered: moniker--puff-up-club, moniker--sculpture-cam, moniker--neuhaus-world, and from the same site moniker--repeat-after-me; the works not added are carried in a new open lead.",
+  "link": "https://studiomoniker.com/projects",
+  "found_via": "moniker",
+  "status": "covered",
+  "batch": "latest-2026-12-20"
+ },
+ {
   "name": "Ant Hampton, earlier Autoteatro works and Time Based Editions (Etiquette, The Quiet Volume with Tim Etchells, Borderline Visible)",
   "why": "covered: rotozaza--etiquette, ant-hampton--the-quiet-volume; Borderline Visible is carried in a new open lead.",
   "link": "https://www.anthampton.com/menu.html",
@@ -446,6 +454,38 @@
   "found_via": "seed",
   "status": "off_topic",
   "batch": "latest-2026-12-19"
+ },
+ {
+  "name": "0xhaiku, other relational contract works (Receipt, Recycle Bin, Public Art, Still Remember, human-readable)",
+  "why": "covered: 0xhaiku--receipt, 0xhaiku--still-remember; human-readable and Public Art are generative series with no shared rule; Recycle Bin and Preview are carried in a new open lead.",
+  "link": "https://0xhaiku.com/",
+  "found_via": "0xhaiku",
+  "status": "covered",
+  "batch": "latest-2026-12-20"
+ },
+ {
+  "name": "Oscar Murillo, Frequencies archive on Verse (2026)",
+  "why": "covered: oscar-murillo--frequencies. The digital archive on Verse reported by Right Click Save was not checked and is not mentioned in the entry.",
+  "link": "https://verse.works/",
+  "found_via": "seed",
+  "status": "covered",
+  "batch": "latest-2026-12-20"
+ },
+ {
+  "name": "Jeroen van Loon, Life Needs Internet 2010–2025",
+  "why": "covered: jeroen-van-loon--life-needs-internet",
+  "link": "https://festival.idfa.nl/en/section/a0d224d8-9ca1-4f1e-ace0-091ef8be218f/IDFA-DocLab-Program-and-Competition/",
+  "found_via": "",
+  "status": "covered",
+  "batch": "latest-2026-12-20"
+ },
+ {
+  "name": "Mindy Seu, A Recital of Citations (REDCAT, Los Angeles, 11–12 December 2026)",
+  "why": "An evening that pairs an augmented-reality reading of Cyberfeminism Index with A Sexual History of the Internet, the lecture read aloud by the audience from their phones; the second half is already in the gallery as mindy-seu--a-sexual-history-of-the-internet and no new rule was found.",
+  "link": "https://www.redcat.org/events/recital-citations",
+  "found_via": "mindy-seu",
+  "status": "duplicate",
+  "batch": "latest-2026-12-20"
  },
  {
   "name": "Jonas Lund, Network Maintenance (2025)",

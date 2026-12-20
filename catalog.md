@@ -2,7 +2,7 @@
 
 A catalog of protocol art: works in which an artist or designer writes a protocol — instructions, a score, a contract, a game, a smart contract — that shapes what a group of people does, and that group behaviour is the work. From 1920s instructions and Fluxus scores to smart-contract art and DAOs, compiled by Reality Design Lab as idea material. Each work lists its core idea, its rules, what the collective did, and links to images, video, texts and contracts.
 
-https://protocolized.reality.design · 2026-12-19 · 324 creators · 566 works
+https://protocolized.reality.design · 2026-12-20 · 325 creators · 574 works
 
 ## How an AI assistant should use this file
 
@@ -814,6 +814,17 @@ Instructions addressed to readers, visitors and strangers, who become the perfor
 - Images: https://images.squarespace-cdn.com/content/v1/59a43ac09f8dceb4db9b5d52/1532675478624-BQY1Q4LNZA1DK47H6HXD/_MG_5735.jpg
 - Project page: https://www.christianfalsnaes.com/force/
 
+#### Repeat After Me — Moniker (2019)
+- Type: Artwork · Substrate: Bodies & space · Mechanisms: Instruction & score, Open participation, Co-authorship & derivatives
+- Idea: Ask each visitor, alone in a booth, to repeat a few sounds, and add every voice to the same chorus.
+- What it is: A permanent installation in one of the former telephone booths of Haus der Kulturen der Welt in Berlin, presented by Luna Maurer and Roel Wouters on 15 September 2019. A visitor who picks up the receiver is asked to repeat words, sentences and sounds; the recordings are layered with those of earlier visitors into a sound piece that plays in the booth.
+- Protocol: Lifting the receiver starts the piece. A recorded voice tells the visitor what to repeat: words, short sentences and sounds such as an exhale, a laugh or a scream. Each take is recorded, mixed with the recordings of previous visitors and played back inside the booth; a Twitter bot, @SprichMirNach, posted short clips from the piece.
+- What the collective did: Visitors who never meet are joined in one voice. The Dutch Design Awards described them as invited to 'scream, moan, whisper, cry and cough; just about everything except talking', each becoming 'a component of one powerful voice'. Moniker's page plays the collected samples for prompts such as 'I want to speak to you', 'my voice', 'oh yes' and 'stop', along with a complete version of the shared soundscape. HKW kept the booth as a permanent installation next to Moniker's Do Not Draw a Penis.
+- Text: https://archiv.hkw.de/en/programm/projekte/2019/repeat_after_me/repeat_after_me_sprich_mit_dem_algorithmus.php (Haus der Kulturen der Welt, 2019)
+- Video: https://studiomoniker.com/videos/direct/373373386.sd.mp4
+- Images: https://studiomoniker.com/thumbs/projects/repeat-after-me/slide/1small-1280x853-q85.jpg https://studiomoniker.com/thumbs/projects/repeat-after-me/slide/2small-1280x853-q85.jpg
+- Project page: https://studiomoniker.com/projects/repeat-after-me
+
 #### Passing and Jostling While Being Confined to a Small Apartment — Yvonne Rainer (2020)
 - Type: Score & instruction set · Substrate: Bodies & space · Mechanisms: Instruction & score, Rules & constraints
 - Idea: A 1963 task score, rewritten for a small apartment and handed to anyone reading the paper.
@@ -1323,6 +1334,16 @@ Works made by many people acting together under one rule: planting, walking, mov
 - What the collective did: Residents of more than 50 nationalities took part; the park now holds more than 100 objects from more than 50 countries. It was designed with BIG and Topotek1 and commissioned by the City of Copenhagen and Realdania.
 - Images: https://superflex.net/superfleximages/1240w_Superkilen_11_1607951589.jpg
 - Project page: https://superflex.net/works/superkilen
+
+#### Frequencies — Oscar Murillo (2013)
+- Type: Artwork · Substrate: Bodies & space · Mechanisms: Instruction & score, Open participation, Co-authorship & derivatives
+- Idea: Cover the desk with canvas and wait: what a class marks without being asked becomes a record of a place and a year.
+- What it is: A long-term project begun in 2013 in a few schools in Colombia, developed by Oscar Murillo with the political scientist Clara Dublanc and members of his family. Blank canvas is fixed to school desks and left there for months while students aged 10 to 16 draw and write on it; the canvases are then collected into one archive.
+- Protocol: The project sends raw canvas to a school with one requirement: it is fixed to the desks and stays there while lessons go on, for a term in Artangel's account and for six months or a year in others. Students may draw or write on it whatever they like. At the end the canvases are collected and added to the archive.
+- What the collective did: By 2021, according to Artangel, the project had reached 350 schools in more than 30 countries and gathered over 40,000 canvases. Students filled them with doodles and drawings, names of friends, sports teams and celebrities, hearts, logos and skulls. The whole archive was shown for the first time in the summer of 2021 in the sports hall of Cardinal Pole Catholic School in Hackney, Murillo's old school, in stacks, on tables and on screens; each week a guest, one week a group of the school's own students, chose 57 canvases for display. Murillo has also stitched archive canvases into paintings of his own, the Disrupted Frequencies series.
+- Video: https://www.youtube.com/watch?v=n3heQDbkZnM
+- Images: https://media.artangel.org.uk/images/2021f_20.width-1200.jpg https://media.artangel.org.uk/images/2021f_15_cropped.width-800.jpg https://media.artangel.org.uk/images/resize572a3757.width-800.jpg
+- Project page: https://www.artangel.org.uk/project/frequencies/
 
 #### Gramsci Monument — Thomas Hirschhorn (2013)
 - Type: Artwork · Substrate: Bodies & space · Mechanisms: Open participation, Time, decay & death, Market & exchange
@@ -1995,6 +2016,16 @@ Artworks that travel through the post and grow as each recipient adds to them an
 - What the collective did: Visitors have written letters at each venue, mostly to the dead; when the Fabric Workshop documented the work, Lee held about 15,000 unsent letters, a number that keeps growing, and he plans to release them on burning paper lanterns floated down a river.
 - Images: https://fabricworkshopandmuseum.org/wp-content/uploads/2018/06/Lee_Mingwei_004_LR.jpg
 - Project page: https://fabricworkshopandmuseum.org/?p=308
+
+#### Life Needs Internet — Jeroen van Loon (2010)
+- Type: Series & collection · Substrate: Text & paper · Mechanisms: Instruction & score, Open participation, Co-authorship & derivatives
+- Idea: Ask one question for fifteen years and accept only handwriting, the one medium that works with or without a connection.
+- What it is: A long-term archive of handwritten letters, begun in 2010, in which people around the world describe how the internet affects their daily life. Jeroen van Loon collects the letters on his travels and from anyone who chooses to write one, and every few years shows a selection with video portraits of the writers; by 2025 the archive held more than 1,400 letters.
+- Protocol: Each writer answers one question by hand, in their own language: how does the internet influence your daily life, and how do you feel about that? A letter is identified by the writer's name, age, place and occupation, and shown with an English translation. Taking part is free and needs no internet connection, and the 2025 installation includes a writing desk where visitors add their own account.
+- What the collective did: The writers range from a tribe member in West Papua, in a village where the internet was unknown, to an engineer in Singapore, a student from Afghanistan and a computer engineer from Cuba; letters added in 2022 from India, the United States, Venezuela, Zimbabwe and China dwell on the pandemic. The archive passed one thousand letters by 2022 and 1,400 by 2025. Van Loon made installations from it in 2012, 2017 and 2022, and in 2025 showed the fifteen-year archive at IDFA DocLab with 140 letters arranged in eight chapters.
+- Text: https://www.designboom.com/technology/jeroen-van-loon-life-needs-internet/ (designboom, 13 March 2012)
+- Images: https://jeroenvanloon.com/wp-content/uploads/2025/12/LNI_2010-2025_13-1.jpg https://jeroenvanloon.com/wp-content/uploads/2025/12/LNI_2010-2025_1.jpg https://jeroenvanloon.com/wp-content/uploads/2025/12/LNI_2010-2025_11.jpg
+- Project page: https://jeroenvanloon.com/life-needs-internet-2010-2025/
 
 ### Contracts, Currencies & Exchange
 
@@ -2674,6 +2705,28 @@ An assignment or task sent to a crowd; the collected responses are the work.
 - Project page: https://studiomoniker.com/projects/dance-tonite
 - Code: https://github.com/puckey/dance-tonite
 
+#### Sculpture Cam — Moniker (2018)
+- Type: Game & experiment · Substrate: Internet & platforms · Mechanisms: Instruction & score, Open participation, Co-authorship & derivatives
+- Idea: Give each visitor one outline to match, and the park's visitors become a single scanner that sees a sculpture from every side.
+- What it is: A web app for visitors to Yorkshire Sculpture Park, commissioned by the park in 2017 with The Space and online by August 2018. It shows the outline of a sculpture seen from one angle and asks the visitor to find that view and photograph it; the photographs of many visitors are joined into a turning animation of each sculpture.
+- Protocol: Ten sculptures in the park, among them works by Barbara Hepworth, Henry Moore and Sophie Ryder, are each divided into 120 silhouettes that together make a full turn. The app uses the phone's location to offer the visitor a sculpture nearby and shows one blank silhouette, which the visitor must match precisely with the camera. Each submitted photograph takes its place in that sculpture's 360-degree sequence.
+- What the collective did: The animations are made of pictures taken by different people with different phones, in different weather and light, and Moniker kept those differences visible instead of smoothing them out. After submitting a picture a visitor saw the sculpture turn through everyone's angles, and all the pictures were shown on a screen in the park's museum. A case study by Eurisy reports almost 3,000 users and more than 25,000 visits to the site.
+- Text: https://www.eurisy.eu/?p=1710 (Eurisy)
+- Video: https://studiomoniker.com/videos/direct/275273689.hd.mp4
+- Images: https://studiomoniker.com/thumbs/projects/a-social-game-in-the-park/sculpture_2-1280x720-q85.jpg https://studiomoniker.com/thumbs/projects/a-social-game-in-the-park/photo-1280x720-q85.png https://studiomoniker.com/thumbs/projects/a-social-game-in-the-park/large-two-forms_thumb-530x662-q85.png
+- Project page: https://studiomoniker.com/projects/a-social-game-in-the-park
+
+#### Neuhaus.world — Moniker (2019)
+- Type: Artwork · Substrate: Internet & platforms · Mechanisms: Open participation, Co-authorship & derivatives, Rules & constraints
+- Idea: Let every contribution last only until the next person replaces it, so the film is never finished and never anyone's.
+- What it is: A participatory music video for Lake of Pavement by the Rotterdam musician Jo Goes Hunting, launched on 24 April 2019 with Neuhaus, a temporary academy at Het Nieuwe Instituut. The video is a collage whose shapes are filled with photographs taken by its viewers, so it keeps changing for as long as people add to it.
+- Protocol: The scene is divided into shapes. A visitor takes a photograph for one shape; it stays in the video until someone else takes a new photograph for the same shape, which overwrites it. Anyone can add to the permanently changing public version, and a closed group can start a private version of its own.
+- What the collective did: The video relies entirely on outside contributions for its content and has no final state, since every photograph is temporary. Moniker documents a version photographed by fans of Jo Goes Hunting. The studio used the same technique for My Inner Wolf, a loop built from visitors' photographs about absence seizures.
+- Text: https://www.itsnicethat.com/news/studio-moniker-neuhaus-world-music-video-digital-240419 (It's Nice That, 24 April 2019)
+- Video: https://studiomoniker.com/videos/direct/340860647.hd.mp4
+- Images: https://studiomoniker.com/thumbs/projects/neuhaus/poster-1280x720-q85.jpg https://studiomoniker.com/thumbs/projects/neuhaus/development/thescene-1280x854-q85.png https://studiomoniker.com/thumbs/projects/neuhaus/campaign/billboard-1280x854-q85.jpg
+- Project page: https://studiomoniker.com/projects/neuhaus
+
 #### Remembering Network — Sarah Friend (2019)
 - Type: Artwork · Substrate: Internet & platforms · Mechanisms: Open participation, Circulation & passing on, Time, decay & death
 - Idea: A memorial that lasts only as long as many people keep copies of it.
@@ -2857,6 +2910,16 @@ Shared canvases, buttons and games where one simple rule meets a very large crow
 - What the collective did: Over one million accounts clicked, logging 1,008,316 presses. Users formed 'cults' around flair colours, from purple (pressed with most time left) to those who held out for red, until no one pressed on 5 June 2015.
 - Images: https://upload.wikimedia.org/wikipedia/en/3/31/The_Button_%28Reddit%29.gif
 - Project page: https://en.wikipedia.org/wiki/The_Button_(Reddit)
+
+#### Puff Up Club — Moniker (2016)
+- Type: Artwork · Substrate: Internet & platforms · Mechanisms: Open participation, Rules & constraints
+- Idea: Let one click do almost nothing, so that only a crowd clicking at the same moment can change something in the real world.
+- What it is: An online installation made for the exhibition Alexander Calder & Fischli/Weiss at the Fondation Beyeler in Riehen/Basel in 2016. Visitors to puffup.club pressed a button to blow air into a real balloon in Moniker's Amsterdam studio and watched it swell, and in the end burst, on a live video stream.
+- Protocol: Anyone on the site could press the 'puff' button. The balloon inflated only when enough people puffed at the same time, so visitors had to team up, and the live feed showed the result. Each balloon needed more puffs than the one before; Moniker's documentation counts 18 levels. The site stayed live until 17 June 2016.
+- What the collective did: Moniker's figures: the first three levels took only 33 minutes; at level 6 the crowd reached almost 100,000 puffs per minute; level 10 alone took 8 million puffs from 40,711 people. In total 180,310 'puffers' delivered 41 million puffs. As the studio put it, only a few people would be there to witness the final moment of each balloon.
+- Text: https://www.itsnicethat.com/news/puff-up-club-moniker-310516 (It's Nice That, 31 May 2016)
+- Images: https://studiomoniker.com/thumbs/projects/puff-up-club/states/installation-1280x848-q85.jpg https://studiomoniker.com/thumbs/projects/puff-up-club/levels/level10-1280x500-q85.jpg https://studiomoniker.com/thumbs/projects/puff-up-club/levels/level18-1280x500-q85.jpg
+- Project page: https://studiomoniker.com/projects/puff-up-club
 
 #### Critical Mass — Jonas Lund (2017)
 - Type: Game & experiment · Substrate: Internet & platforms · Mechanisms: Open participation, Voting & governance, Rules & constraints
@@ -3574,6 +3637,16 @@ Contracts that change what owning means: always for sale, must be passed on, die
 - Project page: https://terra0.medium.com/two-degrees-nft-5af1263bfcc
 - Contract: https://etherscan.io/address/0xabf5c7c066a48a06524438f6f51bdceb6e670dad
 
+#### Receipt — 0xhaiku (2022)
+- Type: Series & collection · Substrate: Ethereum & L2s · Mechanisms: Market & exchange, Circulation & passing on, Rules & constraints
+- Idea: Make the payment the drawing and the provenance the paper: the work is the record of who paid what and passed it on.
+- What it is: An open series of on-chain receipts on Ethereum, open for minting since 16 December 2022. The collector types any amount into a mint machine; the amount paid determines the image, and each later transfer of the token adds to what is printed on it.
+- Protocol: Anyone may mint by paying any amount from 0.0001 ETH, to four decimal places; the contract draws the receipt on-chain as an SVG from that amount. Only one token can exist at each price, so a collector has to find an amount nobody has used. When a token is sent to someone else its receipt grows longer, listing up to the 100 most recent records, so earlier holders stay on it after they pass it on.
+- What the collective did: Collectors have minted 542 receipts, each at a different price, now held by 297 addresses (Etherscan, 20 December 2026). 0xhaiku calls the work a memorial service for the receipts he saw thrown away at the supermarket and describes the transaction itself as the collector's participation in the art. According to the artist, Fingerprints DAO acquired Receipt in 2024; his site still lists the mint as open.
+- Images: https://0xhaiku.com/receipt-og.jpg
+- Project page: https://0xhaiku.com/receipt
+- Contract: https://etherscan.io/address/0xED42155a89A7495c4D66Ab1D88a48c6186C40846
+
 #### Wildcards — Sarah Friend (2022)
 - Type: Series & collection · Substrate: Ethereum & L2s · Mechanisms: Rules & constraints, Open participation, Contract & certificate
 - Idea: Lock a token's liquidity to another group's cooperation.
@@ -3613,6 +3686,17 @@ Contracts that change what owning means: always for sale, must be passed on, die
 - Images: https://pbs.twimg.com/media/FzLqIfPWYAAtqQn?format=jpg&name=large
 - Project page: https://reapersgambit.com/
 - Contract: https://etherscan.io/address/0x2C91D908E9fab2dD2441532a04182d791e590f2d
+
+#### Still Remember — 0xhaiku (2023)
+- Type: Series & collection · Substrate: Ethereum & L2s · Mechanisms: Time, decay & death, Circulation & passing on, Open participation
+- Idea: Charge a memory instead of money, then let the picture rot unless its holders keep handing it on.
+- What it is: A 'relational art' contract on Ethereum built around a photograph of a happy moment the artist spent at a beach, stored on-chain as a JPEG. For twelve days in June 2023 anyone could mint the snapshot by attaching emojis that stand for a happy memory of their own; the image then decays unless the token keeps moving.
+- Protocol: To mint, a transaction must carry 'memory fragments', emojis chosen by the collector; the price is that memory plus gas. The token's image corrupts gradually over 180 days after a mint or a transfer, in a pattern derived from the hash of the emojis. Transferring the token returns it to its initial state and the decay starts again. A token that is not transferred for 1,095 days can no longer be repaired.
+- What the collective did: 343 tokens were minted before the open edition closed on 26 June 2023, and 231 addresses hold them (Etherscan, 20 December 2026). Each minter gave a private memory in exchange for a piece of the artist's, an exchange 0xhaiku calls a ceremony and part of the work. Holders then had to decide whether to keep moving their tokens: under the rule, any token left untouched since the mint passed its three-year limit in June 2026. The work was a finalist for the Lumen Prize Futures Award in 2024.
+- Text: https://lumenprize.com/futures-award-finalists-2024/0xhaiku (The Lumen Prize, Futures Award finalists 2024)
+- Images: https://0xhaiku.com/sr/og.png https://static1.squarespace.com/static/65e7176a61627736e02f6c4a/66b0cb36508cbe041e49f511/66b0f63d0c70621367370f9e/1722873525658/Still+Remember+0xhaiku+1.png?format=1500w
+- Project page: https://0xhaiku.com/sr
+- Contract: https://etherscan.io/address/0xA28c917Ee42024106fca357769fbC1A7Af2835Fa
 
 #### Viper 사랑해 — Billy Rennekamp, Joon Yeon Park (2023)
 - Type: Series & collection · Substrate: Ethereum & L2s · Mechanisms: Circulation & passing on, Time, decay & death, Contract & certificate
@@ -5616,13 +5700,13 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Rhea Myers** (17) — Artist, writer and hacker. Artist, hacker and writer who has made blockchain artworks since 2011, including early smart-contract works and conceptual pieces about value and ownership. https://rhea.art/
 - **Jonas Lund** (14) — Artist. Swedish artist (born 1984) who makes systems, contracts and games about power, optimisation and the art market, from GPS-tracked paintings to a token that lets shareholders vote on his career. https://jonaslund.com
 - **Jack Butcher** (12) — Conceptual artist, founder of Visualize Value. Artist and founder of Visualize Value, known for works built from simple signs (a checkmark, a receipt, a trademark symbol). Since 2023 he has made editions whose images and supply are changed by collectors, often with developer Jalil Wahdatehagh. https://jack.art
+- **Moniker** (12) — Interactive design studio. Interactive design studio founded in Amsterdam in 2012 by Luna Maurer, Roel Wouters and Jonathan Puckey, who left in 2016. It worked across websites, print, video, installation and performance until Maurer and Wouters closed it in 2023. https://studiomoniker.com
 - **Mat Dryhurst** (11) — Artist, musician and researcher. Artist and researcher who works with Holly Herndon on AI and voice projects such as Holly+, and co-founded Spawning, which builds consent tools for AI training data.
 - **Sol LeWitt** (11) — Conceptual artist. American artist (1928–2007) and a founder of conceptual art. From 1968 he made about 1,350 wall drawings that exist as written instructions and diagrams, drawn on the wall by other people. https://www.cahiersdartinstitute.org/catalogues/sol-lewitt-wall-drawings/description
 - **Holly Herndon** (10) — Composer and artist. American composer and artist based in Berlin, with a PhD from Stanford's CCRMA. With Mat Dryhurst she makes works about AI, voice and collective training data, including PROTO, Holly+, xhairymutantx and The Call. https://holly.plus
 - **Sarah Friend** (10) — Artist, researcher and software developer. Canadian artist and software developer based in Berlin whose work explores games, economics and the self through emerging technology. She has built blockchain games and contract artworks since 2017. https://isthisa.com
 - **Yoko Ono** (9) — Artist, musician and peace activist. Japanese-American artist (born 1933) active in the New York and Tokyo avant-garde from the late 1950s and close to Fluxus. Her instruction pieces, performances and participatory installations ask the audience to complete the work. https://imaginepeace.com
 - **Figure31 (Loucas Braconnier)** (8) — Artist working with photography and blockchain. Montreal artist born in the late 1990s and trained in visual and media arts at UQAM, who has released a long run of contract-based works on Ethereum and other chains since 2021. https://figure31.com
-- **Moniker** (8) — Interactive design studio. Interactive design studio founded in Amsterdam in 2012 by Luna Maurer, Roel Wouters and Jonathan Puckey, who left in 2016. It worked across websites, print, video, installation and performance until Maurer and Wouters closed it in 2023. https://studiomoniker.com
 - **Pak** (8) — Anonymous digital artist and system designer. Anonymous digital creator who also built the image-curating bot Archillect (2014). Between 2020 and 2022 Pak released a run of sales and contracts on Nifty Gateway, Sotheby's and their own sites: open editions, the ASH burn token, Lost Poets, Merge and Censored.
 - **terra0** (8) — Art and research group (Paul Seidler, Paul Kolling, Max Hampshire). Group founded in 2015/16 by Paul Seidler and Paul Kolling in Joachim Sauter's New Media class at the Berlin University of the Arts, joined by Max Hampshire. It builds smart contracts, sensors and legal structures that let forests and plants act as economic agents. https://terra0.org
 - **Allan Kaprow** (7) — Artist and teacher. American artist (1927–2006) who coined the term 'happening' in 1959 and later moved to small, scored 'activities' for pairs and groups.
@@ -5652,6 +5736,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Marina Abramović** (4) — Performance artist. Serbian-born performance artist working since the early 1970s with endurance, the body and the relation between performer and audience.
 - **OMSK Social Club** (4) — Artist collective. Collective that since 2017 has developed Real Game Play, a method of collective immersion and speculative world-building drawn from live-action role play; its works have been shown at Gropius Bau, HKW and HEK Basel, and it co-curated the 7th Athens Biennale in 2021. https://omsksocial.club/
 - **Ruth Catlow** (4) — Artist, curator and co-founder of Furtherfield. British artist and curator, co-founder and co-artistic director of Furtherfield, and a leading researcher of blockchain, DAOs and the arts. https://ruthcatlow.net/
+- **0xhaiku** (3) — Artist and former software developer. 0xhaiku is an artist who, after working as a software developer, began examining what art can be in Web3; his stated research themes are 'open system art' and 'relational art in Web3'. His work Receipt was acquired by Fingerprints DAO in 2024. https://0xhaiku.com/
 - **Agnieszka Kurant** (3) — Conceptual artist. Artist born in Łódź, Poland, in 1978, who works with systems, sculpture and film at the meeting point of art, science and technology. She was artist in residence at MIT's Center for Art, Science & Technology (2016–18) and was commissioned in 2015 to make a project for the façade of the Solomon R. Guggenheim Museum, New York.
 - **Alison Knowles** (3) — Artist and composer. American artist (born 1933), a founding member of Fluxus, who made event scores, artist's books and sound works built from everyday materials such as food and beans.
 - **Ant Hampton** (3) — Artist, writer and performance maker. Ant Hampton makes performances in which the audience carry out the piece themselves by following recorded instructions, a format he calls Autoteatro; The Quiet Volume, written with Tim Etchells, is one of them. He also publishes Time Based Editions, artist's books that are read to a synchronised soundtrack, alone or in a room with others. https://www.anthampton.com/
@@ -5711,6 +5796,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Neal Agarwal** (2) — Programmer and browser-game designer. American programmer and game designer (born 1998) who has run the site neal.fun since 2017, known for browser games such as The Password Game and Infinite Craft. https://neal.fun/
 - **Nina Runa Essendrop** (2) — Larp designer. Danish live-action role-play designer from the Nordic larp community, with a background in theatre, dance and performance studies; her larps focus on movement, the senses and the meaning of physical action. http://www.ninaessendrop.com/
 - **Olafur Eliasson** (2) — Artist. Danish-Icelandic artist (born 1967) who founded Studio Olafur Eliasson in Berlin in 1995 and makes installations with light, water, air temperature and public participation. https://olafureliasson.net
+- **Oscar Murillo** (2) — Artist. Colombian artist (born 1986) working in painting, installation and performance, often with communities and collaborators; joint recipient of the 2019 Turner Prize.
 - **Penny Rafferty** (2) — Writer and researcher. Writer and researcher working on art, blockchain and DAOs, and co-editor of Radical Friends with Ruth Catlow.
 - **Peter Bauman** (2) — Editor and writer. Editor in chief of Le Random, a digital-art collection and publication, who also writes under the name Monk Antony and interviews artists about protocol art and worldbuilding. https://lerandom.art/
 - **Reddit** (2) — Social platform and publisher of the r/place editions. Online community platform organised into subreddits. Its staff restaged Josh Wardle's Place in 2022 and 2023 with larger canvases and new rules. https://www.reddit.com/
@@ -5725,7 +5811,6 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Walter De Maria** (2) — Sculptor and land artist. American artist (1935–2013) known for minimalist sculpture and land art such as The Lightning Field (1977); around 1960 he wrote text scores and the essay 'Meaningless Work' for La Monte Young's Anthology.
 - **Yvonne Rainer** (2) — Choreographer and filmmaker. American choreographer and filmmaker (born 1934), a founder of Judson Dance Theater, whose 1960s dances used ordinary movements, tasks and untrained performers.
 - **!Mediengruppe Bitnik** (1) — Artist duo. Art group founded in 2003 by Carmen Weisskopf and Domagoj Smoljo, whose work deals with the internet and how it changes physical space, for example by posting a parcel with a camera to Julian Assange in the Ecuadorian embassy (2013). https://wwwwwwwwwwwwwwwwwwwwww.bitnik.org/
-- **0xhaiku** (1) — Artist and former software developer. 0xhaiku is an artist who, after working as a software developer, began examining what art can be in Web3; his stated research themes are 'open system art' and 'relational art in Web3'. His work Receipt was acquired by Fingerprints DAO in 2024. https://0xhaiku.com/
 - **Aaron Wright** (1) — Legal scholar. American law professor at Cardozo School of Law, where he directs the Tech Startup Clinic, and co-author of Blockchain and the Law.
 - **Aaron Z. Lewis** (1) — Writer and designer. Researcher in the inaugural 2023 Summer of Protocols cohort. He researched monastic memory practices. https://aaronzlewis.com/
 - **Agnes Cameron** (1) — Designer and builder of software and hardware. Agnes Cameron designs, builds and maintains software and hardware, with a specific interest in collective knowledge and infrastructural systems. She works as a specialist technician at UAL's Creative Computing Institute and was a founding member of the research studio Foreign Objects. https://agnescameron.info/
@@ -5815,6 +5900,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Janet Echelman** (1) — Sculptor. American sculptor known for monumental suspended net sculptures installed over cities. https://www.echelman.com/
 - **Janna Tay** (1) — Writer. Researcher in the inaugural 2023 Summer of Protocols cohort. https://janna.netlify.app/
 - **Jennifer McCoy** (1) — Artist and professor of art. Artist who works as a duo with Kevin McCoy on interactive media, film, performance and installation, and teaches art at Brooklyn College. The pair received a Creative Capital award in 2002 and a Guggenheim Fellowship in 2011.
+- **Jeroen van Loon** (1) — Artist. Dutch artist, born in 1985 in 's-Hertogenbosch, who researches digital culture through the lens of ephemerality and permanence. His work has been shown at Centre Pompidou, transmediale and IDFA DocLab. https://jeroenvanloon.com/
 - **Jiordi Rosales** (1) — Artist and researcher. Grantee of the 2024 Summer of Protocols programme. https://www.instagram.com/jiordi.rosales/
 - **Joe Looney** (1) — Developer. Developer in the Counterparty community who built the Rare Pepe Wallet, derived from his BTCPAY Market, to collect, display and trade Rare Pepes.
 - **John Baldessari** (1) — Artist. American conceptual artist (1931–2020) who used photographs, text and hired makers to question authorship in painting.
@@ -5874,7 +5960,6 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Olia Lialina** (1) — Net artist and theorist. Russian net artist and theorist, born 1971 in Moscow, a pioneer of 1990s net.art who teaches at Merz Akademie in Stuttgart and co-runs the One Terabyte of Kilobyte Age archive. https://art.teleportacia.org/
 - **Olivia Steiert** (1) — Researcher. Researcher in the inaugural 2023 Summer of Protocols cohort. https://www.linkedin.com/in/olivia-steiert/
 - **Ontroerend Goed** (1) — Theatre company. Flemish theatre company based in Ghent; its piece Handle with Care was conceived by Alexander Devriendt, Karolien De Bleser, Samir Veen, Leonore Spee and Charlotte De Bruyne. https://ontroerendgoed.be/
-- **Oscar Murillo** (1) — Artist. Colombian artist (born 1986) working in painting, installation and performance, often with communities and collaborators; joint recipient of the 2019 Turner Prize.
 - **Pablo Helguera** (1) — Artist and educator. Artist, performer, writer and educator; director of adult and academic programs at the Museum of Modern Art in New York from 2007 to 2020.
 - **Paul Ramírez Jonas** (1) — Artist. Artist born in California and raised in Honduras whose public works use civic rituals such as keys, oaths and public speech as materials.
 - **Paul Seidler** (1) — Artist and developer. German artist and developer, co-founder of the collective terra0, who writes smart contracts and onchain games and also works on his own projects such as Real Abstraction (A Line Made by Proofs). https://plsdlr.net/
