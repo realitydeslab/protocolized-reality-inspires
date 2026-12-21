@@ -61,6 +61,7 @@ Open this folder in [Claude Code](https://claude.com/claude-code) and run:
 | `python3 tools/build_data.py [--recheck]` | Merge batches, verify every link, write `data/entries.*`, catalogs and `llms.txt`; warns about works removed since the last build |
 | `python3 tools/prerender.py` | Rewrite the static catalogue and JSON-LD in `index.html`, `sitemap.xml`, `llms.txt` and `llms-full.txt` from `data/entries.json` (build_data.py runs it) |
 | `python3 tools/make_icons.py` | Redraw the share image `assets/og-image.png` and the icons (only when the headline or colours change) |
+| `python3 tools/indexnow.py` | Optional, after publishing: send the live sitemap's URLs to Bing, Yandex, Seznam and Naver via IndexNow (key file `3270cca7e9ed6df965bbdca2cbdec689.txt` at the root) |
 | `python3 tools/audit_titles.py` | List same-title works across batches (possible duplicates) |
 | `tools/publish.sh "<message>"` | Validate all, rebuild, refuse on errors or unexpected removals, commit and push |
 
