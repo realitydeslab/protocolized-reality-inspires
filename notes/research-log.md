@@ -73,3 +73,11 @@ Amber's raw words about this project, verbatim, newest at the bottom (append onl
 - Newly found homes: New Time Machines → protocolized.io "Four Doors" (its memory protocol); Protocol Worlds → protocol-institute.org Edge Esmeralda Workshop 2024; SoP24 case studies → protocolized.io case files; SoP "about" and SoP25 fellows → the Summer of Protocols program page on protocol-institute.org.
 - Not on either site: the seven SoP24 PILL projects (Meet me on the deep net, Renotations, Protocol with uncommunicables, On-chain Data Sculpture, Micronaut Odyssey, Farflora, fresh-off-the-boat), the 2024 protocol exhibition page and all cover images. These stay on archive.org snapshots; protocol-institute.org itself links its Summer of Protocols entry to an archive.org snapshot of the old site.
 - Result: 62 of 107 dead links now point to protocolized.io or protocol-institute.org; 45 (mostly cover images) to archive.org.
+
+## 2026-12-21 time unknown SAST · Claude Code session (repo chat)
+
+> 发布了么？
+
+- Answering: my question whether to push Protocol Watch, Highlights and the link fix
+- Logged by: Claude Code (Opus 5.5), route: direct
+- Action taken: answered that nothing is pushed yet (2 commits local); waiting for an explicit go.
