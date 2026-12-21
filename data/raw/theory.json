@@ -1366,10 +1366,10 @@
         "Protocolized"
       ],
       "images": [
-        "https://summerofprotocols.com/wp-content/uploads/2024/03/SoP24-Hero-scaled.webp"
+        "https://web.archive.org/web/20260921071536id_/https://summerofprotocols.com/wp-content/uploads/2024/03/SoP24-Hero-scaled.webp"
       ],
       "paper": {
-        "url": "https://summerofprotocols.com/about",
+        "url": "https://protocol-institute.org/programs/program/?slug=summer-of-protocols",
         "venue": "Summer of Protocols / Ethereum Foundation",
         "title": "About Summer of Protocols"
       },
@@ -1407,14 +1407,14 @@
         "protocol theory"
       ],
       "images": [
-        "https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_intricate_flowchart_where_symbols_morph_and_transform_1cccf476-f315-4f8f-881a-dd323482c3b4-jpg.webp"
+        "https://web.archive.org/web/20260702052132id_/https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_intricate_flowchart_where_symbols_morph_and_transform_1cccf476-f315-4f8f-881a-dd323482c3b4-jpg.webp"
       ],
       "paper": {
-        "url": "https://summerofprotocols.com/wp-content/uploads/2024/03/The-Unreasonable-Sufficiency-of-Protocols.pdf",
+        "url": "https://files.protocolized.io/The-Unreasonable-Sufficiency-of-Protocols.pdf",
         "venue": "Summer of Protocols, 2023 (revised 2024)",
         "title": "The Unreasonable Sufficiency of Protocols"
       },
-      "source_url": "https://summerofprotocols.com/the-unreasonable-sufficiency-of-protocols-web"
+      "source_url": "https://protocolized.io/resources/the-unreasonable-sufficiency-of-protocols"
     },
     {
       "id": "jacob-horne--hyperstructures",

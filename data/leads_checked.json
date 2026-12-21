@@ -1946,7 +1946,7 @@
  {
   "name": "The Swarm Effect: China's 2022 Covid Protests (anonymous, SoP23)",
   "why": "Case study of protest coordination and state counter-tactics, not of art or authored participation; anonymous author.",
-  "link": "https://summerofprotocols.com/research/the-swarm-effect",
+  "link": "https://protocolized.io/resources/the-swarm-effect-chinas-2022-covid-protests",
   "found_via": "summer-of-protocols",
   "status": "off_topic",
   "batch": "pass3-leads-theory-sop"
@@ -1954,7 +1954,7 @@
  {
   "name": "Laura Sinisterra, Virtual Structures (SoP23)",
   "why": "Solo set of isometric drawings about the unstated rules of architecture; no protocol for others and not a text about protocol art.",
-  "link": "https://summerofprotocols.com/research/virtual-structures",
+  "link": "https://protocolized.io/resources/virtual-structures",
   "found_via": "summer-of-protocols",
   "status": "off_topic",
   "batch": "pass3-leads-theory-sop"
@@ -1962,7 +1962,7 @@
  {
   "name": "Protocolized (SoP science-fiction magazine) and Protocolized Anthology",
   "why": "Added as protocol-institute--protocolized (magazine, contests and announced anthology in one entry).",
-  "link": "https://summerofprotocols.com/protocolized-anthology",
+  "link": "https://protocolized.io/books",
   "found_via": "summer-of-protocols",
   "status": "covered",
   "batch": "pass3-leads-theory-sop"
@@ -1970,7 +1970,7 @@
  {
   "name": "SoP24 PILL fiction: The Caucus (Randy Lubin), Below the API (Stephen Bailey), Memories of Us (Will Abramson), Terminal Highway (Sachin Benny), Technium Underground (Kay Yu)",
   "why": "Short stories about protocols, not participatory works; protocol fiction is represented by protocol-institute--protocolized.",
-  "link": "https://summerofprotocols.com/protocol-exhibition",
+  "link": "https://web.archive.org/web/20260818030538/https://summerofprotocols.com/protocol-exhibition",
   "found_via": "summer-of-protocols",
   "status": "off_topic",
   "batch": "pass3-leads-theory-sop"
@@ -1978,7 +1978,7 @@
  {
   "name": "Sevenfloor (Xiaoting Tan), Farflora (SoP24)",
   "why": "An AI agent turns Farcaster activity data into generative NFT flowers; people are a data source, not addressed by rules; no release or collector rules found and the artist's site does not resolve.",
-  "link": "https://summerofprotocols.com/pills/farflora-ai-agent-regenerating-natural-garden-protocol",
+  "link": "https://web.archive.org/web/20260711134851/https://summerofprotocols.com/pills/farflora-ai-agent-regenerating-natural-garden-protocol",
   "found_via": "summer-of-protocols",
   "status": "off_topic",
   "batch": "pass3-leads-theory-sop"
@@ -1986,7 +1986,7 @@
  {
   "name": "Guo Liu, A Pattern Language for Digital Spaces; Chenoe Hart, FutureRack; Willie Fineberg, protocol.guide (SoP24)",
   "why": "Explanatory graphics and an explainer mini-site about protocols (pattern language, the 19-inch rack standard, a curated protocol list); not protocols carried out by a group.",
-  "link": "https://summerofprotocols.com/protocol-exhibition",
+  "link": "https://web.archive.org/web/20260818030538/https://summerofprotocols.com/protocol-exhibition",
   "found_via": "summer-of-protocols",
   "status": "off_topic",
   "batch": "pass3-leads-theory-sop"
@@ -1994,7 +1994,7 @@
  {
   "name": "SoP24 case studies: E2EE in ActivityPub (Evan Prodromou, Tom Coates); ARC Regenerative Communities (Kaliya Young, Day Waterbury); Shoreline Adaptations",
   "why": "Engineering and governance case studies without an artistic author or a text on protocol art.",
-  "link": "https://summerofprotocols.com/case-studies",
+  "link": "https://protocolized.io/resources/end-to-end-encryption-in-activitypub-case-file",
   "found_via": "summer-of-protocols",
   "status": "off_topic",
   "batch": "pass3-leads-theory-sop"
@@ -2002,7 +2002,7 @@
  {
   "name": "SoP25 fellows (Primavera De Filippi, Chen Qiufan, Vaughn Tan, Eric Alston, Andrés Monroy-Hernández, Felix Beer, Helena Rong…)",
   "why": "De Filippi and Beer's lectures added as primavera-de-filippi--protocol-art-lectures; the other fellows' 2025 Protocol School lectures (trust, strategy, governance, storytelling, cyber-physical systems) are not about protocol art.",
-  "link": "https://summerofprotocols.com/fellows",
+  "link": "https://protocol-institute.org/programs/program/?slug=summer-of-protocols",
   "found_via": "summer-of-protocols",
   "status": "covered",
   "batch": "pass3-leads-theory-sop"
@@ -3378,7 +3378,7 @@
  {
   "name": "Wendi Yan, Micronaut Odyssey (SoP24)",
   "why": "Animation of speculative xenobots as 'feral protocols'; no participatory rule.",
-  "link": "https://summerofprotocols.com/pills/micronaut-odyssey",
+  "link": "https://web.archive.org/web/20260904194756/https://summerofprotocols.com/pills/micronaut-odyssey",
   "found_via": "summer-of-protocols",
   "status": "off_topic",
   "batch": "summer-of-protocols"
@@ -3386,7 +3386,7 @@
  {
   "name": "Bridge Atlas (podcast series with Christine Kim)",
   "why": "Series on Ethereum stewardship; not an artwork.",
-  "link": "https://summerofprotocols.com/bridge-atlas",
+  "link": "https://protocolized.io/resources/bridge-atlas-ep-1-entry-points",
   "found_via": "summer-of-protocols",
   "status": "off_topic",
   "batch": "summer-of-protocols"

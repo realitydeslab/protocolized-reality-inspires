@@ -3293,7 +3293,7 @@
      "author": "Venkatesh Rao, Tim Beiko, Danny Ryan, Josh Stark, Trent Van Epps, Bastian Aue",
      "year": 2023,
      "kind": "essay",
-     "url": "https://web.archive.org/web/20260117004221/https://summerofprotocols.com/the-unreasonable-sufficiency-of-protocols-web",
+     "url": "https://protocolized.io/resources/the-unreasonable-sufficiency-of-protocols",
      "note": {
       "en": "Ethereum-informed essay on why simple protocols coordinate so much, with blockchains as a case.",
       "zh": "由以太坊研究者参与的文章，探讨为何简单协议能协调如此多事务，以区块链为例。"
@@ -3689,7 +3689,7 @@
      "author": "David Lang",
      "year": 2023,
      "kind": "essay",
-     "url": "https://web.archive.org/web/20260207004355/https://summerofprotocols.com/research/standards-make-the-world",
+     "url": "https://protocolized.io/resources/summer-of-protocols-research-lang",
      "note": {
       "en": "History and guidebook for making disruptive standards, told through the Bristlemouth connector.",
       "zh": "以 Bristlemouth 连接器为线索的标准史与制定指南。"
@@ -3722,7 +3722,7 @@
      "author": "Venkatesh Rao et al.",
      "year": 2023,
      "kind": "essay",
-     "url": "https://web.archive.org/web/20260117004221/https://summerofprotocols.com/the-unreasonable-sufficiency-of-protocols-web",
+     "url": "https://protocolized.io/resources/the-unreasonable-sufficiency-of-protocols",
      "note": {
       "en": "Why protocols, including internet standards, coordinate so much with so little authority.",
       "zh": "为什么包括互联网标准在内的协议能以极少权威协调如此多事务。"

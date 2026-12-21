@@ -526,3 +526,28 @@ a.chip { text-decoration: none; }
   .wp__pc { grid-template-columns: 1fr; }
 }
 .wdom__jump .chip { white-space: normal; max-width: 100%; text-align: left; }
+
+/* ---------- Highlights ---------- */
+.hl__strip { margin-bottom: 34px; }
+.hl__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; margin: 0 0 16px; }
+.hl { display: flex; flex-direction: column; text-align: left; background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 0; overflow: hidden; color: var(--ink); cursor: pointer; transition: border-color .15s; }
+.hl:hover { border-color: var(--accent); }
+.hl__media { display: block; aspect-ratio: 16 / 10; background: var(--bg-2); overflow: hidden; }
+.hl__media img, .hl__media video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hl__media .ph { height: 100%; }
+.hl__body { display: flex; flex-direction: column; gap: 6px; padding: 14px 16px 16px; flex: 1; }
+.hl--text { background: color-mix(in srgb, var(--accent) 7%, var(--card)); }
+.hl--text .hl__body { padding-top: 16px; }
+.hl__tag { align-self: flex-start; font-size: 10px; text-transform: uppercase; letter-spacing: .06em; padding: 2px 7px; border-radius: 3px; border: 1px solid var(--line); color: var(--muted); }
+.hl__tag--new { color: var(--accent-text); border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); }
+.hl__tag--fun { color: #d9883f; border-color: color-mix(in srgb, #d9883f 55%, var(--line)); }
+.hl__tag--discovery { color: #3fa576; border-color: color-mix(in srgb, #3fa576 55%, var(--line)); }
+.hl__kicker { font-size: 11px; color: var(--muted); }
+.hl__title { font: 400 20px/1.2 var(--serif); letter-spacing: -.01em; }
+.hl__why { font-size: 13px; line-height: 1.55; color: var(--muted); }
+.hl__face { position: relative; display: flex; align-items: center; justify-content: center; background: color-mix(in srgb, var(--accent) 14%, var(--bg-2)); }
+.hl__big { font: 400 clamp(28px, 3.4vw, 46px)/1 var(--serif); letter-spacing: -.02em; color: var(--accent-text); padding: 0 16px; text-align: center; }
+.hl__axis { position: absolute; left: 18px; right: 18px; bottom: 18px; height: 1px; background: color-mix(in srgb, var(--accent) 40%, transparent); }
+.hl__axis i { position: absolute; top: -3px; width: 7px; height: 7px; margin-left: -3.5px; border-radius: 50%; background: color-mix(in srgb, var(--accent) 45%, var(--bg-2)); }
+.hl__axis i.on { background: var(--accent); width: 11px; height: 11px; top: -5px; margin-left: -5.5px; }
+.hl--text { background: var(--card); }

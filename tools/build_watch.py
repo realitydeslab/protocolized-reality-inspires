@@ -166,6 +166,30 @@ def md(sectors, domains, lang):
     return "".join(out)
 
 
+def load_highlights(domains, work_ids) -> list:
+    """data/highlights.json: curated items for the Highlights tab and the Atlas strip. Unknown ids stop the build."""
+    f = ROOT / "data" / "highlights.json"
+    if not f.exists():
+        return []
+    items = json.loads(f.read_text())["items"]
+    protos = {d["id"]: {q["id"] for q in d["protocols"]} for d in domains}
+    bad = []
+    for h in items:
+        if h.get("tag") not in ("new", "fun", "discovery"):
+            bad.append(f"{h}: tag must be new, fun or discovery")
+        if h["type"] == "work" and h["id"] not in work_ids:
+            bad.append(f"unknown gallery work {h['id']}")
+        elif h["type"] == "domain" and h["id"] not in protos:
+            bad.append(f"unknown domain {h['id']}")
+        elif h["type"] == "protocol" and h.get("protocol") not in protos.get(h.get("domain"), set()):
+            bad.append(f"unknown protocol {h.get('domain')}#{h.get('protocol')}")
+        if h.get("why"):
+            bi(h["why"], f"highlight {h.get('id') or h.get('protocol')}.why", bad)
+    if bad:
+        sys.exit("✗ highlights: " + "; ".join(bad))
+    return items
+
+
 def main() -> None:
     if "-h" in sys.argv or "--help" in sys.argv:
         print(__doc__)
@@ -191,9 +215,10 @@ def main() -> None:
     for d in domains:
         d["protocols"].sort(key=lambda q: q["year"])
     present = {d["id"] for d in domains}
+    highlights = load_highlights(domains, work_ids)
     data = {"generated": date.today().isoformat(),
             "sectors": [{"id": s["id"], "name": s["name"], "domains": [x["id"] for x in s["domains"] if x["id"] in present]} for s in sectors["sectors"]],
-            "domains": domains}
+            "domains": domains, "highlights": highlights}
     (ROOT / "data" / "watch.js").write_text("window.PROTO_WATCH = " + json.dumps(data, ensure_ascii=False) + ";\n")
     (ROOT / "watch.md").write_text(md(sectors, domains, "en"))
     (ROOT / "watch.zh.md").write_text(md(sectors, domains, "zh"))

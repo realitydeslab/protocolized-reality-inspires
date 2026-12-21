@@ -92,7 +92,7 @@
 
 延伸阅读:
 
-- [Dangerous Dating Protocols](https://web.archive.org/web/20241006042951/https://summerofprotocols.com/wp-content/uploads/2024/04/Dangerous-Dating-Protocols-Shreeda-Segan.pdf), Shreeda Segan 2024: 把约会看作“探索与利用”的权衡问题，认为滑动式应用形成了失灵的“协议垄断”：靠流动性取胜，却辜负了用户。
+- [Dangerous Dating Protocols](https://files.protocolized.io/Dangerous-Dating-Protocols-Shreeda-Segan.pdf), Shreeda Segan 2024: 把约会看作“探索与利用”的权衡问题，认为滑动式应用形成了失灵的“协议垄断”：靠流动性取胜，却辜负了用户。
 - [Labor of Love: The Invention of Dating](https://archive.org/details/laborofloveinven0000weig), Moira Weigel 2016: 关于约会如何成为一种市场的最佳文化史，从二十世纪初的女店员写到 Tinder，揭示每种协议如何随劳动与经济变化。
 - [From Front Porch to Back Seat: Courtship in Twentieth-Century America](https://archive.org/details/fromfrontporchto00bail), Beth L. Bailey 1988: 经典著作，讲述从登门拜访到约会再到固定交往的转变，以及金钱和汽车如何改变了求爱中的权力关系。
 - [Disintermediating your friends: How online dating in the United States displaces other ways of meeting](https://pmc.ncbi.nlm.nih.gov/articles/PMC6731751/), Michael J. Rosenfeld, Reuben J. Thomas, Sonia Hausen 2019: 调查数据显示，网上相识已成为美国异性伴侣最主要的相遇方式（2017 年占 39%），取代了亲友这一传统中间人。
@@ -1034,7 +1034,7 @@
 - [Voting Methods](https://plato.stanford.edu/entries/voting-methods/), Eric Pacuit 2011: 斯坦福哲学百科全书词条，系统梳理主要投票规则、其悖论以及比较它们的定理。
 - [Gaming the Vote: Why Elections Aren't Fair (and What We Can Do About It)](https://en.wikipedia.org/wiki/William_Poundstone), William Poundstone 2008: 通俗讲述相对多数制、博尔达、孔多塞、阿罗定理和评分投票的历史，以真实的搅局选举为例（书目见作者页面）。
 - [Electoral System Design: The New International IDEA Handbook](https://www.idea.int/publications/catalogue/electoral-system-design-new-international-idea-handbook), Andrew Reynolds, Ben Reilly, Andrew Ellis 2005: 面向实务者的手册，按类别比较世界各国选举制度，并附国别案例。
-- [Plurality in Practice](https://web.archive.org/web/20251010092002/https://summerofprotocols.com/wp-content/uploads/2024/10/Plurality-in-Practice-Case-File.pdf), Martin Benedikt Busch, Rich McDowell 2024: Summer of Protocols 案例文件，在真实群体中把二次方投票与聚类匹配等多元方案进行对比测试。
+- [Plurality in Practice](https://files.protocolized.io/Plurality-in-Practice-Case-File.pdf), Martin Benedikt Busch, Rich McDowell 2024: Summer of Protocols 案例文件，在真实群体中把二次方投票与聚类匹配等多元方案进行对比测试。
 
 ### 选票与投票方式
 
@@ -1238,7 +1238,7 @@
 
 - [Transnational Models of Citizen Participation: The Case of Participatory Budgeting](https://delibdemjournal.org/articles/10.16997/jdd.141), Yves Sintomer, Carsten Herzberg, Anja Röcke, Giovanni Allegretti 2012: 开放获取论文，把全球参与式预算归纳为六种模式，从阿雷格里港到喀拉拉邦再到欧洲。
 - [A Flexible Design for Funding Public Goods](https://arxiv.org/abs/1809.06421), Vitalik Buterin, Zoë Hitzig, E. Glen Weyl 2018: 提出二次方资助（自由激进主义）及其理论的论文。
-- [Plurality in Practice](https://web.archive.org/web/20251010092002/https://summerofprotocols.com/wp-content/uploads/2024/10/Plurality-in-Practice-Case-File.pdf), Martin Benedikt Busch, Rich McDowell 2024: 在真实群体中比较二次方资助与聚类匹配分配的案例文件。
+- [Plurality in Practice](https://files.protocolized.io/Plurality-in-Practice-Case-File.pdf), Martin Benedikt Busch, Rich McDowell 2024: 在真实群体中比较二次方资助与聚类匹配分配的案例文件。
 - [Participedia](https://participedia.net/), Participedia project 2009: 收录全球数百个参与式预算案例的数据库。
 
 ### 公投与公民倡议
@@ -3517,7 +3517,7 @@
 - [The Byzantine Generals Problem](https://lamport.azurewebsites.net/pubs/byz.pdf), Leslie Lamport, Robert Shostak, Marshall Pease 1982: 提出“在可能撒谎者之间达成一致”问题的奠基论文。
 - [In Search of an Understandable Consensus Algorithm](https://raft.github.io/raft.pdf), Diego Ongaro, John Ousterhout 2014: 提出 Raft，并解释 Paxos 为何如此难用。
 - [A Proof of Stake Design Philosophy](https://web.archive.org/web/20261216144456/https://medium.com/@VitalikButerin/a-proof-of-stake-design-philosophy-506585978d51), Vitalik Buterin 2016: 主张以惩罚而非燃烧能源来换取安全。
-- [The Unreasonable Sufficiency of Protocols](https://web.archive.org/web/20260117004221/https://summerofprotocols.com/the-unreasonable-sufficiency-of-protocols-web), Venkatesh Rao, Tim Beiko, Danny Ryan, Josh Stark, Trent Van Epps, Bastian Aue 2023: 由以太坊研究者参与的文章，探讨为何简单协议能协调如此多事务，以区块链为例。
+- [The Unreasonable Sufficiency of Protocols](https://protocolized.io/resources/the-unreasonable-sufficiency-of-protocols), Venkatesh Rao, Tim Beiko, Danny Ryan, Josh Stark, Trent Van Epps, Bastian Aue 2023: 由以太坊研究者参与的文章，探讨为何简单协议能协调如此多事务，以区块链为例。
 
 ### 互联网标准制定
 
@@ -3572,10 +3572,10 @@
 
 延伸阅读:
 
-- [Standards Make the World](https://web.archive.org/web/20260207004355/https://summerofprotocols.com/research/standards-make-the-world), David Lang 2023: 以 Bristlemouth 连接器为线索的标准史与制定指南。
+- [Standards Make the World](https://protocolized.io/resources/summer-of-protocols-research-lang), David Lang 2023: 以 Bristlemouth 连接器为线索的标准史与制定指南。
 - [Open Standards and the Digital Age: History, Ideology, and Networks](https://doi.org/10.1017/CBO9781139856553), Andrew L. Russell 2014: 从电报到互联网，“开放标准”理念如何形成。
 - [RFC 7282: On Consensus and Humming in the IETF](https://www.rfc-editor.org/rfc/rfc7282), Pete Resnick 2014: 粗略共识在实践中意味着什么，为什么它不是多数投票。
-- [The Unreasonable Sufficiency of Protocols](https://web.archive.org/web/20260117004221/https://summerofprotocols.com/the-unreasonable-sufficiency-of-protocols-web), Venkatesh Rao et al. 2023: 为什么包括互联网标准在内的协议能以极少权威协调如此多事务。
+- [The Unreasonable Sufficiency of Protocols](https://protocolized.io/resources/the-unreasonable-sufficiency-of-protocols), Venkatesh Rao et al. 2023: 为什么包括互联网标准在内的协议能以极少权威协调如此多事务。
 
 ### 开源许可
 
@@ -3884,7 +3884,7 @@
 延伸阅读:
 
 - [The Checklist](https://www.newyorker.com/magazine/2007/12/10/the-checklist), Atul Gawande (The New Yorker) 2007: 让航空检查单和 Keystone ICU 故事广为人知的文章。
-- [Safe New World](https://web.archive.org/web/20250120193227/https://summerofprotocols.com/research/module-three/safe-new-world), Timber Stinson-Schroff (Summer of Protocols) 2024: 从职业安全史中归纳安全协议如何演化的理论。
+- [Safe New World](https://protocolized.io/resources/safe-new-world-pdf), Timber Stinson-Schroff (Summer of Protocols) 2024: 从职业安全史中归纳安全协议如何演化的理论。
 - [Introduction of surgical safety checklists in Ontario, Canada](https://pubmed.ncbi.nlm.nih.gov/24620866/), David R. Urbach et al. 2014: 关键的反面研究：全省强制推行却无可测效果，引发关于核查单为何有效的讨论。
 
 ### 临床交接
@@ -4411,7 +4411,7 @@
 
 延伸阅读:
 
-- [Protocols in (Emergency) Time](https://web.archive.org/web/2024/https://summerofprotocols.com/research/protocols-in-emergency-time), Olivia Steiert 2023: Summer of Protocols 研究，主张协议诞生于危机，既改变行为也保存行为。
+- [Protocols in (Emergency) Time](https://protocolized.io/resources/summer-of-protocols-research-steiert), Olivia Steiert 2023: Summer of Protocols 研究，主张协议诞生于危机，既改变行为也保存行为。
 - [A Critical Evaluation of the Incident Command System and NIMS](https://doi.org/10.2202/1547-7355.1252), Dick A. Buck, Joseph E. Trainor, Benigno E. Aguirre 2006: 实地研究 ICS 何时有效（熟悉的常规事件）、何时失灵（大型多组织灾害）。
 
 ### 铁路信号
@@ -4503,7 +4503,7 @@
 
 延伸阅读:
 
-- [Control and Consciousness of Time](https://web.archive.org/web/2024/https://summerofprotocols.com/research/control-and-consciousness-of-time), Saffron Huang 2024: Summer of Protocols 文章，讨论从罗马日晷到殖民地钟楼的计时协议如何成为控制工具。
+- [Control and Consciousness of Time](https://protocolized.io/resources/control-and-consciousness-of-time), Saffron Huang 2024: Summer of Protocols 文章，讨论从罗马日晷到殖民地钟楼的计时协议如何成为控制工具。
 - [Einstein's Clocks, Poincaré's Maps: Empires of Time](https://archive.org/details/einsteinsclocksp0000gali), Peter Galison 2003: 讲述 1900 年前后铁路和电报的时间协调如何同时塑造了物理学和帝国。
 - [Standard time](https://en.wikipedia.org/wiki/Standard_time), Wikipedia 2026: 各国采用标准时间和时区的日期汇总。
 
@@ -4659,7 +4659,7 @@
 - [Good Faith Collaboration: The Culture of Wikipedia](https://reagle.org/joseph/2010/gfc/), Joseph Reagle 2010: 把维基百科的规范（中立观点、善意推定、共识）放进普世百科梦想的长历史中；全文免费在线。
 - [Encyclopaedic Visions: Scientific Dictionaries and Enlightenment Culture](https://doi.org/10.1017/CBO9780511487613), Richard Yeo 2001: 讲述启蒙时代的百科如何决定什么算知识、谁可以撰写。
 - [History of encyclopedias](https://en.wikipedia.org/wiki/History_of_encyclopedias), Wikipedia contributors 2025: 从普林尼和中国类书到网络时代的全球综述，可作为各种模式的地图。
-- [Unprotocolized Knowledge](https://web.archive.org/web/20260904205132/https://summerofprotocols.com/research/module-four/unprotocolized-knowledge), Kara Kittel and Toby Shorin 2024: Summer of Protocols 文章：知识逃出官方协议之后会怎样，以及由此出现的新角色。
+- [Unprotocolized Knowledge](https://protocolized.io/resources/unprotocolized-knowledge), Kara Kittel and Toby Shorin 2024: Summer of Protocols 文章：知识逃出官方协议之后会怎样，以及由此出现的新角色。
 
 ### 博物馆收藏与文物归还
 

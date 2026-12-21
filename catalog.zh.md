@@ -849,9 +849,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一篇文章加一套卡牌，引导团队完成“退出为协议”仪式：拆解构成日常工作的流程，让一个岗位或组织在收尾时仍能保存它创造的价值。
 - 协议: 团队或工作组用卡牌把日常仪式中潜藏的生产协议挖掘出来、命名并保存下来，作为岗位或组织谢幕的一部分。
 - 群体做了什么: 卡牌供工作组共同使用；作品追问一个协议不再被使用时，它的价值去了哪里，借鉴了格雷伯的《毫无意义的工作》和 Nathan Schneider 的“退出为社区”。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/06/98-GONG-card-set-2024-03-28.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_sunset_soft_round_exploded_technical_diagram_orange_w_ae37eb3c-ff5e-4d7d-a85b-3a4f5367677a-jpg.webp
-- 项目主页: https://summerofprotocols.com/research/exit-to-protocol
+- 文本: https://files.protocolized.io/98-GONG-card-set-2024-03-28.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20251114122241id_/https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_sunset_soft_round_exploded_technical_diagram_orange_w_ae37eb3c-ff5e-4d7d-a85b-3a4f5367677a-jpg.webp
+- 项目主页: https://protocolized.io/resources/exit-to-protocol
 
 #### New Time Machines Working Group — Aaron Z. Lewis, Spencer Chang, Kei Kreutler, Nahee Kim, Alice Noujaim (2024)
 - 类型: 系列与合集 · 载体: 文本与纸面 · 机制: 指令与乐谱, 开放参与, 时间、衰变与死亡
@@ -859,9 +859,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 由五位 2023 年研究者组成的虚构机构，为“有志的时间旅行者”设计记忆协议：一套包含练习、产品和实践的记忆工具包，其中有 Four Doors、Re-Move 和 Memory Pouch 等作品。
 - 协议: 工具包以一封说明信和五份“函件”形式发布，里面的练习让读者重访已不在场的人和地方，从低技术物件到想象中的装置都有。
 - 群体做了什么: 工作组把记忆协议视为整理社群共同传说的工具；读者被邀请亲自完成这些练习。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/03/Starproject-Missive-1.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_how_to_remember_procedure_exploded_technical_diagram__9be04fb1-2598-4feb-8b6e-ddad72708b24-jpg.webp https://summerofprotocols.com/wp-content/uploads/2023/12/Four-Doors-Cover-jpg.webp https://summerofprotocols.com/wp-content/uploads/2023/12/Re-Move-Header-jpg.webp
-- 项目主页: https://summerofprotocols.com/research/new-time-machines
+- 文本: https://files.protocolized.io/Starproject-Missive-1.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20260421142317id_/https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_how_to_remember_procedure_exploded_technical_diagram__9be04fb1-2598-4feb-8b6e-ddad72708b24-jpg.webp https://web.archive.org/web/20250126141022id_/https://summerofprotocols.com/wp-content/uploads/2023/12/Four-Doors-Cover-jpg.webp https://web.archive.org/web/20250123213256id_/https://summerofprotocols.com/wp-content/uploads/2023/12/Re-Move-Header-jpg.webp
+- 项目主页: https://protocolized.io/resources/four-doors-an-architectural-memory-protocol
 
 #### Weaving Memory / Memory Pouch — Spencer Chang (2024)
 - 类型: 乐谱与指令集 · 载体: 文本与纸面 · 机制: 指令与乐谱, 时间、衰变与死亡
@@ -869,9 +869,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一个推想性的 DIY 设计：佩戴者在小袋中收集日常物件，以纪念自己想要关注的事物；作品被呈现为 New Time Machines 工作组“时间巡护员”所佩戴装置的复原。
 - 协议: 任何人都可以按设计自制；标准配置有六个部分，对应五种感官和第六感“时间”，佩戴者再为自己在意的事物加上个人小袋。
 - 群体做了什么: 每位佩戴者都会形成自己的记忆实践；作品借用了厄休拉·勒古恩的“提袋理论”。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/03/Weaving-Memory-Spencer-Chang.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/03/Image33040-jpg.webp https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_embroidered_hard_drive_on_a_white_background_orange_ff3d72b7-e5aa-48fe-a5cb-db92a02900c6-jpg.webp
-- 项目主页: https://summerofprotocols.com/research/weaving-memory
+- 文本: https://files.protocolized.io/Weaving-Memory-Spencer-Chang.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20260319000146id_/https://summerofprotocols.com/wp-content/uploads/2024/03/Image33040-jpg.webp https://web.archive.org/web/20250425184823id_/https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_embroidered_hard_drive_on_a_white_background_orange_ff3d72b7-e5aa-48fe-a5cb-db92a02900c6-jpg.webp
+- 项目主页: https://protocolized.io/resources/weaving-memory
 
 #### A Sexual History of the Internet — Mindy Seu (2025)
 - 类型: 艺术作品 · 载体: 互联网与平台 · 机制: 指令与乐谱, 开放参与, 规则与约束
@@ -1088,9 +1088,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一套可组合记忆的卡牌协议：玩家从不同真实个人贡献的记忆碎片中挑选，拼出一个新虚构角色“Eve”的一生，协议随之生成她的“记忆之岛”。
 - 协议: 玩家从共享的“集体真实记忆”卡池中抽取，挑选来自不同人的碎片，排列成 Eve 的人生档案。每张卡背面都有一幅风景，风景拼合成一座岛。
 - 群体做了什么: 这座岛由贡献记忆的人和组合记忆的玩家共同写成；每座岛都不相同。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/06/66-FANGTING.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/06/joshd4078_murmuration_curving_exploded_technical_diagram_orange_a56879ee-cc0e-4e7d-86d4-f6cd7853a434-jpg.webp
-- 项目主页: https://summerofprotocols.com/research/composable-life-us-and-our-island
+- 文本: https://files.protocolized.io/66-FANGTING.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20250121135616id_/https://summerofprotocols.com/wp-content/uploads/2024/06/joshd4078_murmuration_curving_exploded_technical_diagram_orange_a56879ee-cc0e-4e7d-86d4-f6cd7853a434-jpg.webp
+- 项目主页: https://protocolized.io/resources/composable-life-our-island-and-us
 
 #### Protocol Party — Mashal Waqar (2024)
 - 类型: 游戏与实验 · 载体: 文本与纸面 · 机制: 开放参与, 指令与乐谱
@@ -1098,9 +1098,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一款可打印的卡牌桌游，定位为“协议之旅的起点”；作者发现用协议的眼光看世界彻底改变了她的日常行动方式。
 - 协议: 玩家使用可下载的游戏板和卡牌，探索自己已经在遵循的协议。
 - 群体做了什么: 游戏公开发布，任何人都可以打印来玩，各个群体可以自行组织游戏。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/06/69-WAQAR-GAMEBOARD.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/06/Screenshot-2024-06-13-at-14.16.23.png
-- 项目主页: https://summerofprotocols.com/research/protocol-party
+- 文本: https://files.protocolized.io/69-WAQAR-GAMEBOARD.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20250425091722id_/https://summerofprotocols.com/wp-content/uploads/2024/06/Screenshot-2024-06-13-at-14.16.23.png
+- 项目主页: https://protocolized.io/resources/protocol-cards-by-waqar
 
 #### Protocol with uncommunicables — Yuemin Huang (2024)
 - 类型: 游戏与实验 · 载体: 文本与纸面 · 机制: 开放参与, 指令与乐谱
@@ -1109,8 +1109,8 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 协议: 在取材自现有协议的选项引导下，玩家处理诸如“城市空间鸽子排便协议”“公共场所婴儿尖叫协议”等案例，最后反思自己真正想与谁、与什么签订协议。
 - 群体做了什么: 每一轮游戏都会产出玩家自己起草的协议。
 - 视频: https://vimeo.com/979955247
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/08/Cover-1.png
-- 项目主页: https://summerofprotocols.com/pills/protocol-with-uncommunicables
+- 图片: https://web.archive.org/web/20260702053615id_/https://summerofprotocols.com/wp-content/uploads/2024/08/Cover-1.png
+- 项目主页: https://web.archive.org/web/20260711143317/https://summerofprotocols.com/pills/protocol-with-uncommunicables
 
 #### Renotations — Ben Zucker (2024)
 - 类型: 乐谱与指令集 · 载体: 文本与纸面 · 机制: 指令与乐谱, 规则与约束
@@ -1118,8 +1118,8 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一套原型工具包，提供指令和工具来重新分配乐谱中的各类信息，让任何乐曲都可以被倒着、反着或以其他方式重新演奏。
 - 协议: 演奏者把工具包的重新分配规则应用到任何乐谱上，重新映射音高、节奏等参数。
 - 群体做了什么: 每位使用工具包的演奏者都会为熟悉的曲子产生一个新版本；演示中附有音乐示例。
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/08/Renotations-cover-3.png
-- 项目主页: https://summerofprotocols.com/pills/renotations
+- 图片: https://web.archive.org/web/20260702053614id_/https://summerofprotocols.com/wp-content/uploads/2024/08/Renotations-cover-3.png
+- 项目主页: https://web.archive.org/web/20260711150757/https://summerofprotocols.com/pills/renotations
 
 ## 社会协议与另类经济
 
@@ -1402,8 +1402,8 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 2024 年 6 月由 Summer of Protocols 与 0xPARC 在 Edge Esmeralda 合办的为期一周的世界构建活动，各团队根据交汇的协议约束共同创造推想世界。
 - 协议: 6 月 23 日的启动工作坊之后，6 月 24 日至 26 日每天举行世界构建工作坊，帮助团队落实各自的世界并吸纳新贡献者；研究者向参与者介绍各自领域最关键的张力。
 - 群体做了什么: 一周以各团队推想未来的趣味揭晓作结。
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/06/2024-06-05-10.44.02-jpg.webp
-- 项目主页: https://summerofprotocols.com/protocol-week
+- 图片: https://web.archive.org/web/20251114161712id_/https://summerofprotocols.com/wp-content/uploads/2024/06/2024-06-05-10.44.02-jpg.webp
+- 项目主页: https://protocol-institute.org/events/edge-esmeralda-workshop-2024/
 
 #### The flooded garden — Oscar Murillo (2024)
 - 类型: 艺术作品 · 载体: 身体与空间 · 机制: 指令与乐谱, 开放参与, 共同创作与衍生
@@ -2397,8 +2397,8 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一个多节点实时影像协议：摄像节点通过临时 VPN 彼此相遇、遮蔽和错位，跨越地缘政治和平台的边界。
 - 协议: 参与者以摄像节点身份通过 VPN 隧道加入，在节点、服务器和地址之间的空隙里共同制作图像与视频。
 - 群体做了什么: 最终的影像由相连的节点共同产生，节点们潜伏、监视、参与或退出。
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/09/floating-fob.png
-- 项目主页: https://summerofprotocols.com/pills/all-just-fresh-off-the-boat-or-floating
+- 图片: https://web.archive.org/web/20260702053617id_/https://summerofprotocols.com/wp-content/uploads/2024/09/floating-fob.png
+- 项目主页: https://web.archive.org/web/20260606081444/https://summerofprotocols.com/pills/all-just-fresh-off-the-boat-or-floating
 
 #### Undercurrents — Rafael Lozano-Hemmer (2026)
 - 类型: 艺术作品 · 载体: 身体与空间 · 机制: 开放参与, 流转与传递, 时间、衰变与死亡
@@ -3003,8 +3003,8 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一款关于跨越大海与陌生人相会的小型浏览器游戏，以 Tor 网络建立匿名会合点的方式为原型；通关后玩家访问一个 Tor 网站，那里有先前玩家为后来者留下的岛屿和浪花。
 - 协议: 玩家先完成游戏，再通过 Tor 前往一个洋葱网站，为共享的风景留下一份贡献。
 - 群体做了什么: 这片深网风景由所有玩过的人共同搭建，并为后来找到它的人继续生长。
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/09/can-you-imagine.gif
-- 项目主页: https://summerofprotocols.com/pills/meet-me-on-the-deep-net
+- 图片: https://web.archive.org/web/20260421142251id_/https://summerofprotocols.com/wp-content/uploads/2024/09/can-you-imagine.gif
+- 项目主页: https://web.archive.org/web/20260818024755/https://summerofprotocols.com/pills/meet-me-on-the-deep-net
 
 #### One Million Checkboxes — Nolen Royalty (2024)
 - 类型: 游戏与实验 · 载体: 互联网与平台 · 机制: 开放参与, 规则与约束, 时间、衰变与死亡
@@ -3202,7 +3202,7 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 协议: FingerSync 借鉴古老的秘密握手，通过身体手势建立共享混合现实会话；共享层即使无人观看也保持持久与自治。元协议借鉴了 Autonomous Worlds 与 Zupass 的概念。
 - 群体做了什么: 作为 2024 年 Summer of Protocols 案例研究，并在 Protocol Symposium 2024 上发表；这些协议面向头显用户群体，用于建立和维持共享现实。
 - 视频: https://www.youtube.com/watch?v=xIJP3Dtj7Sc
-- 项目主页: https://summerofprotocols.com/case-study/autonomous-realities
+- 项目主页: https://protocolized.io/resources/autonomous-realities-2024-protocol-symposium
 
 #### PD12M / Source.Plus / Public Diffusion — Spawning, Mat Dryhurst, Holly Herndon (2024)
 - 类型: 平台与协议 · 载体: 人工智能与机器 · 机制: 开放参与, 投票与治理, 共同创作与衍生
@@ -4248,8 +4248,8 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一个展览的提案与原型：创作者根据自己链上数据中的故事雕塑实体物件。
 - 协议: 创作者把自己的链上记录当作素材，各自选择材料制作数据雕塑，并在展览中一起展出。
 - 群体做了什么: 展览内容来自每位参与者的数据及其选择。
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/08/cover.png
-- 项目主页: https://summerofprotocols.com/pills/on-chain-data-sculpture-exhibition
+- 图片: https://web.archive.org/web/20260702053615id_/https://summerofprotocols.com/wp-content/uploads/2024/08/cover.png
+- 项目主页: https://web.archive.org/web/20260818025840/https://summerofprotocols.com/pills/on-chain-data-sculpture-exhibition
 
 #### Predict The Number — Steve Pikelny (2024)
 - 类型: 游戏与实验 · 载体: 以太坊与二层网络 · 机制: 市场与交换, 偶然与随机, 货币与价值
@@ -5112,9 +5112,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一篇文章，把协议视为城市快速变化的“软件”与缓慢的“硬件”之间的中间层，并附一套仿照克里斯托弗·亚历山大的“城市空间协议模式语言”。
 - 协议: 配套的模式语言分六部分连载，并附有 DIY 空白模板，读者可以应用和扩展这些模式。
 - 群体做了什么: 空白模板邀请读者写出自己的城市协议模式。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2023/12/02-AUSTIN-2023-12-13.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2023/10/Protocols-Dont-Build-Pyramids-1-jpg.webp
-- 项目主页: https://summerofprotocols.com/research/protocols-dont-build-pyramids
+- 文本: https://files.protocolized.io/02-AUSTIN-2023-12-13.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20260921071506id_/https://summerofprotocols.com/wp-content/uploads/2023/10/Protocols-Dont-Build-Pyramids-1-jpg.webp
+- 项目主页: https://files.protocolized.io/02-AUSTIN-2023-12-13.pdf
 
 #### Protocols in (Emergency) Time — Olivia Steiert (2023)
 - 类型: 书与文章 · 载体: 文本与纸面 · 机制: 时间、衰变与死亡
@@ -5122,9 +5122,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 基于对 2023 年核心研究者访谈的研究，提出关于协议与时间的三条论点：协议生于危机；它既改变又保守行为；它缺乏面向未来的目标导向。
 - 协议: 考察协议何时促成创新的能动性，何时强化惯例或紧急措施。
 - 群体做了什么: 以计划自身的项目作为研究数据。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2023/12/03-STEIERT-2023-12-13.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2023/11/joshd4078_an_exploded_diagram_of_a_spiral_made_of_changing_prot_139c0c85-8728-41fd-99e5-da7499547e09-jpg.webp
-- 项目主页: https://summerofprotocols.com/research/protocols-in-emergency-time
+- 文本: https://files.protocolized.io/03-STEIERT-2023-12-13.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20260702052132id_/https://summerofprotocols.com/wp-content/uploads/2023/11/joshd4078_an_exploded_diagram_of_a_spiral_made_of_changing_prot_139c0c85-8728-41fd-99e5-da7499547e09-jpg.webp
+- 项目主页: https://protocolized.io/resources/summer-of-protocols-research-steiert
 
 #### Standards Make the World — David Lang (2023)
 - 类型: 书与文章 · 载体: 文本与纸面 · 机制: 规则与约束, 开放参与
@@ -5132,9 +5132,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一部分是历史，一部分是关于 Bristlemouth 连接器标准的亲历叙述，还有一部分是创建颠覆性新技术标准的指南。
 - 协议: 描述标准如何由创造者社群与企业、机构一起提出、采纳和维护。
 - 群体做了什么: 取材于作者围绕一个开放连接器标准聚集海洋技术社群的经历。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2023/12/04-LANG-2023-12-13.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2023/11/joshd4078_standards_and_measurements_nautical_use_orange_white__42bfe211-da4c-42b5-a50b-135acc2c0ded-jpg.webp
-- 项目主页: https://summerofprotocols.com/research/standards-make-the-world
+- 文本: https://files.protocolized.io/04-LANG-2023-12-13.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20260421142317id_/https://summerofprotocols.com/wp-content/uploads/2023/11/joshd4078_standards_and_measurements_nautical_use_orange_white__42bfe211-da4c-42b5-a50b-135acc2c0ded-jpg.webp
+- 项目主页: https://protocolized.io/resources/summer-of-protocols-research-lang
 
 #### A Phenomenology of Protocols — Janna Tay (2024)
 - 类型: 书与文章 · 载体: 文本与纸面 · 机制: 规则与约束
@@ -5142,9 +5142,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一篇文章，主张协议会在参与者身上催生特定的存在状态，可能损害也可能促进人的繁荣。
 - 协议: 以现象学方法考察遵循协议如何在其规定的行为之外改变参与者的思考和行动。
 - 群体做了什么: 呼吁设计者既把协议当作手段，也把它当作目的本身。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/04/A-Phenomenology-of-Protocols-Janna-Tay.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_abstract_labyrinth_phenomenology_exploded_technical_d_e4db1ff9-e3ea-431a-bb59-2fd9206403ad-jpg.webp
-- 项目主页: https://summerofprotocols.com/research/a-phenomenology-of-protocols
+- 文本: https://files.protocolized.io/A-Phenomenology-of-Protocols-Janna-Tay.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20250501141916id_/https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_abstract_labyrinth_phenomenology_exploded_technical_d_e4db1ff9-e3ea-431a-bb59-2fd9206403ad-jpg.webp
+- 项目主页: https://protocolized.io/resources/a-phenomenology-of-protocols
 
 #### Addressable Space — Chenoe Hart (2024)
 - 类型: 书与文章 · 载体: 文本与纸面 · 机制: 规则与约束
@@ -5152,9 +5152,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 研究数字信息与地址系统如何被编码进建成环境，并附一份连载的视觉附录，包含各种场景和新空间协议的提案。
 - 协议: 附录明确是开放的，可以随时间由其他作者的贡献扩充。
 - 群体做了什么: 提出了表现与栖居空间的新协议。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/01/Addressable-Space-Chenoe-Hart.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2023/12/Addressable-Space-Cover-Image-jpg.webp
-- 项目主页: https://summerofprotocols.com/research/addressable-space
+- 文本: https://files.protocolized.io/Addressable-Space-Chenoe-Hart.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20260702030646id_/https://summerofprotocols.com/wp-content/uploads/2023/12/Addressable-Space-Cover-Image-jpg.webp
+- 项目主页: https://protocolized.io/resources/addressable-space-pdf
 
 #### Artificial Memory and Orienting Infinity — Kei Kreutler (2024)
 - 类型: 书与文章 · 载体: 文本与纸面 · 机制: 时间、衰变与死亡, 指令与乐谱
@@ -5162,9 +5162,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一篇关于“人工记忆”史的文章：从记忆宫殿到晶体管、再到社群传说的回忆辅助程序，并提出“记忆即定向”。
 - 协议: 建立一个超越计算隐喻的框架，解释记忆如何在世界中运作。
 - 群体做了什么: 是与 New Time Machines 工作组共享的记忆研究的一部分。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/03/Artificial-Memory-and-Orienting-Infinity-Kei-Kreutler.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2023/12/joshd4078_artificial_memory_orienting_infinity_exploded_technic_255f4914-be13-44fa-bd40-d0a2512994f9-jpg-e1708541287775.webp
-- 项目主页: https://summerofprotocols.com/research/artificial-memory-and-orienting-infinity
+- 文本: https://files.protocolized.io/Artificial-Memory-and-Orienting-Infinity-Kei-Kreutler.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20260721230830id_/https://summerofprotocols.com/wp-content/uploads/2023/12/joshd4078_artificial_memory_orienting_infinity_exploded_technic_255f4914-be13-44fa-bd40-d0a2512994f9-jpg-e1708541287775.webp
+- 项目主页: https://protocolized.io/resources/artificial-memory-and-orienting-infinity-pdf
 
 #### Control and Consciousness of Time — Saffron Huang (2024)
 - 类型: 书与文章 · 载体: 文本与纸面 · 机制: 时间、衰变与死亡, 规则与约束
@@ -5172,9 +5172,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一篇文章，追溯从罗马日晷到殖民地钟楼的计时协议与装置如何塑造意识、成为控制的场所。
 - 协议: 认为分秒计的时钟时间使复杂的集体事业成为可能，同时与人的生理节律相冲突，计时协议或许需要多样化。
 - 群体做了什么: 把时间视为人类遵循的最广泛共享的协议。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/03/Control-and-Consciousness-of-Time-Saffron-Huang.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_Control_and_consciousness_of_time_exploded_technical__fa0362d1-0f5a-4008-bd90-475b9a341932-jpg.webp
-- 项目主页: https://summerofprotocols.com/research/control-and-consciousness-of-time
+- 文本: https://files.protocolized.io/Control-and-Consciousness-of-Time-Saffron-Huang.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20260702052132id_/https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_Control_and_consciousness_of_time_exploded_technical__fa0362d1-0f5a-4008-bd90-475b9a341932-jpg.webp
+- 项目主页: https://protocolized.io/resources/control-and-consciousness-of-time
 
 #### Dangerous Dating Protocols — Shreeda Segan (2024)
 - 类型: 书与文章 · 载体: 文本与纸面 · 机制: 规则与约束, 市场与交换
@@ -5182,9 +5182,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一篇文章，讨论滑动式应用如何在西方形成约会的“协议垄断”，以及去中心化的替代方案可能是什么样子。
 - 协议: 追溯从包办婚姻、求爱到滑动的约会协议，并细数滑动模式的失败方式（玩消失、套话、颜值偏向）。
 - 群体做了什么: 把 Nadia Asparouhova 的“危险协议”框架应用于一个数百万人使用的市场。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/04/Dangerous-Dating-Protocols-Shreeda-Segan.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/04/joshd4078_dating_funnel_exploded_technical_diagram_orange_white_d08f6582-d16f-4acc-a549-417e80b7ac49-jpg.webp
-- 项目主页: https://summerofprotocols.com/research/dangerous-dating-protocols
+- 文本: https://files.protocolized.io/Dangerous-Dating-Protocols-Shreeda-Segan.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20260421142317id_/https://summerofprotocols.com/wp-content/uploads/2024/04/joshd4078_dating_funnel_exploded_technical_diagram_orange_white_d08f6582-d16f-4acc-a549-417e80b7ac49-jpg.webp
+- 项目主页: https://protocolized.io/resources/dangerous-dating-protocols
 
 #### Dangerous Protocols — Nadia Asparouhova (2024)
 - 类型: 书与文章 · 载体: 文本与纸面 · 机制: 规则与约束, 投票与治理
@@ -5192,9 +5192,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一篇讨论协议危险一面的文章：推动协调的力量同样让协议能控制人，最终通过人内化的自我意识实现。
 - 协议: 认为工作、关系、休闲与意识形态日益被“协议化”；要重夺控制，首先要察觉协议，然后在其约束之内颠覆性地行事。附有“卡夫卡指数”。
 - 群体做了什么: 在计划内部被广泛引用；Shreeda Segan 关于约会应用的文章即应用了它的框架。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/04/Dangerous-Protocols-Nadia-Asparouhova.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/04/joshd4078_warning_symbol_protocols_exploded_technical_diagram_o_3f614bf2-b9da-46c2-a7af-e6a8d21f02b5-jpg.webp
-- 项目主页: https://summerofprotocols.com/research/dangerous-protocols
+- 文本: https://files.protocolized.io/Dangerous-Protocols-Nadia-Asparouhova.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20260209181418id_/https://summerofprotocols.com/wp-content/uploads/2024/04/joshd4078_warning_symbol_protocols_exploded_technical_diagram_o_3f614bf2-b9da-46c2-a7af-e6a8d21f02b5-jpg.webp
+- 项目主页: https://protocolized.io/resources/dangerous-protocols
 
 #### Dispatches from Cascadia — Rithikha Rajamohan (2024)
 - 类型: 书与文章 · 载体: 文本与纸面 · 机制: 投票与治理
@@ -5202,9 +5202,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一部六章的推想小说，背景设于 2065 年，由一名记者讲述温哥华转向协议化治理三十年后的样貌。
 - 协议: 把协议定义为“足够多参与者采纳后，能可靠地为所有人带来足够好结果”的行为，并把 2023 年计划中的讨论延伸到未来。
 - 群体做了什么: 把小说当作承载希望而非警告的载体。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/03/Dispatches-from-Cascadia-Rithikha-Rajamohan-1.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_series_of_overlapping_circles_ecosystem_protocols_con_443785e2-df49-4db4-890e-d952f70ac384-jpg.webp
-- 项目主页: https://summerofprotocols.com/research/dispatches-from-cascadia
+- 文本: https://files.protocolized.io/Dispatches-from-Cascadia-Rithikha-Rajamohan-1.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20250428185131id_/https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_series_of_overlapping_circles_ecosystem_protocols_con_443785e2-df49-4db4-890e-d952f70ac384-jpg.webp
+- 项目主页: https://protocolized.io/resources/dispatches-from-cascadia
 
 #### Fire Protocols: Attention as Autopoietic Space — Nathalia Scherer, Jiordi Rosales (2024)
 - 类型: 书与文章 · 载体: 文本与纸面 · 机制: 开放参与, 投票与治理
@@ -5212,10 +5212,10 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一项梳理加州低强度文化性烧除协议的案例研究：州政府机构曾将这些原住民知识入罪，如今却重新推广并依赖它们。
 - 协议: 研究绘制了围绕计划烧除与文化性烧除的机构、实践者与社群之间的关系底图，即火如何被许可、执行与学习的协议。
 - 群体做了什么: 执行这些协议的是社群、烧除实践者与政府机构；该案例在 Protocol Symposium 2024 上发表。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/10/Fire-Protocols-Case-File.pdf (Summer of Protocols)
+- 文本: https://files.protocolized.io/Fire-Protocols-Case-File.pdf (Summer of Protocols)
 - 视频: https://www.youtube.com/watch?v=ZcnI_ErQoV8
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/10/image1.png
-- 项目主页: https://summerofprotocols.com/case-study/fire-protocols
+- 图片: https://web.archive.org/web/20251101165518id_/https://summerofprotocols.com/wp-content/uploads/2024/10/image1.png
+- 项目主页: https://protocolized.io/resources/fire-protocols-case-file
 
 #### Retrofitting the Web — Dorian Taylor (2024)
 - 类型: 书与文章 · 载体: 文本与纸面 · 机制: 规则与约束
@@ -5223,9 +5223,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一篇文章，认为万维网的链接脆弱、单向、无类型，并提出如何把它改造成更密集的超媒体。
 - 协议: 列出链接稀疏给读者、作者和开发者带来的代价，以及加入反向链接和类型化链接的实际步骤。
 - 群体做了什么: 面向万维网的建设者，作为协议层面的修补。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/09/Retrofitting-the-Web-Dorian-Taylor.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/08/joshd4078_sphere_made_of_infinite_links_internet_exploded_techn_88b49247-3d68-4d17-bda7-74faa48ac00d-jpg.webp
-- 项目主页: https://summerofprotocols.com/research/retrofitting-the-web
+- 文本: https://files.protocolized.io/Retrofitting-the-Web-Dorian-Taylor.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20250505021036id_/https://summerofprotocols.com/wp-content/uploads/2024/08/joshd4078_sphere_made_of_infinite_links_internet_exploded_techn_88b49247-3d68-4d17-bda7-74faa48ac00d-jpg.webp
+- 项目主页: https://protocolized.io/resources/retrofitting-the-web-pdf
 
 #### Safe New World / Self Ensured Card Collection — Timber Stinson-Schroff, Shuya Gong (2024)
 - 类型: 书与文章 · 载体: 文本与纸面 · 机制: 指令与乐谱, 规则与约束
@@ -5233,9 +5233,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一篇从职场安全史推导协议演化理论的文章，配有 Self Ensured 卡牌集：一套十二花色的卡牌，团队通过游戏改善工作场所的健康与人体工学。
 - 协议: 卡牌包含关于运动、办公设计、营养、压力管理和公司规范的协议；可以团队玩、与同事两人玩，或像接龙一样独自玩。
 - 群体做了什么: 团队通过游戏选择并采纳协议，检验文章关于“哪些压力在技术成熟过程中筛选出协议”的论点。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/04/Safe-New-World-Timber-Stinson-Schroff.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/04/joshd4078_abstract_coal_mining_safety_protocol_exploded_technic_15e15b4f-a8c1-4ec9-a0cb-e6e727bc04d3-jpg.webp
-- 项目主页: https://summerofprotocols.com/research/module-three/safe-new-world
+- 文本: https://files.protocolized.io/Safe-New-World-Timber-Stinson-Schroff.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20261004050640id_/https://summerofprotocols.com/wp-content/uploads/2024/04/joshd4078_abstract_coal_mining_safety_protocol_exploded_technic_15e15b4f-a8c1-4ec9-a0cb-e6e727bc04d3-jpg.webp
+- 项目主页: https://protocolized.io/resources/safe-new-world-pdf
 
 #### Unprotocolized Knowledge — Kara Kittel, Toby Shorin (2024)
 - 类型: 书与文章 · 载体: 文本与纸面 · 机制: 开放参与
@@ -5243,9 +5243,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一篇文章，讨论网络怪论、业余科学以及 LK-99 复现热潮等案例如何暴露同行评审等官方知识协议的局限，以及新的角色如何出现，让网络热点变成可信知识。
 - 协议: 把“后真相”解读为在更广社会场域中展开的范式转移，并追问协议思维如何加快、扩大正当的知识生产。
 - 群体做了什么: 以网络上的复现者群体和打假博主为证据。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/06/15-e41-KITTEL-rev-2024-06-12-1448.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/04/joshd4078_letters_turning_into_journals_that_turn_into_a_networ_452b85e9-3806-4ca1-ae6c-dfba88490b10-jpg.webp
-- 项目主页: https://summerofprotocols.com/research/module-four/unprotocolized-knowledge
+- 文本: https://files.protocolized.io/15-e41-KITTEL-rev-2024-06-12-1448.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20250519083532id_/https://summerofprotocols.com/wp-content/uploads/2024/04/joshd4078_letters_turning_into_journals_that_turn_into_a_networ_452b85e9-3806-4ca1-ae6c-dfba88490b10-jpg.webp
+- 项目主页: https://protocolized.io/resources/unprotocolized-knowledge
 
 #### As for Protocols — Vera List Center for Art and Politics (2025)
 - 类型: 书与文章 · 载体: 文本与纸面 · 机制: 规则与约束, 开放参与
@@ -5357,9 +5357,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 关于 Orkut 衰落的案例研究：这个社交网络曾在 2000 年代主导巴西网络空间；研究对比了它谨慎的停用协议与其“社群档案”戛然而止的结局。
 - 协议: 强调 Orkut 类论坛社群是集体试验新社交协议的场所。
 - 群体做了什么: Orkut 通过零散的网络痕迹和用户的个人回忆延续。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/08/The-Death-and-the-Death-of-Orkut-Alice-Noujaim.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/08/joshd4078_digital_footprints_fading_into_the_distance_exploded__878264bd-431f-4c2c-bd8a-34308a147bf6-jpg.webp
-- 项目主页: https://summerofprotocols.com/research/death-and-the-death-of-orkut
+- 文本: https://files.protocolized.io/The-Death-and-the-Death-of-Orkut-Alice-Noujaim.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20260702140135id_/https://summerofprotocols.com/wp-content/uploads/2024/08/joshd4078_digital_footprints_fading_into_the_distance_exploded__878264bd-431f-4c2c-bd8a-34308a147bf6-jpg.webp
+- 项目主页: https://protocolized.io/resources/the-death-and-the-death-of-orkut
 
 #### The Protocol System Experience — Angela Walch (2024)
 - 类型: 书与文章 · 载体: 文本与纸面 · 机制: 开放参与, 投票与治理
@@ -5367,9 +5367,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一篇关于身处协议系统（国家、宗教、职业、家庭、区块链）中的个人感受的文章：人如何进入、扮演角色、决定留下或离开。
 - 协议: 提出一个概念框架和参与者会遇到的一组原型，并追问他们是否意识到自己正在参与。
 - 群体做了什么: 邀请读者审视自己生活中的协议系统。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/09/The-Fundamentals-of-Protocol-Systems-Angela-Walch.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/08/joshd4078_protocol_archetypes_exploded_technical_diagram_orange_c726bed1-e7b9-4432-9a5a-b7c8de1ab6da-jpg.webp
-- 项目主页: https://summerofprotocols.com/research/the-protocol-system-experience
+- 文本: https://files.protocolized.io/The-Fundamentals-of-Protocol-Systems-Angela-Walch.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20260702140135id_/https://summerofprotocols.com/wp-content/uploads/2024/08/joshd4078_protocol_archetypes_exploded_technical_diagram_orange_c726bed1-e7b9-4432-9a5a-b7c8de1ab6da-jpg.webp
+- 项目主页: https://protocolized.io/resources/the-protocol-system-experience
 
 #### The Swarm and the Formation — Rafael Fernández (2024)
 - 类型: 书与文章 · 载体: 文本与纸面 · 机制: 开放参与, 投票与治理
@@ -5377,9 +5377,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一篇讨论网络“蜂群”的文章：由人、机器人和内容组成、没有明确协议却能集体行动的网络，并与有明确协议的“编队”对照；附蜂群协议工作坊和设计小说。
 - 协议: 研究飓风玛丽亚后的互助响应等案例；工作坊文件和“Flow”入门设计小说让群体练习类似蜂群的协调。
 - 群体做了什么: 工作坊供探索如何引导蜂群的群体自行开展。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/06/67-FERNANDEZ-Swarm-Protocol-Workshop.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/06/joshd4078_large_dynamic_and_often_chaotic_group_moving_together_83db37b3-f204-4541-b516-3c0aeed5ec6d-jpg.webp
-- 项目主页: https://summerofprotocols.com/research/the-swarm-and-the-formation
+- 文本: https://files.protocolized.io/67-FERNANDEZ-Swarm-Protocol-Workshop.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20260702060005id_/https://summerofprotocols.com/wp-content/uploads/2024/06/joshd4078_large_dynamic_and_often_chaotic_group_moving_together_83db37b3-f204-4541-b516-3c0aeed5ec6d-jpg.webp
+- 项目主页: https://protocolized.io/resources/the-swarm-and-the-formation
 
 ### 加密艺术与协议研究
 
@@ -5511,9 +5511,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一本超过 400 页的活页夹，分六个模块寄出，收录 2023 年计划全部研究成果的印刷版，以及用于学习、政策制定、圈子营造与创业的工具。
 - 协议: 工具包不出售：512 份赠送给提出申请并获选的个人和机构；活页夹形式邀请收件人加入自己的内容。
 - 群体做了什么: 收件人用它进行系统学习，并组织自己的协议小组和研究。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2023/12/01-RETROSPECTUS-2023-12-13.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2023/12/Protocol-Kit-M1-small.png
-- 项目主页: https://summerofprotocols.com/kit
+- 文本: https://files.protocolized.io/01-RETROSPECTUS-2023-12-13.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20241013051746id_/https://summerofprotocols.com/wp-content/uploads/2023/12/Protocol-Kit-M1-small.png
+- 项目主页: https://protocolized.io/books/protocol-kit
 
 #### Summer of Protocols — Summer of Protocols, Venkatesh Rao (2023)
 - 类型: 平台与协议 · 载体: 文本与纸面 · 机制: 规则与约束, 投票与治理, 开放参与
@@ -5521,8 +5521,8 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 由以太坊基金会委托的研究计划，在 2023、2024、2025 年各举办一季，资助研究者、艺术家和工程师跨领域研究协议，从区块链到交通、安全与外交。
 - 协议: 每一季邀请一批研究者在共同主题下产出文章、作品和工具；成果公开发布，并在公共论坛和通讯中讨论。
 - 群体做了什么: SoP23 汇集了 12 位核心研究者和 18 位附属研究者；各季累计约 70 位参与者、100 多项研究成果，包括 Protocol Reader、ProtocolKit 和一本 358 页的原型教科书；该计划之后延续为 Protocol Institute。
-- 文本: https://summerofprotocols.com/about (Summer of Protocols / Ethereum Foundation)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/03/SoP24-Hero-scaled.webp
+- 文本: https://protocol-institute.org/programs/program/?slug=summer-of-protocols (Summer of Protocols / Ethereum Foundation)
+- 图片: https://web.archive.org/web/20260921071536id_/https://summerofprotocols.com/wp-content/uploads/2024/03/SoP24-Hero-scaled.webp
 - 项目主页: https://summerofprotocols.com/
 
 #### The Unreasonable Sufficiency of Protocols — Venkatesh Rao, Summer of Protocols (2023)
@@ -5531,9 +5531,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 由 Venkatesh Rao、Tim Beiko、Danny Ryan、Josh Stark、Trent Van Epps 与 Bastian Aue 撰写的试点研究，2023 年 3 月发布，作为 Summer of Protocols 的开篇，追问为什么简单的协议能协调如此复杂的行为。
 - 协议: 论文把协议定义为“一层成文的行为规范，使相邻位置上复杂的协调行为得以构建或涌现”，并从生成性、可读性、可演化性、正当性、游戏价值和寿命等维度描述协议。
 - 群体做了什么: 这篇文本为第一届 Summer of Protocols 的研究者设定了研究问题，并于 2024 年修订再版，成为该计划的参考文献。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/03/The-Unreasonable-Sufficiency-of-Protocols.pdf (Summer of Protocols, 2023 (revised 2024))
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_intricate_flowchart_where_symbols_morph_and_transform_1cccf476-f315-4f8f-881a-dd323482c3b4-jpg.webp
-- 项目主页: https://summerofprotocols.com/the-unreasonable-sufficiency-of-protocols-web
+- 文本: https://files.protocolized.io/The-Unreasonable-Sufficiency-of-Protocols.pdf (Summer of Protocols, 2023 (revised 2024))
+- 图片: https://web.archive.org/web/20260702052132id_/https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_intricate_flowchart_where_symbols_morph_and_transform_1cccf476-f315-4f8f-881a-dd323482c3b4-jpg.webp
+- 项目主页: https://protocolized.io/resources/the-unreasonable-sufficiency-of-protocols
 
 #### All Media Is Training Data — Holly Herndon, Mat Dryhurst (2024)
 - 类型: 书与文章 · 载体: 文本与纸面 · 机制: 共同创作与衍生, 投票与治理
@@ -5571,9 +5571,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一篇讨论“世界”（生长在协议、游戏和平台上的社群）如何走向终结的文章，主张世界的死亡是一个有时长的决策过程，并提出如何让世界好好死去。
 - 协议: 附有一份协议死亡的分类，以及《协议死亡骑士团创始纪念品》——一系列在区块链和 DAO 中终结世界的提案。
 - 群体做了什么: 取材于为停服电子游戏所致的悼词、4chan 自动删除的帖子以及人类死亡判定的历史；与艺术家的 Lifeforms 一脉相承。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/08/Good-Death-Sarah-Friend.pdf (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2023/12/joshd4078_abstract_composition_where_solid_geometric_forms_are__7523f357-bd79-456c-93bc-2d704c451581-jpg.webp
-- 项目主页: https://summerofprotocols.com/research/good-death
+- 文本: https://files.protocolized.io/Good-Death-Sarah-Friend.pdf (Summer of Protocols)
+- 图片: https://web.archive.org/web/20260702060017id_/https://summerofprotocols.com/wp-content/uploads/2023/12/joshd4078_abstract_composition_where_solid_geometric_forms_are__7523f357-bd79-456c-93bc-2d704c451581-jpg.webp
+- 项目主页: https://protocolized.io/resources/good-death-pdf
 
 #### Plurality in Practice — Martin Benedikt Busch, Rich McDowell (2024)
 - 类型: 书与文章 · 载体: 文本与纸面 · 机制: 投票与治理, 开放参与
@@ -5581,10 +5581,10 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一项案例研究，实地测试二次方投票与二次方资助的多元替代方案，尤其是考虑投票者身份与专长的聚类匹配（cluster match）。
 - 协议: 项目在群体中运行采用聚类匹配等机制的实验性投票与分配，并与二次方投票的结果比较。
 - 群体做了什么: 结果在 Protocol Symposium 2024 上发表，并附有公开的案例文件。
-- 文本: https://summerofprotocols.com/wp-content/uploads/2024/10/Plurality-in-Practice-Case-File.pdf (Summer of Protocols)
+- 文本: https://files.protocolized.io/Plurality-in-Practice-Case-File.pdf (Summer of Protocols)
 - 视频: https://www.youtube.com/watch?v=snnk_8q1w_4
-- 图片: https://summerofprotocols.com/wp-content/uploads/2024/10/image3.png
-- 项目主页: https://summerofprotocols.com/case-study/plurality-in-practice
+- 图片: https://web.archive.org/web/20251101145449id_/https://summerofprotocols.com/wp-content/uploads/2024/10/image3.png
+- 项目主页: https://protocolized.io/resources/plurality-in-practice-case-file
 
 #### Beautiful Rules — Brian Droitcour (2025)
 - 类型: 书与文章 · 载体: 文本与纸面 · 机制: 规则与约束, 共同创作与衍生
@@ -5651,9 +5651,9 @@ https://protocolized.reality.design · 2026-12-21 · 325 位创作者 · 574 件
 - 作品内容: 一本 358 页的书，收录计划中 31 位作者的 26 篇基础性文章，编为协议研究入门，分四部分：看见协议、论证协议、世界引擎、与协议共处。
 - 协议: 以免费 EPUB 形式发布，可作为周末深读，也可作为课程核心教材。
 - 群体做了什么: Reader 把各届研究者的文章汇编成新读者和教师共享的经典读本。
-- 文本: https://summerofprotocols.com/protocol-reader (Summer of Protocols)
-- 图片: https://summerofprotocols.com/wp-content/uploads/2025/02/1740686225-e1740686328589.png
-- 项目主页: https://summerofprotocols.com/protocol-reader
+- 文本: https://protocolized.io/resources/protocol-reader-2025 (Summer of Protocols)
+- 图片: https://web.archive.org/web/20251113224719id_/https://summerofprotocols.com/wp-content/uploads/2025/02/1740686225-e1740686328589.png
+- 项目主页: https://protocolized.io/resources/protocol-reader-2025
 
 #### Living Aesthetics: A Grammar of Protocol Art and Worldbuilding — Primavera De Filippi, Peter Bauman (2026)
 - 类型: 书与文章 · 载体: 文本与纸面 · 机制: 指令与乐谱, 自我拥有与自治, 共同创作与衍生

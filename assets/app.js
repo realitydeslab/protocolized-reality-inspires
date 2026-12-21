@@ -14,7 +14,9 @@
   const UPDATES = DATA.updates || [];
   const WATCH = window.PROTO_WATCH || { sectors: [], domains: [] };
   const domainById = Object.fromEntries(WATCH.domains.map((d) => [d.id, d]));
-  const VIEWS = ["atlas", ...(UPDATES.length ? ["new"] : []), ...(WATCH.domains.length ? ["watch"] : []), ...FIELDS.map((f) => f.id), "timeline", "collections", "works", "creators", "resources", "starred"];
+  const workIds = new Set(DATA.works.map((w) => w.id));
+  const HIGHLIGHTS = (WATCH.highlights || []).filter((h) => (h.type === "work" ? workIds.has(h.id) : domainById[h.domain || h.id]));
+  const VIEWS = ["atlas", ...(HIGHLIGHTS.length ? ["highlights"] : []), ...(UPDATES.length ? ["new"] : []), ...(WATCH.domains.length ? ["watch"] : []), ...FIELDS.map((f) => f.id), "timeline", "collections", "works", "creators", "resources", "starred"];
   const FILTERED = ["works", "timeline", "creators"];
   const EMPTY_FILTERS = () => ({ q: "", mechs: new Set(), subs: new Set(), cols: new Set(), fields: new Set(), kinds: new Set(), era: "", creator: "", video: false, contract: false });
 
@@ -41,7 +43,7 @@
   const subOf = (w) => (fieldById[w.field]?.subs || []).find((s) => s.id === w.sub);
   const src = (p) => S().sources[p] || p;
 
-  const state = { view: "atlas", sort: "new", sub: "", sec: "", wq: "", ...EMPTY_FILTERS() };
+  const state = { view: "atlas", sort: "new", sub: "", sec: "", wq: "", hl: "", ...EMPTY_FILTERS() };
   let currentList = [];
   let openIndex = -1;
   let mediaIndex = 0;
@@ -220,11 +222,45 @@
     currentList = lists.flat();
     return UPDATES.length;
   }
+  /* ---------- Highlights: curated fun, surprising and new items from the gallery and Protocol Watch ---------- */
+  function hlCard(h) {
+    const tag = `<span class="hl__tag hl__tag--${esc(h.tag)} mono">${esc(S().hl_tags[h.tag] || h.tag)}</span>`;
+    if (h.type === "work") {
+      const w = worksById[h.id];
+      return `<button class="hl hl--work" data-open="${esc(w.id)}"><span class="hl__media">${thumb(w)}</span>
+        <span class="hl__body">${tag}<span class="hl__kicker mono">${esc(creatorNames(w).join(", "))}${w.year ? " · " + w.year : ""}</span>
+        <span class="hl__title">${esc(w.title)}</span><span class="hl__why">${esc(h.why ? wt(h.why) : TX.work(w, lang).idea || "")}</span></span></button>`;
+    }
+    const d = domainById[h.domain || h.id];
+    const q = h.type === "protocol" ? d.protocols.find((x) => x.id === h.protocol) : null;
+    const ys = d.protocols.map((x) => x.year);
+    const big = q ? yearOf(q) : `${yearOf(d.protocols[0])} → ${yearOf(d.protocols[d.protocols.length - 1])}`;
+    const face = `<span class="hl__media hl__face"><span class="hl__big">${esc(big)}</span><span class="hl__axis" aria-hidden="true">${d.protocols.map((x) => `<i class="${q && x.id === q.id ? "on" : ""}" style="left:${(((x.year - Math.min(...ys)) / Math.max(Math.max(...ys) - Math.min(...ys), 1)) * 100).toFixed(1)}%"></i>`).join("")}</span></span>`;
+    return `<button class="hl hl--text" data-domain="${esc(d.id)}"${q ? ` data-proto="${esc(q.id)}"` : ""}>${face}<span class="hl__body">${tag}
+      <span class="hl__kicker mono">${esc(S().w_title)} · ${esc(wt(d.name))}${q ? " · " + esc(yearOf(q)) : ""}</span>
+      <span class="hl__title">${esc(q ? wt(q.name) : wt(d.name))}</span><span class="hl__why">${esc(h.why ? wt(h.why) : wt(q ? q.how : d.problem))}</span></span></button>`;
+  }
+  function renderHighlights() {
+    currentList = HIGHLIGHTS.filter((h) => h.type === "work").map((h) => worksById[h.id]);
+    const list = HIGHLIGHTS.filter((h) => !state.hl || h.tag === state.hl);
+    const chip = (k, label, n) => `<button class="chip" data-hl="${k}" aria-pressed="${state.hl === k}">${esc(label)}<small>${n}</small></button>`;
+    $("#highlightList").innerHTML = `<div class="starred__head"><h2 class="starred__title">${esc(S().hl_title)}</h2><p class="starred__lede">${esc(S().hl_lede)}</p>
+      <div class="chips">${chip("", S().hl_all, HIGHLIGHTS.length)}${["new", "fun", "discovery"].map((k) => chip(k, S().hl_tags[k], HIGHLIGHTS.filter((h) => h.tag === k).length)).join("")}</div></div>
+      <div class="hl__grid">${list.map(hlCard).join("")}</div>`;
+    return list.length;
+  }
+  function atlasHighlights() {
+    if (!HIGHLIGHTS.length) return "";
+    const pick = ["new", "fun", "discovery"].flatMap((k) => HIGHLIGHTS.filter((h) => h.tag === k).slice(0, k === "discovery" ? 2 : 3));
+    return `<section class="cols hl__strip"><div class="scat__head"><h2 class="scat__title">${esc(S().hl_title)}</h2><span class="scat__n mono">${HIGHLIGHTS.length}</span></div>
+      <p class="scat__desc">${esc(S().hl_lede)}</p><div class="hl__grid">${pick.map(hlCard).join("")}</div>
+      <button class="tour__start mono" data-go="highlights">${esc(S().hl_more(HIGHLIGHTS.length))}</button></section>`;
+  }
   function renderAtlas() {
-    currentList = [];
+    currentList = HIGHLIGHTS.filter((h) => h.type === "work").map((h) => worksById[h.id]);
     const mechCards = MECHS.map(([k]) => { const n = DATA.works.filter((w) => (w.mechanisms || []).includes(k)).length; return n ? `<button class="colcard" data-mech-go="${esc(k)}">
         <span class="colcard__n mono">${n}</span><span class="colcard__title">${esc(mechName(k))}</span></button>` : ""; }).join("");
-    $("#atlas").innerHTML = `<p class="keys__lede">${esc(S().atlas_lede)}</p><div class="atlas">${FIELDS.map((f, i) => {
+    $("#atlas").innerHTML = `<p class="keys__lede">${esc(S().atlas_lede)}</p>${atlasHighlights()}<div class="atlas">${FIELDS.map((f, i) => {
       const ws = DATA.works.filter((w) => w.field === f.id);
       const shots = sorted(ws.filter(poster)).sort((a, b) => (b.images?.length ? 1 : 0) - (a.images?.length ? 1 : 0)).slice(0, 3);
       const subs = f.subs.map((s) => { const n = ws.filter((w) => w.sub === s.id).length; return n ? `<li><button data-go="${f.id}" data-go-sub="${s.id}">${esc(nm(s))}<small class="mono">${n}</small></button></li>` : ""; }).join("");
@@ -436,7 +472,7 @@
     $("#starCount").textContent = stars.size ? stars.size : "";
     resetFill();
     renderChips();
-    const n = f ? renderField(f) : { atlas: renderAtlas, new: renderNew, timeline: renderTimeline, collections: renderCollections, works: renderWorks, creators: renderCreators, resources: renderResources, watch: renderWatch, starred: renderStarred }[state.view]();
+    const n = f ? renderField(f) : { atlas: renderAtlas, new: renderNew, timeline: renderTimeline, collections: renderCollections, works: renderWorks, creators: renderCreators, resources: renderResources, watch: renderWatch, highlights: renderHighlights, starred: renderStarred }[state.view]();
     $("#empty").hidden = n > 0;
     lazyVideos();
     writeHash();
@@ -602,7 +638,13 @@
     if (d.export) return doExport(d.export);
     if (t.classList.contains("tab")) { state.view = d.view; state.sub = ""; return render(); }
     if (d.go) return go(d.go, d.goSub || "");
-    if (d.domain !== undefined) { if (d.sec !== undefined) state.sec = d.sec; state.sub = d.domain; render(); return window.scrollTo({ top: $("#tabs").offsetTop, behavior: "smooth" }); }
+    if (d.hl !== undefined) { state.hl = d.hl; return render(); }
+    if (d.domain !== undefined) {
+      if (d.sec !== undefined) state.sec = d.sec;
+      state.view = "watch"; state.sub = d.domain; closeWork(); render();
+      const target = d.proto && document.getElementById("p-" + d.proto);
+      return target ? target.scrollIntoView({ behavior: "smooth" }) : window.scrollTo({ top: $("#tabs").offsetTop, behavior: "smooth" });
+    }
     if (d.sec !== undefined) { state.sec = state.sec === d.sec ? "" : d.sec; return render(); }
     if (d.sub !== undefined) { state.sub = d.sub; return render(); }
     if (d.field) { toggle(state.fields, d.field); return render(); }

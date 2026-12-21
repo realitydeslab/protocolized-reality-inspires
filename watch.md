@@ -92,7 +92,7 @@ For most of history families and matchmakers ran the search and young people had
 
 Reading:
 
-- [Dangerous Dating Protocols](https://web.archive.org/web/20241006042951/https://summerofprotocols.com/wp-content/uploads/2024/04/Dangerous-Dating-Protocols-Shreeda-Segan.pdf), Shreeda Segan 2024: Treats dating as an exploration-exploitation problem and argues swipe apps form a dysfunctional "protocol monopoly" that wins on liquidity while failing users.
+- [Dangerous Dating Protocols](https://files.protocolized.io/Dangerous-Dating-Protocols-Shreeda-Segan.pdf), Shreeda Segan 2024: Treats dating as an exploration-exploitation problem and argues swipe apps form a dysfunctional "protocol monopoly" that wins on liquidity while failing users.
 - [Labor of Love: The Invention of Dating](https://archive.org/details/laborofloveinven0000weig), Moira Weigel 2016: The best cultural history of dating as a market, from 1900s shopgirls to Tinder, showing how each protocol tracked changes in work and the economy.
 - [From Front Porch to Back Seat: Courtship in Twentieth-Century America](https://archive.org/details/fromfrontporchto00bail), Beth L. Bailey 1988: Classic account of the shift from calling to dating to going steady, and of how money and the car moved power in courtship.
 - [Disintermediating your friends: How online dating in the United States displaces other ways of meeting](https://pmc.ncbi.nlm.nih.gov/articles/PMC6731751/), Michael J. Rosenfeld, Reuben J. Thomas, Sonia Hausen 2019: Survey data showing online meeting became the top way US heterosexual couples met (39% in 2017), displacing friends and family as go-betweens.
@@ -1034,7 +1034,7 @@ Reading:
 - [Voting Methods](https://plato.stanford.edu/entries/voting-methods/), Eric Pacuit 2011: Stanford Encyclopedia survey of the major voting rules, their paradoxes and the theorems that compare them.
 - [Gaming the Vote: Why Elections Aren't Fair (and What We Can Do About It)](https://en.wikipedia.org/wiki/William_Poundstone), William Poundstone 2008: Readable history of plurality, Borda, Condorcet, Arrow and range voting, told through real spoiler elections (book listed on the author's page).
 - [Electoral System Design: The New International IDEA Handbook](https://www.idea.int/publications/catalogue/electoral-system-design-new-international-idea-handbook), Andrew Reynolds, Ben Reilly, Andrew Ellis 2005: Practitioner handbook comparing the world's electoral systems family by family, with country cases.
-- [Plurality in Practice](https://web.archive.org/web/20251010092002/https://summerofprotocols.com/wp-content/uploads/2024/10/Plurality-in-Practice-Case-File.pdf), Martin Benedikt Busch, Rich McDowell 2024: Summer of Protocols case file that field-tests quadratic voting against plural alternatives such as cluster match.
+- [Plurality in Practice](https://files.protocolized.io/Plurality-in-Practice-Case-File.pdf), Martin Benedikt Busch, Rich McDowell 2024: Summer of Protocols case file that field-tests quadratic voting against plural alternatives such as cluster match.
 
 ### Ballots & casting votes
 
@@ -1238,7 +1238,7 @@ Reading:
 
 - [Transnational Models of Citizen Participation: The Case of Participatory Budgeting](https://delibdemjournal.org/articles/10.16997/jdd.141), Yves Sintomer, Carsten Herzberg, Anja Röcke, Giovanni Allegretti 2012: Open-access typology of six participatory budgeting models worldwide, from Porto Alegre to Kerala and Europe.
 - [A Flexible Design for Funding Public Goods](https://arxiv.org/abs/1809.06421), Vitalik Buterin, Zoë Hitzig, E. Glen Weyl 2018: The paper that introduced quadratic funding (liberal radicalism) and its theory.
-- [Plurality in Practice](https://web.archive.org/web/20251010092002/https://summerofprotocols.com/wp-content/uploads/2024/10/Plurality-in-Practice-Case-File.pdf), Martin Benedikt Busch, Rich McDowell 2024: Case file comparing quadratic funding with cluster-match allocation in real groups.
+- [Plurality in Practice](https://files.protocolized.io/Plurality-in-Practice-Case-File.pdf), Martin Benedikt Busch, Rich McDowell 2024: Case file comparing quadratic funding with cluster-match allocation in real groups.
 - [Participedia](https://participedia.net/), Participedia project 2009: Database with hundreds of documented participatory budgeting cases worldwide.
 
 ### Referendums & initiatives
@@ -3517,7 +3517,7 @@ Reading:
 - [The Byzantine Generals Problem](https://lamport.azurewebsites.net/pubs/byz.pdf), Leslie Lamport, Robert Shostak, Marshall Pease 1982: Founding paper that frames agreement among possibly lying parties.
 - [In Search of an Understandable Consensus Algorithm](https://raft.github.io/raft.pdf), Diego Ongaro, John Ousterhout 2014: Introduces Raft and explains why Paxos was so hard to use.
 - [A Proof of Stake Design Philosophy](https://web.archive.org/web/20261216144456/https://medium.com/@VitalikButerin/a-proof-of-stake-design-philosophy-506585978d51), Vitalik Buterin 2016: Argues for security through penalties rather than burned energy.
-- [The Unreasonable Sufficiency of Protocols](https://web.archive.org/web/20260117004221/https://summerofprotocols.com/the-unreasonable-sufficiency-of-protocols-web), Venkatesh Rao, Tim Beiko, Danny Ryan, Josh Stark, Trent Van Epps, Bastian Aue 2023: Ethereum-informed essay on why simple protocols coordinate so much, with blockchains as a case.
+- [The Unreasonable Sufficiency of Protocols](https://protocolized.io/resources/the-unreasonable-sufficiency-of-protocols), Venkatesh Rao, Tim Beiko, Danny Ryan, Josh Stark, Trent Van Epps, Bastian Aue 2023: Ethereum-informed essay on why simple protocols coordinate so much, with blockchains as a case.
 
 ### Internet standards-making
 
@@ -3572,10 +3572,10 @@ Internet standards began as informal memos among graduate students. Formal bodie
 
 Reading:
 
-- [Standards Make the World](https://web.archive.org/web/20260207004355/https://summerofprotocols.com/research/standards-make-the-world), David Lang 2023: History and guidebook for making disruptive standards, told through the Bristlemouth connector.
+- [Standards Make the World](https://protocolized.io/resources/summer-of-protocols-research-lang), David Lang 2023: History and guidebook for making disruptive standards, told through the Bristlemouth connector.
 - [Open Standards and the Digital Age: History, Ideology, and Networks](https://doi.org/10.1017/CBO9781139856553), Andrew L. Russell 2014: How the ideology of open standards emerged from telegraph to internet.
 - [RFC 7282: On Consensus and Humming in the IETF](https://www.rfc-editor.org/rfc/rfc7282), Pete Resnick 2014: What rough consensus means in practice and why it is not majority voting.
-- [The Unreasonable Sufficiency of Protocols](https://web.archive.org/web/20260117004221/https://summerofprotocols.com/the-unreasonable-sufficiency-of-protocols-web), Venkatesh Rao et al. 2023: Why protocols, including internet standards, coordinate so much with so little authority.
+- [The Unreasonable Sufficiency of Protocols](https://protocolized.io/resources/the-unreasonable-sufficiency-of-protocols), Venkatesh Rao et al. 2023: Why protocols, including internet standards, coordinate so much with so little authority.
 
 ### Open-source licensing
 
@@ -3884,7 +3884,7 @@ Medicine borrowed the checklist from aviation, first for single procedures such 
 Reading:
 
 - [The Checklist](https://www.newyorker.com/magazine/2007/12/10/the-checklist), Atul Gawande (The New Yorker) 2007: The essay that brought aviation checklists and the Keystone ICU story to a wide audience.
-- [Safe New World](https://web.archive.org/web/20250120193227/https://summerofprotocols.com/research/module-three/safe-new-world), Timber Stinson-Schroff (Summer of Protocols) 2024: Derives a theory of how safety protocols evolve from the history of workplace safety.
+- [Safe New World](https://protocolized.io/resources/safe-new-world-pdf), Timber Stinson-Schroff (Summer of Protocols) 2024: Derives a theory of how safety protocols evolve from the history of workplace safety.
 - [Introduction of surgical safety checklists in Ontario, Canada](https://pubmed.ncbi.nlm.nih.gov/24620866/), David R. Urbach et al. 2014: The key counter-study: a province-wide mandate with no measurable effect, prompting debate on why checklists work.
 
 ### Clinical handoff
@@ -4411,7 +4411,7 @@ Incident command protocols began with professional fire brigades under one offic
 
 Reading:
 
-- [Protocols in (Emergency) Time](https://web.archive.org/web/2024/https://summerofprotocols.com/research/protocols-in-emergency-time), Olivia Steiert 2023: Summer of Protocols study arguing that protocols emerge from crisis and both change and conserve behaviour.
+- [Protocols in (Emergency) Time](https://protocolized.io/resources/summer-of-protocols-research-steiert), Olivia Steiert 2023: Summer of Protocols study arguing that protocols emerge from crisis and both change and conserve behaviour.
 - [A Critical Evaluation of the Incident Command System and NIMS](https://doi.org/10.2202/1547-7355.1252), Dick A. Buck, Joseph E. Trainor, Benigno E. Aguirre 2006: Field research on when ICS works (familiar, routine incidents) and when it breaks (large, multi-organisational disasters).
 
 ### Railway signalling
@@ -4503,7 +4503,7 @@ Most places once kept their own local time from the sun. Railways and telegraphs
 
 Reading:
 
-- [Control and Consciousness of Time](https://web.archive.org/web/2024/https://summerofprotocols.com/research/control-and-consciousness-of-time), Saffron Huang 2024: Summer of Protocols essay on timekeeping protocols from Roman sundials to colonial clock towers as tools of control.
+- [Control and Consciousness of Time](https://protocolized.io/resources/control-and-consciousness-of-time), Saffron Huang 2024: Summer of Protocols essay on timekeeping protocols from Roman sundials to colonial clock towers as tools of control.
 - [Einstein's Clocks, Poincaré's Maps: Empires of Time](https://archive.org/details/einsteinsclocksp0000gali), Peter Galison 2003: How railway and telegraph time coordination shaped both physics and empire around 1900.
 - [Standard time](https://en.wikipedia.org/wiki/Standard_time), Wikipedia 2026: Country-by-country dates for adopting standard time and zones.
 
@@ -4659,7 +4659,7 @@ Reading:
 - [Good Faith Collaboration: The Culture of Wikipedia](https://reagle.org/joseph/2010/gfc/), Joseph Reagle 2010: Places Wikipedia's norms (NPOV, good faith, consensus) in the long history of universal-encyclopedia dreams; full text free online.
 - [Encyclopaedic Visions: Scientific Dictionaries and Enlightenment Culture](https://doi.org/10.1017/CBO9780511487613), Richard Yeo 2001: How Enlightenment encyclopedias decided what counted as knowledge and who could write it.
 - [History of encyclopedias](https://en.wikipedia.org/wiki/History_of_encyclopedias), Wikipedia contributors 2025: A world survey from Pliny and Chinese leishu to the online era, useful as a map of models.
-- [Unprotocolized Knowledge](https://web.archive.org/web/20260904205132/https://summerofprotocols.com/research/module-four/unprotocolized-knowledge), Kara Kittel and Toby Shorin 2024: Summer of Protocols essay on what happens to knowledge when it escapes official protocols, and the new roles that form around it.
+- [Unprotocolized Knowledge](https://protocolized.io/resources/unprotocolized-knowledge), Kara Kittel and Toby Shorin 2024: Summer of Protocols essay on what happens to knowledge when it escapes official protocols, and the new roles that form around it.
 
 ### Museum acquisition & restitution
 
