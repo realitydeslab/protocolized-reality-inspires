@@ -1,0 +1,4073 @@
+{
+ "sector": "culture",
+ "domains": [
+  {
+   "id": "journalism-verification",
+   "sector": "culture",
+   "name": {
+    "en": "Journalistic verification & corrections",
+    "zh": "新闻核实与更正"
+   },
+   "problem": {
+    "en": "How do readers come to trust that a published claim was checked, and that mistakes will be admitted and fixed?",
+    "zh": "读者如何相信刊出的说法经过核实，而且出错之后会被承认和更正？"
+   },
+   "summary": {
+    "en": "Verification began inside newsrooms: paid checkers and in-house readers' editors who answered to the public. From the 2000s it moved outside, to independent fact-checking outlets with shared codes, then into platforms that label posts, and finally to crowds that write notes and to cryptographic signatures that travel with the image itself. Each step widened who may check, but also blurred who is accountable.",
+    "zh": "核实最早发生在编辑部内部：领薪水的事实核查员，以及代表读者的内部监察员。2000 年代以后，核查走到报社之外，出现了遵守共同准则的独立核查机构；随后平台开始给帖子贴标签；最近又交给众人撰写注释，或者让加密签名随图片一起流转。每一步都扩大了谁可以核查，也让谁该负责变得更模糊。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "magazine-fact-checkers",
+     "year": 1923,
+     "name": {
+      "en": "In-house fact-checking department",
+      "zh": "编辑部内设事实核查部"
+     },
+     "where": {
+      "en": "Time magazine (1923), then The New Yorker (1927) and other US magazines.",
+      "zh": "美国《时代》周刊（1923）首创，《纽约客》（1927）等杂志跟进。"
+     },
+     "how": {
+      "en": "Before publication, a dedicated researcher re-checks every name, date, quote and number in a story against documents and sources, and can stop a claim from running.",
+      "zh": "稿件付印前，由专职研究员逐一对照文件和消息源复核其中的人名、日期、引语和数字，有权拦下站不住的说法。"
+     },
+     "pros": {
+      "en": [
+       "Catches errors before readers see them",
+       "Creates a paper trail for each claim",
+       "Makes the publication, not the writer, vouch for facts"
+      ],
+      "zh": [
+       "错误在读者看到之前被拦下",
+       "每个说法都留有查证记录",
+       "由刊物而非作者个人为事实背书"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Slow and expensive; first cut when budgets shrink",
+       "Rarely possible for daily or breaking news",
+       "Checks facts, not framing or omissions"
+      ],
+      "zh": [
+       "慢而贵，预算紧时最先被砍",
+       "日报和突发新闻几乎做不到",
+       "只查事实，不查框架和遗漏"
+      ]
+     },
+     "source": {
+      "title": "Fact-checking (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Fact-checking"
+     }
+    },
+    {
+     "id": "news-ombudsman",
+     "year": 1967,
+     "name": {
+      "en": "News ombudsman / readers' editor",
+      "zh": "新闻监察员（读者编辑）"
+     },
+     "where": {
+      "en": "The Courier-Journal and Louisville Times, Kentucky (1967); later The Washington Post (1970) and The Guardian (1997).",
+      "zh": "美国肯塔基州路易斯维尔的报纸（1967）首设，后有《华盛顿邮报》（1970）、英国《卫报》（1997）。"
+     },
+     "how": {
+      "en": "A senior journalist, shielded from the editors, takes readers' complaints, investigates them and publishes findings and corrections in the paper itself.",
+      "zh": "由一位不受编辑部管辖的资深记者受理读者投诉，独立调查，并在报纸上公开结论和更正。"
+     },
+     "pros": {
+      "en": [
+       "Gives readers a named place to complain",
+       "Makes corrections visible and routine",
+       "Builds trust by showing self-criticism"
+      ],
+      "zh": [
+       "读者有明确的投诉对象",
+       "更正公开且成为常规",
+       "自我批评换来信任"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Paid by the paper it judges",
+       "Many posts cut since the 2000s (NYT public editor ended 2017)",
+       "Acts after the harm is done"
+      ],
+      "zh": [
+       "由被监督的报社发薪",
+       "2000 年代后大量裁撤（《纽约时报》公共编辑 2017 年取消）",
+       "只能事后补救"
+      ]
+     },
+     "source": {
+      "title": "Public editor (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Public_editor"
+     }
+    },
+    {
+     "id": "political-fact-checkers",
+     "year": 2003,
+     "name": {
+      "en": "Independent political fact-checking outlets",
+      "zh": "独立政治事实核查机构"
+     },
+     "where": {
+      "en": "FactCheck.org (2003), PolitiFact (2007, Pulitzer 2009), the Washington Post Fact Checker (2007); then dozens of countries.",
+      "zh": "FactCheck.org（2003）、PolitiFact（2007，2009 年获普利策奖）、《华盛顿邮报》事实核查栏目（2007），随后扩展到数十个国家。"
+     },
+     "how": {
+      "en": "Outlets pick public claims made by politicians, research them after publication and publish a verdict, often on a rating scale such as PolitiFact's Truth-O-Meter.",
+      "zh": "机构挑选政治人物公开发表的说法，事后查证，并给出结论，常用评级量表，如 PolitiFact 的“真相仪”。"
+     },
+     "pros": {
+      "en": [
+       "Holds the powerful to their words",
+       "Ratings are easy to share and compare",
+       "Shows its sources and reasoning"
+      ],
+      "zh": [
+       "让权势者为自己的话负责",
+       "评级便于传播和比较",
+       "公开依据和推理过程"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Choice of which claims to check can look partisan",
+       "Ratings flatten nuance into a label",
+       "Corrections reach fewer people than the claim"
+      ],
+      "zh": [
+       "选哪些说法来查，容易被视为偏向一方",
+       "评级把复杂情况压成一个标签",
+       "更正传播远不如原说法"
+      ]
+     },
+     "source": {
+      "title": "PolitiFact (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/PolitiFact"
+     }
+    },
+    {
+     "id": "ifcn-code",
+     "year": 2016,
+     "name": {
+      "en": "Shared code of principles for fact-checkers",
+      "zh": "事实核查行业共同准则"
+     },
+     "where": {
+      "en": "International Fact-Checking Network at the Poynter Institute (founded 2015; code 2016).",
+      "zh": "波因特学院下属的国际事实核查网络 IFCN（2015 年成立，2016 年发布准则）。"
+     },
+     "how": {
+      "en": "Signatories commit to nonpartisanship, transparent sources, funding and method, and an open corrections policy, and are assessed by external reviewers each year.",
+      "zh": "签署机构承诺无党派立场，公开消息源、资金来源和方法，并有公开的更正政策，每年由外部评审核验。"
+     },
+     "pros": {
+      "en": [
+       "Gives a portable badge of credibility",
+       "Sets one bar across countries",
+       "Lets platforms choose partners by rule"
+      ],
+      "zh": [
+       "提供可携带的可信度认证",
+       "各国使用同一套标准",
+       "平台可按规则选择合作方"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Certification becomes a gate to platform money",
+       "Hard to verify nonpartisanship in practice",
+       "Small outlets struggle with paperwork"
+      ],
+      "zh": [
+       "认证变成获取平台资金的门槛",
+       "无党派立场实际难以核验",
+       "小机构难以承担申报负担"
+      ]
+     },
+     "source": {
+      "title": "International Fact-Checking Network (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/International_Fact-Checking_Network"
+     }
+    },
+    {
+     "id": "platform-fact-check-labels",
+     "year": 2016,
+     "name": {
+      "en": "Platform third-party fact-checking labels",
+      "zh": "平台第三方核查标签"
+     },
+     "where": {
+      "en": "Facebook (December 2016) with IFCN signatories; Meta ended the US programme in 2025.",
+      "zh": "Facebook 于 2016 年 12 月与 IFCN 签署机构合作推出；Meta 在 2025 年终止美国项目。"
+     },
+     "how": {
+      "en": "The platform flags viral posts to contracted fact-checkers; a 'false' rating adds a warning label and cuts the post's reach in the feed, while the post stays up.",
+      "zh": "平台把传播中的帖子推送给签约核查机构；被判为“不实”的帖子会加上警示标签并降低推送，但不删除。"
+     },
+     "pros": {
+      "en": [
+       "Scales checking to billions of users",
+       "Label and downrank instead of deletion",
+       "Funds professional fact-checkers"
+      ],
+      "zh": [
+       "把核查规模扩大到数十亿用户",
+       "贴标签和降权，而非删帖",
+       "为专业核查机构提供资金"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Platform decides scope and can end it at will",
+       "Checkers labelled as censors by critics",
+       "Most false posts are never reviewed"
+      ],
+      "zh": [
+       "范围由平台决定，平台可随时叫停",
+       "核查者被批评为审查者",
+       "大多数不实帖子从未被核查"
+      ]
+     },
+     "source": {
+      "title": "More Speech and Fewer Mistakes (Meta, 7 January 2025, ending the US third-party programme)",
+      "url": "https://about.fb.com/news/2025/01/meta-more-speech-fewer-mistakes/"
+     }
+    },
+    {
+     "id": "joint-rumor-refuting-platform",
+     "year": 2018,
+     "name": {
+      "en": "State joint rumour-refuting platform",
+      "zh": "互联网联合辟谣平台"
+     },
+     "where": {
+      "en": "China: launched in August 2018 under the Cyberspace Administration, linking state media, ministries and platforms.",
+      "zh": "中国：2018 年 8 月在中央网信办指导下上线，联通官方媒体、政府部门和各大平台。"
+     },
+     "how": {
+      "en": "Government bodies and authorised media publish official rebuttals of 'rumours', which platforms push to users who saw or shared the original item.",
+      "zh": "政府部门和授权媒体发布对“谣言”的官方辟谣，平台再把辟谣信息推送给看过或转发过原信息的用户。"
+     },
+     "pros": {
+      "en": [
+       "Fast, nationwide reach for corrections",
+       "Pushes the fix to people who saw the claim",
+       "One central place to look things up"
+      ],
+      "zh": [
+       "更正可快速覆盖全国",
+       "把辟谣推送给看过原信息的人",
+       "集中查询，入口统一"
+      ]
+     },
+     "cons": {
+      "en": [
+       "The state is both checker and interested party",
+       "'Rumour' can cover inconvenient true reports",
+       "No independent appeal for the labelled"
+      ],
+      "zh": [
+       "国家既是核查者又是利益相关方",
+       "“谣言”可能涵盖不便的真实报道",
+       "被认定者没有独立申诉渠道"
+      ]
+     },
+     "source": {
+      "title": "China Internet Joint Rumor-Refuting Platform (piyao.org.cn)",
+      "url": "https://www.piyao.org.cn/"
+     }
+    },
+    {
+     "id": "community-notes",
+     "year": 2021,
+     "name": {
+      "en": "Crowd-written notes with bridging consensus",
+      "zh": "众包注释与跨立场共识"
+     },
+     "where": {
+      "en": "Twitter's Birdwatch (January 2021), renamed Community Notes (2022) on X; adopted by Meta (2025) and TikTok Footnotes (2025).",
+      "zh": "Twitter 的 Birdwatch（2021 年 1 月），2022 年改名 Community Notes；Meta（2025）和 TikTok Footnotes（2025）相继采用。"
+     },
+     "how": {
+      "en": "Any enrolled user may write a note on a post; it is shown only when raters who usually disagree with each other both rate it helpful (a matrix-factorisation 'bridging' algorithm, open source).",
+      "zh": "注册用户都可以为帖子写注释；只有当平时意见相左的评分者都认为它有帮助时才会显示（开源的矩阵分解“桥接”算法）。"
+     },
+     "pros": {
+      "en": [
+       "No central arbiter of truth",
+       "Bridging rule resists one side's brigading",
+       "Data and algorithm are public"
+      ],
+      "zh": [
+       "没有中央的真相裁判",
+       "桥接规则抵御单方刷票",
+       "数据和算法公开"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Most notes never reach consensus and stay hidden",
+       "Too slow for fast-spreading posts",
+       "Unpaid crowd replaces paid professionals"
+      ],
+      "zh": [
+       "多数注释达不成共识，始终不显示",
+       "对快速扩散的帖子来说太慢",
+       "以无偿众包取代专业人员"
+      ]
+     },
+     "source": {
+      "title": "Community Notes (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Community_Notes"
+     }
+    },
+    {
+     "id": "content-credentials",
+     "year": 2021,
+     "name": {
+      "en": "Signed provenance metadata (Content Credentials)",
+      "zh": "签名溯源元数据（内容凭证）"
+     },
+     "where": {
+      "en": "Coalition for Content Provenance and Authenticity (C2PA), founded 2021 by Adobe, Microsoft, the BBC and others; in cameras and AI tools by 2024.",
+      "zh": "内容来源与真实性联盟 C2PA，2021 年由 Adobe、微软、BBC 等创立；2024 年起进入相机和 AI 生成工具。"
+     },
+     "how": {
+      "en": "Cameras, editing apps and AI generators attach a cryptographically signed manifest recording who made a file, with what tool and which edits; anyone can inspect the chain.",
+      "zh": "相机、编辑软件和 AI 生成器在文件中附上加密签名的清单，记录作者、工具和每次修改；任何人都可以查看这条链。"
+     },
+     "pros": {
+      "en": [
+       "Checks origin, not just content",
+       "Marks AI-generated images at the source",
+       "Verification is automatic and open"
+      ],
+      "zh": [
+       "核验来源，而不只是内容",
+       "在源头标记 AI 生成图片",
+       "核验自动且开放"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Metadata is easily stripped by re-upload",
+       "Absence of a label proves nothing",
+       "Can expose sources and photographers"
+      ],
+      "zh": [
+       "重新上传即可剥离元数据",
+       "没有标签并不说明什么",
+       "可能暴露消息源和摄影者"
+      ]
+     },
+     "source": {
+      "title": "Content Authenticity Initiative / C2PA (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Content_Authenticity_Initiative"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "Deciding What's True: The Rise of Political Fact-Checking in American Journalism",
+     "author": "Lucas Graves",
+     "year": 2016,
+     "kind": "book",
+     "url": "https://cup.columbia.edu/book/deciding-whats-true/9780231175074",
+     "note": {
+      "en": "An ethnography of the fact-checking movement, from newsroom checkers to PolitiFact and the global network.",
+      "zh": "对事实核查运动的民族志研究，从编辑部核查员一直写到 PolitiFact 和全球网络。"
+     }
+    },
+    {
+     "title": "Verification Handbook",
+     "author": "Craig Silverman (ed.), European Journalism Centre",
+     "year": 2014,
+     "kind": "book",
+     "url": "https://datajournalism.com/read/handbook/verification-3",
+     "note": {
+      "en": "Practical protocols newsrooms use to verify user-generated content, images and accounts; updated editions online.",
+      "zh": "编辑部核实用户上传内容、图片和账号的实用流程手册，网上有更新版本。"
+     }
+    },
+    {
+     "title": "Duke Reporters' Lab fact-checking database",
+     "author": "Duke Reporters' Lab",
+     "year": 2024,
+     "kind": "database",
+     "url": "https://reporterslab.org/fact-checking/",
+     "note": {
+      "en": "A world census of fact-checking projects, with yearly counts that show the boom and recent decline.",
+      "zh": "全球事实核查项目普查，逐年统计数字展示这一行业的兴盛与近年的收缩。"
+     }
+    },
+    {
+     "title": "Birdwatch: Crowd Wisdom and Bridging Algorithms can Inform Understanding and Reduce the Spread of Misinformation",
+     "author": "Jay Baxter, Keith Coleman et al.",
+     "year": 2022,
+     "kind": "paper",
+     "url": "https://arxiv.org/abs/2210.15723",
+     "note": {
+      "en": "The designers' own paper explaining the bridging algorithm behind Community Notes.",
+      "zh": "设计者本人撰写的论文，讲解 Community Notes 背后的桥接算法。"
+     }
+    }
+   ],
+   "work_ids": []
+  },
+  {
+   "id": "encyclopedia-editing",
+   "sector": "culture",
+   "name": {
+    "en": "Encyclopedia editing",
+    "zh": "百科编纂"
+   },
+   "problem": {
+    "en": "Who decides what goes into the shared reference work, in what words, and how disputes over it are settled?",
+    "zh": "公共参考书收录什么、用什么措辞写，由谁决定？争议又如何解决？"
+   },
+   "summary": {
+    "en": "For centuries the answer was a patron or an editor-in-chief: an emperor's commission, a philosophe's circle, a publisher's hired experts. Wikipedia replaced credentials with open editing, citation and talk-page consensus, and China and others built platform versions with state rules. In 2025 an AI-generated encyclopedia arrived, putting a model and its owner back at the centre.",
+    "zh": "几百年来，答案是赞助者或主编：皇帝下诏、启蒙学者的圈子、出版商聘请的专家。维基百科以开放编辑、引用来源和讨论页共识取代了资历，中国等地则出现了遵循国家规则的平台百科。2025 年，AI 生成的百科问世，把模型及其所有者重新放回中心。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "yongle-dadian",
+     "year": 1403,
+     "name": {
+      "en": "Imperial compendium (Yongle Dadian)",
+      "zh": "皇家类书（《永乐大典》）"
+     },
+     "where": {
+      "en": "Ming China: commissioned by the Yongle Emperor, compiled 1403 to 1408 by over 2,000 scholars.",
+      "zh": "明朝：永乐帝下诏，1403 至 1408 年由两千多名学者编成。"
+     },
+     "how": {
+      "en": "The throne appoints chief editors who copy whole texts from the imperial library and arrange them under rhyme categories; the single manuscript stays in the palace.",
+      "zh": "由朝廷任命总纂，从皇家藏书中整篇抄录原文，按韵目编排；成书只有抄本，藏于宫中。"
+     },
+     "pros": {
+      "en": [
+       "Preserved many texts otherwise lost",
+       "Massive coordinated labour",
+       "Quotes sources whole, not summarised"
+      ],
+      "zh": [
+       "保存了大量后来失传的典籍",
+       "大规模协同劳动",
+       "整篇引录原文，不作删节概述"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Almost no one could read it",
+       "Content chosen to suit the throne",
+       "One copy (plus a later one) is easy to lose: most volumes are gone"
+      ],
+      "zh": [
+       "几乎无人能够阅读",
+       "取舍服务于朝廷",
+       "仅一部正本加一部副本，极易散失：今存不足百分之四"
+      ]
+     },
+     "source": {
+      "title": "Yongle Encyclopedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yongle_Encyclopedia"
+     }
+    },
+    {
+     "id": "encyclopedie",
+     "year": 1751,
+     "name": {
+      "en": "Signed articles by a society of writers (Encyclopédie)",
+      "zh": "署名作者群撰写（《百科全书》）"
+     },
+     "where": {
+      "en": "Paris: Diderot and d'Alembert, 1751 to 1772, by subscription and against royal and church censorship.",
+      "zh": "巴黎：狄德罗与达朗贝尔主编，1751 至 1772 年，以订购方式出版，并与王室和教会审查周旋。"
+     },
+     "how": {
+      "en": "Editors commission named contributors ('a society of men of letters'), link articles by cross-references that can slip in criticism, and sell by advance subscription.",
+      "zh": "主编邀请署名作者（“一群文人”）撰写条目，用交叉引用把条目串起来，也借此夹带批评，并靠预订筹资。"
+     },
+     "pros": {
+      "en": [
+       "Knowledge organised by reason, not authority",
+       "Cross-references as a hidden argument",
+       "Subscribers fund independence"
+      ],
+      "zh": [
+       "以理性而非权威组织知识",
+       "交叉引用暗藏论证",
+       "订户资金支撑独立"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Banned and suspended by censors",
+       "Publisher secretly cut articles",
+       "Contributors almost all elite men"
+      ],
+      "zh": [
+       "屡遭审查禁止和停刊",
+       "出版商私下删改条目",
+       "作者几乎全是精英男性"
+      ]
+     },
+     "source": {
+      "title": "Encyclopédie (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Encyclop%C3%A9die"
+     }
+    },
+    {
+     "id": "britannica",
+     "year": 1768,
+     "name": {
+      "en": "Publisher-commissioned expert articles (Britannica)",
+      "zh": "出版商约请专家撰稿（大英百科）"
+     },
+     "where": {
+      "en": "Edinburgh, 1768 to 1771; later Chicago. Print ended in 2012, online continues.",
+      "zh": "爱丁堡，1768 至 1771 年；后迁芝加哥。纸本 2012 年停印，网络版延续。"
+     },
+     "how": {
+      "en": "A publisher pays editors who commission named experts for long treatises; editions are revised every few years and sold as a set.",
+      "zh": "出版商雇佣编辑，约请具名专家撰写长篇论述；每隔数年修订一版，整套出售。"
+     },
+     "pros": {
+      "en": [
+       "Accountable, named expertise",
+       "Consistent quality and style",
+       "Commercially self-sustaining for two centuries"
+      ],
+      "zh": [
+       "专家具名负责",
+       "质量和文风统一",
+       "两百多年商业上自给自足"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Expensive and slow to update",
+       "Narrow, Western set of experts",
+       "Readers cannot correct it"
+      ],
+      "zh": [
+       "昂贵，更新缓慢",
+       "专家来源狭窄，以西方为主",
+       "读者无法纠错"
+      ]
+     },
+     "source": {
+      "title": "Encyclopædia Britannica (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica"
+     }
+    },
+    {
+     "id": "siku-quanshu",
+     "year": 1773,
+     "name": {
+      "en": "Imperial collect-and-censor project (Siku Quanshu)",
+      "zh": "征书与禁毁并行（《四库全书》）"
+     },
+     "where": {
+      "en": "Qing China: ordered by the Qianlong Emperor, 1773 to 1782.",
+      "zh": "清朝：乾隆帝下令，1773 至 1782 年编成。"
+     },
+     "how": {
+      "en": "Provinces must submit books; a board of scholars copies those approved into four divisions (classics, history, masters, collections) with critical abstracts, and orders others altered or destroyed.",
+      "zh": "各省必须进呈书籍；四库馆臣把通过审查的书按经、史、子、集四部抄录并撰写提要，其余的删改或销毁。"
+     },
+     "pros": {
+      "en": [
+       "Saved and standardised thousands of works",
+       "Expert abstracts became a reference in themselves",
+       "Seven copies spread risk"
+      ],
+      "zh": [
+       "保存并规范了数千种典籍",
+       "《总目提要》本身成为重要工具书",
+       "抄成七部分散保存"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Thousands of books burned or altered",
+       "Inclusion served political loyalty",
+       "Compilers could not refuse the throne"
+      ],
+      "zh": [
+       "数千种书被焚毁或篡改",
+       "收录标准服从政治忠诚",
+       "编者无法违抗朝廷"
+      ]
+     },
+     "source": {
+      "title": "Siku Quanshu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siku_Quanshu"
+     }
+    },
+    {
+     "id": "nupedia",
+     "year": 2000,
+     "name": {
+      "en": "Online expert peer review (Nupedia)",
+      "zh": "网上专家评审（Nupedia）"
+     },
+     "where": {
+      "en": "Nupedia, by Jimmy Wales and Larry Sanger (March 2000 to 2003).",
+      "zh": "Nupedia，由吉米·威尔士与拉里·桑格创办（2000 年 3 月至 2003 年）。"
+     },
+     "how": {
+      "en": "Volunteers with credentials write articles that pass a seven-step review by qualified editors and copyeditors before going online under a free licence.",
+      "zh": "有资历的志愿者撰写条目，经资深编辑和校对的七个步骤审核后，才以自由许可证在线发布。"
+     },
+     "pros": {
+      "en": [
+       "Expert quality with a free licence",
+       "Clear accountability for each article",
+       "Volunteer labour, no subscription"
+      ],
+      "zh": [
+       "专家质量加自由许可",
+       "每个条目都有明确负责人",
+       "志愿劳动，无需订阅"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Only about 20 articles finished in its first year",
+       "Review steps scared off contributors",
+       "Replaced by its own side project, Wikipedia"
+      ],
+      "zh": [
+       "第一年仅完成约 20 篇条目",
+       "层层审核吓退了作者",
+       "被自己的副项目维基百科取代"
+      ]
+     },
+     "source": {
+      "title": "Nupedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nupedia"
+     }
+    },
+    {
+     "id": "wikipedia-npov",
+     "year": 2001,
+     "name": {
+      "en": "Open editing, neutral point of view and consensus (Wikipedia)",
+      "zh": "开放编辑、中立观点与共识（维基百科）"
+     },
+     "where": {
+      "en": "Wikipedia, launched 15 January 2001; now in over 300 languages.",
+      "zh": "维基百科，2001 年 1 月 15 日上线，现有三百多种语言版本。"
+     },
+     "how": {
+      "en": "Anyone may edit; content must be verifiable from reliable published sources and written from a neutral point of view; disputes go to talk pages and consensus, with admins and arbitration as backstops.",
+      "zh": "任何人都可以编辑；内容必须能由可靠的已发表来源核实，并以中立观点撰写；争议在讨论页寻求共识，管理员和仲裁委员会兜底。"
+     },
+     "pros": {
+      "en": [
+       "Scale and speed no paid staff could match",
+       "Every change is logged and reversible",
+       "Rules, not credentials, settle disputes"
+      ],
+      "zh": [
+       "规模和速度远超任何付费团队",
+       "每次修改都有记录，可以回退",
+       "用规则而非资历解决争议"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Persistent editors and rule-lawyers win wars",
+       "Gaps mirror who edits (few women, Global South)",
+       "Relies on sources that may themselves be biased"
+      ],
+      "zh": [
+       "坚持最久、最懂规则的人赢得编辑战",
+       "内容缺口反映编者构成（女性和全球南方偏少）",
+       "依赖的来源本身可能有偏见"
+      ]
+     },
+     "source": {
+      "title": "Wikipedia: Neutral point of view (policy page)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Neutral_point_of_view"
+     }
+    },
+    {
+     "id": "baidu-baike",
+     "year": 2006,
+     "name": {
+      "en": "Platform encyclopedia under state content rules (Baidu Baike)",
+      "zh": "遵循国家内容规定的平台百科（百度百科）"
+     },
+     "where": {
+      "en": "Baidu Baike, beta April 2006; also Hudong/Baike.com. Must comply with Chinese internet regulation.",
+      "zh": "百度百科，2006 年 4 月测试上线；另有互动百科（快懂百科）。须遵守中国互联网管理规定。"
+     },
+     "how": {
+      "en": "Registered users submit edits that are reviewed by the platform before publication; the company owns the content, removes politically sensitive entries and lets institutions claim and curate their own entries.",
+      "zh": "注册用户提交编辑，经平台审核后发布；内容归公司所有，政治敏感条目被删除，机构可以认领并维护自己的条目。"
+     },
+     "pros": {
+      "en": [
+       "Large Chinese-language coverage",
+       "Pre-publication review blocks vandalism",
+       "Official entries give authoritative contacts"
+      ],
+      "zh": [
+       "中文覆盖面大",
+       "先审后发，防止恶意破坏",
+       "官方认证条目提供权威信息"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Censorship shapes what can be known",
+       "Paid and promotional edits common",
+       "Weak sourcing and copied text"
+      ],
+      "zh": [
+       "审查决定了能知道什么",
+       "付费和推广性编辑常见",
+       "来源薄弱，抄袭较多"
+      ]
+     },
+     "source": {
+      "title": "Baidu Baike (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Baidu_Baike"
+     }
+    },
+    {
+     "id": "grokipedia",
+     "year": 2025,
+     "name": {
+      "en": "AI-generated encyclopedia (Grokipedia)",
+      "zh": "AI 生成的百科（Grokipedia）"
+     },
+     "where": {
+      "en": "xAI (Elon Musk), launched 27 October 2025 with about 885,000 articles.",
+      "zh": "马斯克旗下 xAI 于 2025 年 10 月 27 日上线，首批约 88.5 万篇条目。"
+     },
+     "how": {
+      "en": "A large language model writes and rewrites articles, many adapted from Wikipedia; users cannot edit directly but can suggest corrections that the model decides on.",
+      "zh": "由大语言模型撰写和改写条目，其中很多改编自维基百科；用户不能直接编辑，只能提交修改建议，由模型决定是否采纳。"
+     },
+     "pros": {
+      "en": [
+       "Can cover any topic instantly",
+       "Corrections are quick to apply",
+       "No edit wars between humans"
+      ],
+      "zh": [
+       "任何主题即刻成文",
+       "修正可以很快落实",
+       "没有人与人之间的编辑战"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Owner and model set the point of view",
+       "No transparent sourcing or edit history",
+       "Copies volunteer work without the community"
+      ],
+      "zh": [
+       "所有者和模型决定立场",
+       "来源和修改历史不透明",
+       "复制志愿者成果却没有社区"
+      ]
+     },
+     "source": {
+      "title": "Grokipedia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Grokipedia"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "Good Faith Collaboration: The Culture of Wikipedia",
+     "author": "Joseph Reagle",
+     "year": 2010,
+     "kind": "book",
+     "url": "https://reagle.org/joseph/2010/gfc/",
+     "note": {
+      "en": "Places Wikipedia's norms (NPOV, good faith, consensus) in the long history of universal-encyclopedia dreams; full text free online.",
+      "zh": "把维基百科的规范（中立观点、善意推定、共识）放进普世百科梦想的长历史中；全文免费在线。"
+     }
+    },
+    {
+     "title": "Encyclopaedic Visions: Scientific Dictionaries and Enlightenment Culture",
+     "author": "Richard Yeo",
+     "year": 2001,
+     "kind": "book",
+     "url": "https://doi.org/10.1017/CBO9780511487613",
+     "note": {
+      "en": "How Enlightenment encyclopedias decided what counted as knowledge and who could write it.",
+      "zh": "讲述启蒙时代的百科如何决定什么算知识、谁可以撰写。"
+     }
+    },
+    {
+     "title": "History of encyclopedias",
+     "author": "Wikipedia contributors",
+     "year": 2025,
+     "kind": "article",
+     "url": "https://en.wikipedia.org/wiki/History_of_encyclopedias",
+     "note": {
+      "en": "A world survey from Pliny and Chinese leishu to the online era, useful as a map of models.",
+      "zh": "从普林尼和中国类书到网络时代的全球综述，可作为各种模式的地图。"
+     }
+    },
+    {
+     "title": "Unprotocolized Knowledge",
+     "author": "Kara Kittel and Toby Shorin",
+     "year": 2024,
+     "kind": "essay",
+     "url": "https://web.archive.org/web/20260904205132/https://summerofprotocols.com/research/module-four/unprotocolized-knowledge",
+     "note": {
+      "en": "Summer of Protocols essay on what happens to knowledge when it escapes official protocols, and the new roles that form around it.",
+      "zh": "Summer of Protocols 文章：知识逃出官方协议之后会怎样，以及由此出现的新角色。"
+     }
+    }
+   ],
+   "work_ids": [
+    "scott-kildall--wikipedia-art",
+    "kara-kittel--unprotocolized-knowledge"
+   ]
+  },
+  {
+   "id": "restitution",
+   "sector": "culture",
+   "name": {
+    "en": "Museum acquisition & restitution",
+    "zh": "博物馆收藏与文物归还"
+   },
+   "problem": {
+    "en": "When objects were taken by conquest, colonial rule or persecution, who decides whether they stay in the museum that holds them or go back, and by what test?",
+    "zh": "文物经由征服、殖民统治或迫害被带走之后，由谁决定它们留在现在的博物馆还是归还原主，依据什么标准？"
+   },
+   "summary": {
+    "en": "Return was first a victor's decision (1815), then a matter of treaty cut-off dates that left older collections untouched. Specific groups won their own regimes: Native American nations through NAGPRA, heirs of Nazi victims through the Washington Principles. Since 2018 the default has begun to flip from 'prove it was stolen' toward 'prove it was fairly acquired', with ownership sometimes transferred while objects stay on loan.",
+    "zh": "归还最早取决于胜利者（1815 年），后来变成条约截止日期的问题，更早的收藏不受影响。特定群体争取到各自的制度：美洲原住民有 NAGPRA，纳粹受害者后人有华盛顿原则。2018 年以后，默认立场开始从“证明它是被抢的”转向“证明它是正当取得的”，有时所有权移交，而文物以出借形式留在原馆。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "victors-restitution-1815",
+     "year": 1815,
+     "name": {
+      "en": "Victors' restitution after war",
+      "zh": "战胜国主导的归还"
+     },
+     "where": {
+      "en": "Paris, 1815: after Waterloo the Allies forced the Louvre to return art Napoleon's armies had seized.",
+      "zh": "1815 年巴黎：滑铁卢之后，反法同盟迫使卢浮宫归还拿破仑军队掠夺的艺术品。"
+     },
+     "how": {
+      "en": "The winning powers' commissioners enter the museum and remove works claimed by their states; what was never claimed or could not be moved stays.",
+      "zh": "战胜国的专员进入博物馆，取走本国声索的作品；无人声索或无法搬运的则留下。"
+     },
+     "pros": {
+      "en": [
+       "Fast, physical return",
+       "Established that war plunder could be undone",
+       "Set a precedent later cited in law"
+      ],
+      "zh": [
+       "归还迅速、实际",
+       "确立了战争掠夺可以撤销的观念",
+       "成为后来法律引用的先例"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Depends on who won, not on right",
+       "Weaker claimants got nothing",
+       "Many works never went back"
+      ],
+      "zh": [
+       "取决于谁胜利，而不是谁有理",
+       "弱小的声索方一无所获",
+       "大量作品从未归还"
+      ]
+     },
+     "source": {
+      "title": "Napoleonic looting of art (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Napoleonic_looting_of_art"
+     }
+    },
+    {
+     "id": "unesco-1970",
+     "year": 1970,
+     "name": {
+      "en": "Treaty cut-off date (1970 UNESCO Convention)",
+      "zh": "条约截止日期（1970 年 UNESCO 公约）"
+     },
+     "where": {
+      "en": "UNESCO Convention on the illicit import, export and transfer of cultural property, adopted 14 November 1970; over 140 states parties.",
+      "zh": "联合国教科文组织《关于禁止和防止非法进出口文化财产和非法转让其所有权的方法的公约》，1970 年 11 月 14 日通过，缔约国超过 140 个。"
+     },
+     "how": {
+      "en": "States agree to export certificates and to help recover objects stolen or illegally exported after the treaty takes effect for them; museums adopted '1970' as the provenance line for new acquisitions.",
+      "zh": "各国同意实行出口许可，并协助追回在公约对其生效后被盗或非法出口的文物；博物馆把“1970 年”作为新收藏的来源审查线。"
+     },
+     "pros": {
+      "en": [
+       "Clear, checkable rule for new purchases",
+       "Brought source and market states into one system",
+       "Cut the open trade in looted antiquities"
+      ],
+      "zh": [
+       "新收藏有清晰可查的规则",
+       "把来源国和市场国纳入同一体系",
+       "遏制了公开买卖盗掘文物"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Not retroactive: colonial-era collections untouched",
+       "Relies on national export law and paperwork",
+       "Forged provenance can pass the line"
+      ],
+      "zh": [
+       "不溯及既往：殖民时期收藏不受影响",
+       "依赖各国出口法规和文件",
+       "伪造的来源记录可以蒙混过关"
+      ]
+     },
+     "source": {
+      "title": "Convention on the Means of Prohibiting and Preventing the Illicit Import, Export and Transfer of Ownership of Cultural Property (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Convention_on_the_Means_of_Prohibiting_and_Preventing_the_Illicit_Import,_Export_and_Transfer_of_Ownership_of_Cultural_Property"
+     }
+    },
+    {
+     "id": "nagpra",
+     "year": 1990,
+     "name": {
+      "en": "Inventory, consultation and repatriation law (NAGPRA)",
+      "zh": "清点、协商与归还立法（NAGPRA）"
+     },
+     "where": {
+      "en": "United States: Native American Graves Protection and Repatriation Act, 16 November 1990; rules strengthened in 2024.",
+      "zh": "美国：《美洲原住民墓葬保护与归还法》，1990 年 11 月 16 日；2024 年规则进一步收紧。"
+     },
+     "how": {
+      "en": "Federally funded museums must inventory Native human remains and sacred objects, consult tribes and return items on request; the 2024 rules require tribal consent before display or research.",
+      "zh": "接受联邦资助的博物馆必须清点原住民遗骸和圣物，与部落协商，并应要求归还；2024 年新规要求展示或研究前须获部落同意。"
+     },
+     "pros": {
+      "en": [
+       "Puts the burden on museums, not tribes",
+       "Covers remains and sacred objects at scale",
+       "Gives tribes a legal voice"
+      ],
+      "zh": [
+       "举证负担在博物馆而非部落",
+       "大规模覆盖遗骸和圣物",
+       "部落获得法律上的发言权"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Slow: much still unreturned after 30 years",
+       "'Culturally unidentifiable' category was a loophole",
+       "Only US institutions and US tribes"
+      ],
+      "zh": [
+       "进展缓慢：三十年后仍有大量未归还",
+       "“文化归属无法确定”的类别曾是漏洞",
+       "仅适用于美国机构和美国部落"
+      ]
+     },
+     "source": {
+      "title": "Native American Graves Protection and Repatriation Act (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Native_American_Graves_Protection_and_Repatriation_Act"
+     }
+    },
+    {
+     "id": "washington-principles",
+     "year": 1998,
+     "name": {
+      "en": "Soft-law principles for Nazi-looted art",
+      "zh": "纳粹掠夺艺术品的软法原则"
+     },
+     "where": {
+      "en": "Washington Conference on Holocaust-Era Assets, December 1998; 44 governments endorsed.",
+      "zh": "1998 年 12 月华盛顿大屠杀时期资产会议，44 国政府认可。"
+     },
+     "how": {
+      "en": "Museums research provenance for 1933 to 1945 gaps, publish suspect works, and seek 'just and fair solutions' with heirs, often through advisory panels rather than courts.",
+      "zh": "博物馆研究 1933 至 1945 年间的来源缺口，公布可疑作品，并与继承人寻求“公正公平的解决方案”，常通过咨询委员会而非法院。"
+     },
+     "pros": {
+      "en": [
+       "Bypasses expired statutes of limitation",
+       "Created provenance research as a profession",
+       "Allows settlements, not only return"
+      ],
+      "zh": [
+       "绕开已过期的诉讼时效",
+       "催生了来源研究这一专业",
+       "允许和解，而不只是归还"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Non-binding; compliance varies by country",
+       "Heirs bear cost of long research",
+       "Model not extended to colonial loot"
+      ],
+      "zh": [
+       "没有约束力，各国执行不一",
+       "继承人承担漫长研究的成本",
+       "这一模式没有推广到殖民掠夺"
+      ]
+     },
+     "source": {
+      "title": "Washington Conference Principles on Nazi-Confiscated Art (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Washington_Conference_Principles_on_Nazi-Confiscated_Art"
+     }
+    },
+    {
+     "id": "universal-museum-declaration",
+     "year": 2002,
+     "name": {
+      "en": "'Universal museum' declaration",
+      "zh": "“普世博物馆”宣言"
+     },
+     "where": {
+      "en": "Declaration on the Importance and Value of Universal Museums, signed by 18 European and US museum directors, 12 December 2002.",
+      "zh": "《关于普世博物馆的重要性和价值的宣言》，18 位欧美博物馆馆长于 2002 年 12 月 12 日签署。"
+     },
+     "how": {
+      "en": "Holds that objects acquired in earlier eras be judged by the standards of their time and that encyclopedic museums serve all humanity, so claims should be resisted case by case.",
+      "zh": "主张早年取得的文物应按当时的标准评判，综合性博物馆服务全人类，因此对归还要求应逐案抵制。"
+     },
+     "pros": {
+      "en": [
+       "Keeps world collections together for study",
+       "Gives museums a shared position",
+       "Argues for global public access"
+      ],
+      "zh": [
+       "让世界性收藏集中便于研究",
+       "博物馆有统一立场",
+       "强调全球公众均可观看"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Access for all means a visa to London or Paris",
+       "Written by holders, not claimants",
+       "Widely read as a defence against return"
+      ],
+      "zh": [
+       "“对所有人开放”意味着要拿到去伦敦或巴黎的签证",
+       "由持有者而非声索者撰写",
+       "普遍被视为抗拒归还的挡箭牌"
+      ]
+     },
+     "source": {
+      "title": "18 museum directors signed the declaration (USC Scalar: Repatriation and museums)",
+      "url": "https://scalar.usc.edu/works/repatriationmuseums/18-museum-directors-from-europe-and-the-united-states-signed-the-declaration"
+     }
+    },
+    {
+     "id": "sarr-savoy",
+     "year": 2018,
+     "name": {
+      "en": "Default restitution of colonial collections (Sarr-Savoy report)",
+      "zh": "殖民收藏默认归还（萨尔-萨瓦报告）"
+     },
+     "where": {
+      "en": "France: report by Felwine Sarr and Bénédicte Savoy commissioned by President Macron, November 2018; returns to Benin and Senegal from 2020.",
+      "zh": "法国：马克龙总统委托费尔温·萨尔与贝内迪克特·萨瓦撰写的报告，2018 年 11 月；2020 年起向贝宁、塞内加尔归还。"
+     },
+     "how": {
+      "en": "Objects taken from Africa by force or under colonial duress are presumed to be returned on request, unless the holder can prove free consent; returns pass by special law, inventories are shared with source countries.",
+      "zh": "以武力或在殖民胁迫下从非洲取得的文物，经请求即推定应当归还，除非持有方能证明对方自愿同意；归还通过专门立法，清单与来源国共享。"
+     },
+     "pros": {
+      "en": [
+       "Shifts the burden of proof to the holder",
+       "Treats return as repair of relations",
+       "Opens inventories to source countries"
+      ],
+      "zh": [
+       "举证责任转向持有方",
+       "把归还视为修复关系",
+       "向来源国公开藏品清单"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Each return needed its own act of parliament (until a 2023 to 2026 framework law)",
+       "Source states need storage and museums",
+       "Critics fear emptying European collections"
+      ],
+      "zh": [
+       "每次归还都需要单独立法（2023 至 2026 年间才推进框架法）",
+       "来源国需要库房和博物馆",
+       "批评者担心欧洲收藏被掏空"
+      ]
+     },
+     "source": {
+      "title": "The Restitution of African Cultural Heritage (Sarr and Savoy, 2018, full report PDF)",
+      "url": "https://www.about-africa.de/images/sonstiges/2018/sarr_savoy_en.pdf"
+     }
+    },
+    {
+     "id": "ownership-transfer-loan-back",
+     "year": 2022,
+     "name": {
+      "en": "Ownership transfer with loan-back (Benin Bronzes)",
+      "zh": "所有权移交加回借（贝宁青铜器）"
+     },
+     "where": {
+      "en": "Germany and Nigeria, agreement 1 July 2022, first handover December 2022; similar deals by the Smithsonian and the Horniman Museum, 2022.",
+      "zh": "德国与尼日利亚，2022 年 7 月 1 日签署协议，同年 12 月首次移交；史密森学会、霍尼曼博物馆 2022 年也有类似安排。"
+     },
+     "how": {
+      "en": "Legal title to around 1,100 objects looted from Benin City in 1897 passes to Nigeria; some are shipped back, others stay in German museums on long-term loan from the new owner.",
+      "zh": "1897 年从贝宁城掠走的约 1,100 件文物所有权移交尼日利亚；部分运回，其余以新所有者出借的方式长期留在德国博物馆。"
+     },
+     "pros": {
+      "en": [
+       "Separates ownership from location",
+       "Lets both sides keep public display",
+       "Moves faster than case-by-case claims"
+      ],
+      "zh": [
+       "把所有权与存放地分开",
+       "双方都能继续公开展示",
+       "比逐案声索快"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Who in the source country owns it can be contested (Nigeria's 2023 decree to the Oba)",
+       "Loan terms reflect old power gaps",
+       "Only for well-documented, famous loot"
+      ],
+      "zh": [
+       "来源国内部归谁所有可能有争议（尼日利亚 2023 年把所有权判给贝宁王）",
+       "出借条款延续旧的权力不对等",
+       "只适用于记录完备、名气大的掠夺品"
+      ]
+     },
+     "source": {
+      "title": "Germany signs deal to return Nigeria's Benin Bronzes (Al Jazeera, 25 Aug 2022)",
+      "url": "https://www.aljazeera.com/news/2022/8/25/germany-signs-deal-to-return-nigerias-benin-bronzes"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "The Restitution of African Cultural Heritage: Toward a New Relational Ethics",
+     "author": "Felwine Sarr and Bénédicte Savoy",
+     "year": 2018,
+     "kind": "report",
+     "url": "https://www.about-africa.de/images/sonstiges/2018/sarr_savoy_en.pdf",
+     "note": {
+      "en": "The French report that redefined the default for colonial collections; includes a history of earlier return demands.",
+      "zh": "改写殖民收藏默认规则的法国报告，附有此前各次归还诉求的历史。"
+     }
+    },
+    {
+     "title": "The Brutish Museums: The Benin Bronzes, Colonial Violence and Cultural Restitution",
+     "author": "Dan Hicks",
+     "year": 2020,
+     "kind": "book",
+     "url": "https://www.plutobooks.com/9780745341767/the-brutish-museums/",
+     "note": {
+      "en": "A curator's account of how one looted collection entered museums, and an argument for return.",
+      "zh": "一位策展人讲述一批掠夺品如何进入博物馆，并论证应当归还。"
+     }
+    },
+    {
+     "title": "Africa's Struggle for Its Art: History of a Postcolonial Defeat",
+     "author": "Bénédicte Savoy",
+     "year": 2022,
+     "kind": "book",
+     "url": "https://press.princeton.edu/books/hardcover/9780691234731/africas-struggle-for-its-art",
+     "note": {
+      "en": "Shows that restitution demands from the 1960s to 1980s were raised and blocked, so the debate is not new.",
+      "zh": "说明 1960 至 1980 年代就有归还诉求，却被一一挡回，这场争论并不新鲜。"
+     }
+    }
+   ],
+   "work_ids": []
+  },
+  {
+   "id": "award-juries",
+   "sector": "culture",
+   "name": {
+    "en": "Prizes & award juries",
+    "zh": "奖项评选"
+   },
+   "problem": {
+    "en": "How do you turn many people's opinions of works into one winner that the public will accept as fair?",
+    "zh": "如何把许多人对作品的看法汇成一个公众认为公平的获奖者？"
+   },
+   "summary": {
+    "en": "Prizes have swung between small expert juries and large electorates. Athens used chance to keep judges honest; modern prizes rely on secrecy (Nobel), standing committees (Akutagawa) or rotating panels (Booker), while academies and fandoms vote en masse (Oscars, Hugos). Each design invites its own capture, from lobbying to slate voting, and reforms like ranked ballots, real-name voting and EPH answer specific attacks.",
+    "zh": "奖项一直在小型专家评委团和大规模选民投票之间摇摆。雅典用抽签防止评判舞弊；现代奖项依靠保密（诺贝尔）、常设评委（芥川奖）或轮换评委（布克奖），而学院和书迷群体则大规模投票（奥斯卡、雨果奖）。每种设计都有自己的被操纵方式，从公关游说到集团投票，排序投票、实名投票和 EPH 等改革都是针对具体攻击而来。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "dionysia-lot-judges",
+     "year": -500,
+     "year_label": "5th c. BCE",
+     "name": {
+      "en": "Judges chosen by lot, votes drawn at random (City Dionysia)",
+      "zh": "抽签选评判、随机抽取选票（酒神节戏剧竞赛）"
+     },
+     "where": {
+      "en": "Athens, drama contests at the City Dionysia, 5th century BCE.",
+      "zh": "雅典酒神节戏剧竞赛，公元前 5 世纪。"
+     },
+     "how": {
+      "en": "One judge is drawn by lot from each of the ten tribes; each writes a ranking, the ballots go into an urn, and only five are drawn at random to decide the winner.",
+      "zh": "从十个部落中各抽签选出一名评判；每人写下排名投入瓮中，再随机抽出其中五张决定胜负。"
+     },
+     "pros": {
+      "en": [
+       "Hard to bribe judges you cannot predict",
+       "Random count makes bribing any one judge pointless",
+       "Every tribe is represented"
+      ],
+      "zh": [
+       "评判事先无法预知，难以收买",
+       "随机计票让收买单个评判失去意义",
+       "每个部落都有代表"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Luck can overturn the majority",
+       "Lay judges swayed by the crowd's shouting",
+       "Little record of reasons"
+      ],
+      "zh": [
+       "运气可能推翻多数意见",
+       "外行评判易受观众喧哗影响",
+       "几乎不留评判理由"
+      ]
+     },
+     "source": {
+      "title": "Dionysia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dionysia"
+     }
+    },
+    {
+     "id": "nobel-nomination",
+     "year": 1901,
+     "name": {
+      "en": "Invited nominations, committee shortlist, academy vote, 50-year secrecy (Nobel)",
+      "zh": "受邀提名、委员会筛选、院士投票、保密五十年（诺贝尔奖）"
+     },
+     "where": {
+      "en": "Nobel Prizes, Stockholm and Oslo, first awarded 1901.",
+      "zh": "诺贝尔奖，斯德哥尔摩与奥斯陆，1901 年首次颁发。"
+     },
+     "how": {
+      "en": "Only invited nominators (professors, past laureates, academy members) may nominate; a small committee investigates and recommends; the full academy votes; all nomination records are sealed for 50 years; no self-nomination.",
+      "zh": "只有受邀提名人（教授、往届得主、院士等）可以提名；小型委员会调查并推荐；全体院士投票；所有提名记录封存五十年；不得自荐。"
+     },
+     "pros": {
+      "en": [
+       "Secrecy limits lobbying",
+       "Deep expert investigation",
+       "Prestige from a long, stable process"
+      ],
+      "zh": [
+       "保密抑制游说",
+       "专家深入调查",
+       "长期稳定的程序带来声望"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Small closed group: biases persist (Eurocentric, male)",
+       "No accountability for decades",
+       "2018 Academy scandal postponed the literature prize"
+      ],
+      "zh": [
+       "封闭小圈子，偏见长期延续（欧洲中心、男性为主）",
+       "几十年无从问责",
+       "2018 年瑞典学院丑闻致文学奖推迟"
+      ]
+     },
+     "source": {
+      "title": "Nomination and selection of Nobel laureates (nobelprize.org)",
+      "url": "https://www.nobelprize.org/nomination/"
+     }
+    },
+    {
+     "id": "academy-branch-voting",
+     "year": 1929,
+     "name": {
+      "en": "Peer academy: branch nominations, all-member final vote (Oscars)",
+      "zh": "同行学院：分部提名、全体终选（奥斯卡）"
+     },
+     "where": {
+      "en": "Academy of Motion Picture Arts and Sciences, Los Angeles, first ceremony 1929; preferential (ranked) ballot for Best Picture since 2009.",
+      "zh": "美国电影艺术与科学学院，洛杉矶，1929 年首届；2009 年起最佳影片改用排序投票。"
+     },
+     "how": {
+      "en": "Members of each craft branch nominate in their category; all members vote the winners; Best Picture uses instant-runoff counting so the winner is broadly liked, not merely loved by a faction.",
+      "zh": "各专业分部成员提名本领域候选；全体成员投票选出得主；最佳影片采用即时决选计票，让获胜者是广泛接受的作品，而非仅被一派热爱。"
+     },
+     "pros": {
+      "en": [
+       "Judged by peers in each craft",
+       "Large electorate is hard to bribe",
+       "Ranked ballot rewards consensus"
+      ],
+      "zh": [
+       "由各专业同行评判",
+       "选民众多，难以收买",
+       "排序投票奖励共识"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Expensive 'For Your Consideration' campaigns",
+       "Members may not watch all nominees",
+       "Membership skewed (#OscarsSoWhite, 2015)"
+      ],
+      "zh": [
+       "“请予考虑”公关战花费巨大",
+       "成员未必看完所有候选",
+       "成员构成失衡（2015 年 #OscarsSoWhite）"
+      ]
+     },
+     "source": {
+      "title": "Academy Awards (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Academy_Awards"
+     }
+    },
+    {
+     "id": "standing-committee",
+     "year": 1935,
+     "name": {
+      "en": "Standing committee of established writers (Akutagawa Prize)",
+      "zh": "常设作家评委会（芥川奖）"
+     },
+     "where": {
+      "en": "Japan: Akutagawa and Naoki Prizes, founded 1935 by Kikuchi Kan and Bungeishunjū; awarded twice a year.",
+      "zh": "日本：芥川奖与直木奖，1935 年由菊池宽与文艺春秋创设，每年两次评选。"
+     },
+     "how": {
+      "en": "A publisher-run office preselects a shortlist; a standing panel of senior novelists, serving many years, debates in one closed meeting and announces winners (or none) the same night.",
+      "zh": "出版社的事务局预选候选名单；由任期多年的资深作家组成常设评委会，在一次闭门会议中讨论，并于当晚公布得主（也可空缺）。"
+     },
+     "pros": {
+      "en": [
+       "Consistent taste over years",
+       "Reasons published as judges' commentaries",
+       "Can withhold the prize"
+      ],
+      "zh": [
+       "多年标准一致",
+       "评委选评公开发表",
+       "可以宁缺毋滥"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Same few people gatekeep a whole literature",
+       "Publisher both runs the prize and sells the books",
+       "Slow to admit new genres"
+      ],
+      "zh": [
+       "少数人长期把守整个文坛的门",
+       "出版社既办奖又卖书",
+       "对新文类接纳缓慢"
+      ]
+     },
+     "source": {
+      "title": "Akutagawa Prize (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Akutagawa_Prize"
+     }
+    },
+    {
+     "id": "fan-vote-ranked",
+     "year": 1953,
+     "name": {
+      "en": "Members' popular vote with ranked ballots and 'No Award' (Hugo Awards)",
+      "zh": "会员投票、排序计票与“不颁奖”选项（雨果奖）"
+     },
+     "where": {
+      "en": "Hugo Awards, World Science Fiction Convention, first 1953.",
+      "zh": "雨果奖，世界科幻大会，1953 年首届。"
+     },
+     "how": {
+      "en": "Anyone who buys a Worldcon membership may nominate and vote; final ballots are ranked and counted by instant runoff, with 'No Award' as a candidate that can beat every nominee.",
+      "zh": "任何购买世界科幻大会会籍的人都可以提名和投票；终选采用排序投票、即时决选计票，“不颁奖”也是候选项，可以击败所有提名作品。"
+     },
+     "pros": {
+      "en": [
+       "Readers, not critics, decide",
+       "Ranked counting finds broad support",
+       "'No Award' lets voters reject a bad slate"
+      ],
+      "zh": [
+       "由读者而非评论家决定",
+       "排序计票找到广泛支持",
+       "“不颁奖”让选民可以否决糟糕名单"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Membership fee is the only gate: capture is cheap",
+       "Organised blocs dominate nominations",
+       "Results reflect one convention's crowd"
+      ],
+      "zh": [
+       "会籍费是唯一门槛，被操控成本低",
+       "有组织的集团主导提名",
+       "结果反映的是一届大会的人群"
+      ]
+     },
+     "source": {
+      "title": "Hugo Award (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hugo_Award"
+     }
+    },
+    {
+     "id": "rotating-jury",
+     "year": 1969,
+     "name": {
+      "en": "Rotating annual jury with publisher submissions (Booker Prize)",
+      "zh": "出版社送审、评委逐年轮换（布克奖）"
+     },
+     "where": {
+      "en": "Booker Prize, London, first 1969.",
+      "zh": "布克奖，伦敦，1969 年首届。"
+     },
+     "how": {
+      "en": "Publishers submit a capped number of titles; a new panel of about five critics, writers and one lay reader is appointed each year, reads everything, publishes a longlist and shortlist, and picks one winner (occasionally split).",
+      "zh": "出版社按限额送审；每年新任命约五人评委（评论家、作家和一名普通读者），读完全部作品，公布长名单和短名单，选出一名得主（偶有并列）。"
+     },
+     "pros": {
+      "en": [
+       "Fresh taste each year limits capture",
+       "Long and short lists build public debate",
+       "Panel reads every submission"
+      ],
+      "zh": [
+       "每年口味更新，降低被把持的风险",
+       "长短名单引发公共讨论",
+       "评委读完每部送审作品"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Publisher quotas filter what can win",
+       "Outcome depends on who was appointed",
+       "Splitting the prize (2019) broke its own rule"
+      ],
+      "zh": [
+       "出版社配额预先筛选了候选",
+       "结果取决于当年任命了谁",
+       "2019 年双黄蛋打破了自身规则"
+      ]
+     },
+     "source": {
+      "title": "Booker Prize (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Booker_Prize"
+     }
+    },
+    {
+     "id": "real-name-rounds",
+     "year": 2011,
+     "name": {
+      "en": "Large jury with real-name, multi-round public tallies (Mao Dun Literature Prize)",
+      "zh": "大评委团实名多轮投票并公布票数（茅盾文学奖）"
+     },
+     "where": {
+      "en": "China Writers Association, Mao Dun Literature Prize (founded 1982); 8th prize, 2011 reform.",
+      "zh": "中国作家协会茅盾文学奖（1982 年设立）；2011 年第八届改革。"
+     },
+     "how": {
+      "en": "About 60 judges vote by name in successive rounds that narrow the field to five winners; tallies of each round are published and voting is supervised by a notary.",
+      "zh": "约 60 名评委实名投票，多轮淘汰直至选出五部获奖作品；每轮票数公开，投票计票在公证机构监督下进行。"
+     },
+     "pros": {
+      "en": [
+       "Judges answer for their votes",
+       "Round tallies show how consensus formed",
+       "Reduces favour-trading behind doors"
+      ],
+      "zh": [
+       "评委为自己的投票负责",
+       "每轮票数展示共识如何形成",
+       "减少暗箱里的人情交换"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Named votes invite social pressure",
+       "Long, heavy novels advantaged",
+       "Judges still chosen by one official body"
+      ],
+      "zh": [
+       "实名带来人情压力",
+       "厚重长篇占优",
+       "评委仍由单一官方机构选定"
+      ]
+     },
+     "source": {
+      "title": "第八届茅盾文学奖评选揭晓（新浪新闻，2011-08-21）",
+      "url": "https://news.sina.com.cn/o/2011-08-21/135823026000.shtml"
+     }
+    },
+    {
+     "id": "e-pluribus-hugo",
+     "year": 2017,
+     "name": {
+      "en": "Slate-resistant nomination counting (E Pluribus Hugo)",
+      "zh": "抗集团提名的计票法（E Pluribus Hugo）"
+     },
+     "where": {
+      "en": "Hugo Awards, adopted 2015 to 2016 after the 'Sad Puppies' and 'Rabid Puppies' slates swept the 2015 nominations; used from 2017.",
+      "zh": "雨果奖：2015 年“悲伤小狗”和“狂犬”集团名单横扫提名后，于 2015 至 2016 年通过，2017 年起实行。"
+     },
+     "how": {
+      "en": "Each nominating ballot's single point is split among the works it names; the lowest pair is compared and the one with fewer nominators is eliminated, repeating until six finalists remain, so a bloc voting the same list cannot take every slot.",
+      "zh": "每张提名票的 1 分平均分给它列出的作品；比较得分最低的两部，提名人数少者淘汰，循环至剩六部入围，使统一投同一名单的集团无法包揽全部名额。"
+     },
+     "pros": {
+      "en": [
+       "Neutral rule, no judging of voters' motives",
+       "Bloc still gets its fair share, not all",
+       "Fix was debated and ratified openly by members"
+      ],
+      "zh": [
+       "规则中立，不揣测选民动机",
+       "集团仍得到应有份额，但拿不走全部",
+       "改革由会员公开辩论并批准"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Hard to explain to voters",
+       "Needed two years to ratify",
+       "Later Hugo scandal (2023 Chengdu disqualifications) was about administrators, not counting"
+      ],
+      "zh": [
+       "很难向选民解释",
+       "需要两年才能批准",
+       "后来的雨果奖丑闻（2023 年成都剔除作品）出在管理方，而非计票"
+      ]
+     },
+     "source": {
+      "title": "Sad Puppies (Wikipedia): the 2015 slates and the EPH rule change",
+      "url": "https://en.wikipedia.org/wiki/Sad_Puppies"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "The Economy of Prestige: Prizes, Awards, and the Circulation of Cultural Value",
+     "author": "James F. English",
+     "year": 2005,
+     "kind": "book",
+     "url": "https://www.hup.harvard.edu/books/9780674030435",
+     "note": {
+      "en": "The standard study of how cultural prizes multiplied and how juries, scandals and sponsors produce value.",
+      "zh": "研究文化奖项如何激增，以及评委、丑闻和赞助商如何制造价值的经典之作。"
+     }
+    },
+    {
+     "title": "A Proportional Voting System for Awards Nominations Resistant to Voting Blocs",
+     "author": "Jameson Quinn and Bruce Schneier",
+     "year": 2016,
+     "kind": "paper",
+     "url": "https://web.archive.org/web/2024/https://www.schneier.com/academic/archives/2016/05/a_proportional_votin.html",
+     "note": {
+      "en": "The designers explain E Pluribus Hugo and why slate attacks beat plurality nomination.",
+      "zh": "设计者解释 E Pluribus Hugo，以及集团名单为什么能攻破简单多数提名。"
+     }
+    },
+    {
+     "title": "Nomination Archive",
+     "author": "Nobel Foundation",
+     "year": 2024,
+     "kind": "database",
+     "url": "https://www.nobelprize.org/nomination/archive/",
+     "note": {
+      "en": "Unsealed nominations older than 50 years: who nominated whom, a rare look inside a secret jury.",
+      "zh": "解封五十年以上的提名记录：谁提名了谁，罕见地窥见秘密评审的内部。"
+     }
+    }
+   ],
+   "work_ids": []
+  },
+  {
+   "id": "art-authentication",
+   "sector": "culture",
+   "name": {
+    "en": "Art authentication",
+    "zh": "艺术品鉴定"
+   },
+   "problem": {
+    "en": "Who gets to say that a work is really by the artist it is attributed to, and how can buyers trust that word?",
+    "zh": "谁有资格认定一件作品确实出自某位艺术家之手？买家又凭什么相信这个结论？"
+   },
+   "summary": {
+    "en": "Authority moved from owners' marks and the trained eye of single connoisseurs to scholarly catalogues and committees, then to estates' boards, which retreated under lawsuits. Science and provenance databases added evidence that no eye can supply. Since 2014 blockchain certificates bind authenticity to a token from the moment of sale, and AI models now claim attributions, reopening the old question of whose judgement counts.",
+    "zh": "权威从收藏者的印记和单个鉴赏家的眼力，转向学术图录和委员会，再到艺术家遗产机构的鉴定委员会，后者在诉讼压力下纷纷退场。科学检测和来源数据库提供了眼力无法给出的证据。2014 年以后，区块链证书从出售那一刻起就把真伪绑定在通证上；如今 AI 模型也开始给出归属判断，重新打开了“谁的判断算数”这一老问题。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "collector-seals-colophons",
+     "year": 750,
+     "year_label": "Tang dynasty (8th c.)",
+     "name": {
+      "en": "Collectors' seals and colophons",
+      "zh": "鉴藏印与题跋"
+     },
+     "where": {
+      "en": "China, from the Tang dynasty; systematised in the Song and Qing imperial collections (e.g. Qianlong's seals).",
+      "zh": "中国，始于唐代；宋代和清代内府收藏将其制度化（如乾隆诸玺）。"
+     },
+     "how": {
+      "en": "Each owner or connoisseur stamps a seal and may write a colophon on the scroll itself, so the object carries its own chain of custody and opinions.",
+      "zh": "每任收藏者或鉴赏者都在卷轴上钤印，并可书写题跋，让作品本身携带流传记录和历代评语。"
+     },
+     "pros": {
+      "en": [
+       "Provenance travels with the object",
+       "Many independent witnesses over centuries",
+       "Opinions are signed and public"
+      ],
+      "zh": [
+       "来源记录随作品流转",
+       "数百年间留下众多独立见证",
+       "评语署名公开"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Seals can be forged or added later",
+       "Imperial seals can lend prestige to fakes",
+       "Writing on the work alters it permanently"
+      ],
+      "zh": [
+       "印章可以伪造或事后添加",
+       "御玺可能为伪作增光",
+       "在作品上书写会永久改变它"
+      ]
+     },
+     "source": {
+      "title": "Seal (East Asia) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Seal_(East_Asia)"
+     }
+    },
+    {
+     "id": "catalogue-raisonne",
+     "year": 1829,
+     "name": {
+      "en": "Catalogue raisonné",
+      "zh": "作品全集目录（catalogue raisonné）"
+     },
+     "where": {
+      "en": "Term from 18th-century France; John Smith's Catalogue Raisonné of Dutch, Flemish and French painters (London, 1829 to 1842) set the model.",
+      "zh": "术语源自 18 世纪法国；约翰·史密斯的荷兰、佛兰德与法国画家作品全集目录（伦敦，1829 至 1842）成为范本。"
+     },
+     "how": {
+      "en": "A scholar compiles every known work by an artist with dimensions, provenance and literature; inclusion in the catalogue becomes the market's test of authenticity.",
+      "zh": "学者汇编一位艺术家全部已知作品，记录尺寸、来源和文献；是否收录成为市场判断真伪的标准。"
+     },
+     "pros": {
+      "en": [
+       "One reference the whole market can check",
+       "Records provenance and history",
+       "Scholarship accumulates across editions"
+      ],
+      "zh": [
+       "全市场共用一个参考",
+       "记录来源和流传",
+       "学术成果随版本累积"
+      ]
+     },
+     "cons": {
+      "en": [
+       "One author's choice can make or erase millions",
+       "Authors face lawsuits, so many refuse to opine",
+       "Omissions are hard to appeal"
+      ],
+      "zh": [
+       "一位作者的取舍可以造就或抹去数百万价值",
+       "作者面临诉讼，很多人拒绝表态",
+       "被遗漏的作品很难申诉"
+      ]
+     },
+     "source": {
+      "title": "Catalogue raisonné (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Catalogue_raisonn%C3%A9"
+     }
+    },
+    {
+     "id": "morellian-method",
+     "year": 1874,
+     "year_label": "1870s",
+     "name": {
+      "en": "Scientific connoisseurship (Morellian method)",
+      "zh": "科学鉴赏法（莫雷利法）"
+     },
+     "where": {
+      "en": "Giovanni Morelli, essays published from 1874 to 1890; taken up by Bernard Berenson.",
+      "zh": "乔瓦尼·莫雷利，1874 至 1890 年发表的论文；后被贝伦森继承。"
+     },
+     "how": {
+      "en": "The expert compares minor details an artist paints by habit (ears, fingernails, folds) rather than the overall look, to attribute a work to a hand.",
+      "zh": "鉴定者比较画家习惯性处理的细小部位（耳朵、指甲、衣褶），而不看整体印象，以判断出自谁手。"
+     },
+     "pros": {
+      "en": [
+       "Turns 'the eye' into stated criteria",
+       "Can be taught and debated",
+       "Reattributed many Italian paintings"
+      ],
+      "zh": [
+       "把“眼力”变成可陈述的标准",
+       "可以传授和争论",
+       "为大量意大利绘画重新定名"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Still depends on a few experts",
+       "Experts paid by dealers (Berenson and Duveen)",
+       "Workshops and copies blur 'one hand'"
+      ],
+      "zh": [
+       "仍依赖少数专家",
+       "专家收受画商报酬（贝伦森与杜维恩）",
+       "画坊和摹本模糊了“一人之手”"
+      ]
+     },
+     "source": {
+      "title": "Giovanni Morelli (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Giovanni_Morelli"
+     }
+    },
+    {
+     "id": "research-committee",
+     "year": 1968,
+     "until": 2014,
+     "name": {
+      "en": "Expert research committee (Rembrandt Research Project)",
+      "zh": "专家研究委员会（伦勃朗研究计划）"
+     },
+     "where": {
+      "en": "Netherlands, Rembrandt Research Project, 1968 to 2014.",
+      "zh": "荷兰，伦勃朗研究计划，1968 至 2014 年。"
+     },
+     "how": {
+      "en": "A funded team examines every painting attributed to the artist with technical study and documents, sorting each into categories (A: genuine, B: undecided, C: rejected) in published volumes.",
+      "zh": "一支有经费的团队结合技术检测和文献，逐一审查归于该画家的每幅作品，在出版的卷册中分为 A（真迹）、B（存疑）、C（否定）三类。"
+     },
+     "pros": {
+      "en": [
+       "Collective, published reasoning",
+       "Uses lab evidence with style",
+       "Long-term, not tied to sales"
+      ],
+      "zh": [
+       "集体判断，理由公开",
+       "风格判断结合实验室证据",
+       "长期进行，不与买卖挂钩"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Downgrades wiped out owners' value",
+       "Members disagreed and verdicts later reversed",
+       "Took 46 years and ended unfinished in form"
+      ],
+      "zh": [
+       "降级让藏家资产蒸发",
+       "成员意见分歧，结论后来被推翻",
+       "耗时 46 年，形式上并未完成"
+      ]
+     },
+     "source": {
+      "title": "Rembrandt Research Project (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rembrandt_Research_Project"
+     }
+    },
+    {
+     "id": "state-appraisal-group",
+     "year": 1983,
+     "name": {
+      "en": "State touring appraisal group (Chinese painting and calligraphy)",
+      "zh": "国家巡回鉴定组（中国古代书画鉴定组）"
+     },
+     "where": {
+      "en": "China, 1983 to about 1990: seven experts including Xie Zhiliu, Qi Gong and Xu Bangda, appointed by the State Bureau of Cultural Relics.",
+      "zh": "中国，1983 年至约 1990 年：国家文物局组建，谢稚柳、启功、徐邦达等七人组成。"
+     },
+     "how": {
+      "en": "The group visits public collections across the country, views each scroll together, records agreement and dissent, and publishes the results as a national illustrated catalogue.",
+      "zh": "鉴定组走遍全国公藏单位，共同过目每件书画，记录一致意见和分歧，成果出版为全国性图目。"
+     },
+     "pros": {
+      "en": [
+       "Nationwide census of public holdings",
+       "Dissent recorded, not hidden",
+       "Set a shared baseline for museums"
+      ],
+      "zh": [
+       "对全国公藏进行普查",
+       "分歧照实记录而不掩盖",
+       "为各馆确立共同基准"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Authority rests on a few famous names",
+       "Private and overseas works outside scope",
+       "Hard to revisit after the experts died"
+      ],
+      "zh": [
+       "权威集中于少数名家",
+       "私人和海外藏品不在范围内",
+       "专家去世后难以复核"
+      ]
+     },
+     "source": {
+      "title": "中国古代书画鉴定组（《人民文摘》2012 年 5 月）",
+      "url": "https://paper.people.com.cn/rmwz/html/2012-05/01/content_1059406.htm"
+     }
+    },
+    {
+     "id": "estate-authentication-board",
+     "year": 1995,
+     "until": 2012,
+     "name": {
+      "en": "Artist estate authentication board",
+      "zh": "艺术家基金会鉴定委员会"
+     },
+     "where": {
+      "en": "Andy Warhol Art Authentication Board (1995 to 2012); similar boards for Pollock, Basquiat, Haring, Lichtenstein, most dissolved by 2012.",
+      "zh": "安迪·沃霍尔艺术鉴定委员会（1995 至 2012）；波洛克、巴斯奎特、哈林、利希滕斯坦等也设有类似机构，多数到 2012 年前后解散。"
+     },
+     "how": {
+      "en": "Owners submit works to a board tied to the artist's foundation, which stamps them authentic or 'denied' without having to give reasons.",
+      "zh": "藏家把作品送交与艺术家基金会相关的委员会，委员会盖章认定为真或“否定”，无须说明理由。"
+     },
+     "pros": {
+      "en": [
+       "One recognised authority for the market",
+       "Access to the estate's archive",
+       "Quick yes or no"
+      ],
+      "zh": [
+       "市场有一个公认权威",
+       "可调阅遗产档案",
+       "快速给出是或否"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Conflict of interest: the estate also sells works",
+       "No reasons and no appeal",
+       "Lawsuits (Simon-Whelan v. Warhol) shut boards down"
+      ],
+      "zh": [
+       "利益冲突：基金会本身也卖作品",
+       "不给理由，不能申诉",
+       "诉讼（Simon-Whelan 诉沃霍尔基金会）导致委员会关闭"
+      ]
+     },
+     "source": {
+      "title": "Andy Warhol Art Authentication Board (Wikipedia: Andy Warhol Foundation for the Visual Arts)",
+      "url": "https://en.wikipedia.org/wiki/Andy_Warhol_Foundation_for_the_Visual_Arts"
+     }
+    },
+    {
+     "id": "blockchain-certificate",
+     "year": 2014,
+     "name": {
+      "en": "Blockchain certificate of authenticity",
+      "zh": "区块链真品证书"
+     },
+     "where": {
+      "en": "Monegraph (2014, Kevin McCoy and Anil Dash), Verisart (2015); later NFT standards such as ERC-721 (2018).",
+      "zh": "Monegraph（2014，凯文·麦科伊与阿尼尔·达什）、Verisart（2015）；后来的 NFT 标准如 ERC-721（2018）。"
+     },
+     "how": {
+      "en": "The artist or gallery registers the work at creation and signs a certificate on a public blockchain; each later sale transfers the token, giving a tamper-evident provenance chain.",
+      "zh": "艺术家或画廊在作品诞生时登记，在公共区块链上签发证书；之后每次转售都转移通证，形成难以篡改的来源链。"
+     },
+     "pros": {
+      "en": [
+       "Provenance starts at the source",
+       "Anyone can verify the chain",
+       "Can carry resale royalties"
+      ],
+      "zh": [
+       "来源记录从源头开始",
+       "任何人都可以核验链条",
+       "可以附带转售版税"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Token proves a record, not the physical object",
+       "Garbage in: false registration is permanent",
+       "Platforms and links can vanish"
+      ],
+      "zh": [
+       "通证证明的是记录，不是实物",
+       "输入错误会被永久保存",
+       "平台和链接可能消失"
+      ]
+     },
+     "source": {
+      "title": "Art and Blockchain: A Primer, History, and Taxonomy of Blockchain Use Cases in the Arts (Whitaker, Artivate 2019)",
+      "url": "https://artivate.org/index.php/artivate/article/view/94"
+     }
+    },
+    {
+     "id": "ai-attribution",
+     "year": 2019,
+     "name": {
+      "en": "AI-based attribution",
+      "zh": "AI 归属鉴定"
+     },
+     "where": {
+      "en": "Art Recognition (Switzerland, founded 2019) and university labs; high-profile claims on the de Brécy Tondo (2023) and Rubens's Samson and Delilah (2021).",
+      "zh": "Art Recognition（瑞士，2019 年成立）及大学实验室；对《德布雷西圆画》（2023）和鲁本斯《参孙与大利拉》（2021）的判断引发关注。"
+     },
+     "how": {
+      "en": "A neural network trained on images of accepted works scores a new image for the probability that it is by the artist, sold as a report alongside expert and lab evidence.",
+      "zh": "以公认真迹图像训练的神经网络，为新作品图像给出出自该画家的概率，作为报告与专家意见和实验室证据一同出售。"
+     },
+     "pros": {
+      "en": [
+       "Cheap, fast and repeatable",
+       "Not tied to an estate's commercial interest",
+       "Can flag works for closer study"
+      ],
+      "zh": [
+       "便宜、快速、可重复",
+       "与基金会的商业利益无关",
+       "可以筛出值得细查的作品"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Only as good as the training set, itself contested",
+       "Black box: hard to argue with",
+       "Rival models give opposite answers"
+      ],
+      "zh": [
+       "好坏取决于训练集，而训练集本身有争议",
+       "黑箱，难以辩驳",
+       "不同模型给出相反结论"
+      ]
+     },
+     "source": {
+      "title": "Art Recognition (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Art_Recognition"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "The Expert versus the Object: Judging Fakes and False Attributions in the Visual Arts",
+     "author": "Ronald D. Spencer (ed.)",
+     "year": 2004,
+     "kind": "book",
+     "url": "https://global.oup.com/academic/product/the-expert-versus-the-object-9780195147988",
+     "note": {
+      "en": "Connoisseurs, scientists and lawyers on how authentication is done and how its legal risk shapes it.",
+      "zh": "鉴赏家、科学家和律师谈鉴定如何进行，以及法律风险如何塑造鉴定。"
+     }
+    },
+    {
+     "title": "Art and Blockchain: A Primer, History, and Taxonomy of Blockchain Use Cases in the Arts",
+     "author": "Amy Whitaker",
+     "year": 2019,
+     "kind": "paper",
+     "url": "https://artivate.org/index.php/artivate/article/view/94",
+     "note": {
+      "en": "Maps how blockchains are used for provenance, certificates and resale rights in art.",
+      "zh": "梳理区块链在艺术品来源、证书和转售权利中的用途。"
+     }
+    },
+    {
+     "title": "Art forgery",
+     "author": "Wikipedia contributors",
+     "year": 2025,
+     "kind": "article",
+     "url": "https://en.wikipedia.org/wiki/Art_forgery",
+     "note": {
+      "en": "Overview of famous forgeries and the methods (connoisseurship, science, provenance) used to catch them.",
+      "zh": "概述著名伪作案例以及识破它们的方法（鉴赏、科学检测、来源研究）。"
+     }
+    }
+   ],
+   "work_ids": [
+    "kevin-mccoy--monegraph",
+    "amy-whitaker--art-and-blockchain"
+   ]
+  },
+  {
+   "id": "licensing",
+   "sector": "culture",
+   "name": {
+    "en": "Copyright licensing",
+    "zh": "版权授权"
+   },
+   "problem": {
+    "en": "How can a creator's work be copied, performed or reused by others while the right people get paid and permission is not too costly to get?",
+    "zh": "如何让他人复制、表演或再利用一件作品，同时让该得到报酬的人得到报酬，而获得许可的成本又不至于太高？"
+   },
+   "summary": {
+    "en": "Copying rights began as a guild's register and a printer's monopoly, became an author's time-limited right, and then went international without formalities. Because one-by-one deals were too costly, collecting societies pooled rights; in reaction to ever-stronger control, copyleft and Creative Commons used licences to give permission in advance. Platforms automated matching and payment, and the AI era added machine-readable opt-outs for training.",
+    "zh": "复制权最初是行会登记簿和印刷商的垄断，后来成为作者有期限的权利，再在无须登记的条件下走向国际。由于逐一谈判成本太高，集体管理组织把权利打包；作为对控制不断加强的反应，著佐权（copyleft）和知识共享用许可证预先给出许可。平台把匹配和分账自动化，AI 时代又加入了面向机器的训练选择退出机制。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "stationers-register",
+     "year": 1557,
+     "name": {
+      "en": "Guild register of 'copies' (Stationers' Company)",
+      "zh": "行会登记“书稿权”（伦敦书商公会）"
+     },
+     "where": {
+      "en": "London: Stationers' Company royal charter, 1557.",
+      "zh": "伦敦：书商公会获王室特许，1557 年。"
+     },
+     "how": {
+      "en": "A member printer enters a title in the guild's register and gains the perpetual right to print it; the guild searches out and seizes unlicensed copies, and the Crown uses it to censor.",
+      "zh": "公会成员在登记簿上登记书名，即获永久印刷权；公会搜查并没收未经许可的印本，王室则借此实施审查。"
+     },
+     "pros": {
+      "en": [
+       "Simple public record of who owns a title",
+       "Protected printers' investment",
+       "Enforced by the trade itself"
+      ],
+      "zh": [
+       "谁拥有哪本书有简明公开的记录",
+       "保护印刷商的投资",
+       "由行业自行执法"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Authors got nothing after sale",
+       "Perpetual monopoly raised prices",
+       "Tool of state censorship"
+      ],
+      "zh": [
+       "作者卖稿后一无所得",
+       "永久垄断推高书价",
+       "成为国家审查的工具"
+      ]
+     },
+     "source": {
+      "title": "Stationers' Company (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Stationers%27_Company"
+     }
+    },
+    {
+     "id": "statute-of-anne",
+     "year": 1710,
+     "name": {
+      "en": "Author's time-limited statutory right (Statute of Anne)",
+      "zh": "作者的法定有期限权利（《安妮法令》）"
+     },
+     "where": {
+      "en": "Great Britain, in force April 1710.",
+      "zh": "大不列颠，1710 年 4 月生效。"
+     },
+     "how": {
+      "en": "The author (or buyer of the right) holds the sole right to print for 14 years, renewable once if the author lives; after that the work is free for all.",
+      "zh": "作者（或受让人）享有 14 年独家印刷权，作者在世可续展一次；期满后作品人人可用。"
+     },
+     "pros": {
+      "en": [
+       "Rights vest in authors, not guilds",
+       "Public domain by design",
+       "Aimed at 'encouragement of learning'"
+      ],
+      "zh": [
+       "权利归作者而非行会",
+       "制度上设计了公共领域",
+       "宗旨是“鼓励学习”"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Authors had to sell to publishers anyway",
+       "Registration needed to sue",
+       "Terms later stretched to life plus 70 years"
+      ],
+      "zh": [
+       "作者仍不得不把权利卖给出版商",
+       "须登记才能起诉",
+       "期限后来被延长至作者终身加 70 年"
+      ]
+     },
+     "source": {
+      "title": "Statute of Anne (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Statute_of_Anne"
+     }
+    },
+    {
+     "id": "collecting-society",
+     "year": 1851,
+     "name": {
+      "en": "Collective management society",
+      "zh": "著作权集体管理组织"
+     },
+     "where": {
+      "en": "SACEM, Paris, 1851 (after composers refused to pay for drinks at a café that played their music); ASCAP 1914; JASRAC 1939; China's MCSC 1992.",
+      "zh": "法国 SACEM，巴黎，1851 年（起因是作曲家拒绝为播放其作品的咖啡馆饮料付账）；美国 ASCAP 1914；日本 JASRAC 1939；中国音著协 1992。"
+     },
+     "how": {
+      "en": "Authors assign performance rights to a society, which sells blanket licences to venues and broadcasters, monitors use and splits the pool among members by a published formula.",
+      "zh": "作者把表演权委托给协会，协会向场所和广播机构出售一揽子许可，监测使用情况，并按公开规则在会员间分配收入。"
+     },
+     "pros": {
+      "en": [
+       "One licence covers a whole repertoire",
+       "Small authors paid for countless uses",
+       "Strong bargaining with big users"
+      ],
+      "zh": [
+       "一张许可覆盖全部曲库",
+       "小作者也能从无数次使用中获得报酬",
+       "面对大用户有议价力"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Monopoly power over prices",
+       "Distribution formulas favour hits",
+       "Opaque accounts and high overhead"
+      ],
+      "zh": [
+       "对价格具有垄断力量",
+       "分配规则偏向热门作品",
+       "账目不透明，管理费高"
+      ]
+     },
+     "source": {
+      "title": "SACEM (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/SACEM"
+     }
+    },
+    {
+     "id": "berne-convention",
+     "year": 1886,
+     "name": {
+      "en": "Automatic international copyright (Berne Convention)",
+      "zh": "自动产生的国际版权（《伯尔尼公约》）"
+     },
+     "where": {
+      "en": "Berne, 1886; the US joined only in 1989, China in 1992.",
+      "zh": "伯尔尼，1886 年；美国 1989 年才加入，中国 1992 年加入。"
+     },
+     "how": {
+      "en": "Copyright arises automatically on creation, without registration or notice, and each member state treats foreign authors as its own.",
+      "zh": "版权在作品创作完成时自动产生，无须登记或标注；各成员国给予外国作者与本国作者同等待遇。"
+     },
+     "pros": {
+      "en": [
+       "No paperwork for creators",
+       "Cross-border protection by default",
+       "Moral rights recognised"
+      ],
+      "zh": [
+       "创作者无需办手续",
+       "默认跨国保护",
+       "承认精神权利"
+      ]
+     },
+     "cons": {
+      "en": [
+       "No register: owners hard to find (orphan works)",
+       "Everything is locked by default",
+       "Rich exporting nations benefit most"
+      ],
+      "zh": [
+       "没有登记簿，权利人难找（孤儿作品）",
+       "一切默认锁定",
+       "版权输出大国获益最多"
+      ]
+     },
+     "source": {
+      "title": "Berne Convention (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Berne_Convention"
+     }
+    },
+    {
+     "id": "gpl-copyleft",
+     "year": 1989,
+     "name": {
+      "en": "Copyleft licence (GNU GPL)",
+      "zh": "著佐权许可证（GNU GPL）"
+     },
+     "where": {
+      "en": "Free Software Foundation, Richard Stallman, GPL v1 February 1989.",
+      "zh": "自由软件基金会，理查德·斯托曼，1989 年 2 月发布 GPL 第一版。"
+     },
+     "how": {
+      "en": "Anyone may use, change and share the work, but anyone who distributes a modified version must release it under the same licence with source code.",
+      "zh": "任何人都可以使用、修改和分享作品，但分发修改版时必须以同样的许可证并附带源代码发布。"
+     },
+     "pros": {
+      "en": [
+       "Uses copyright to keep work free",
+       "Improvements flow back to the commons",
+       "No negotiation needed"
+      ],
+      "zh": [
+       "用版权保持作品自由",
+       "改进回流到公共领域",
+       "无须逐一谈判"
+      ]
+     },
+     "cons": {
+      "en": [
+       "'Viral' terms scare companies off",
+       "Enforcement relies on volunteers' lawsuits",
+       "Cloud services avoid distribution trigger"
+      ],
+      "zh": [
+       "“传染性”条款让企业却步",
+       "执法依赖志愿者诉讼",
+       "云服务不构成“分发”，可以绕开"
+      ]
+     },
+     "source": {
+      "title": "GNU General Public License (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
+     }
+    },
+    {
+     "id": "creative-commons",
+     "year": 2002,
+     "name": {
+      "en": "Modular public licences (Creative Commons)",
+      "zh": "模块化公共许可（知识共享）"
+     },
+     "where": {
+      "en": "Creative Commons, founded 2001 by Lawrence Lessig and others; first licences December 2002; adapted to over 30 legal systems including mainland China (2006).",
+      "zh": "知识共享组织，2001 年由劳伦斯·莱西格等人创立，2002 年 12 月发布首批许可证；已本地化至 30 多个法域，包括中国大陆（2006）。"
+     },
+     "how": {
+      "en": "The creator picks options (attribution, non-commercial, no derivatives, share-alike) and attaches a standard licence with a human-readable summary and machine-readable tags.",
+      "zh": "创作者选择条件组合（署名、非商业、禁止演绎、相同方式共享），附上标准许可证，有人能读懂的摘要，也有机器可读的标签。"
+     },
+     "pros": {
+      "en": [
+       "Permission given in advance to everyone",
+       "Few standard licences, easy to combine",
+       "Powers Wikipedia, open science, open courseware"
+      ],
+      "zh": [
+       "预先向所有人授权",
+       "少数几种标准许可，便于组合",
+       "支撑维基百科、开放科学和开放课程"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Irrevocable once released",
+       "'Non-commercial' is vague in practice",
+       "Scraped wholesale for AI training"
+      ],
+      "zh": [
+       "一经发布不可撤销",
+       "“非商业”在实践中含义模糊",
+       "被整批抓取用于 AI 训练"
+      ]
+     },
+     "source": {
+      "title": "Creative Commons license (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Creative_Commons_license"
+     }
+    },
+    {
+     "id": "content-id",
+     "year": 2007,
+     "name": {
+      "en": "Automated fingerprint matching and monetisation (Content ID)",
+      "zh": "自动指纹比对与变现（Content ID）"
+     },
+     "where": {
+      "en": "YouTube, 2007; similar systems on Facebook, TikTok and Bilibili.",
+      "zh": "YouTube，2007 年；Facebook、TikTok、哔哩哔哩等也有类似系统。"
+     },
+     "how": {
+      "en": "Rights holders upload reference files; every upload is matched and the holder chooses to block, track, or take the ad revenue; uploaders can dispute.",
+      "zh": "权利人上传参考文件；每个新上传视频都会被比对，权利人可以选择屏蔽、追踪或拿走广告收入；上传者可以申诉。"
+     },
+     "pros": {
+      "en": [
+       "Licensing at internet scale, no lawyers",
+       "Turns infringement into revenue",
+       "Fan remixes can stay up"
+      ],
+      "zh": [
+       "互联网规模的授权，无需律师",
+       "把侵权变成收入",
+       "粉丝二创可以保留"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Big rights holders get the tool, small creators often not",
+       "False claims on public domain and fair use",
+       "Disputes judged by the claimant first"
+      ],
+      "zh": [
+       "大权利人有工具，小创作者往往没有",
+       "误认公共领域和合理使用的内容",
+       "申诉先由主张权利的一方裁决"
+      ]
+     },
+     "source": {
+      "title": "Content ID (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Content_ID"
+     }
+    },
+    {
+     "id": "tdm-opt-out",
+     "year": 2019,
+     "name": {
+      "en": "Text-and-data-mining exception with machine-readable opt-out",
+      "zh": "文本与数据挖掘例外及机器可读的选择退出"
+     },
+     "where": {
+      "en": "EU Directive on Copyright in the Digital Single Market, Article 4 (2019), carried into the EU AI Act (2024); Japan's Article 30-4 (2018) is broader.",
+      "zh": "欧盟《数字单一市场版权指令》第 4 条（2019），并延续至《人工智能法》（2024）；日本著作权法第 30 条之四（2018）范围更宽。"
+     },
+     "how": {
+      "en": "Anyone may mine lawfully accessed works, including to train AI, unless the rights holder has reserved rights in a machine-readable way (robots.txt, metadata); large AI firms also sign paid licensing deals.",
+      "zh": "任何人都可以对合法获取的作品进行挖掘，包括训练 AI，除非权利人以机器可读方式保留权利（robots.txt、元数据）；大型 AI 公司另外签订付费授权协议。"
+     },
+     "pros": {
+      "en": [
+       "Default access for research and innovation",
+       "Creators can say no without suing",
+       "Cheap to apply at web scale"
+      ],
+      "zh": [
+       "研究和创新默认可用",
+       "创作者无需起诉即可拒绝",
+       "可在全网规模低成本执行"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Opt-out burden falls on creators",
+       "No standard signal; scrapers ignore it",
+       "No payment unless you are big enough to deal"
+      ],
+      "zh": [
+       "退出负担落在创作者身上",
+       "没有统一信号，爬虫可以无视",
+       "除非体量够大能谈判，否则拿不到报酬"
+      ]
+     },
+     "source": {
+      "title": "Directive on Copyright in the Digital Single Market (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Directive_on_Copyright_in_the_Digital_Single_Market"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "Piracy: The Intellectual Property Wars from Gutenberg to Gates",
+     "author": "Adrian Johns",
+     "year": 2009,
+     "kind": "book",
+     "url": "https://doi.org/10.7208/chicago/9780226401201.001.0001",
+     "note": {
+      "en": "A five-century history of copying and the rules invented to control it.",
+      "zh": "五百年复制史，以及为控制复制而发明的各种规则。"
+     }
+    },
+    {
+     "title": "Free Culture",
+     "author": "Lawrence Lessig",
+     "year": 2004,
+     "kind": "book",
+     "url": "https://www.free-culture.cc/",
+     "note": {
+      "en": "The case for Creative Commons, with a history of how copyright grew; free download.",
+      "zh": "为知识共享立论，并回顾版权如何不断扩张；可免费下载。"
+     }
+    },
+    {
+     "title": "Primary Sources on Copyright (1450-1900)",
+     "author": "Lionel Bently and Martin Kretschmer (eds.)",
+     "year": 2008,
+     "kind": "database",
+     "url": "https://www.copyrighthistory.org/",
+     "note": {
+      "en": "Digitised privileges, statutes and cases from Britain, France, Germany, Italy and the US, with commentaries.",
+      "zh": "英、法、德、意、美的印刷特许、法令和判例的数字化原件，附评注。"
+     }
+    },
+    {
+     "title": "The Artist's Reserved Rights Transfer and Sale Agreement",
+     "author": "Seth Siegelaub and Robert Projansky",
+     "year": 1971,
+     "kind": "report",
+     "url": "https://www.guggenheim.org/articles/findings/seth-siegelaubs-the-artists-reserved-rights-transfer-and-sale-agreement-french-version-2",
+     "note": {
+      "en": "A standard contract artists can attach to a sale, reserving resale royalties and loan rights: licensing as an art protocol.",
+      "zh": "艺术家可在出售时附上的标准合同，保留转售分成和出借权：作为艺术协议的授权。"
+     }
+    }
+   ],
+   "work_ids": [
+    "seth-siegelaub--artists-reserved-rights-agreement",
+    "superflex--free-beer",
+    "rhea-myers--shareable-readymades"
+   ]
+  },
+  {
+   "id": "library-classification",
+   "sector": "culture",
+   "name": {
+    "en": "Library classification",
+    "zh": "图书分类"
+   },
+   "problem": {
+    "en": "How should a collection be ordered so that many readers, and many libraries, can find the same book in the same place?",
+    "zh": "藏书该如何排列，才能让众多读者、众多图书馆在同一个位置找到同一本书？"
+   },
+   "summary": {
+    "en": "Early schemes mirrored a civilisation's idea of knowledge: Alexandria's genres, Han China's seven divisions and then the four-part order that lasted 1,600 years. Industrial libraries needed shared, expandable notations, so Dewey and the Library of Congress turned classification into a numbering standard, and Ranganathan made it combinatorial. Each national scheme encoded its politics; online tagging let users classify for themselves.",
+    "zh": "早期分类体现了一个文明对知识的理解：亚历山大的文体门类，汉代的七略，再到延续一千六百年的四部分类。工业时代的图书馆需要共享、可扩展的编码，于是杜威和美国国会图书馆把分类变成编号标准，阮冈纳赞又让它可以组合。每个国家的分类法都写进了自己的政治；网络标签则让用户自己分类。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "pinakes",
+     "year": -245,
+     "year_label": "c. 245 BCE",
+     "name": {
+      "en": "Author lists by genre (Pinakes)",
+      "zh": "按文体编排的作者目录（《卷录》）"
+     },
+     "where": {
+      "en": "Library of Alexandria: Callimachus of Cyrene, 3rd century BCE.",
+      "zh": "亚历山大图书馆：昔兰尼的卡利马科斯，公元前 3 世纪。"
+     },
+     "how": {
+      "en": "Scrolls are grouped by genre (rhetoric, law, epic, tragedy, medicine...), and within each, authors are listed alphabetically with a short biography and the opening words of each work.",
+      "zh": "卷轴按文体分组（修辞、法律、史诗、悲剧、医学……），每组内作者按字母排列，附简短生平和每部作品的首句。"
+     },
+     "pros": {
+      "en": [
+       "First known library catalogue",
+       "Alphabetical order makes lookup easy",
+       "Opening lines identify texts"
+      ],
+      "zh": [
+       "已知最早的图书馆目录",
+       "字母顺序便于检索",
+       "以首句识别文本"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Categories fit Greek letters only",
+       "Lost: survives in fragments",
+       "One scholar's judgement"
+      ],
+      "zh": [
+       "门类只适用于希腊文献",
+       "原书已佚，仅存残篇",
+       "全凭一位学者的判断"
+      ]
+     },
+     "source": {
+      "title": "Pinakes (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pinakes"
+     }
+    },
+    {
+     "id": "qilue",
+     "year": -6,
+     "year_label": "c. 6 BCE",
+     "name": {
+      "en": "Seven Epitomes (Qilüe)",
+      "zh": "七略"
+     },
+     "where": {
+      "en": "Han China: Liu Xiang and his son Liu Xin catalogued the imperial library, completed c. 6 BCE; preserved in the Book of Han bibliography.",
+      "zh": "汉朝：刘向、刘歆父子整理皇家藏书，约公元前 6 年完成，经《汉书·艺文志》保存。"
+     },
+     "how": {
+      "en": "Books are sorted into six classes (classics, philosophers, poetry, military, divination and astronomy, medicine) plus a general summary, each with an essay on the origins of its learning.",
+      "zh": "图书分为六艺、诸子、诗赋、兵书、数术、方技六类，另有总论“辑略”，每类附论述其学术源流的小序。"
+     },
+     "pros": {
+      "en": [
+       "Classification as intellectual history",
+       "Collated texts, fixing standard versions",
+       "Model for later catalogues"
+      ],
+      "zh": [
+       "分类即学术史",
+       "校勘文本，确定定本",
+       "成为后世目录的范本"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Classics placed above all else by design",
+       "Technical knowledge ranked low",
+       "Rigid when new kinds of books appeared"
+      ],
+      "zh": [
+       "刻意把儒家经典置于一切之上",
+       "技术知识地位低",
+       "新类型书籍出现时显得僵化"
+      ]
+     },
+     "source": {
+      "title": "Qilue (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qilue"
+     }
+    },
+    {
+     "id": "four-divisions",
+     "year": 280,
+     "year_label": "c. 280 CE",
+     "name": {
+      "en": "Four divisions: classics, history, masters, collections (Sibu)",
+      "zh": "四部分类（经、史、子、集）"
+     },
+     "where": {
+      "en": "China: Xun Xu's catalogue c. 280 CE introduced four divisions; order fixed in the Book of Sui (636) and used by the Siku Quanshu (1782).",
+      "zh": "中国：西晋荀勖《中经新簿》约公元 280 年首创四部，《隋书·经籍志》（636）确定经史子集次序，《四库全书》（1782）沿用。"
+     },
+     "how": {
+      "en": "Every book falls into one of four ranked divisions, each with fixed subclasses; place in the order signals status in the canon.",
+      "zh": "每本书归入有高下之分的四部之一，下设固定子目；排序位置体现其在典籍中的地位。"
+     },
+     "pros": {
+      "en": [
+       "Simple, memorable top level",
+       "Stable for 1,600 years across dynasties",
+       "Shared by China, Korea and Japan"
+      ],
+      "zh": [
+       "顶层简单好记",
+       "跨越朝代稳定一千六百年",
+       "中日韩共用"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Science, fiction and drama sidelined",
+       "Could not absorb modern Western subjects",
+       "Hierarchy fixed by state orthodoxy"
+      ],
+      "zh": [
+       "科技、小说、戏曲被边缘化",
+       "无法容纳近代西学",
+       "等级由官方正统决定"
+      ]
+     },
+     "source": {
+      "title": "四部分类法（维基百科）",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E9%83%A8%E5%88%86%E7%B1%BB%E6%B3%95"
+     }
+    },
+    {
+     "id": "dewey-decimal",
+     "year": 1876,
+     "name": {
+      "en": "Decimal classification with relative location (Dewey)",
+      "zh": "十进制分类与相对排架（杜威）"
+     },
+     "where": {
+      "en": "Melvil Dewey, Amherst College, published 1876; now in about 200,000 libraries in over 135 countries, maintained by OCLC.",
+      "zh": "梅尔维尔·杜威，阿默斯特学院，1876 年出版；现用于 135 个以上国家约 20 万所图书馆，由 OCLC 维护。"
+     },
+     "how": {
+      "en": "Knowledge is split into ten classes, each into ten, and so on; a book gets a number and shelves are ordered by number, so new books slot in anywhere.",
+      "zh": "知识分为十大类，每类再分十类，依次细分；每本书得到一个号码，书架按号码排列，新书可插入任意位置。"
+     },
+     "pros": {
+      "en": [
+       "Universal, teachable notation",
+       "Infinite expansion by decimals",
+       "Shared numbers across libraries"
+      ],
+      "zh": [
+       "通用、易学的编码",
+       "小数可无限扩展",
+       "各馆共用同一号码"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Christian and Western bias (religion 200 is mostly Christianity)",
+       "Long numbers for complex topics",
+       "Proprietary and slow to revise"
+      ],
+      "zh": [
+       "基督教和西方偏向（200 宗教类大多是基督教）",
+       "复杂主题号码很长",
+       "有版权，修订缓慢"
+      ]
+     },
+     "source": {
+      "title": "Dewey Decimal Classification (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dewey_Decimal_Classification"
+     }
+    },
+    {
+     "id": "library-of-congress",
+     "year": 1897,
+     "name": {
+      "en": "Enumerative classification by collection (Library of Congress)",
+      "zh": "按馆藏列举的分类（美国国会图书馆分类法）"
+     },
+     "where": {
+      "en": "Library of Congress, Washington, developed from 1897; used by most US research and university libraries.",
+      "zh": "美国国会图书馆，华盛顿，1897 年起编制；美国多数研究型和大学图书馆采用。"
+     },
+     "how": {
+      "en": "Twenty-one letter classes subdivided by numbers; subject specialists add classes as books arrive ('literary warrant'), not by a logical theory of knowledge.",
+      "zh": "21 个字母大类，再用数字细分；学科专家根据实际入藏的书增设类目（“文献保证”原则），而不是按知识的逻辑体系。"
+     },
+     "pros": {
+      "en": [
+       "Fits huge collections",
+       "Grows with real publishing",
+       "Shared via cataloguing records"
+      ],
+      "zh": [
+       "适合超大馆藏",
+       "随实际出版增长",
+       "通过编目记录共享"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Reflects one national library's holdings and politics",
+       "Hard to browse; little logic between classes",
+       "Expensive to maintain"
+      ],
+      "zh": [
+       "反映一家国家图书馆的馆藏和政治",
+       "难以浏览，类目之间缺乏逻辑",
+       "维护成本高"
+      ]
+     },
+     "source": {
+      "title": "Library of Congress Classification (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Library_of_Congress_Classification"
+     }
+    },
+    {
+     "id": "colon-classification",
+     "year": 1933,
+     "name": {
+      "en": "Faceted classification (Colon Classification)",
+      "zh": "分面分类（冒号分类法）"
+     },
+     "where": {
+      "en": "S. R. Ranganathan, Madras University Library, India, 1933.",
+      "zh": "阮冈纳赞，印度马德拉斯大学图书馆，1933 年。"
+     },
+     "how": {
+      "en": "Each subject is built by combining facets (Personality, Matter, Energy, Space, Time) joined by punctuation, so a book's number is assembled rather than looked up.",
+      "zh": "每个主题由若干分面（本体、物质、动力、空间、时间）用标点符号组合而成，书号是拼装出来的，而不是查表得来。"
+     },
+     "pros": {
+      "en": [
+       "Expresses complex, new subjects",
+       "Logical theory, not a list",
+       "Influenced databases and web search facets"
+      ],
+      "zh": [
+       "能表达复杂的新主题",
+       "有逻辑理论，而非清单",
+       "影响了数据库和网络检索的分面设计"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Hard for readers and staff",
+       "Few libraries adopted it",
+       "Notation can be long and odd"
+      ],
+      "zh": [
+       "读者和馆员都觉得难",
+       "采用的图书馆很少",
+       "编码可能冗长古怪"
+      ]
+     },
+     "source": {
+      "title": "Colon classification (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colon_classification"
+     }
+    },
+    {
+     "id": "chinese-library-classification",
+     "year": 1975,
+     "name": {
+      "en": "National ideological scheme (Chinese Library Classification)",
+      "zh": "国家意识形态分类法（《中国图书馆分类法》）"
+     },
+     "where": {
+      "en": "China, first edition 1975; 5th edition 2010; used by almost all libraries in mainland China.",
+      "zh": "中国，1975 年第一版，2010 年第五版；中国大陆几乎所有图书馆采用。"
+     },
+     "how": {
+      "en": "Twenty-two letter classes, beginning with class A for Marxism-Leninism and Mao Zedong Thought, then philosophy, social sciences and natural sciences.",
+      "zh": "22 个字母大类，以 A 类“马克思主义、列宁主义、毛泽东思想、邓小平理论”开头，其后为哲学、社会科学、自然科学。"
+     },
+     "pros": {
+      "en": [
+       "One national standard for shared cataloguing",
+       "Covers Chinese subjects well",
+       "Regular revision"
+      ],
+      "zh": [
+       "全国统一标准，便于联合编目",
+       "对中国主题覆盖好",
+       "定期修订"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Ideology fixed at the top level",
+       "Hard to map to international schemes",
+       "Political changes force reclassification"
+      ],
+      "zh": [
+       "意识形态固定在顶层",
+       "难以与国际分类法对接",
+       "政治变化迫使重新分类"
+      ]
+     },
+     "source": {
+      "title": "Chinese Library Classification (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chinese_Library_Classification"
+     }
+    },
+    {
+     "id": "folksonomy",
+     "year": 2003,
+     "name": {
+      "en": "User tagging (folksonomy)",
+      "zh": "用户标签（大众分类）"
+     },
+     "where": {
+      "en": "Delicious (2003), Flickr (2004), LibraryThing (2005); term coined by Thomas Vander Wal, 2004; Douban tags in China.",
+      "zh": "Delicious（2003）、Flickr（2004）、LibraryThing（2005）；“folksonomy”一词由托马斯·范德沃尔于 2004 年提出；中国有豆瓣标签。"
+     },
+     "how": {
+      "en": "Every user attaches any free-text tags they like; popular tags emerge as a shared vocabulary and are shown as clouds or used for search.",
+      "zh": "每个用户都可以随意添加自由文本标签；热门标签逐渐成为共享词汇，以标签云展示或用于检索。"
+     },
+     "pros": {
+      "en": [
+       "No central authority or training",
+       "New topics named instantly",
+       "Reflects how readers actually think"
+      ],
+      "zh": [
+       "无需中央权威或培训",
+       "新主题即时命名",
+       "反映读者真实的思考方式"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Synonyms, typos and spam",
+       "No hierarchy for browsing",
+       "Popularity, not accuracy, wins"
+      ],
+      "zh": [
+       "同义词、错字和垃圾标签",
+       "没有层级，不便浏览",
+       "胜出的是流行度而非准确性"
+      ]
+     },
+     "source": {
+      "title": "Folksonomy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Folksonomy"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "Ontology is Overrated: Categories, Links, and Tags",
+     "author": "Clay Shirky",
+     "year": 2005,
+     "kind": "essay",
+     "url": "https://shirky.com/writings/ontology_overrated.html",
+     "note": {
+      "en": "Argues that shelf-based hierarchies like Dewey were a physical constraint, and that tags fit a world without shelves.",
+      "zh": "认为杜威式的层级是实体书架带来的限制，没有书架的世界更适合标签。"
+     }
+    },
+    {
+     "title": "ISKO Encyclopedia of Knowledge Organization",
+     "author": "International Society for Knowledge Organization",
+     "year": 2016,
+     "kind": "database",
+     "url": "https://www.isko.org/cyclo/",
+     "note": {
+      "en": "Peer-reviewed articles on each classification system and its history, from Pinakes to faceted schemes.",
+      "zh": "经同行评审的百科条目，介绍从《卷录》到分面分类的各种体系及其历史。"
+     }
+    },
+    {
+     "title": "Sorting Things Out: Classification and Its Consequences",
+     "author": "Geoffrey C. Bowker and Susan Leigh Star",
+     "year": 1999,
+     "kind": "book",
+     "url": "https://mitpress.mit.edu/9780262522953/sorting-things-out/",
+     "note": {
+      "en": "Classic study of how classification systems embed values and whom they leave out.",
+      "zh": "经典研究：分类系统如何嵌入价值观，又把谁排除在外。"
+     }
+    }
+   ],
+   "work_ids": []
+  },
+  {
+   "id": "manuscript-submission",
+   "sector": "culture",
+   "name": {
+    "en": "Book & manuscript submission",
+    "zh": "书稿投稿与出版"
+   },
+   "problem": {
+    "en": "How does an unknown writer's manuscript reach readers, and who filters the flood of manuscripts on the way?",
+    "zh": "一部无名作者的书稿怎样抵达读者？一路上又由谁来筛选汹涌而来的稿件？"
+   },
+   "summary": {
+    "en": "Writers first raised money from patrons and subscribers, then sent manuscripts to publishers whose readers sifted the 'slush pile'. As volumes grew, literary agents became the gate, and the query letter the ticket. From 2003 the internet let writers skip the gate: Chinese web-novel sites paid per chapter, Japanese and global serial platforms ranked by readers, and Amazon let anyone publish. Generative AI then flooded open submission channels, pushing gatekeepers to close them again.",
+    "zh": "作者起初向赞助人和订户筹钱，后来把书稿寄给出版社，由审稿人在“退稿堆”里筛选。稿件越来越多，文学经纪人成了关口，询稿信成了门票。2003 年起，网络让作者绕过关口：中国网文网站按章收费，日本和全球的连载平台由读者排名，亚马逊让任何人都能出书。随后生成式 AI 涌入开放投稿渠道，迫使把关者重新关门。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "subscription-publishing",
+     "year": 1715,
+     "name": {
+      "en": "Publication by subscription",
+      "zh": "订购出版"
+     },
+     "where": {
+      "en": "Britain and Ireland, late 16th to 18th centuries; Alexander Pope's Iliad (1715 to 1720) is the famous success.",
+      "zh": "英国和爱尔兰，16 世纪末至 18 世纪；亚历山大·蒲柏译《伊利亚特》（1715 至 1720）是著名成功案例。"
+     },
+     "how": {
+      "en": "The author circulates proposals, collects payment or pledges from subscribers in advance, prints their names in the book, and publishes once enough have signed up.",
+      "zh": "作者散发出版计划书，预先向订户收款或收取承诺，把订户名单印在书中，凑够人数后付印。"
+     },
+     "pros": {
+      "en": [
+       "Author keeps the profit",
+       "Demand is proven before printing",
+       "Readers fund work they want"
+      ],
+      "zh": [
+       "利润归作者",
+       "付印前就验证了需求",
+       "读者资助自己想读的书"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Only for authors with rich networks",
+       "Projects stall if subscribers fall short",
+       "Favours safe, prestige titles"
+      ],
+      "zh": [
+       "只适合人脉丰厚的作者",
+       "订户不足项目就停摆",
+       "偏向稳妥、有名望的书"
+      ]
+     },
+     "source": {
+      "title": "Publication by subscription (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Publication_by_subscription"
+     }
+    },
+    {
+     "id": "slush-pile",
+     "year": 1850,
+     "year_label": "19th c.",
+     "name": {
+      "en": "Unsolicited manuscripts and the publisher's reader (slush pile)",
+      "zh": "自由来稿与出版社审稿人（退稿堆）"
+     },
+     "where": {
+      "en": "Publishing houses and magazines in Europe and the US from the 19th century; junior editors read the pile.",
+      "zh": "19 世纪起欧美出版社和杂志社；由初级编辑阅读来稿堆。"
+     },
+     "how": {
+      "en": "Anyone may post a manuscript to a publisher; a reader skims it, rejects most with a form letter and passes a few upward for an editor's decision.",
+      "zh": "任何人都可以把书稿寄给出版社；审稿人快速浏览，大多以格式信退稿，少数上呈编辑决定。"
+     },
+     "pros": {
+      "en": [
+       "Open to anyone with postage",
+       "Occasional discoveries (Harry Potter-era legends)",
+       "Editor invests in the book"
+      ],
+      "zh": [
+       "有邮费就能投",
+       "偶有发掘佳作的传奇",
+       "编辑为书投入心血"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Months of silence, most never read closely",
+       "Readers are junior and overworked",
+       "Many publishers now refuse unagented work"
+      ],
+      "zh": [
+       "数月杳无音信，多数稿件未被认真读过",
+       "审稿人资历浅、工作量大",
+       "许多出版社现已拒收无经纪人的稿件"
+      ]
+     },
+     "source": {
+      "title": "Slush pile (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Slush_pile"
+     }
+    },
+    {
+     "id": "literary-agent",
+     "year": 1881,
+     "name": {
+      "en": "Literary agent and query letter",
+      "zh": "文学经纪人与询稿信"
+     },
+     "where": {
+      "en": "London: A. P. Watt, generally seen as the first literary agent, founded A. P. Watt & Co in 1881; dominant in English-language trade publishing.",
+      "zh": "伦敦：A. P. Watt 通常被视为第一位文学经纪人，1881 年创立公司；如今主导英语大众出版。"
+     },
+     "how": {
+      "en": "The writer sends a short query and sample chapters to agents; one who signs them edits the book and auctions it to publishers for a 10 to 15 per cent commission.",
+      "zh": "作者给经纪人寄简短的询稿信和样章；签下作者的经纪人协助修改，再向出版社竞价出售，抽取 10% 至 15% 佣金。"
+     },
+     "pros": {
+      "en": [
+       "Agent fights for better terms and rights",
+       "Publishers get pre-filtered books",
+       "Paid only if the author is paid"
+      ],
+      "zh": [
+       "经纪人争取更好的条款和权利",
+       "出版社拿到预先筛过的书",
+       "作者有收入经纪人才有收入"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Second gate before the first",
+       "Taste follows what sold last year",
+       "Query process is slow and opaque"
+      ],
+      "zh": [
+       "在第一道门之前又加了一道门",
+       "口味追随去年的畅销书",
+       "询稿流程缓慢且不透明"
+      ]
+     },
+     "source": {
+      "title": "Alexander Pollock Watt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Pollock_Watt"
+     }
+    },
+    {
+     "id": "qidian-vip-paywall",
+     "year": 2003,
+     "name": {
+      "en": "Serial web novel with per-chapter paywall (Qidian VIP)",
+      "zh": "网络连载与按章付费（起点 VIP 制度）"
+     },
+     "where": {
+      "en": "Qidian, Shanghai, October 2003; now China Literature (Tencent); model copied across Chinese web literature.",
+      "zh": "起点中文网，上海，2003 年 10 月；现属阅文集团（腾讯）；该模式被中国网络文学普遍采用。"
+     },
+     "how": {
+      "en": "Anyone may post a novel serially for free; once it draws enough readers, the site signs it and later chapters cost a few fen per thousand characters, split with the author; monthly ticket votes rank works.",
+      "zh": "任何人都可以免费连载；读者足够多后网站签约，后续章节按千字几分钱收费，与作者分成；月票投票给作品排名。"
+     },
+     "pros": {
+      "en": [
+       "No gatekeeper: readers decide",
+       "Authors paid from the first chapters",
+       "Daily updates build loyal audiences"
+      ],
+      "zh": [
+       "没有守门人，读者说了算",
+       "作者从连载初期就有收入",
+       "日更培养忠实读者"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Pressure for huge daily word counts",
+       "Contracts give platforms broad rights",
+       "Content censorship and genre sameness"
+      ],
+      "zh": [
+       "每日字数压力巨大",
+       "合同给平台宽泛的权利",
+       "内容审查和题材同质化"
+      ]
+     },
+     "source": {
+      "title": "起点中文网（维基百科）",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B5%B7%E9%BB%9E%E4%B8%AD%E6%96%87%E7%B6%B2"
+     }
+    },
+    {
+     "id": "narou-ranking",
+     "year": 2004,
+     "name": {
+      "en": "Free serial platform with reader ranking (Shōsetsuka ni Narō)",
+      "zh": "免费连载平台与读者排行（成为小说家吧）"
+     },
+     "where": {
+      "en": "Japan, launched April 2004; publishers scout top-ranked works for light novels, manga and anime (isekai boom).",
+      "zh": "日本，2004 年 4 月上线；出版社从排行榜前列挖掘作品改编为轻小说、漫画和动画（异世界热潮）。"
+     },
+     "how": {
+      "en": "Authors post chapters free; readers bookmark and rate, producing daily to yearly rankings; editors offer book deals to works that already have an audience.",
+      "zh": "作者免费发布章节；读者收藏和评分，形成日榜到年榜；编辑向已有读者基础的作品提供出书合同。"
+     },
+     "pros": {
+      "en": [
+       "Free for readers and writers",
+       "Market tested before print",
+       "Route in for amateurs"
+      ],
+      "zh": [
+       "读者和作者都免费",
+       "付印前已经过市场检验",
+       "业余作者的入门通道"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Ranking rewards trends, not originality",
+       "Long tail gets no readers",
+       "Platform does not pay authors directly"
+      ],
+      "zh": [
+       "排行奖励跟风而非原创",
+       "长尾作品无人问津",
+       "平台本身不直接付费给作者"
+      ]
+     },
+     "source": {
+      "title": "Shōsetsuka ni Narō (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sh%C5%8Dsetsuka_ni_Nar%C5%8D"
+     }
+    },
+    {
+     "id": "wattpad",
+     "year": 2006,
+     "name": {
+      "en": "Social serial reading platform (Wattpad)",
+      "zh": "社交化连载阅读平台（Wattpad）"
+     },
+     "where": {
+      "en": "Toronto, 2006; about 90 million monthly users by the 2020s; acquired by Naver (2021).",
+      "zh": "多伦多，2006 年；2020 年代月活约 9000 万；2021 年被韩国 Naver 收购。"
+     },
+     "how": {
+      "en": "Writers publish chapters; readers vote and comment inline; data on reads and engagement picks stories for paid programmes, print books and film adaptations.",
+      "zh": "作者发布章节；读者投票并逐段评论；阅读和互动数据决定哪些作品进入付费计划、出版纸书和影视改编。"
+     },
+     "pros": {
+      "en": [
+       "Young and global readership",
+       "Direct feedback while writing",
+       "Data-driven discovery of new voices"
+      ],
+      "zh": [
+       "读者年轻且全球化",
+       "边写边获得反馈",
+       "用数据发现新作者"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Most writers earn nothing",
+       "Algorithm and fandom pressure shape stories",
+       "Rights deals favour the platform"
+      ],
+      "zh": [
+       "多数作者毫无收入",
+       "算法和粉丝压力左右故事",
+       "版权协议偏向平台"
+      ]
+     },
+     "source": {
+      "title": "Wattpad (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wattpad"
+     }
+    },
+    {
+     "id": "kdp-self-publishing",
+     "year": 2007,
+     "name": {
+      "en": "Self-publishing on a retail platform (Kindle Direct Publishing)",
+      "zh": "零售平台自助出版（Kindle Direct Publishing）"
+     },
+     "where": {
+      "en": "Amazon, November 2007; also Smashwords, Apple Books, Kobo.",
+      "zh": "亚马逊，2007 年 11 月；另有 Smashwords、Apple Books、Kobo 等。"
+     },
+     "how": {
+      "en": "The author uploads a file, sets the price and gets up to 70 per cent royalties; there is no editorial filter, and sales rank and reviews decide visibility.",
+      "zh": "作者上传文件、自定价格，可获最高 70% 版税；没有编辑把关，销量排名和书评决定曝光。"
+     },
+     "pros": {
+      "en": [
+       "Anyone can publish in minutes",
+       "High royalty share",
+       "Genre authors build careers outside publishers"
+      ],
+      "zh": [
+       "任何人几分钟就能出书",
+       "版税比例高",
+       "类型小说作者可以绕开出版社发展事业"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Author pays for editing and marketing",
+       "One retailer controls the shelf",
+       "Flooded by spam and AI-generated books"
+      ],
+      "zh": [
+       "编辑和营销费用自理",
+       "货架由一家零售商控制",
+       "垃圾书和 AI 生成书泛滥"
+      ]
+     },
+     "source": {
+      "title": "Kindle Direct Publishing (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kindle_Direct_Publishing"
+     }
+    },
+    {
+     "id": "ai-submission-closure",
+     "year": 2023,
+     "name": {
+      "en": "Closing open submissions against AI-generated flood",
+      "zh": "为抵御 AI 稿件洪流而关闭开放投稿"
+     },
+     "where": {
+      "en": "Clarkesworld Magazine closed submissions in February 2023 after hundreds of AI-written stories; Amazon KDP capped uploads at three a day (September 2023).",
+      "zh": "《Clarkesworld》杂志在 2023 年 2 月收到数百篇 AI 写作稿件后暂停投稿；亚马逊 KDP 于 2023 年 9 月限定每人每天上传三本书。"
+     },
+     "how": {
+      "en": "Venues ban AI-generated work, require disclosure, cap submissions, or restrict submission to invited or known writers, accepting slower discovery to keep the channel readable.",
+      "zh": "刊物禁止 AI 生成作品、要求披露、限制投稿数量，或只接受受邀或已知作者投稿，以较慢的发掘换取渠道可读。"
+     },
+     "pros": {
+      "en": [
+       "Protects editors' time",
+       "Keeps paid slots for human writers",
+       "Forces platforms to state policies"
+      ],
+      "zh": [
+       "保护编辑时间",
+       "把付费名额留给人类作者",
+       "迫使平台明确政策"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Shuts out new writers along with bots",
+       "AI detection is unreliable",
+       "Disclosure rules hard to enforce"
+      ],
+      "zh": [
+       "新作者和机器人一起被挡在门外",
+       "AI 检测不可靠",
+       "披露规则难以执行"
+      ]
+     },
+     "source": {
+      "title": "Clarkesworld Magazine (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Clarkesworld_Magazine"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "Merchants of Culture: The Publishing Business in the Twenty-First Century",
+     "author": "John B. Thompson",
+     "year": 2010,
+     "kind": "book",
+     "url": "https://www.politybooks.com/bookdetail?book_slug=merchants-of-culture-the-publishing-business-in-the-twenty-first-century--9780745663975",
+     "note": {
+      "en": "How agents, big houses and bookselling chains form the gates a manuscript must pass.",
+      "zh": "讲述经纪人、大型出版社和连锁书店如何构成书稿必须通过的关口。"
+     }
+    },
+    {
+     "title": "Book Wars: The Digital Revolution in Publishing",
+     "author": "John B. Thompson",
+     "year": 2021,
+     "kind": "book",
+     "url": "https://www.wiley.com/en-us/Book+Wars%3A+The+Digital+Revolution+in+Publishing-p-9781509546794",
+     "note": {
+      "en": "Sequel covering self-publishing, Amazon, Wattpad and crowdfunding.",
+      "zh": "续作，涵盖自助出版、亚马逊、Wattpad 和众筹。"
+     }
+    },
+    {
+     "title": "Internet Literature in China",
+     "author": "Michel Hockx",
+     "year": 2015,
+     "kind": "book",
+     "url": "https://cup.columbia.edu/book/internet-literature-in-china/9780231161008",
+     "note": {
+      "en": "Scholarly study of Chinese web fiction sites, their paywalls, rankings and censorship.",
+      "zh": "学术研究中国网络文学网站的付费制度、排行榜和审查。"
+     }
+    }
+   ],
+   "work_ids": []
+  },
+  {
+   "id": "music-charts",
+   "sector": "culture",
+   "name": {
+    "en": "Music charts",
+    "zh": "音乐排行榜"
+   },
+   "problem": {
+    "en": "How do you measure which songs are most popular in a way the industry and fans accept, and that is hard to game?",
+    "zh": "如何衡量哪些歌最受欢迎，既让业界和乐迷接受，又难以被操纵？"
+   },
+   "summary": {
+    "en": "Charts began as phone surveys of a few record shops, which shops and labels could fudge. Point-of-sale scanning in 1991 replaced reports with counts and reshaped what charted. Streaming then forced charts to convert plays into 'units', and each conversion rule invited new tactics, from bundles to fandom mass-streaming, answered by rule changes and the end of real-time charts in Korea.",
+    "zh": "排行榜起初是电话询问少数唱片店，店家和唱片公司都可以做手脚。1991 年的收银扫描以计数取代了报告，改变了上榜的面貌。流媒体又迫使榜单把播放量换算成“单位”，每条换算规则都引来新手法，从捆绑销售到粉丝刷流，榜单随之修改规则，韩国甚至取消了实时榜。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "retail-survey-chart",
+     "year": 1940,
+     "name": {
+      "en": "Survey of retail store reports (Billboard)",
+      "zh": "唱片店销售报告汇总（Billboard）"
+     },
+     "where": {
+      "en": "Billboard magazine, US: 'National List of Best Selling Retail Records', 27 July 1940.",
+      "zh": "美国 Billboard 杂志：“全国零售畅销唱片榜”，1940 年 7 月 27 日。"
+     },
+     "how": {
+      "en": "Staff phone or mail a panel of record shops, which report their top sellers in rank order; ranks are combined into a weekly national list.",
+      "zh": "工作人员电话或信函询问一组唱片店，店家按名次报告畅销唱片；汇总为每周全国榜单。"
+     },
+     "pros": {
+      "en": [
+       "Cheap and quick to compile",
+       "Weekly ritual for radio and shops",
+       "First shared national measure"
+      ],
+      "zh": [
+       "编制便宜快捷",
+       "成为电台和唱片店的每周仪式",
+       "第一个全国共用的衡量标准"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Shops report what they want to sell",
+       "Labels bribe or pressure reporters",
+       "Rank, not volume: no true counts"
+      ],
+      "zh": [
+       "店家报告的是想推销的唱片",
+       "唱片公司贿赂或施压报告人",
+       "只有名次没有真实数量"
+      ]
+     },
+     "source": {
+      "title": "Billboard charts (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Billboard_charts"
+     }
+    },
+    {
+     "id": "uk-shop-phone-chart",
+     "year": 1952,
+     "name": {
+      "en": "Phoned-in shop sales (UK Singles Chart)",
+      "zh": "电话收集门店销量（英国单曲榜）"
+     },
+     "where": {
+      "en": "New Musical Express, London, first chart 14 November 1952; official chart now run by the Official Charts Company.",
+      "zh": "伦敦《新音乐快报》，1952 年 11 月 14 日首发；现由官方排行榜公司负责。"
+     },
+     "how": {
+      "en": "The magazine phones around 20 shops and adds up their top sellers into a Top 12; later charts used sample shops' sales diaries.",
+      "zh": "杂志致电约 20 家唱片店，把畅销榜汇总成前 12 名；后来改用样本门店的销售日记。"
+     },
+     "pros": {
+      "en": [
+       "Simple, transparent method",
+       "Made chart position a news event",
+       "Competing charts kept each other honest"
+      ],
+      "zh": [
+       "方法简单透明",
+       "让排名本身成为新闻",
+       "多份榜单相互制衡"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Tiny sample, easy to hype",
+       "Labels sent staff to buy in sample shops",
+       "Several rival charts confused the public"
+      ],
+      "zh": [
+       "样本太小，容易炒作",
+       "唱片公司派人到样本店抢购",
+       "多份竞争榜单让公众困惑"
+      ]
+     },
+     "source": {
+      "title": "UK singles chart (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/UK_singles_chart"
+     }
+    },
+    {
+     "id": "hot-100-composite",
+     "year": 1958,
+     "name": {
+      "en": "Composite of sales and airplay (Billboard Hot 100)",
+      "zh": "销量与电台播放的综合榜（Billboard Hot 100）"
+     },
+     "where": {
+      "en": "Billboard, 4 August 1958.",
+      "zh": "Billboard，1958 年 8 月 4 日。"
+     },
+     "how": {
+      "en": "A single weekly ranking blends retail sales with radio airplay, weighted by formula, replacing separate sales, jukebox and jockey charts.",
+      "zh": "每周一个榜单，按公式综合零售销量和电台播放，取代此前分开的销量榜、点唱机榜和电台 DJ 榜。"
+     },
+     "pros": {
+      "en": [
+       "One headline chart for all formats",
+       "Captures both buying and listening",
+       "Formula can adapt to new media"
+      ],
+      "zh": [
+       "各种格式共用一张总榜",
+       "兼顾购买和收听",
+       "公式可适应新媒体"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Weights are editorial choices",
+       "Payola to radio leaks into the chart",
+       "Rules changes reshuffle history"
+      ],
+      "zh": [
+       "权重由编辑决定",
+       "电台贿赂（payola）会渗入榜单",
+       "规则变动会重排历史"
+      ]
+     },
+     "source": {
+      "title": "Billboard Hot 100 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Billboard_Hot_100"
+     }
+    },
+    {
+     "id": "oricon",
+     "year": 1968,
+     "name": {
+      "en": "Independent industry chart from store data (Oricon)",
+      "zh": "独立机构的门店数据榜（Oricon）"
+     },
+     "where": {
+      "en": "Japan: Oricon, founded 1967 by Sōkō Koike; weekly singles chart from January 1968.",
+      "zh": "日本：Oricon，1967 年由小池聪行创立，1968 年 1 月开始发布单曲周榜。"
+     },
+     "how": {
+      "en": "An independent company collects sales from a panel of retailers (later POS data) and counts physical copies sold, including bundled versions with handshake or voting tickets.",
+      "zh": "独立公司收集一组零售商的销量（后改用 POS 数据），统计实体唱片售出张数，包括附带握手券或投票券的版本。"
+     },
+     "pros": {
+      "en": [
+       "Not owned by labels",
+       "Long, consistent sales record",
+       "Precise copy counts"
+      ],
+      "zh": [
+       "不归唱片公司所有",
+       "销售记录长期一致",
+       "精确统计张数"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Counts bulk buying for tickets (AKB48 effect)",
+       "Slow to include streaming",
+       "Physical-first bias"
+      ],
+      "zh": [
+       "把为了握手券的批量购买也算进去（AKB48 现象）",
+       "迟迟不计入流媒体",
+       "偏重实体唱片"
+      ]
+     },
+     "source": {
+      "title": "Oricon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Oricon"
+     }
+    },
+    {
+     "id": "point-of-sale-scan",
+     "year": 1991,
+     "name": {
+      "en": "Point-of-sale scanning (Nielsen SoundScan)",
+      "zh": "收银扫描计数（Nielsen SoundScan）"
+     },
+     "where": {
+      "en": "SoundScan, US, March 1991; Billboard adopted it for the Billboard 200 in May 1991 and the Hot 100 in November 1991.",
+      "zh": "美国 SoundScan，1991 年 3 月；Billboard 于 1991 年 5 月用于 Billboard 200，同年 11 月用于 Hot 100。"
+     },
+     "how": {
+      "en": "Barcode scans at store registers are counted automatically and summed nationally; the chart shows actual units sold.",
+      "zh": "门店收银时的条形码扫描被自动计数并全国汇总；榜单显示真实售出数量。"
+     },
+     "pros": {
+      "en": [
+       "Real counts replace opinions",
+       "Much harder to fake",
+       "Revealed hidden demand (country, hip-hop)"
+      ],
+      "zh": [
+       "以真实计数取代意见",
+       "很难造假",
+       "揭示了被低估的需求（乡村、嘻哈）"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Only measures participating stores",
+       "Rewards first-week bulk sales",
+       "Data owned by a private firm"
+      ],
+      "zh": [
+       "只统计参与的门店",
+       "奖励首周集中销售",
+       "数据为私人公司所有"
+      ]
+     },
+     "source": {
+      "title": "Nielsen SoundScan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nielsen_SoundScan"
+     }
+    },
+    {
+     "id": "album-equivalent-units",
+     "year": 2014,
+     "name": {
+      "en": "Streams converted into equivalent units",
+      "zh": "流媒体播放折算为等量单位"
+     },
+     "where": {
+      "en": "Billboard 200, December 2014; UK charts added streams in 2014 (singles) and 2015 (albums); YouTube views in the Hot 100 from 2013.",
+      "zh": "Billboard 200，2014 年 12 月；英国单曲榜 2014 年、专辑榜 2015 年计入流媒体；Hot 100 自 2013 年计入 YouTube 播放。"
+     },
+     "how": {
+      "en": "Streams and track sales are converted to album or single 'units' by fixed ratios (for example 1,250 paid or 3,750 free streams = one album), with paid streams weighted more.",
+      "zh": "流媒体播放和单曲下载按固定比例折算为专辑或单曲“单位”（例如 1,250 次付费或 3,750 次免费播放 = 一张专辑），付费播放权重更高。"
+     },
+     "pros": {
+      "en": [
+       "Charts reflect how people listen now",
+       "Long-running hits stay visible",
+       "Fixed ratios are public"
+      ],
+      "zh": [
+       "榜单反映当下的收听方式",
+       "长线热门歌曲保持可见",
+       "折算比例公开"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Ratios are arbitrary and keep changing",
+       "Fandoms mass-stream on loop",
+       "Long albums pad track counts"
+      ],
+      "zh": [
+       "比例武断且不断变动",
+       "粉丝循环刷流",
+       "长专辑靠曲目数量灌水"
+      ]
+     },
+     "source": {
+      "title": "Album-equivalent unit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Album-equivalent_unit"
+     }
+    },
+    {
+     "id": "bundle-ban",
+     "year": 2020,
+     "name": {
+      "en": "Rules against bundles and bulk buying",
+      "zh": "禁止捆绑销售与批量购买"
+     },
+     "where": {
+      "en": "Billboard, rule changes effective October 2020; similar caps by the UK Official Charts and Korea's Circle Chart.",
+      "zh": "Billboard 规则修订，2020 年 10 月生效；英国官方排行榜和韩国 Circle 榜也有类似限制。"
+     },
+     "how": {
+      "en": "Albums sold bundled with merchandise or tickets no longer count unless the album is also sold alone; per-customer purchase limits and minimum prices filter bulk buying.",
+      "zh": "随周边商品或门票捆绑出售的专辑不再计入，除非专辑也单独销售；限购和最低价格规则过滤批量购买。"
+     },
+     "pros": {
+      "en": [
+       "Closes an obvious loophole",
+       "Charts closer to genuine demand",
+       "Rules apply to all artists"
+      ],
+      "zh": [
+       "堵住明显漏洞",
+       "榜单更接近真实需求",
+       "规则对所有歌手一视同仁"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Endless rule patching",
+       "Fans' real purchases discounted",
+       "Variants and box sets still slip through"
+      ],
+      "zh": [
+       "规则无休止地打补丁",
+       "粉丝真实购买被打折扣",
+       "多版本和套装仍可钻空子"
+      ]
+     },
+     "source": {
+      "title": "Billboard 200 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Billboard_200"
+     }
+    },
+    {
+     "id": "melon-no-realtime",
+     "year": 2020,
+     "name": {
+      "en": "Abolishing the real-time chart (Melon)",
+      "zh": "取消实时榜（Melon）"
+     },
+     "where": {
+      "en": "Melon, South Korea's largest streaming service, July 2020 ('24Hits'); revised to a blended TOP100 in August 2021.",
+      "zh": "韩国最大流媒体 Melon，2020 年 7 月改为“24Hits”；2021 年 8 月再改为混合计算的 TOP100。"
+     },
+     "how": {
+      "en": "The hourly ranking, which fans and agencies gamed with bot accounts ('sajaegi'), is replaced by a 24-hour window, with rank-change arrows removed; the 2021 TOP100 mixes 24-hour and last-hour plays.",
+      "zh": "被粉丝和经纪公司用机器人账号操纵（“音源刷榜”）的每小时排名，被 24 小时窗口取代，并删除升降箭头；2021 年的 TOP100 混合 24 小时与最近一小时的播放量。"
+     },
+     "pros": {
+      "en": [
+       "Makes hour-by-hour manipulation pointless",
+       "Less pressure on fans to stream on schedule",
+       "Smaller acts less buried"
+      ],
+      "zh": [
+       "让逐小时操纵失去意义",
+       "减轻粉丝定时打榜的压力",
+       "小众歌手不那么容易被淹没"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Less excitement for fans and media",
+       "Manipulation shifts to longer windows",
+       "Platform alone sets the rules"
+      ],
+      "zh": [
+       "粉丝和媒体觉得少了刺激",
+       "操纵转向更长的时间窗口",
+       "规则由平台单方制定"
+      ]
+     },
+     "source": {
+      "title": "Melon Takes Action Against 'Eumwon Sajegi', Removes Real-Time Chart (Asia Economy, May 2020)",
+      "url": "https://www.asiae.co.kr/en/article/2020051915062591425"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "Hit Parade (podcast)",
+     "author": "Chris Molanphy, Slate",
+     "year": 2016,
+     "kind": "podcast",
+     "url": "https://slate.com/podcasts/hit-parade",
+     "note": {
+      "en": "Chart historian's episodes on how chart rules (SoundScan, streaming, bundles) changed which songs became hits.",
+      "zh": "排行榜史学者的节目，讲述 SoundScan、流媒体、捆绑等规则变化如何改变了哪些歌成为热门。"
+     }
+    },
+    {
+     "title": "Record chart",
+     "author": "Wikipedia contributors",
+     "year": 2025,
+     "kind": "article",
+     "url": "https://en.wikipedia.org/wiki/Record_chart",
+     "note": {
+      "en": "Overview of chart methods worldwide, with links to each national chart's history.",
+      "zh": "全球各类排行榜方法综述，可链接到各国榜单的历史。"
+     }
+    }
+   ],
+   "work_ids": []
+  },
+  {
+   "id": "film-ratings",
+   "sector": "culture",
+   "name": {
+    "en": "Film & game ratings",
+    "zh": "影视与游戏分级"
+   },
+   "problem": {
+    "en": "Who decides which films and games children may see, and how, without state censorship of what adults may see?",
+    "zh": "由谁、以什么方式决定儿童可以看哪些电影和游戏，同时又不对成年人能看什么实行国家审查？"
+   },
+   "summary": {
+    "en": "Early regimes were censorship: a board or a code decided what could be shown at all. From 1968 the dominant model became age classification, run by industry bodies that traded self-regulation for freedom from state control. Games copied the model in the 1990s, Europe pooled national schemes, and the app era automated ratings by questionnaire. China kept the older model, with pre-release approval and licence quotas instead of ratings.",
+    "zh": "早期制度是审查：由委员会或守则决定什么根本不能放映。1968 年以后，主流模式变成年龄分级，由行业机构运作，以自律换取免受国家管制。1990 年代游戏照搬了这一模式，欧洲把各国制度合并，应用商店时代又用问卷自动定级。中国保留了较早的模式：上映前审批和版号配额，而不是分级。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "bbfc",
+     "year": 1912,
+     "name": {
+      "en": "Industry-funded censorship board with categories (BBFC)",
+      "zh": "行业出资的审查机构与分类（英国电影审查委员会）"
+     },
+     "where": {
+      "en": "British Board of Film Censors (now Classification), London, founded 1912 by the film trade; local councils keep legal power.",
+      "zh": "英国电影审查委员会（现称电影分级委员会），伦敦，1912 年由电影业创立；地方议会保留法定权力。"
+     },
+     "how": {
+      "en": "Distributors submit films and pay a fee; examiners cut or pass them with a category ('U' and 'A' at first), which councils normally adopt as licensing condition for cinemas.",
+      "zh": "发行商送审并付费；审查员删剪或通过影片并给出类别（最初为“U”和“A”），地方议会通常将其作为影院许可条件采用。"
+     },
+     "pros": {
+      "en": [
+       "Industry avoids patchwork local bans",
+       "Consistent national guidance",
+       "Funded by fees, not taxes"
+      ],
+      "zh": [
+       "行业避免了各地零散禁映",
+       "全国统一指引",
+       "以审查费而非税收支付"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Early decades meant heavy cuts",
+       "Councils can still overrule",
+       "Opaque standards then"
+      ],
+      "zh": [
+       "早期几十年大量删剪",
+       "地方议会仍可推翻",
+       "当时标准不透明"
+      ]
+     },
+     "source": {
+      "title": "British Board of Film Classification (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Board_of_Film_Classification"
+     }
+    },
+    {
+     "id": "hays-code",
+     "year": 1934,
+     "until": 1968,
+     "name": {
+      "en": "Industry production code with seal of approval (Hays Code)",
+      "zh": "行业制片守则与批准印章（海斯法典）"
+     },
+     "where": {
+      "en": "Hollywood: written 1930, strictly enforced by the Production Code Administration from July 1934 to 1968.",
+      "zh": "好莱坞：1930 年起草，1934 年 7 月至 1968 年由制片守则管理局严格执行。"
+     },
+     "how": {
+      "en": "Scripts and films must follow a list of moral rules (no sympathetic crime, limited sex and profanity); studios' theatres refuse films without the seal, and a fine applies.",
+      "zh": "剧本和影片必须遵守一系列道德规则（不得同情犯罪，限制性和粗口）；片厂旗下影院拒映无印章影片，并处以罚款。"
+     },
+     "pros": {
+      "en": [
+       "Kept federal censorship away",
+       "Predictable rules for studios",
+       "Single national standard"
+      ],
+      "zh": [
+       "挡住了联邦审查",
+       "片厂规则可预期",
+       "全国单一标准"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Censored everyone, adults included",
+       "Enforced racial and moral prejudice",
+       "Broke down against foreign and independent films"
+      ],
+      "zh": [
+       "连成年人一起审查",
+       "强化种族和道德偏见",
+       "在外国片和独立片面前失效"
+      ]
+     },
+     "source": {
+      "title": "Hays Code (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hays_Code"
+     }
+    },
+    {
+     "id": "eirin",
+     "year": 1949,
+     "name": {
+      "en": "Self-regulatory ethics committee (Eirin)",
+      "zh": "自律伦理委员会（映伦）"
+     },
+     "where": {
+      "en": "Japan: Film Classification and Rating Organization (Eirin), 1949, set up under US occupation to replace state censorship.",
+      "zh": "日本：映画伦理机构（映伦），1949 年在美军占领期间设立，以取代国家审查。"
+     },
+     "how": {
+      "en": "A committee of industry-appointed reviewers rates films (now G, PG12, R15+, R18+); cinemas in the trade association honour the ratings.",
+      "zh": "由业界任命的审查员给影片分级（现为 G、PG12、R15+、R18+）；加入行业协会的影院遵守分级。"
+     },
+     "pros": {
+      "en": [
+       "Industry, not state, decides",
+       "Clear age bands",
+       "Fast and cheap"
+      ],
+      "zh": [
+       "由业界而非国家决定",
+       "年龄段清晰",
+       "快速廉价"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Criminal obscenity law still forces mosaics",
+       "Committee shares the studios' interests",
+       "Little public input"
+      ],
+      "zh": [
+       "刑法猥亵条款仍迫使打码",
+       "委员会与片商利益一致",
+       "公众参与少"
+      ]
+     },
+     "source": {
+      "title": "Eirin (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Eirin"
+     }
+    },
+    {
+     "id": "mpaa-ratings",
+     "year": 1968,
+     "name": {
+      "en": "Age-based rating by parent panel (MPAA ratings)",
+      "zh": "家长评审小组的年龄分级（美国电影分级制度）"
+     },
+     "where": {
+      "en": "Motion Picture Association of America, 1 November 1968 (G, M, R, X); PG-13 added 1984, NC-17 1990.",
+      "zh": "美国电影协会，1968 年 11 月 1 日（G、M、R、X）；1984 年增设 PG-13，1990 年增设 NC-17。"
+     },
+     "how": {
+      "en": "An anonymous board of parents watches each submitted film and assigns a rating with a short reason; producers may edit and resubmit or appeal; cinemas voluntarily enforce ages.",
+      "zh": "由匿名家长组成的评审会观看送审影片，给出级别和简短理由；制片方可以剪辑后重审或申诉；影院自愿执行年龄限制。"
+     },
+     "pros": {
+      "en": [
+       "Adults see anything; children guided",
+       "Ended the Production Code",
+       "Parents get simple signals"
+      ],
+      "zh": [
+       "成人什么都能看，儿童有指引",
+       "终结了制片守则",
+       "给家长简明的信号"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Secret raters and vague standards",
+       "Harsher on sex than violence",
+       "NC-17 is commercial death, so studios self-cut"
+      ],
+      "zh": [
+       "评审身份保密，标准模糊",
+       "对性比对暴力更严",
+       "NC-17 等于商业死亡，片方只好自我删剪"
+      ]
+     },
+     "source": {
+      "title": "Motion Picture Association film rating system (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Motion_Picture_Association_film_rating_system"
+     }
+    },
+    {
+     "id": "esrb",
+     "year": 1994,
+     "name": {
+      "en": "Game ratings with content descriptors (ESRB)",
+      "zh": "带内容描述的游戏分级（ESRB）"
+     },
+     "where": {
+      "en": "Entertainment Software Rating Board, US and Canada, 1994, set up by the industry after congressional hearings on Mortal Kombat and Night Trap.",
+      "zh": "娱乐软件分级委员会，美国和加拿大，1994 年，在国会就《真人快打》和《夜间陷阱》举行听证后由业界成立。"
+     },
+     "how": {
+      "en": "Publishers submit footage and a questionnaire; trained raters assign an age category (E to AO) plus descriptors (violence, language) printed on the box; retailers enforce at checkout.",
+      "zh": "发行商提交录像和问卷；受训评级员给出年龄级别（E 至 AO）和内容描述（暴力、粗口等），印在包装上；零售商在收银时执行。"
+     },
+     "pros": {
+      "en": [
+       "Averted government regulation",
+       "Descriptors say why, not just an age",
+       "Fines for hidden content (Hot Coffee, 2005)"
+      ],
+      "zh": [
+       "避免了政府管制",
+       "内容描述说明原因，而不只给年龄",
+       "隐藏内容会被罚款（2005 年“热咖啡”事件）"
+      ]
+     },
+     "cons": {
+      "en": [
+       "AO rating means no console release",
+       "Rates content, not monetisation (loot boxes)",
+       "Industry rates itself"
+      ],
+      "zh": [
+       "AO 级意味着无法登陆主机平台",
+       "只评内容，不评付费机制（开箱）",
+       "行业给自己打分"
+      ]
+     },
+     "source": {
+      "title": "Entertainment Software Rating Board (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Entertainment_Software_Rating_Board"
+     }
+    },
+    {
+     "id": "pegi",
+     "year": 2003,
+     "name": {
+      "en": "Pan-European ratings with pictograms (PEGI)",
+      "zh": "泛欧分级与图标（PEGI）"
+     },
+     "where": {
+      "en": "Pan European Game Information, April 2003, replacing many national schemes; in over 35 countries.",
+      "zh": "泛欧游戏信息组织，2003 年 4 月推出，取代多国各自的制度，覆盖 35 个以上国家。"
+     },
+     "how": {
+      "en": "Publishers fill in a content questionnaire; administrators check it and assign an age (3, 7, 12, 16, 18) and pictograms (violence, fear, gambling, in-game purchases).",
+      "zh": "发行商填写内容问卷；管理方审核后给出年龄级别（3、7、12、16、18）和图标（暴力、恐怖、赌博、游戏内购买）。"
+     },
+     "pros": {
+      "en": [
+       "One label across languages",
+       "Pictograms need no translation",
+       "Added in-game purchase warnings"
+      ],
+      "zh": [
+       "跨语言使用同一标签",
+       "图标无需翻译",
+       "增加了游戏内购买提示"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Legally binding only in some countries",
+       "Questionnaire relies on honesty",
+       "Germany keeps its own USK"
+      ],
+      "zh": [
+       "只在部分国家有法律效力",
+       "问卷依赖如实填写",
+       "德国仍保留自己的 USK"
+      ]
+     },
+     "source": {
+      "title": "PEGI (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/PEGI"
+     }
+    },
+    {
+     "id": "iarc",
+     "year": 2013,
+     "name": {
+      "en": "One questionnaire, many national ratings (IARC)",
+      "zh": "一份问卷、多国分级（IARC）"
+     },
+     "where": {
+      "en": "International Age Rating Coalition, 2013; used by Google Play, Microsoft Store and Nintendo eShop.",
+      "zh": "国际年龄分级联盟，2013 年；Google Play、微软商店、任天堂 eShop 采用。"
+     },
+     "how": {
+      "en": "A developer answers one online questionnaire when uploading an app; software generates the matching ESRB, PEGI, USK, ClassInd and other ratings at once, with spot checks after release.",
+      "zh": "开发者上传应用时填写一份在线问卷；系统一次生成 ESRB、PEGI、USK、ClassInd 等对应分级，发布后抽查。"
+     },
+     "pros": {
+      "en": [
+       "Free and instant for millions of apps",
+       "Each country keeps its own standard",
+       "Small developers included"
+      ],
+      "zh": [
+       "对数百万应用免费且即时",
+       "各国保留自己的标准",
+       "小开发者也能纳入"
+      ]
+     },
+     "cons": {
+      "en": [
+       "No human looks first",
+       "Mislabelled apps caught late",
+       "Questionnaire misses live-service changes"
+      ],
+      "zh": [
+       "没有人工事先审看",
+       "错误分级发现得晚",
+       "问卷无法跟上持续运营中的变化"
+      ]
+     },
+     "source": {
+      "title": "International Age Rating Coalition (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/International_Age_Rating_Coalition"
+     }
+    },
+    {
+     "id": "china-license-approval",
+     "year": 2016,
+     "name": {
+      "en": "Pre-release approval and licence quotas instead of ratings (China)",
+      "zh": "以上市审批和版号代替分级（中国）"
+     },
+     "where": {
+      "en": "China: films need a Dragon Seal from the Film Bureau; mobile games need a publication licence (版号) from July 2016; approvals frozen for nine months in 2018; minors limited to three hours a week (2021).",
+      "zh": "中国：电影须取得电影局“龙标”；2016 年 7 月起手机游戏须取得版号；2018 年版号暂停约九个月；2021 年未成年人每周限玩三小时。"
+     },
+     "how": {
+      "en": "Every film and game must be reviewed and approved before release, with no adult category; unapproved works cannot be sold, and child protection is done through playtime limits and real-name checks.",
+      "zh": "所有电影和游戏上市前都要审查批准，没有成人级；未获批的作品不能销售；未成年人保护通过游戏时长限制和实名认证实现。"
+     },
+     "pros": {
+      "en": [
+       "One clear gate for the whole market",
+       "Strong tools for minors' playtime",
+       "State can shape content quickly"
+      ],
+      "zh": [
+       "全市场只有一道明确关口",
+       "对未成年人游戏时长有强力管控",
+       "国家能迅速调整内容导向"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Adults see only what children may",
+       "Freezes can wipe out studios",
+       "Opaque criteria and long waits"
+      ],
+      "zh": [
+       "成年人只能看适合儿童的内容",
+       "版号暂停可能拖垮工作室",
+       "标准不透明，等待时间长"
+      ]
+     },
+     "source": {
+      "title": "Video games in China (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Video_games_in_China"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "Hollywood v. Hard Core: How the Struggle over Censorship Created the Modern Film Industry",
+     "author": "Jon Lewis",
+     "year": 2000,
+     "kind": "book",
+     "url": "https://nyupress.org/9780814751428/hollywood-v-hard-core/",
+     "note": {
+      "en": "How the Production Code fell and the rating system was built as industry self-defence.",
+      "zh": "讲述制片守则如何瓦解，分级制度如何作为行业自卫建立起来。"
+     }
+    },
+    {
+     "title": "Motion picture content rating system",
+     "author": "Wikipedia contributors",
+     "year": 2025,
+     "kind": "article",
+     "url": "https://en.wikipedia.org/wiki/Motion_picture_content_rating_system",
+     "note": {
+      "en": "Side-by-side table of film rating systems in about 70 countries.",
+      "zh": "约 70 个国家电影分级制度的对照表。"
+     }
+    },
+    {
+     "title": "Video game content rating system",
+     "author": "Wikipedia contributors",
+     "year": 2025,
+     "kind": "article",
+     "url": "https://en.wikipedia.org/wiki/Video_game_content_rating_system",
+     "note": {
+      "en": "Compares ESRB, PEGI, CERO, USK, GRAC, IARC and others, with their histories.",
+      "zh": "对比 ESRB、PEGI、CERO、USK、GRAC、IARC 等分级制度及其历史。"
+     }
+    }
+   ],
+   "work_ids": []
+  }
+ ]
+}

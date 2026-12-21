@@ -1,0 +1,2134 @@
+{
+  "sector": "commons",
+  "domains": [
+    {
+      "id": "commons-management",
+      "sector": "commons",
+      "name": {
+        "en": "Managing common pool resources",
+        "zh": "公共池塘资源治理"
+      },
+      "problem": {
+        "en": "Many users draw on a shared resource (pasture, forest, fishery) that anyone can deplete but no one can easily exclude others from.",
+        "zh": "许多人共用一种资源（牧场、森林、渔场），人人都能把它耗尽，却很难把别人排除在外。"
+      },
+      "summary": {
+        "en": "For centuries villages ran commons with their own rules: stints on how many animals each household may graze, local courts, rotating duties. Enclosure and Hardin's 1968 essay made privatisation or state control look like the only options, until Elinor Ostrom showed in 1990 which community rules make commons last. Since then states have handed forests back to communities, rivers have been made legal persons, and artists have tried putting forests under smart contracts.",
+        "zh": "几个世纪以来，村庄用自己的规则管理公地：限定每户可放牧的牲畜数量、设立地方法庭、轮流承担义务。圈地运动和哈丁 1968 年的文章让人以为只能私有化或交给国家，直到 1990 年埃莉诺·奥斯特罗姆指出哪些社区规则能让公地长存。此后，国家把森林交还社区，河流获得法律人格，艺术家也尝试把森林交给智能合约管理。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "manorial-commons",
+          "year": 1200,
+          "year_label": "medieval",
+          "until": 1850,
+          "name": {
+            "en": "Manorial commons with stints",
+            "zh": "庄园公地与放牧限额"
+          },
+          "where": {
+            "en": "Open-field villages of medieval England and much of northern Europe.",
+            "zh": "中世纪英格兰及北欧大部分地区的敞田村庄。"
+          },
+          "how": {
+            "en": "Commoners hold rights to graze, gather wood or cut turf; each right is 'stinted' to a fixed number of animals, and the manor court fines anyone who overgrazes.",
+            "zh": "公地使用者享有放牧、拾柴、割草皮等权利；每项权利都有固定牲畜数量上限，庄园法庭对超额放牧者罚款。"
+          },
+          "pros": {
+            "en": [
+              "Rules made and enforced by users themselves",
+              "Poor households got fuel and grazing",
+              "Lasted for centuries"
+            ],
+            "zh": [
+              "规则由使用者自定自执",
+              "贫困户也能获得燃料和牧草",
+              "延续了数百年"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Rights tied to landholding and status",
+              "Ended by enclosure acts that favoured landlords"
+            ],
+            "zh": [
+              "权利与土地和身份挂钩",
+              "被偏向地主的圈地法案终结"
+            ]
+          },
+          "source": {
+            "title": "Common land: history (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Common_land"
+          }
+        },
+        {
+          "id": "iriai",
+          "year": 1603,
+          "year_label": "Edo period",
+          "name": {
+            "en": "Iriai village commons (Japan)",
+            "zh": "入会地（日本村落共有林野）"
+          },
+          "where": {
+            "en": "Japanese villages, especially in the Edo period; still recognised in Japanese law.",
+            "zh": "日本村落，尤以江户时代为盛；至今仍受日本法律承认。"
+          },
+          "how": {
+            "en": "The village owns mountain forest and meadow jointly; it sets opening days for cutting grass or timber, allots shares by household, and punishes violators by fines or exclusion.",
+            "zh": "村庄共同拥有山林和草地；规定开山割草或伐木的日子，按户分配份额，对违规者处以罚款或排斥。"
+          },
+          "pros": {
+            "en": [
+              "Forests stayed healthy for centuries",
+              "Clear membership and monitoring"
+            ],
+            "zh": [
+              "森林数百年保持良好",
+              "成员资格和监督明确"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Excluded outsiders and newcomers",
+              "Weakened as villages emptied in the 20th century"
+            ],
+            "zh": [
+              "排斥外来者和新来户",
+              "20 世纪村庄空心化后逐渐衰落"
+            ]
+          },
+          "source": {
+            "title": "McKean, Conflict Over the Contemporary Fate of Common Lands in Japan (Digital Library of the Commons, 1993)",
+            "url": "https://dlc.dlib.indiana.edu/dlc/items/5c3112ca-3f1a-4c4b-b3e8-37ce4f6fd71d"
+          }
+        },
+        {
+          "id": "hardin-enclosure",
+          "year": 1968,
+          "name": {
+            "en": "Privatise or nationalise (Hardin's prescription)",
+            "zh": "私有化或国有化（哈丁的药方）"
+          },
+          "where": {
+            "en": "Garrett Hardin's essay 'The Tragedy of the Commons' (Science, 1968), widely used to justify policy in the 1970s-80s.",
+            "zh": "加勒特·哈丁 1968 年在《科学》发表的《公地悲剧》，在 1970-80 年代被广泛用来为政策辩护。"
+          },
+          "how": {
+            "en": "Assume users cannot restrain themselves; either divide the resource into private property or put it under state agencies that set and police the rules.",
+            "zh": "假定使用者无法自我约束；要么把资源划分为私有财产，要么交由国家机构制定和执行规则。"
+          },
+          "pros": {
+            "en": [
+              "Simple, clear ownership",
+              "Can stop open-access races"
+            ],
+            "zh": [
+              "产权简单明确",
+              "可以终止无序争夺"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Ignored working community rules",
+              "Nationalised forests often became open access",
+              "Dispossessed customary users"
+            ],
+            "zh": [
+              "忽视了运行良好的社区规则",
+              "国有化森林常沦为无人管理",
+              "剥夺了习惯使用者的权利"
+            ]
+          },
+          "source": {
+            "title": "Tragedy of the commons (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Tragedy_of_the_commons"
+          }
+        },
+        {
+          "id": "ostrom-principles",
+          "year": 1990,
+          "name": {
+            "en": "Ostrom's design principles",
+            "zh": "奥斯特罗姆的设计原则"
+          },
+          "where": {
+            "en": "Elinor Ostrom, Governing the Commons (1990), from cases such as Swiss alpine meadows, Japanese iriai, Spanish huertas and Philippine zanjeras; Nobel prize 2009.",
+            "zh": "埃莉诺·奥斯特罗姆《公共事物的治理之道》（1990），基于瑞士高山牧场、日本入会地、西班牙灌溉区、菲律宾 zanjera 等案例；2009 年获诺贝尔奖。"
+          },
+          "how": {
+            "en": "Eight principles: clear boundaries, rules fitted to local conditions, users help make rules, monitors accountable to users, graduated sanctions, cheap conflict resolution, rights recognised by outside authorities, nested layers for large systems.",
+            "zh": "八条原则：边界清晰、规则适应当地、使用者参与立规、监督者对使用者负责、分级惩罚、低成本解决冲突、外部权威承认自治权、大系统分层嵌套。"
+          },
+          "pros": {
+            "en": [
+              "Grounded in hundreds of real cases",
+              "Shows a third way beyond market and state",
+              "Used for software, knowledge and online commons"
+            ],
+            "zh": [
+              "基于数百个真实案例",
+              "指出市场和国家之外的第三条路",
+              "被用于软件、知识和网络公地"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Works best for small, stable groups",
+              "Hard to apply to global commons like the climate"
+            ],
+            "zh": [
+              "最适合小而稳定的群体",
+              "难以用于气候这类全球公地"
+            ]
+          },
+          "source": {
+            "title": "Elinor Ostrom: design principles (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Elinor_Ostrom"
+          }
+        },
+        {
+          "id": "community-forestry",
+          "year": 1990,
+          "name": {
+            "en": "Joint and community forest management",
+            "zh": "联合与社区森林管理"
+          },
+          "where": {
+            "en": "India's Joint Forest Management circular (1990); Nepal's community forest user groups under the Forest Act 1993.",
+            "zh": "印度 1990 年联合森林管理通知；尼泊尔依 1993 年《森林法》设立社区森林使用者小组。"
+          },
+          "how": {
+            "en": "The state keeps ownership but hands day-to-day management to a registered village group, which writes an operational plan, patrols, and keeps a share of the timber and fees.",
+            "zh": "国家保留所有权，把日常管理交给登记注册的村民小组；小组编写经营方案、巡护森林，并分得部分木材和收入。"
+          },
+          "pros": {
+            "en": [
+              "Forest cover recovered in many Nepali hills",
+              "Locals gain income and a voice"
+            ],
+            "zh": [
+              "尼泊尔许多山区森林覆盖率恢复",
+              "当地人获得收入和发言权"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Village elites often capture benefits",
+              "Women and lower castes under-represented",
+              "State can take powers back"
+            ],
+            "zh": [
+              "村中精英常占据收益",
+              "妇女和低种姓代表性不足",
+              "国家可以收回权力"
+            ]
+          },
+          "source": {
+            "title": "Community forestry (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Community_forestry"
+          }
+        },
+        {
+          "id": "dao-commons",
+          "year": 2016,
+          "name": {
+            "en": "Smart-contract governed land (terra0)",
+            "zh": "智能合约治理的土地（terra0）"
+          },
+          "where": {
+            "en": "terra0 art project, Berlin: a self-owning forest prototype (2016) and the DAO-run Autonomous Forest (2025).",
+            "zh": "柏林艺术项目 terra0：自我拥有的森林原型（2016）以及由 DAO 管理的「自治森林」（2025）。"
+          },
+          "how": {
+            "en": "A forest's use rights are coded as on-chain rules: logging licences are sold automatically within limits, and members vote on management through a DAO.",
+            "zh": "森林的使用权被写成链上规则：在限额内自动出售采伐许可，成员通过 DAO 对管理方案投票。"
+          },
+          "pros": {
+            "en": [
+              "Rules are public and enforced by code",
+              "Imagines non-human ownership"
+            ],
+            "zh": [
+              "规则公开、由代码执行",
+              "设想非人类主体的所有权"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Still needs human law and foresters",
+              "Token voting can favour the rich"
+            ],
+            "zh": [
+              "仍依赖人类法律和林务员",
+              "代币投票可能偏向富人"
+            ]
+          },
+          "source": {
+            "title": "terra0 (project site)",
+            "url": "https://terra0.org/"
+          }
+        },
+        {
+          "id": "legal-personhood",
+          "year": 2017,
+          "name": {
+            "en": "Legal personhood for nature (Whanganui River)",
+            "zh": "自然的法律人格（旺格努伊河）"
+          },
+          "where": {
+            "en": "Te Awa Tupua Act, New Zealand, 2017, settling the Whanganui iwi's claim; Ecuador's constitution (2008) and India's courts made similar moves.",
+            "zh": "新西兰 2017 年《Te Awa Tupua 法》，解决旺格努伊部落的诉求；厄瓜多尔宪法（2008）和印度法院也有类似做法。"
+          },
+          "how": {
+            "en": "The river is a legal person that owns its own bed; two guardians, one named by the iwi and one by the Crown, speak and act for it.",
+            "zh": "河流是拥有自身河床的法人；由两名监护人（部落和王室各任命一名）代表它发言和行事。"
+          },
+          "pros": {
+            "en": [
+              "Gives the resource itself standing in court",
+              "Joins Māori and state authority"
+            ],
+            "zh": [
+              "资源本身可以出庭",
+              "融合毛利与国家的权威"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Guardians have little budget or power",
+              "Untested in many conflicts over use"
+            ],
+            "zh": [
+              "监护人经费和权力有限",
+              "在许多用水冲突中尚未经受检验"
+            ]
+          },
+          "source": {
+            "title": "Whanganui River: legal personhood (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Whanganui_River"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Governing the Commons: The Evolution of Institutions for Collective Action",
+          "author": "Elinor Ostrom",
+          "year": 1990,
+          "kind": "book",
+          "url": "https://archive.org/details/governingcommons0000ostr",
+          "note": {
+            "en": "The founding comparison of long-lived commons (Swiss alps, iriai, Valencia, zanjeras) and failed ones, with the eight design principles.",
+            "zh": "奠基之作：比较长存的公地（瑞士高山牧场、入会地、瓦伦西亚、zanjera）与失败案例，提出八条设计原则。"
+          }
+        },
+        {
+          "title": "Beyond Markets and States: Polycentric Governance of Complex Economic Systems (Nobel lecture)",
+          "author": "Elinor Ostrom",
+          "year": 2009,
+          "kind": "essay",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/lecture/",
+          "note": {
+            "en": "Ostrom's own summary of fifty years of research on how communities govern shared resources.",
+            "zh": "奥斯特罗姆亲自总结五十年来关于社区如何治理共享资源的研究。"
+          }
+        },
+        {
+          "title": "The Tragedy of the Commons",
+          "author": "Garrett Hardin",
+          "year": 1968,
+          "kind": "essay",
+          "url": "https://en.wikipedia.org/wiki/Tragedy_of_the_commons",
+          "note": {
+            "en": "The essay that framed the debate, and the criticism it later received.",
+            "zh": "定下整场争论框架的文章，以及它后来受到的批评。"
+          }
+        }
+      ],
+      "work_ids": [
+        "terra0--self-owning-forest",
+        "terra0--autonomous-forest"
+      ]
+    },
+    {
+      "id": "water-rights",
+      "sector": "commons",
+      "name": {
+        "en": "Water rights",
+        "zh": "水权"
+      },
+      "problem": {
+        "en": "Farmers, towns and nations must share a flow of water that varies with the seasons, where upstream users can take it before downstream ones.",
+        "zh": "农民、城镇和国家要分享随季节涨落的水流，而上游总能比下游先取水。"
+      },
+      "summary": {
+        "en": "The oldest water protocols divide time or flow among neighbours and settle disputes locally: Persian qanats and Omani aflaj, Balinese subak run through water temples, and Valencia's weekly water court. Industrial and colonial states replaced them with rights tied to land (riparian) or to first use (prior appropriation), then with treaties between nations and, since Chile in 1981, tradable water markets and even futures contracts.",
+        "zh": "最古老的水协议在邻里之间分配时间或水量，并就地解决纠纷：波斯坎儿井和阿曼法拉吉、以水神庙为中枢的巴厘岛苏巴克、瓦伦西亚每周开庭的水法庭。工业化和殖民国家用依附土地的权利（河岸权）或依先用顺序的权利（优先占用）取而代之，后来又有国家间条约，以及自 1981 年智利开始的可交易水市场，乃至水期货。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "aflaj-time-shares",
+          "year": -500,
+          "year_label": "1st millennium BCE",
+          "name": {
+            "en": "Time shares in qanats and aflaj",
+            "zh": "坎儿井与法拉吉的轮灌时段"
+          },
+          "where": {
+            "en": "Iran (qanat), Oman (falaj, plural aflaj), and across the Islamic world to Xinjiang's karez.",
+            "zh": "伊朗（坎儿井）、阿曼（法拉吉），并遍及伊斯兰世界，远至新疆坎儿井。"
+          },
+          "how": {
+            "en": "The channel's flow is divided into time shares (athar) owned or rented by families; a water master times turns by sundial by day and stars by night.",
+            "zh": "水渠的流量按时间份额（athar）划分，由家族拥有或租用；水官白天看日晷、夜里看星辰来计时轮灌。"
+          },
+          "pros": {
+            "en": [
+              "Shares can be inherited, sold or rented",
+              "Transparent, easily checked by all"
+            ],
+            "zh": [
+              "份额可继承、买卖或出租",
+              "透明，人人可核查"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Needs constant collective maintenance of tunnels",
+              "Falls apart when pumps lower the water table"
+            ],
+            "zh": [
+              "暗渠需要集体持续维护",
+              "抽水机降低地下水位后难以为继"
+            ]
+          },
+          "source": {
+            "title": "Aflaj Irrigation Systems of Oman (UNESCO World Heritage)",
+            "url": "https://whc.unesco.org/en/list/1207"
+          }
+        },
+        {
+          "id": "subak",
+          "year": 900,
+          "year_label": "9th c.",
+          "name": {
+            "en": "Subak water temples (Bali)",
+            "zh": "苏巴克水神庙灌溉（巴厘岛）"
+          },
+          "where": {
+            "en": "Bali, Indonesia, dating back to at least the 9th century; UNESCO World Heritage since 2012.",
+            "zh": "印度尼西亚巴厘岛，至少可追溯到 9 世纪；2012 年列入联合国世界遗产。"
+          },
+          "how": {
+            "en": "Farmers in each subak meet to share water and labour; a hierarchy of water temples coordinates planting and flooding schedules across a watershed so pests are starved at the same time.",
+            "zh": "每个苏巴克的农民集会分配水和劳力；分层的水神庙在整个流域协调插秧和灌水时间，让害虫在同一时间断粮。"
+          },
+          "pros": {
+            "en": [
+              "Coordinates thousands of farms without a state",
+              "Ecological and religious rules reinforce each other"
+            ],
+            "zh": [
+              "无需国家就能协调成千上万块田",
+              "生态规则与宗教仪式相互强化"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Green Revolution planting schedules broke it in the 1970s",
+              "Tourism and land sales now drain farmers"
+            ],
+            "zh": [
+              "1970 年代绿色革命的种植安排曾打乱它",
+              "旅游业和土地买卖正在抽走农民"
+            ]
+          },
+          "source": {
+            "title": "Subak (irrigation) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Subak_(irrigation)"
+          }
+        },
+        {
+          "id": "valencia-tribunal",
+          "year": 960,
+          "year_label": "by 10th c. (traditional date)",
+          "name": {
+            "en": "Water Tribunal of Valencia",
+            "zh": "瓦伦西亚水法庭"
+          },
+          "where": {
+            "en": "Huerta of Valencia, Spain; traditionally dated to Al-Andalus around 960, confirmed by James I in 1239; UNESCO intangible heritage 2009.",
+            "zh": "西班牙瓦伦西亚灌溉平原；传统上认为始于约 960 年的安达卢斯时期，1239 年由海梅一世确认；2009 年列入联合国非物质文化遗产。"
+          },
+          "how": {
+            "en": "Every Thursday at noon, eight elected farmer-syndics sit outside the cathedral door and hear complaints orally; rulings are immediate, final and unwritten.",
+            "zh": "每周四正午，八位民选的农民代表坐在大教堂门前，口头听取申诉；当场裁决，一裁终局，不留书面记录。"
+          },
+          "pros": {
+            "en": [
+              "Fast, free justice by peers",
+              "Has run for over a thousand years"
+            ],
+            "zh": [
+              "由同侪快速、免费裁决",
+              "延续逾千年"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Only for disputes within the canals' members",
+              "Little power over cities and industry"
+            ],
+            "zh": [
+              "只管渠系成员之间的纠纷",
+              "对城市和工业几乎无约束力"
+            ]
+          },
+          "source": {
+            "title": "Water Tribunal of the Plain of Valencia (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Water_Tribunal_of_the_plain_of_Valencia"
+          }
+        },
+        {
+          "id": "riparian",
+          "year": 1827,
+          "year_label": "19th c.",
+          "name": {
+            "en": "Riparian rights",
+            "zh": "河岸权"
+          },
+          "where": {
+            "en": "English common law, adopted in the eastern US (e.g. Tyler v. Wilkinson, 1827) and former British territories.",
+            "zh": "英国普通法，被美国东部（如 1827 年 Tyler 诉 Wilkinson 案）及前英属地区采用。"
+          },
+          "how": {
+            "en": "Only owners of land touching the water may use it, each for 'reasonable use' that does not unduly harm other riparian owners.",
+            "zh": "只有土地与水体相邻的所有者才能用水，且每人只能「合理使用」，不得过度损害其他河岸所有者。"
+          },
+          "pros": {
+            "en": [
+              "Shares shortage among all riparians",
+              "Fits wet climates with steady flow"
+            ],
+            "zh": [
+              "缺水时由所有河岸所有者共担",
+              "适合水量稳定的湿润地区"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Excludes anyone without river frontage",
+              "'Reasonable' is decided in costly lawsuits"
+            ],
+            "zh": [
+              "没有临河土地的人被排除",
+              "何为「合理」须靠昂贵诉讼来定"
+            ]
+          },
+          "source": {
+            "title": "Riparian water rights (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Riparian_water_rights"
+          }
+        },
+        {
+          "id": "prior-appropriation",
+          "year": 1876,
+          "name": {
+            "en": "Prior appropriation (first in time, first in right)",
+            "zh": "优先占用（先到先得）"
+          },
+          "where": {
+            "en": "Western US mining camps; written into the Colorado constitution in 1876 and most western states after.",
+            "zh": "美国西部矿区；1876 年写入科罗拉多州宪法，随后多数西部州采用。"
+          },
+          "how": {
+            "en": "Whoever first diverts water to beneficial use gets a right with a priority date; in drought, senior rights are filled completely before any junior right gets a drop. Use it or lose it.",
+            "zh": "最先引水作有益使用者获得带优先日期的水权；干旱时先满足资深水权，次级水权可能一滴都分不到。不用即失效。"
+          },
+          "pros": {
+            "en": [
+              "Water can be moved far from rivers",
+              "Clear, tradable ranking of rights"
+            ],
+            "zh": [
+              "水可以引到远离河流的地方",
+              "权利排序清晰，可交易"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Over-allocated rivers (Colorado) run dry",
+              "Use-it-or-lose-it discourages saving",
+              "Ignored earlier Indigenous use"
+            ],
+            "zh": [
+              "分配过度的河流（如科罗拉多河）断流",
+              "「不用即失」抑制节水",
+              "忽视原住民更早的用水"
+            ]
+          },
+          "source": {
+            "title": "Prior-appropriation water rights (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Prior-appropriation_water_rights"
+          }
+        },
+        {
+          "id": "indus-treaty",
+          "year": 1960,
+          "name": {
+            "en": "Dividing rivers by treaty (Indus Waters Treaty)",
+            "zh": "以条约划分河流（《印度河水条约》）"
+          },
+          "where": {
+            "en": "India and Pakistan, brokered by the World Bank, 1960; India declared it 'in abeyance' in April 2025.",
+            "zh": "印度与巴基斯坦，世界银行斡旋，1960 年签订；2025 年 4 月印度宣布暂停执行。"
+          },
+          "how": {
+            "en": "Instead of sharing each river, the six rivers are split: the three eastern ones to India, the three western ones mainly to Pakistan; a permanent commission and neutral experts handle disputes.",
+            "zh": "不是共享每条河，而是分河：东部三河归印度，西部三河主要归巴基斯坦；常设委员会和中立专家处理争议。"
+          },
+          "pros": {
+            "en": [
+              "Survived several wars for 65 years",
+              "Clear rules reduce day-to-day bargaining"
+            ],
+            "zh": [
+              "历经数次战争仍维持 65 年",
+              "规则清晰，减少日常讨价还价"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No exit clause, so one side simply suspends it",
+              "Ignores climate change and groundwater"
+            ],
+            "zh": [
+              "没有退出条款，一方可径行暂停",
+              "未考虑气候变化和地下水"
+            ]
+          },
+          "source": {
+            "title": "Indus Waters Treaty (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Indus_Waters_Treaty"
+          }
+        },
+        {
+          "id": "water-markets",
+          "year": 1981,
+          "name": {
+            "en": "Tradable water rights and water futures",
+            "zh": "可交易水权与水期货"
+          },
+          "where": {
+            "en": "Chile's Water Code (1981, reformed 2022); Australia's Murray-Darling cap and trade (1990s-2007); CME's California water index futures (December 2020); China's water rights exchange (2016).",
+            "zh": "智利《水法典》（1981，2022 年修订）；澳大利亚墨累-达令流域总量控制与交易（1990 年代至 2007）；芝加哥商品交易所加州水指数期货（2020 年 12 月）；中国水权交易所（2016）。"
+          },
+          "how": {
+            "en": "Water rights are separated from land and can be sold or leased; a cap fixes the total, and prices move water to whoever values it most.",
+            "zh": "水权与土地分离，可以出售或出租；总量设上限，由价格把水配置给出价最高的用户。"
+          },
+          "pros": {
+            "en": [
+              "Shifts water to higher-value uses in drought",
+              "Rewards saving water"
+            ],
+            "zh": [
+              "干旱时把水转向高价值用途",
+              "节水有回报"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Speculators and big agribusiness concentrate rights",
+              "Small farmers and ecosystems priced out",
+              "Chile had to reform after rights hoarding"
+            ],
+            "zh": [
+              "投机者和农业巨头集中持有水权",
+              "小农和生态用水被挤出",
+              "智利因水权囤积被迫改革"
+            ]
+          },
+          "source": {
+            "title": "Water trading (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Water_trading"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Priests and Programmers: Technologies of Power in the Engineered Landscape of Bali",
+          "author": "J. Stephen Lansing",
+          "year": 1991,
+          "kind": "book",
+          "url": "https://archive.org/details/priestsprogramme0000lans",
+          "note": {
+            "en": "How Bali's water temples coordinate irrigation, and what happened when engineers ignored them.",
+            "zh": "巴厘岛水神庙如何协调灌溉，以及工程师忽视它们后发生了什么。"
+          }
+        },
+        {
+          "title": "Governing the Commons (chapter on Spanish huertas)",
+          "author": "Elinor Ostrom",
+          "year": 1990,
+          "kind": "book",
+          "url": "https://archive.org/details/governingcommons0000ostr",
+          "note": {
+            "en": "Compares Valencia, Murcia and Alicante irrigation institutions with the Philippine zanjeras.",
+            "zh": "比较瓦伦西亚、穆尔西亚、阿利坎特的灌溉制度与菲律宾 zanjera。"
+          }
+        },
+        {
+          "title": "Water law",
+          "author": "Wikipedia",
+          "year": 2026,
+          "kind": "database",
+          "url": "https://en.wikipedia.org/wiki/Water_law",
+          "note": {
+            "en": "Overview of the main legal doctrines for water around the world.",
+            "zh": "概述世界各地主要的水法学说。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "fishing-quotas",
+      "sector": "commons",
+      "name": {
+        "en": "Fishing quotas",
+        "zh": "捕捞配额"
+      },
+      "problem": {
+        "en": "Fishers compete for fish no one owns until caught, so each has reason to catch more before others do, until the stock collapses.",
+        "zh": "鱼在被捕到之前不属于任何人，每个渔民都有理由抢在别人前面多捕，直到资源崩溃。"
+      },
+      "summary": {
+        "en": "Customary closures and territorial rights managed many inshore fisheries for centuries. Industrial fleets brought international quotas that set only a total, which produced races to fish (the 'whaling Olympics'), then coastal states claimed 200-mile zones. From the 1980s quotas were split into individual, tradable shares (ITQs), and since 2016 satellites, port inspections and a WTO subsidy ban try to police fleets at sea.",
+        "zh": "几个世纪以来，许多近岸渔业靠习惯性禁渔和地域权利来管理。工业化船队带来了只定总量的国际配额，结果是抢捕竞赛（所谓「捕鲸奥运会」），随后沿海国宣布 200 海里专属经济区。1980 年代起，配额被拆分为个人可交易份额（ITQ）；2016 年以来，卫星、港口检查和 WTO 补贴禁令试图监管海上船队。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "rahui",
+          "year": 1300,
+          "year_label": "pre-colonial",
+          "name": {
+            "en": "Customary closures (rāhui, tapu)",
+            "zh": "习惯性禁渔（rāhui、tapu）"
+          },
+          "where": {
+            "en": "Māori and other Polynesian communities; similar customary marine tenure across the Pacific and in Japanese fishing villages.",
+            "zh": "毛利人及其他波利尼西亚社群；太平洋各地和日本渔村有类似的习惯性海域权属。"
+          },
+          "how": {
+            "en": "A chief or community places a temporary ban on taking fish or shellfish from an area, marked by a post or announcement, and lifts it when stocks recover.",
+            "zh": "酋长或社区对某片海域宣布暂时禁止捕捞鱼贝，以立柱或公告标示，资源恢复后解禁。"
+          },
+          "pros": {
+            "en": [
+              "Flexible, local, quick to impose",
+              "Backed by shared spiritual authority"
+            ],
+            "zh": [
+              "灵活、在地、可迅速实施",
+              "以共同的精神权威为后盾"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Not binding on outsiders or industrial fleets",
+              "Weakened by colonial law"
+            ],
+            "zh": [
+              "对外来者和工业船队无约束",
+              "被殖民法律削弱"
+            ]
+          },
+          "source": {
+            "title": "Rāhui (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/R%C4%81hui"
+          }
+        },
+        {
+          "id": "iwc-quotas",
+          "year": 1946,
+          "until": 1986,
+          "name": {
+            "en": "Total quota race (IWC Blue Whale Units)",
+            "zh": "总量配额竞赛（国际捕鲸委员会蓝鲸单位）"
+          },
+          "where": {
+            "en": "International Convention for the Regulation of Whaling (1946); commercial moratorium from 1986.",
+            "zh": "1946 年《国际捕鲸管制公约》；1986 年起暂停商业捕鲸。"
+          },
+          "how": {
+            "en": "One total catch limit for the Antarctic, counted in 'Blue Whale Units', with the season closing when it was reached; no share per country or ship.",
+            "zh": "南极只设一个总捕捞上限，以「蓝鲸单位」计，达到即休渔；不按国家或船只分配。"
+          },
+          "pros": {
+            "en": [
+              "Easy to agree among many nations",
+              "Single number to monitor"
+            ],
+            "zh": [
+              "多国容易达成一致",
+              "只需监控一个数字"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Created a race: fleets over-invested to catch first",
+              "Limits set too high; whale stocks collapsed"
+            ],
+            "zh": [
+              "引发竞赛：船队过度投资抢先捕捞",
+              "上限定得太高，鲸鱼种群崩溃"
+            ]
+          },
+          "source": {
+            "title": "International Whaling Commission (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/International_Whaling_Commission"
+          }
+        },
+        {
+          "id": "eez",
+          "year": 1982,
+          "name": {
+            "en": "200-mile exclusive economic zones",
+            "zh": "200 海里专属经济区"
+          },
+          "where": {
+            "en": "Claimed by Latin American states from 1947 and Iceland in the Cod Wars (1958-1976); codified in UNCLOS (1982).",
+            "zh": "拉美国家自 1947 年起主张，冰岛在「鳕鱼战争」（1958-1976）中力争；1982 年写入《联合国海洋法公约》。"
+          },
+          "how": {
+            "en": "Each coastal state controls fishing up to 200 nautical miles offshore and decides who may fish and how much; foreign fleets need licences.",
+            "zh": "每个沿海国管辖离岸 200 海里内的渔业，决定谁可以捕、捕多少；外国船队须获许可。"
+          },
+          "pros": {
+            "en": [
+              "Turned open ocean into managed national stocks",
+              "Gave poorer coastal states a resource"
+            ],
+            "zh": [
+              "把开放海域变为国家管理的资源",
+              "让较穷的沿海国拥有资源"
+            ]
+          },
+          "cons": {
+            "en": [
+              "High seas beyond stay open access",
+              "Many states sell licences without enforcement"
+            ],
+            "zh": [
+              "之外的公海仍无人管理",
+              "许多国家出售许可却不执法"
+            ]
+          },
+          "source": {
+            "title": "Exclusive economic zone (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Exclusive_economic_zone"
+          }
+        },
+        {
+          "id": "tac-relative-stability",
+          "year": 1983,
+          "name": {
+            "en": "Total allowable catch shared by fixed keys (EU)",
+            "zh": "按固定比例分配的总可捕量（欧盟）"
+          },
+          "where": {
+            "en": "EU Common Fisheries Policy, 1983, with annual quota-setting in the Council of ministers.",
+            "zh": "欧盟共同渔业政策，1983 年起由部长理事会每年确定配额。"
+          },
+          "how": {
+            "en": "Scientists advise a total allowable catch per stock; ministers set it each December and divide it among countries by fixed historical percentages ('relative stability').",
+            "zh": "科学家对每个鱼种提出总可捕量建议；部长们每年 12 月确定总量，并按固定的历史比例分给各国（「相对稳定」原则）。"
+          },
+          "pros": {
+            "en": [
+              "Predictable national shares",
+              "Science input every year"
+            ],
+            "zh": [
+              "各国份额可预期",
+              "每年都有科学依据"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Ministers routinely set totals above advice",
+              "Discarding of over-quota fish (banned from 2015)"
+            ],
+            "zh": [
+              "部长们常把总量定得高于建议",
+              "超配额渔获被丢弃（2015 年起禁止）"
+            ]
+          },
+          "source": {
+            "title": "Common Fisheries Policy (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Common_Fisheries_Policy"
+          }
+        },
+        {
+          "id": "itq",
+          "year": 1986,
+          "name": {
+            "en": "Individual transferable quotas (ITQs)",
+            "zh": "个人可转让配额（ITQ）"
+          },
+          "where": {
+            "en": "New Zealand's Quota Management System (1986) and Iceland (1984-1990); later Australia, Canada, US catch shares.",
+            "zh": "新西兰配额管理系统（1986）和冰岛（1984-1990）；后推广至澳大利亚、加拿大、美国的捕捞份额制度。"
+          },
+          "how": {
+            "en": "Each holder owns a percentage of the yearly total catch, can fish it whenever they like, and can buy, sell or lease it.",
+            "zh": "每个持有人拥有年度总捕捞量的一定百分比，可随时捕捞，也可买卖或出租。"
+          },
+          "pros": {
+            "en": [
+              "Ends the race to fish",
+              "Owners gain a stake in stock health",
+              "Linked to fewer collapses"
+            ],
+            "zh": [
+              "终结抢捕竞赛",
+              "持有人关心资源健康",
+              "与更少的资源崩溃相关"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Quota concentrates in big firms",
+              "Coastal villages lose fishing rights",
+              "Windfall for first holders"
+            ],
+            "zh": [
+              "配额集中到大公司",
+              "沿海村庄失去捕捞权",
+              "首批持有人获得意外之财"
+            ]
+          },
+          "source": {
+            "title": "Individual fishing quota (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Individual_fishing_quota"
+          }
+        },
+        {
+          "id": "turf",
+          "year": 1991,
+          "name": {
+            "en": "Territorial use rights for fishers' groups (Chile)",
+            "zh": "渔民团体海域使用权（智利）"
+          },
+          "where": {
+            "en": "Chile's General Fisheries and Aquaculture Law (1991) created management areas (AMERB) for artisanal fishers' unions, decreed from 1997, especially for the loco shellfish.",
+            "zh": "智利 1991 年《渔业和水产养殖总法》为个体渔民工会设立管理区域（AMERB），1997 年起陆续划定，尤其用于 loco 海螺。"
+          },
+          "how": {
+            "en": "A registered fishers' organisation gets exclusive rights to benthic resources in a defined coastal patch, must survey it, and harvests within a quota approved by the state.",
+            "zh": "登记的渔民组织获得特定近岸海域底栖资源的专属权利，须开展调查，并在国家批准的配额内采捕。"
+          },
+          "pros": {
+            "en": [
+              "Combines customary tenure with science",
+              "Benefits stay with local fishers"
+            ],
+            "zh": [
+              "把习惯权属与科学结合",
+              "收益留给当地渔民"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Poaching in areas between TURFs",
+              "Costly surveys for small unions"
+            ],
+            "zh": [
+              "管理区之间的空白海域盗捕严重",
+              "小工会负担不起调查成本"
+            ]
+          },
+          "source": {
+            "title": "Chilean National Benthic Resources Territorial Use Rights for Fishing Program (EDF, Catch Shares in Action)",
+            "url": "https://fisherysolutionscenter.edf.org/sites/default/files/2022-08/Catch%20Shares%20in%20Action%20-%20Chilean%20National%20Benthic%20Resources%20Territorial%20Use%20Rights%20for%20Fishing%20Program.pdf"
+          }
+        },
+        {
+          "id": "satellite-monitoring",
+          "year": 2016,
+          "name": {
+            "en": "Satellite monitoring and port-state controls",
+            "zh": "卫星监控与港口国措施"
+          },
+          "where": {
+            "en": "Global Fishing Watch (2016) and the FAO Port State Measures Agreement (in force June 2016).",
+            "zh": "全球渔业观察（2016）与联合国粮农组织《港口国措施协定》（2016 年 6 月生效）。"
+          },
+          "how": {
+            "en": "Vessel AIS signals and satellite imagery are analysed with machine learning to map fishing; ports must inspect and refuse ships suspected of illegal catch.",
+            "zh": "用机器学习分析船舶 AIS 信号和卫星图像，绘制捕捞活动地图；港口须检查并拒绝涉嫌非法捕捞的船只。"
+          },
+          "pros": {
+            "en": [
+              "Public, global view of fishing effort",
+              "Cuts market access for illegal catch"
+            ],
+            "zh": [
+              "公开、全球的捕捞活动视图",
+              "切断非法渔获的市场通道"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Vessels switch off AIS ('going dark')",
+              "Depends on ports that want to enforce"
+            ],
+            "zh": [
+              "船只关闭 AIS「隐身」",
+              "依赖愿意执法的港口"
+            ]
+          },
+          "source": {
+            "title": "Global Fishing Watch (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Global_Fishing_Watch"
+          }
+        },
+        {
+          "id": "wto-subsidies",
+          "year": 2025,
+          "name": {
+            "en": "WTO ban on harmful fisheries subsidies",
+            "zh": "WTO 禁止有害渔业补贴"
+          },
+          "where": {
+            "en": "WTO Agreement on Fisheries Subsidies, adopted 2022, in force 15 September 2025.",
+            "zh": "WTO《渔业补贴协定》，2022 年通过，2025 年 9 月 15 日生效。"
+          },
+          "how": {
+            "en": "Governments may not subsidise illegal fishing, fishing of overfished stocks, or unregulated high-seas fishing, and must notify their subsidies; a fund helps poorer members comply.",
+            "zh": "各国不得补贴非法捕捞、过度捕捞种群的捕捞和无管制的公海捕捞，并须通报补贴；设立基金帮助较穷成员履约。"
+          },
+          "pros": {
+            "en": [
+              "Tackles the money behind overcapacity",
+              "Binding, with WTO dispute settlement"
+            ],
+            "zh": [
+              "直指产能过剩背后的资金",
+              "具约束力，可诉诸 WTO 争端解决"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Broader overcapacity subsidies still under negotiation",
+              "Relies on self-reporting"
+            ],
+            "zh": [
+              "更广泛的产能补贴仍在谈判中",
+              "依赖自我申报"
+            ]
+          },
+          "source": {
+            "title": "Agreement on Fisheries Subsidies (WTO)",
+            "url": "https://www.wto.org/english/tratop_e/rulesneg_e/fish_e/fish_e.htm"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Can Catch Shares Prevent Fisheries Collapse?",
+          "author": "Christopher Costello, Steven D. Gaines, John Lynham",
+          "year": 2008,
+          "kind": "paper",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18801999/",
+          "note": {
+            "en": "Global dataset of 11,000 fisheries comparing collapse rates with and without ITQs.",
+            "zh": "基于全球 11000 个渔业的数据，比较有无 ITQ 时的崩溃率。"
+          }
+        },
+        {
+          "title": "The State of World Fisheries and Aquaculture (SOFIA)",
+          "author": "FAO",
+          "year": 2024,
+          "kind": "report",
+          "url": "https://www.fao.org/publications/home/fao-flagship-publications/the-state-of-world-fisheries-and-aquaculture",
+          "note": {
+            "en": "The UN's biennial assessment of fish stocks and how management regimes are doing.",
+            "zh": "联合国两年一次的渔业资源评估，及各类管理制度的成效。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "carbon-markets",
+      "sector": "commons",
+      "name": {
+        "en": "Carbon pricing & trading",
+        "zh": "碳定价与碳交易"
+      },
+      "problem": {
+        "en": "Everyone benefits from burning fossil fuels while the cost, a warmer climate, falls on all, so emitters need a reason to cut.",
+        "zh": "燃烧化石燃料的好处归个人，代价（气候变暖）却由所有人承担，排放者需要一个减排的理由。"
+      },
+      "summary": {
+        "en": "Carbon protocols borrowed from the US sulphur dioxide market of 1990: cap total emissions and let firms trade permits, or simply tax each tonne. Kyoto (1997) turned this into an international system with offset credits, the EU built the first big carbon market in 2005, and China launched the largest by volume in 2021. Offsets keep running into integrity scandals, while border taxes and on-chain credits are the newest attempts to close the gaps.",
+        "zh": "碳协议借鉴了 1990 年美国二氧化硫市场：给排放总量封顶、允许企业交易配额，或直接对每吨征税。《京都议定书》（1997）把它变成带抵消信用的国际体系，欧盟于 2005 年建成首个大型碳市场，中国在 2021 年启动按覆盖量计最大的碳市场。抵消信用屡陷诚信丑闻，边境调节税和链上碳信用是填补漏洞的最新尝试。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "acid-rain-program",
+          "year": 1990,
+          "name": {
+            "en": "Cap and trade for sulphur dioxide",
+            "zh": "二氧化硫总量控制与交易"
+          },
+          "where": {
+            "en": "US Clean Air Act Amendments, Acid Rain Program, 1990 (trading from 1995).",
+            "zh": "美国 1990 年《清洁空气法》修正案酸雨计划（1995 年开始交易）。"
+          },
+          "how": {
+            "en": "The government caps total power-plant SO2, hands out allowances, and requires each plant to surrender one per tonne; plants that cut cheaply sell spares to others.",
+            "zh": "政府给电厂二氧化硫排放总量封顶并发放配额，每排一吨须上缴一个配额；低成本减排的电厂把富余配额卖给他人。"
+          },
+          "pros": {
+            "en": [
+              "Hit the target faster and cheaper than expected",
+              "Proof of concept for carbon markets"
+            ],
+            "zh": [
+              "比预期更快、更便宜地达标",
+              "为碳市场提供了概念验证"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Local hot spots near plants that buy permits",
+              "Free allowances rewarded past polluters"
+            ],
+            "zh": [
+              "买配额的电厂周边出现污染热点",
+              "免费配额奖励了过去的污染者"
+            ]
+          },
+          "source": {
+            "title": "Acid Rain Program (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Acid_Rain_Program"
+          }
+        },
+        {
+          "id": "carbon-tax",
+          "year": 1990,
+          "name": {
+            "en": "Carbon tax",
+            "zh": "碳税"
+          },
+          "where": {
+            "en": "Finland (1990), Sweden (1991), later British Columbia (2008) and many others.",
+            "zh": "芬兰（1990）、瑞典（1991），后有加拿大不列颠哥伦比亚省（2008）等。"
+          },
+          "how": {
+            "en": "A fixed price per tonne of CO2 is charged on fuels; emitters cut wherever it is cheaper than paying, and revenue goes to the budget or back to citizens.",
+            "zh": "对燃料按每吨二氧化碳收取固定价格；排放者在减排比交税便宜时就会减排，税收进入财政或返还公民。"
+          },
+          "pros": {
+            "en": [
+              "Price is predictable for investors",
+              "Simple to administer through fuel taxes"
+            ],
+            "zh": [
+              "价格对投资者可预期",
+              "借助燃油税征收，管理简单"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Emissions outcome uncertain",
+              "Politically fragile (France's 2018 gilets jaunes)",
+              "Regressive without rebates"
+            ],
+            "zh": [
+              "排放结果不确定",
+              "政治上脆弱（法国 2018 年黄背心运动）",
+              "无返还则加重低收入者负担"
+            ]
+          },
+          "source": {
+            "title": "Carbon tax (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Carbon_tax"
+          }
+        },
+        {
+          "id": "kyoto-cdm",
+          "year": 1997,
+          "name": {
+            "en": "Kyoto Protocol and the Clean Development Mechanism",
+            "zh": "《京都议定书》与清洁发展机制"
+          },
+          "where": {
+            "en": "UNFCCC, Kyoto, 1997 (in force 2005); CDM credits issued until replaced by the Paris Agreement's Article 6.",
+            "zh": "《联合国气候变化框架公约》，1997 年京都通过（2005 年生效）；清洁发展机制信用一直签发到被《巴黎协定》第六条取代。"
+          },
+          "how": {
+            "en": "Rich countries get binding caps and may trade them; they can also count credits (CERs) from verified emission-cutting projects in developing countries.",
+            "zh": "发达国家承担有约束力的排放上限，可相互交易；也可计入发展中国家经核证减排项目产生的信用（CER）。"
+          },
+          "pros": {
+            "en": [
+              "First binding international emission caps",
+              "Sent investment to China, India, Brazil"
+            ],
+            "zh": [
+              "首个具约束力的国际排放上限",
+              "为中国、印度、巴西带来投资"
+            ]
+          },
+          "cons": {
+            "en": [
+              "US never ratified; big emitters had no cap",
+              "Many credits for projects that would have happened anyway",
+              "Credit price collapsed after 2012"
+            ],
+            "zh": [
+              "美国从未批准，排放大国没有上限",
+              "大量信用来自本就会实施的项目",
+              "2012 年后信用价格崩盘"
+            ]
+          },
+          "source": {
+            "title": "Clean Development Mechanism (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Clean_Development_Mechanism"
+          }
+        },
+        {
+          "id": "eu-ets",
+          "year": 2005,
+          "name": {
+            "en": "EU Emissions Trading System",
+            "zh": "欧盟碳排放交易体系"
+          },
+          "where": {
+            "en": "European Union, from 2005; covers power, industry, aviation and since 2024 shipping.",
+            "zh": "欧盟，2005 年起；覆盖电力、工业、航空，2024 年起纳入航运。"
+          },
+          "how": {
+            "en": "A declining EU-wide cap on allowances, increasingly sold at auction; a Market Stability Reserve withdraws surplus allowances to keep the price up.",
+            "zh": "欧盟统一配额上限逐年下降，越来越多配额通过拍卖分配；市场稳定储备机制回收过剩配额以支撑价格。"
+          },
+          "pros": {
+            "en": [
+              "Largest-value carbon market; power emissions fell sharply",
+              "Auction revenue funds the transition"
+            ],
+            "zh": [
+              "价值最大的碳市场，电力排放大幅下降",
+              "拍卖收入用于能源转型"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Over-allocation crashed prices for years",
+              "Early VAT fraud and registry hacks",
+              "Industry still gets free allowances"
+            ],
+            "zh": [
+              "配额过量曾使价格低迷多年",
+              "早期出现增值税欺诈和登记系统被黑",
+              "工业仍获得免费配额"
+            ]
+          },
+          "source": {
+            "title": "European Union Emissions Trading System (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/European_Union_Emissions_Trading_System"
+          }
+        },
+        {
+          "id": "voluntary-offsets",
+          "year": 2007,
+          "name": {
+            "en": "Voluntary carbon offsets and standards",
+            "zh": "自愿碳抵消及其标准"
+          },
+          "where": {
+            "en": "Verified Carbon Standard (Verra, 2007), Gold Standard (2003) and others, bought by firms for 'carbon neutral' claims.",
+            "zh": "核证碳标准（Verra，2007）、黄金标准（2003）等，企业购买用于「碳中和」声明。"
+          },
+          "how": {
+            "en": "A private standard certifies a project (often forest protection, REDD+) as avoiding or removing emissions; buyers retire the credits to offset their own.",
+            "zh": "私营标准机构认证某项目（多为森林保护、REDD+）避免或清除了排放；买家注销这些信用来抵消自身排放。"
+          },
+          "pros": {
+            "en": [
+              "Channels money to forests and the Global South",
+              "Open to any company or person"
+            ],
+            "zh": [
+              "把资金引向森林和全球南方",
+              "任何企业或个人都可参与"
+            ]
+          },
+          "cons": {
+            "en": [
+              "2023 investigations found most rainforest credits likely worthless",
+              "Baselines are easy to inflate",
+              "Lets buyers delay real cuts"
+            ],
+            "zh": [
+              "2023 年调查发现大部分雨林信用可能毫无价值",
+              "基线容易被夸大",
+              "让买家推迟真正减排"
+            ]
+          },
+          "source": {
+            "title": "Carbon offsets and credits (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Carbon_offsets_and_credits"
+          }
+        },
+        {
+          "id": "tokenized-credits",
+          "year": 2021,
+          "name": {
+            "en": "Tokenised carbon credits",
+            "zh": "代币化碳信用"
+          },
+          "where": {
+            "en": "Toucan Protocol and KlimaDAO on Polygon (2021); Verra banned tokenising retired credits in 2022.",
+            "zh": "Polygon 链上的 Toucan 协议和 KlimaDAO（2021）；Verra 于 2022 年禁止对已注销信用进行代币化。"
+          },
+          "how": {
+            "en": "Credits are retired in a registry and re-issued as on-chain tokens, pooled into fungible baskets that anyone can trade or burn.",
+            "zh": "信用在登记系统中注销后，在链上重新发行为代币，汇入可互换的资产池，任何人都可交易或销毁。"
+          },
+          "pros": {
+            "en": [
+              "Transparent public ledger of trades",
+              "Composable with other on-chain finance"
+            ],
+            "zh": [
+              "交易记录在公开账本上",
+              "可与其他链上金融组合"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Pools filled with the cheapest, oldest credits",
+              "Double-counting risk between registries and chains"
+            ],
+            "zh": [
+              "资产池充斥最便宜、最陈旧的信用",
+              "登记系统与链之间存在重复计算风险"
+            ]
+          },
+          "source": {
+            "title": "Verra Addresses Crypto Instruments and Tokens (Verra, 25 May 2022)",
+            "url": "https://verra.org/verra-addresses-crypto-instruments-and-tokens/"
+          }
+        },
+        {
+          "id": "china-ets",
+          "year": 2021,
+          "name": {
+            "en": "China national carbon market",
+            "zh": "全国碳排放权交易市场"
+          },
+          "where": {
+            "en": "China, trading from 16 July 2021 after regional pilots from 2013; first covered over 2,000 power plants, extended to steel, cement and aluminium from 2025.",
+            "zh": "中国，2013 年起地方试点，2021 年 7 月 16 日全国市场开始交易；首批覆盖两千余家电厂，2025 年起扩展到钢铁、水泥和电解铝。"
+          },
+          "how": {
+            "en": "Allowances are allocated free by intensity benchmarks (tonnes per unit of output), not an absolute cap; plants that beat the benchmark sell surplus.",
+            "zh": "按强度基准（单位产出排放）免费分配配额，而非绝对总量上限；优于基准的企业出售富余配额。"
+          },
+          "pros": {
+            "en": [
+              "Largest market by emissions covered",
+              "Lets output grow while pushing efficiency"
+            ],
+            "zh": [
+              "按覆盖排放量计全球最大",
+              "允许产出增长，同时推动能效"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No absolute cap, so total emissions can rise",
+              "Low prices and data falsification cases"
+            ],
+            "zh": [
+              "没有绝对上限，总排放可能上升",
+              "价格偏低，曾出现数据造假"
+            ]
+          },
+          "source": {
+            "title": "Chinese national carbon trading scheme (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Chinese_national_carbon_trading_scheme"
+          }
+        },
+        {
+          "id": "cbam",
+          "year": 2023,
+          "name": {
+            "en": "Carbon border adjustment (EU CBAM)",
+            "zh": "碳边境调节机制（欧盟 CBAM）"
+          },
+          "where": {
+            "en": "European Union: reporting phase from October 2023, payments from 1 January 2026.",
+            "zh": "欧盟：2023 年 10 月起进入申报期，2026 年 1 月 1 日起开始缴费。"
+          },
+          "how": {
+            "en": "Importers of steel, cement, aluminium, fertiliser, electricity and hydrogen must buy certificates for the embedded carbon, at the EU ETS price, minus any carbon price paid abroad.",
+            "zh": "钢铁、水泥、铝、化肥、电力和氢的进口商须按欧盟碳价为产品内含碳购买证书，可扣除在原产国已支付的碳价。"
+          },
+          "pros": {
+            "en": [
+              "Stops industry fleeing to unpriced countries",
+              "Pushes trading partners to price carbon"
+            ],
+            "zh": [
+              "防止产业迁往无碳价国家",
+              "促使贸易伙伴建立碳定价"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Seen by India, China and others as protectionism",
+              "Heavy reporting burden on exporters"
+            ],
+            "zh": [
+              "被印度、中国等视为贸易保护",
+              "出口商申报负担沉重"
+            ]
+          },
+          "source": {
+            "title": "Carbon Border Adjustment Mechanism (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Carbon_Border_Adjustment_Mechanism"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "State and Trends of Carbon Pricing",
+          "author": "World Bank",
+          "year": 2025,
+          "kind": "report",
+          "url": "https://www.worldbank.org/en/publication/state-and-trends-of-carbon-pricing",
+          "note": {
+            "en": "Annual global survey of every carbon tax and emissions trading system, with prices and coverage.",
+            "zh": "年度全球调查，汇总所有碳税和碳交易体系的价格与覆盖范围。"
+          }
+        },
+        {
+          "title": "ICAP Emissions Trading Worldwide: Status Report",
+          "author": "International Carbon Action Partnership",
+          "year": 2025,
+          "kind": "report",
+          "url": "https://icapcarbonaction.com/en/publications",
+          "note": {
+            "en": "Detailed comparison of the design of every emissions trading system, from the EU to China and Korea.",
+            "zh": "详细比较从欧盟到中国、韩国各碳交易体系的设计。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "environmental-assessment",
+      "sector": "commons",
+      "name": {
+        "en": "Environmental impact assessment",
+        "zh": "环境影响评价"
+      },
+      "problem": {
+        "en": "Projects that damage shared environments are decided by a few, so others need a way to know the harms and have a say before building starts.",
+        "zh": "破坏共享环境的项目由少数人拍板，其他人需要一种办法在开工前了解危害并参与决定。"
+      },
+      "summary": {
+        "en": "Environmental assessment began with the US rule (1970) that agencies must study and publish impacts before acting. Europe, China and international lenders adopted versions, then treaties added cross-border notification and public participation rights, and Indigenous peoples won a claim to free, prior and informed consent. The constant fight is between thoroughness and delay: in 2025 the US Supreme Court and executive narrowed the original NEPA process.",
+        "zh": "环境评价始于美国 1970 年的规定：政府机构在行动前必须研究并公布影响。欧洲、中国和国际贷款机构相继采用，随后国际条约增加了跨境通报和公众参与权，原住民争取到「自由、事先、知情同意」的主张。持续不断的拉锯在于周全与拖延之间：2025 年美国最高法院和行政部门收窄了最初的 NEPA 程序。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "nepa",
+          "year": 1970,
+          "name": {
+            "en": "Environmental impact statement (NEPA)",
+            "zh": "环境影响报告书（NEPA）"
+          },
+          "where": {
+            "en": "US National Environmental Policy Act, signed 1 January 1970; narrowed by the Supreme Court (Seven County, 2025) and executive changes in 2025.",
+            "zh": "美国《国家环境政策法》，1970 年 1 月 1 日签署；2025 年经最高法院（Seven County 案）和行政改革收窄。"
+          },
+          "how": {
+            "en": "Before a major federal action, the agency publishes a draft statement of impacts and alternatives, takes public comments, and answers them in a final statement; courts can block projects if the study is inadequate.",
+            "zh": "重大联邦行动前，机构须发布影响及替代方案的报告草案、征求公众意见，并在最终报告中逐一回应；研究不充分时法院可叫停项目。"
+          },
+          "pros": {
+            "en": [
+              "Forces agencies to look before they build",
+              "Public gets documents and a voice",
+              "Lawsuits give communities leverage"
+            ],
+            "zh": [
+              "迫使机构先评估再建设",
+              "公众获得文件和发言权",
+              "诉讼给社区以筹码"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Thousand-page reports and years of delay",
+              "Procedural only: a bad project can proceed once studied",
+              "Also slows clean energy and transit"
+            ],
+            "zh": [
+              "报告上千页、拖延数年",
+              "只管程序：研究完了坏项目照样上马",
+              "也拖慢清洁能源和公共交通"
+            ]
+          },
+          "source": {
+            "title": "National Environmental Policy Act (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/National_Environmental_Policy_Act"
+          }
+        },
+        {
+          "id": "eu-eia",
+          "year": 1985,
+          "name": {
+            "en": "EU EIA Directive",
+            "zh": "欧盟环境影响评价指令"
+          },
+          "where": {
+            "en": "Directive 85/337/EEC (1985), now 2011/92/EU as amended 2014; Strategic Environmental Assessment for plans added in 2001.",
+            "zh": "1985 年第 85/337/EEC 号指令，现为 2014 年修订的 2011/92/EU；2001 年增加针对规划的战略环境评价。"
+          },
+          "how": {
+            "en": "Listed project types (motorways, airports, large plants) always need assessment; others are screened case by case; the developer writes the report and the authority must take it into account.",
+            "zh": "列明的项目类型（高速公路、机场、大型工厂）必须评价；其他项目逐案筛查；由开发商编写报告，主管部门必须加以考虑。"
+          },
+          "pros": {
+            "en": [
+              "Common baseline across member states",
+              "Strategic assessment catches plans, not just projects"
+            ],
+            "zh": [
+              "成员国共用基准",
+              "战略评价覆盖规划，而不只是项目"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Developer-written reports favour approval",
+              "Uneven quality between states"
+            ],
+            "zh": [
+              "开发商编写的报告倾向于获批",
+              "各国质量参差不齐"
+            ]
+          },
+          "source": {
+            "title": "Environmental impact assessment: European Union (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Environmental_impact_assessment"
+          }
+        },
+        {
+          "id": "espoo",
+          "year": 1991,
+          "name": {
+            "en": "Transboundary assessment (Espoo Convention)",
+            "zh": "跨境环境评价（埃斯波公约）"
+          },
+          "where": {
+            "en": "UNECE Convention signed in Espoo, Finland, 1991 (in force 1997).",
+            "zh": "联合国欧洲经委会公约，1991 年在芬兰埃斯波签署（1997 年生效）。"
+          },
+          "how": {
+            "en": "A state planning a project likely to harm a neighbour must notify it early, share the assessment, and let the neighbour's public comment on equal terms.",
+            "zh": "计划实施可能损害邻国项目的国家须及早通报，分享评价报告，并让邻国公众以同等条件发表意见。"
+          },
+          "pros": {
+            "en": [
+              "Gives affected foreigners a voice",
+              "Early warning prevents disputes"
+            ],
+            "zh": [
+              "让受影响的外国人有发言权",
+              "及早预警，减少争端"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Neighbours can comment but not veto",
+              "Mostly European membership"
+            ],
+            "zh": [
+              "邻国只能评论，不能否决",
+              "成员主要在欧洲"
+            ]
+          },
+          "source": {
+            "title": "Espoo Convention (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Espoo_Convention"
+          }
+        },
+        {
+          "id": "aarhus",
+          "year": 1998,
+          "name": {
+            "en": "Access rights (Aarhus Convention)",
+            "zh": "环境知情、参与和诉讼权（奥胡斯公约）"
+          },
+          "where": {
+            "en": "UNECE Convention, Aarhus, Denmark, 1998; Latin America's Escazú Agreement (2018) followed the model.",
+            "zh": "联合国欧洲经委会公约，1998 年丹麦奥胡斯签署；拉美《埃斯卡苏协定》（2018）沿用此模式。"
+          },
+          "how": {
+            "en": "Three pillars: anyone can request environmental information, the public must be able to take part in decisions early, and citizens and NGOs can go to court to enforce environmental law.",
+            "zh": "三大支柱：任何人都可申请环境信息；公众须能及早参与决策；公民和环保组织可诉诸法院执行环境法。"
+          },
+          "pros": {
+            "en": [
+              "Turns participation into an enforceable right",
+              "Includes NGOs, not just neighbours"
+            ],
+            "zh": [
+              "把参与变成可执行的权利",
+              "涵盖环保组织，而不仅是周边居民"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Litigation costs still deter citizens",
+              "States slow to comply with its committee"
+            ],
+            "zh": [
+              "诉讼成本仍令公民却步",
+              "各国对其履约委员会的裁定执行迟缓"
+            ]
+          },
+          "source": {
+            "title": "Aarhus Convention (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Aarhus_Convention"
+          }
+        },
+        {
+          "id": "china-eia-law",
+          "year": 2002,
+          "name": {
+            "en": "China's Environmental Impact Assessment Law",
+            "zh": "中国《环境影响评价法》"
+          },
+          "where": {
+            "en": "Passed 2002, in force 2003, building on EIA rules from 1979; amended 2016 and 2018.",
+            "zh": "2002 年通过，2003 年施行，基于 1979 年以来的环评规定；2016 年和 2018 年修订。"
+          },
+          "how": {
+            "en": "Projects and government plans need an EIA graded by impact (report, form or registration); the environmental authority approves before construction, and public hearings are required for major impacts.",
+            "zh": "建设项目和政府规划须按影响程度分类环评（报告书、报告表或登记表）；开工前由生态环境部门审批，重大影响须举行听证。"
+          },
+          "pros": {
+            "en": [
+              "Covers plans, not only projects",
+              "2014 revision allowed suspending non-compliant projects"
+            ],
+            "zh": [
+              "覆盖规划而非仅项目",
+              "2014 年起可叫停未批先建项目"
+            ]
+          },
+          "cons": {
+            "en": [
+              "'Build first, assess later' was long common",
+              "Public hearings often token; protests (e.g. Xiamen PX 2007) filled the gap"
+            ],
+            "zh": [
+              "「未批先建」长期普遍",
+              "听证常流于形式，抗议（如 2007 年厦门 PX）填补空缺"
+            ]
+          },
+          "source": {
+            "title": "Environmental impact assessment: China (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Environmental_impact_assessment"
+          }
+        },
+        {
+          "id": "equator-principles",
+          "year": 2003,
+          "name": {
+            "en": "Lender conditions (Equator Principles)",
+            "zh": "贷款方条件（赤道原则）"
+          },
+          "where": {
+            "en": "Ten banks in 2003, based on IFC performance standards; now over 100 financial institutions.",
+            "zh": "2003 年由十家银行发起，基于国际金融公司绩效标准；现有一百多家金融机构采用。"
+          },
+          "how": {
+            "en": "Banks financing large projects classify their risk and lend only if the borrower does an assessment, consults affected communities, and follows an action plan checked by independent reviewers.",
+            "zh": "为大型项目融资的银行对风险分类，只有借款方完成评价、征询受影响社区，并执行经独立审核的行动计划时才放贷。"
+          },
+          "pros": {
+            "en": [
+              "Reaches countries with weak EIA laws",
+              "Money is a strong lever"
+            ],
+            "zh": [
+              "覆盖环评法律薄弱的国家",
+              "资金是强有力的杠杆"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Voluntary, self-policed by banks",
+              "Big Chinese and state lenders not members"
+            ],
+            "zh": [
+              "自愿性质，由银行自我监督",
+              "中国大型银行和政策性银行未加入"
+            ]
+          },
+          "source": {
+            "title": "Equator Principles (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Equator_Principles"
+          }
+        },
+        {
+          "id": "fpic",
+          "year": 2007,
+          "name": {
+            "en": "Free, prior and informed consent",
+            "zh": "自由、事先、知情同意（FPIC）"
+          },
+          "where": {
+            "en": "ILO Convention 169 (1989) and the UN Declaration on the Rights of Indigenous Peoples (2007).",
+            "zh": "国际劳工组织第 169 号公约（1989）与《联合国土著人民权利宣言》（2007）。"
+          },
+          "how": {
+            "en": "Before projects on Indigenous lands, the community must be informed in advance, without pressure, through its own institutions, and may give or withhold consent.",
+            "zh": "在原住民土地上实施项目前，须通过社区自身的机构，提前、无压力地告知，社区有权同意或拒绝。"
+          },
+          "pros": {
+            "en": [
+              "Treats communities as decision-makers, not commenters",
+              "Gives leverage to negotiate benefits"
+            ],
+            "zh": [
+              "把社区视为决策者而非评论者",
+              "为争取利益分享提供筹码"
+            ]
+          },
+          "cons": {
+            "en": [
+              "States dispute whether it is a veto",
+              "Easy to fake consent through chosen leaders"
+            ],
+            "zh": [
+              "各国对其是否构成否决权有争议",
+              "可通过扶植代表伪造同意"
+            ]
+          },
+          "source": {
+            "title": "Free, prior and informed consent (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Free,_prior_and_informed_consent"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Assessing Environmental Impacts: A Global Review of Legislation",
+          "author": "UN Environment Programme",
+          "year": 2018,
+          "kind": "report",
+          "url": "https://www.unep.org/resources/assessment/assessing-environmental-impacts-global-review-legislation",
+          "note": {
+            "en": "Compares EIA and strategic assessment laws in over 190 countries, including public participation rules.",
+            "zh": "比较 190 多个国家的环评与战略环评法律，包括公众参与规则。"
+          }
+        },
+        {
+          "title": "Environmental impact assessment",
+          "author": "Wikipedia",
+          "year": 2026,
+          "kind": "database",
+          "url": "https://en.wikipedia.org/wiki/Environmental_impact_assessment",
+          "note": {
+            "en": "Country-by-country overview of EIA laws, from the US and EU to China, India and Africa.",
+            "zh": "按国家概述环评法律，从美国、欧盟到中国、印度和非洲。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "seed-sharing",
+      "sector": "commons",
+      "name": {
+        "en": "Seed saving & sharing",
+        "zh": "种子保存与分享"
+      },
+      "problem": {
+        "en": "Crop diversity is a shared inheritance, but someone has to keep seeds alive, decide who may use them, and who gets paid for improving them.",
+        "zh": "作物多样性是共同遗产，但总要有人保持种子存活，决定谁能使用，以及改良者如何获得回报。"
+      },
+      "summary": {
+        "en": "For ten thousand years farmers saved and swapped seed freely. In the 20th century scientists built gene banks to collect it, and states created plant breeders' rights and patents that limit replanting. Gardeners, Indian farmers and treaties pushed back with exchanges, community seed banks and a multilateral system for sharing; Svalbard now backs up the world's gene banks, and open-source seed licences borrow from free software.",
+        "zh": "一万年来，农民自由留种、换种。20 世纪，科学家建立基因库收集种子，国家设立植物育种者权和专利，限制再种。园丁、印度农民和国际条约以种子交换、社区种子库和多边共享体系回应；斯瓦尔巴如今为全球基因库做备份，开源种子许可则借鉴了自由软件。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "farmer-exchange",
+          "year": -8000,
+          "year_label": "since early farming",
+          "name": {
+            "en": "Farmer seed saving and exchange",
+            "zh": "农民留种与换种"
+          },
+          "where": {
+            "en": "Farming communities everywhere since the Neolithic; still the main seed source for most smallholders.",
+            "zh": "新石器时代以来世界各地的农业社区；至今仍是多数小农的主要种子来源。"
+          },
+          "how": {
+            "en": "Farmers keep part of each harvest to replant and trade or gift seed with neighbours, often through women and through kinship and ritual ties.",
+            "zh": "农民留下部分收成作种，并与邻里交换或赠送，往往通过妇女以及亲属和仪式纽带进行。"
+          },
+          "pros": {
+            "en": [
+              "Free and locally adapted",
+              "Keeps thousands of varieties alive"
+            ],
+            "zh": [
+              "免费且适应当地",
+              "保存了成千上万的品种"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Slow to improve yields",
+              "Varieties lost when farmers switch to hybrids"
+            ],
+            "zh": [
+              "产量提升缓慢",
+              "农民改种杂交种后品种流失"
+            ]
+          },
+          "source": {
+            "title": "Seed saving (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Seed_saving"
+          }
+        },
+        {
+          "id": "vavilov-genebank",
+          "year": 1921,
+          "name": {
+            "en": "National gene bank (Vavilov)",
+            "zh": "国家基因库（瓦维洛夫）"
+          },
+          "where": {
+            "en": "Bureau of Applied Botany, Petrograd (later the Vavilov Institute), led by Nikolai Vavilov from 1921; staff guarded it through the Siege of Leningrad.",
+            "zh": "彼得格勒应用植物局（后为瓦维洛夫研究所），1921 年起由尼古拉·瓦维洛夫领导；列宁格勒围城期间工作人员坚守保护。"
+          },
+          "how": {
+            "en": "Expeditions collect seed from centres of crop origin worldwide; the institute stores, regrows and lends samples to breeders.",
+            "zh": "考察队从世界各地作物起源中心收集种子；研究所保存、繁种并向育种者出借样本。"
+          },
+          "pros": {
+            "en": [
+              "Preserves diversity farmers are losing",
+              "Supplies breeders with traits"
+            ],
+            "zh": [
+              "保存农民正在失去的多样性",
+              "为育种者提供性状资源"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Seed moved from farmers to state collections",
+              "Collections vulnerable to politics and war"
+            ],
+            "zh": [
+              "种子从农民手中转入国家收藏",
+              "收藏易受政治和战争冲击"
+            ]
+          },
+          "source": {
+            "title": "Institute of Plant Industry (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Institute_of_Plant_Industry"
+          }
+        },
+        {
+          "id": "upov",
+          "year": 1961,
+          "name": {
+            "en": "Plant breeders' rights (UPOV)",
+            "zh": "植物新品种保护（UPOV）"
+          },
+          "where": {
+            "en": "International Union for the Protection of New Varieties of Plants, Paris, 1961; tightened in 1991. Plant and utility patents in the US (1930, 1980s) go further.",
+            "zh": "1961 年巴黎《国际植物新品种保护公约》；1991 年文本更严格。美国的植物专利和实用专利（1930、1980 年代）更进一步。"
+          },
+          "how": {
+            "en": "A breeder of a new, distinct, uniform and stable variety gets exclusive rights to sell its seed for 20-25 years; UPOV 1991 makes farmers' replanting an optional exception.",
+            "zh": "新颖、特异、一致、稳定的新品种的育种者获得 20 至 25 年的种子专有销售权；UPOV 1991 文本把农民自留种仅作为可选例外。"
+          },
+          "pros": {
+            "en": [
+              "Pays for breeding work",
+              "Breeders may still use protected varieties to breed new ones"
+            ],
+            "zh": [
+              "为育种工作提供回报",
+              "育种者仍可利用受保护品种培育新品种"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Restricts saving and swapping seed",
+              "Uniformity rules exclude farmers' varieties",
+              "Trade deals push UPOV 1991 on poorer countries"
+            ],
+            "zh": [
+              "限制留种和换种",
+              "一致性要求把农家品种排除在外",
+              "贸易协定把 UPOV 1991 强加给较穷国家"
+            ]
+          },
+          "source": {
+            "title": "International Union for the Protection of New Varieties of Plants (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/International_Union_for_the_Protection_of_New_Varieties_of_Plants"
+          }
+        },
+        {
+          "id": "seed-savers-exchange",
+          "year": 1975,
+          "name": {
+            "en": "Gardeners' seed exchange network",
+            "zh": "园丁种子交换网络"
+          },
+          "where": {
+            "en": "Seed Savers Exchange, founded 1975 in Missouri (now Iowa) by Diane Ott Whealy and Kent Whealy.",
+            "zh": "种子保存者交换会，1975 年由黛安·奥特·惠利和肯特·惠利在密苏里州创立（现设于艾奥瓦州）。"
+          },
+          "how": {
+            "en": "Members list the heirloom varieties they grow in an annual yearbook and mail seed to each other for a small fee; a central farm backs up the collection.",
+            "zh": "会员在年鉴中登记自己种植的传家品种，以少量费用互寄种子；中央农场为收藏做备份。"
+          },
+          "pros": {
+            "en": [
+              "Keeps rare varieties in living use",
+              "Peer-to-peer, no gatekeeper"
+            ],
+            "zh": [
+              "让稀有品种在活体种植中延续",
+              "点对点，无把关者"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Mostly hobby gardeners, few farmers",
+              "Quality and identity of seed uneven"
+            ],
+            "zh": [
+              "以业余园丁为主，农民很少",
+              "种子质量和品种真实性参差"
+            ]
+          },
+          "source": {
+            "title": "Seed Savers Exchange (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Seed_Savers_Exchange"
+          }
+        },
+        {
+          "id": "community-seed-banks",
+          "year": 1987,
+          "name": {
+            "en": "Community seed banks (Navdanya)",
+            "zh": "社区种子库（Navdanya）"
+          },
+          "where": {
+            "en": "Navdanya, founded by Vandana Shiva in India (1987), now over 100 community seed banks; similar networks in Nepal, Ethiopia and Brazil.",
+            "zh": "范达娜·席娃 1987 年在印度创立 Navdanya，现有一百多个社区种子库；尼泊尔、埃塞俄比亚和巴西也有类似网络。"
+          },
+          "how": {
+            "en": "Farmers borrow seed from a village bank and return a larger quantity after harvest; the bank keeps local varieties in circulation outside the market.",
+            "zh": "农民从村级种子库借种，收获后归还更多数量；种子库让地方品种在市场之外流通。"
+          },
+          "pros": {
+            "en": [
+              "Keeps seed under farmer control",
+              "Recovers after crop failures"
+            ],
+            "zh": [
+              "让种子留在农民手中",
+              "歉收后能迅速恢复"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Depends on NGO funding",
+              "Seeds may not meet official certification rules"
+            ],
+            "zh": [
+              "依赖非政府组织资助",
+              "种子可能不符合官方认证要求"
+            ]
+          },
+          "source": {
+            "title": "Navdanya (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Navdanya"
+          }
+        },
+        {
+          "id": "itpgrfa",
+          "year": 2001,
+          "name": {
+            "en": "Multilateral system for sharing crop genes",
+            "zh": "作物遗传资源多边共享体系"
+          },
+          "where": {
+            "en": "International Treaty on Plant Genetic Resources for Food and Agriculture (FAO, 2001, in force 2004).",
+            "zh": "联合国粮农组织《粮食和农业植物遗传资源国际条约》（2001 年通过，2004 年生效）。"
+          },
+          "how": {
+            "en": "For 64 major crops, member states put their gene-bank seed into a common pool; anyone may get samples under a standard contract, and must pay into a benefit-sharing fund if they patent a product others cannot freely use.",
+            "zh": "对 64 种主要作物，成员国把基因库种子放入共同池；任何人都可按标准合同获取样本，若其产品申请专利并限制他人自由使用，须向惠益分享基金付费。"
+          },
+          "pros": {
+            "en": [
+              "One standard contract instead of bilateral deals",
+              "Recognises farmers' rights"
+            ],
+            "zh": [
+              "以标准合同取代逐个双边谈判",
+              "承认农民权利"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Very little money has flowed back",
+              "Digital sequence data escapes the system"
+            ],
+            "zh": [
+              "回流资金极少",
+              "数字序列信息游离于体系之外"
+            ]
+          },
+          "source": {
+            "title": "International Treaty on Plant Genetic Resources for Food and Agriculture (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/International_Treaty_on_Plant_Genetic_Resources_for_Food_and_Agriculture"
+          }
+        },
+        {
+          "id": "svalbard",
+          "year": 2008,
+          "name": {
+            "en": "Svalbard Global Seed Vault (black-box backup)",
+            "zh": "斯瓦尔巴全球种子库（黑箱备份）"
+          },
+          "where": {
+            "en": "Svalbard, Norway, opened February 2008; first withdrawal by ICARDA in 2015 to rebuild its Syrian collection.",
+            "zh": "挪威斯瓦尔巴，2008 年 2 月启用；2015 年国际干旱地区农业研究中心首次取回种子，用于重建其叙利亚收藏。"
+          },
+          "how": {
+            "en": "Gene banks deposit duplicate seed in sealed boxes; Norway stores them free at -18°C, and only the depositor can open or withdraw its boxes.",
+            "zh": "各基因库把备份种子装入密封箱存放；挪威在零下 18 摄氏度免费保存，只有存放者才能开箱或取回。"
+          },
+          "pros": {
+            "en": [
+              "Backs up collections against war and disaster",
+              "Depositors keep full ownership"
+            ],
+            "zh": [
+              "为收藏抵御战争和灾害提供备份",
+              "存放者保留全部所有权"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Frozen seed does not adapt to changing climates",
+              "Farmers have no access to it"
+            ],
+            "zh": [
+              "冷冻种子无法适应变化的气候",
+              "农民无法使用"
+            ]
+          },
+          "source": {
+            "title": "Svalbard Global Seed Vault (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Svalbard_Global_Seed_Vault"
+          }
+        },
+        {
+          "id": "open-source-seed",
+          "year": 2014,
+          "name": {
+            "en": "Open Source Seed pledge",
+            "zh": "开源种子承诺"
+          },
+          "where": {
+            "en": "Open Source Seed Initiative, University of Wisconsin and partners, 2014; similar licences in Germany (OpenSourceSeeds, 2017) and India.",
+            "zh": "开源种子倡议，威斯康星大学及其伙伴，2014 年；德国（OpenSourceSeeds，2017）和印度也有类似许可。"
+          },
+          "how": {
+            "en": "Seed packets carry a pledge: you may use these seeds freely, but may not restrict others' use of them or their derivatives by patents or licences.",
+            "zh": "种子包装上印有承诺：你可以自由使用这些种子，但不得通过专利或许可限制他人使用这些种子及其衍生品种。"
+          },
+          "pros": {
+            "en": [
+              "Keeps improved varieties in a protected commons",
+              "Lets breeders share without losing to patents"
+            ],
+            "zh": [
+              "让改良品种留在受保护的公地中",
+              "育种者分享成果而不怕被专利占有"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Pledge's legal force untested",
+              "Small share of the seed market"
+            ],
+            "zh": [
+              "承诺的法律效力未经检验",
+              "在种子市场中份额很小"
+            ]
+          },
+          "source": {
+            "title": "Open Source Seed Initiative (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Open_Source_Seed_Initiative"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "First the Seed: The Political Economy of Plant Biotechnology, 1492-2000 (2nd ed.)",
+          "author": "Jack Ralph Kloppenburg",
+          "year": 2004,
+          "kind": "book",
+          "url": "https://archive.org/details/firstseedpolitic0000klop",
+          "note": {
+            "en": "History of how seed moved from farmers' commons to commodity through hybrids, breeders' rights and patents.",
+            "zh": "梳理种子如何经由杂交种、育种者权和专利，从农民公地变为商品。"
+          }
+        },
+        {
+          "title": "Svalbard Global Seed Vault",
+          "author": "Wikipedia",
+          "year": 2026,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Svalbard_Global_Seed_Vault",
+          "note": {
+            "en": "How the black-box deposit rules work and the history of the first withdrawal for Syria.",
+            "zh": "介绍黑箱存放规则的运作方式及首次为叙利亚取种的经过。"
+          }
+        }
+      ],
+      "work_ids": []
+    }
+  ]
+}

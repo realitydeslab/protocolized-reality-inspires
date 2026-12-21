@@ -1,0 +1,4165 @@
+{
+ "sector": "tech",
+ "domains": [
+  {
+   "id": "networking",
+   "sector": "tech",
+   "name": {
+    "en": "Network protocols",
+    "zh": "网络协议"
+   },
+   "problem": {
+    "en": "How to get data between computers owned by different people, over links nobody fully controls.",
+    "zh": "如何让数据在属于不同主人的计算机之间传递，穿过没有任何一方能完全掌控的线路。"
+   },
+   "summary": {
+    "en": "Telephone companies first offered computers reliable virtual circuits (X.25), while the ARPANET moved toward dumb networks and smart end hosts. TCP/IP's end-to-end design beat the committee-built OSI stack because it was free, running and good enough. Routing between independent networks was settled by BGP, a protocol built on trust between operators, and today QUIC moves reliability and encryption into user space on top of UDP.",
+    "zh": "电信公司最早给计算机提供的是可靠的虚电路（X.25），而 ARPANET 走向了“网络简单、终端聪明”的路线。TCP/IP 的端到端设计之所以胜过委员会制定的 OSI 协议栈，是因为它免费、已在运行、而且够用。独立网络之间的路由由 BGP 解决，它建立在运营商彼此信任的基础上；如今 QUIC 又把可靠传输和加密搬到 UDP 之上的用户空间里。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "ncp",
+     "year": 1970,
+     "until": 1983,
+     "name": {
+      "en": "Network Control Program (NCP)",
+      "zh": "网络控制程序（NCP）"
+     },
+     "where": {
+      "en": "ARPANET, United States; specified by the Network Working Group of graduate students.",
+      "zh": "美国 ARPANET，由研究生组成的网络工作组制定。"
+     },
+     "how": {
+      "en": "Hosts talk through a dedicated packet switch (IMP) that guarantees in-order delivery; NCP on each host opens paired simplex connections. The network itself is trusted to be reliable.",
+      "zh": "主机通过专用的分组交换机（IMP）通信，IMP 保证按顺序送达；每台主机上的 NCP 建立成对的单向连接。可靠性由网络本身负责。"
+     },
+     "pros": {
+      "en": [
+       "First working host-to-host protocol on a packet network",
+       "Simple for hosts: the network handles errors"
+      ],
+      "zh": [
+       "第一个在分组网络上实际运行的主机间协议",
+       "主机端简单：差错由网络处理"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Works only inside one network; cannot join different networks",
+       "Every host depends on ARPANET's own hardware"
+      ],
+      "zh": [
+       "只能在单一网络内工作，无法互联不同网络",
+       "每台主机都依赖 ARPANET 自己的硬件"
+      ]
+     },
+     "source": {
+      "title": "Network Control Protocol (ARPANET), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Network_Control_Protocol_(ARPANET)"
+     }
+    },
+    {
+     "id": "tcp-ip",
+     "year": 1974,
+     "name": {
+      "en": "TCP/IP and the end-to-end principle",
+      "zh": "TCP/IP 与端到端原则"
+     },
+     "where": {
+      "en": "Vint Cerf and Bob Kahn's 1974 paper; ARPANET switched over on the 1 January 1983 flag day.",
+      "zh": "Vint Cerf 与 Bob Kahn 1974 年的论文；ARPANET 在 1983 年 1 月 1 日“切换日”全面改用。"
+     },
+     "how": {
+      "en": "IP makes a best-effort attempt to deliver packets across any network via gateways; TCP on the end hosts numbers, acknowledges and retransmits them. The network stays dumb; the ends are smart.",
+      "zh": "IP 通过网关在任何网络上“尽力而为”地投递分组；端主机上的 TCP 负责编号、确认和重传。网络保持简单，智能放在两端。"
+     },
+     "pros": {
+      "en": [
+       "Joins any networks, from radio to satellite",
+       "Anyone can build new applications without permission",
+       "Free specifications, open implementations"
+      ],
+      "zh": [
+       "能互联无线电、卫星等任何网络",
+       "任何人无需许可即可开发新应用",
+       "规范免费，实现开放"
+      ]
+     },
+     "cons": {
+      "en": [
+       "No built-in security, identity or billing",
+       "Address space too small, which led to NAT and IPv6"
+      ],
+      "zh": [
+       "没有内置安全、身份和计费",
+       "地址空间太小，后来催生 NAT 和 IPv6"
+      ]
+     },
+     "source": {
+      "title": "Internet protocol suite, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Internet_protocol_suite"
+     }
+    },
+    {
+     "id": "x25",
+     "year": 1976,
+     "name": {
+      "en": "X.25 virtual circuits",
+      "zh": "X.25 虚电路"
+     },
+     "where": {
+      "en": "CCITT (now ITU-T) recommendation, run by national telecoms such as France's Transpac (behind Minitel).",
+      "zh": "CCITT（今 ITU-T）建议书，由各国电信运营，如法国 Transpac（Minitel 的底层网络）。"
+     },
+     "how": {
+      "en": "The carrier sets up a virtual circuit between two subscribers and guarantees ordered, error-checked delivery hop by hop, billing by volume like a phone call.",
+      "zh": "运营商在两个用户之间建立虚电路，逐跳保证有序、无差错的送达，并像电话一样按流量计费。"
+     },
+     "pros": {
+      "en": [
+       "Reliable over noisy lines",
+       "Clear accounting and billing for carriers",
+       "Worldwide public data networks in the 1980s"
+      ],
+      "zh": [
+       "在噪声大的线路上也可靠",
+       "运营商便于计量收费",
+       "1980 年代形成全球公共数据网"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Intelligence and control sit with the carrier",
+       "Costly per byte; slow to add new services"
+      ],
+      "zh": [
+       "智能和控制权都在运营商手里",
+       "按字节计费昂贵，新业务难以上线"
+      ]
+     },
+     "source": {
+      "title": "X.25, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/X.25"
+     }
+    },
+    {
+     "id": "osi",
+     "year": 1984,
+     "name": {
+      "en": "OSI seven-layer model",
+      "zh": "OSI 七层模型"
+     },
+     "where": {
+      "en": "ISO and CCITT, backed by European governments and many national telecoms (ISO 7498, 1984).",
+      "zh": "ISO 与 CCITT 制定，受欧洲各国政府和电信运营商支持（ISO 7498，1984）。"
+     },
+     "how": {
+      "en": "Committees of national delegations specify every layer in advance and vote on each standard; governments mandate it in procurement (e.g. US GOSIP).",
+      "zh": "由各国代表团组成的委员会事先规定每一层，并对每项标准投票；各国政府在采购中强制采用（如美国 GOSIP）。"
+     },
+     "pros": {
+      "en": [
+       "Clean layered vocabulary still used to teach networking",
+       "Formal international legitimacy"
+      ],
+      "zh": [
+       "清晰的分层术语，至今仍用于教学",
+       "具有正式的国际合法性"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Slow, complex, specified before it was built",
+       "Lost in practice to TCP/IP by the mid-1990s"
+      ],
+      "zh": [
+       "缓慢复杂，先写规范后造系统",
+       "到 1990 年代中期在实践中输给 TCP/IP"
+      ]
+     },
+     "source": {
+      "title": "OSI model, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/OSI_model"
+     }
+    },
+    {
+     "id": "bgp",
+     "year": 1989,
+     "name": {
+      "en": "BGP inter-domain routing",
+      "zh": "BGP 域间路由"
+     },
+     "where": {
+      "en": "IETF RFC 1105 (1989); run by every internet service provider and large network.",
+      "zh": "IETF RFC 1105（1989）；所有互联网服务商和大型网络都在运行。"
+     },
+     "how": {
+      "en": "Each autonomous network announces which address blocks it can reach and chooses routes by its own business policy; neighbours mostly believe what they are told.",
+      "zh": "每个自治网络宣告自己能到达哪些地址段，并按自身商业策略选路；邻居基本上相信对方的宣告。"
+     },
+     "pros": {
+      "en": [
+       "No central authority: networks peer by bilateral agreement",
+       "Scales to the whole internet's ~75,000 networks"
+      ],
+      "zh": [
+       "没有中央权威：网络之间按双边协议互联",
+       "可扩展到全网约 7.5 万个网络"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Trust-based: one bad announcement can hijack or black-hole traffic",
+       "Security fixes (RPKI) adopted slowly"
+      ],
+      "zh": [
+       "靠信任运行：一条错误宣告就能劫持或吞掉流量",
+       "安全补丁（RPKI）推广缓慢"
+      ]
+     },
+     "source": {
+      "title": "Border Gateway Protocol, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Border_Gateway_Protocol"
+     }
+    },
+    {
+     "id": "ipv6",
+     "year": 1998,
+     "name": {
+      "en": "IPv6",
+      "zh": "IPv6 协议"
+     },
+     "where": {
+      "en": "IETF RFC 2460 (1998), updated as RFC 8200 (2017); rolled out by mobile carriers and large platforms.",
+      "zh": "IETF RFC 2460（1998），2017 年更新为 RFC 8200；由移动运营商和大平台推动部署。"
+     },
+     "how": {
+      "en": "Replaces 32-bit with 128-bit addresses so every device can have a global address again; runs side by side with IPv4 (dual stack) during a long transition.",
+      "zh": "把 32 位地址换成 128 位，让每台设备重新拥有全球地址；在漫长过渡期内与 IPv4 并行（双栈）。"
+     },
+     "pros": {
+      "en": [
+       "Practically unlimited addresses",
+       "Restores end-to-end reachability without NAT"
+      ],
+      "zh": [
+       "地址几乎无限",
+       "无需 NAT 即可恢复端到端可达"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Not backward compatible, so adoption took decades",
+       "Two stacks to run and secure at once"
+      ],
+      "zh": [
+       "不向后兼容，普及花了几十年",
+       "要同时运行和保护两套协议栈"
+      ]
+     },
+     "source": {
+      "title": "IPv6, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPv6"
+     }
+    },
+    {
+     "id": "quic",
+     "year": 2021,
+     "name": {
+      "en": "QUIC and HTTP/3",
+      "zh": "QUIC 与 HTTP/3"
+     },
+     "where": {
+      "en": "Designed at Google from 2012; standardised by the IETF as RFC 9000 in May 2021.",
+      "zh": "2012 年起由 Google 设计；2021 年 5 月由 IETF 发布为 RFC 9000。"
+     },
+     "how": {
+      "en": "Runs over UDP in user space, combining transport and TLS 1.3 encryption in one handshake, with independent streams so one lost packet does not stall the others.",
+      "zh": "在用户空间基于 UDP 运行，把传输与 TLS 1.3 加密合并为一次握手，并使用相互独立的流，丢一个包不会卡住其他流。"
+     },
+     "pros": {
+      "en": [
+       "Faster connection set-up and fewer stalls",
+       "Always encrypted; middleboxes cannot ossify it",
+       "Apps can update it without OS upgrades"
+      ],
+      "zh": [
+       "连接建立更快，卡顿更少",
+       "始终加密，中间设备无法将其固化",
+       "应用无需升级操作系统就能更新"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Harder for network operators to observe and debug",
+       "Concentrates protocol evolution in a few big browser and CDN vendors"
+      ],
+      "zh": [
+       "网络运营者更难观测和排障",
+       "协议演进集中到少数浏览器和 CDN 巨头手中"
+      ]
+     },
+     "source": {
+      "title": "RFC 9000: QUIC, IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc9000"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "Protocol: How Control Exists after Decentralization",
+     "author": "Alexander R. Galloway",
+     "year": 2004,
+     "kind": "book",
+     "url": "https://web.archive.org/web/20261009201443/https://mitpress.mit.edu/9780262572330/protocol/",
+     "note": {
+      "en": "Reads TCP/IP and DNS as a new form of control: distributed, technical and voluntary.",
+      "zh": "把 TCP/IP 与 DNS 解读为一种新的控制形式：分布式、技术性、自愿服从。"
+     }
+    },
+    {
+     "title": "OSI: The Internet That Wasn't",
+     "author": "Andrew L. Russell",
+     "year": 2013,
+     "kind": "article",
+     "url": "https://spectrum.ieee.org/osi-the-internet-that-wasnt",
+     "note": {
+      "en": "How the committee-built OSI stack lost to TCP/IP, and what that says about standards politics.",
+      "zh": "委员会打造的 OSI 为何输给 TCP/IP，以及这背后的标准政治。"
+     }
+    },
+    {
+     "title": "Brief History of the Internet",
+     "author": "Barry M. Leiner, Vinton G. Cerf, David D. Clark et al.",
+     "year": 1997,
+     "kind": "article",
+     "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/",
+     "note": {
+      "en": "The designers' own account of packet switching, NCP, TCP/IP and the open architecture idea.",
+      "zh": "设计者亲述分组交换、NCP、TCP/IP 与开放架构思想的由来。"
+     }
+    },
+    {
+     "title": "End-to-End Arguments in System Design",
+     "author": "J. H. Saltzer, D. P. Reed, D. D. Clark",
+     "year": 1984,
+     "kind": "paper",
+     "url": "https://web.mit.edu/Saltzer/www/publications/endtoend/endtoend.pdf",
+     "note": {
+      "en": "The classic argument for keeping the network simple and putting functions at the ends.",
+      "zh": "主张网络保持简单、功能放在两端的经典论文。"
+     }
+    }
+   ],
+   "work_ids": [
+    "alexander-galloway--protocol"
+   ]
+  },
+  {
+   "id": "email",
+   "sector": "tech",
+   "name": {
+    "en": "Email & spam",
+    "zh": "电子邮件与垃圾邮件"
+   },
+   "problem": {
+    "en": "How to let anyone send a message to anyone, while keeping inboxes usable when sending is almost free.",
+    "zh": "如何让任何人都能给任何人发信，同时在发信几乎零成本的情况下让收件箱还能用。"
+   },
+   "summary": {
+    "en": "Email was designed for a small trusted community: any server could relay mail and claim any sender. Once spam became an industry, defence came in layers: shared blocklists, statistical filters, laws on consent, and finally cryptographic sender authentication (SPF, DKIM, DMARC). In 2024 the largest mailbox providers made authentication mandatory for bulk senders, turning a voluntary standard into a gate kept by a few firms.",
+    "zh": "电子邮件原本为一个彼此信任的小圈子设计：任何服务器都能转发邮件，发件人可以随便填。垃圾邮件成为一门生意后，防御一层层叠加：共享黑名单、统计过滤、关于用户同意的法律，最后是密码学的发件人认证（SPF、DKIM、DMARC）。2024 年最大的几家邮箱服务商对群发者强制要求认证，自愿标准变成了少数公司把守的关口。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "arpanet-mail",
+     "year": 1971,
+     "name": {
+      "en": "Networked mail with user@host",
+      "zh": "user@host 网络邮件"
+     },
+     "where": {
+      "en": "Ray Tomlinson at BBN, on the ARPANET.",
+      "zh": "BBN 的 Ray Tomlinson，在 ARPANET 上。"
+     },
+     "how": {
+      "en": "A message is copied into a file on the recipient's host, addressed as user@host; anyone on the network may write to anyone, with no check on who the sender is.",
+      "zh": "邮件被复制到收件人主机上的文件里，地址写作 user@host；网络上任何人都可以给任何人写信，不核验发件人身份。"
+     },
+     "pros": {
+      "en": [
+       "Open addressing: no permission needed to write to someone",
+       "Became the ARPANET's most used application"
+      ],
+      "zh": [
+       "开放寻址：给任何人写信都不需许可",
+       "成为 ARPANET 上使用最多的应用"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Assumes every user is trustworthy",
+       "No notion of consent or sender identity"
+      ],
+      "zh": [
+       "假设所有用户都值得信任",
+       "没有“同意”和发件人身份的概念"
+      ]
+     },
+     "source": {
+      "title": "Ray Tomlinson, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ray_Tomlinson"
+     }
+    },
+    {
+     "id": "smtp",
+     "year": 1982,
+     "name": {
+      "en": "SMTP open relay",
+      "zh": "SMTP 开放中继"
+     },
+     "where": {
+      "en": "Jon Postel, RFC 821 (1982).",
+      "zh": "Jon Postel 编写的 RFC 821（1982）。"
+     },
+     "how": {
+      "en": "Servers hand mail to each other in a simple text dialogue (HELO, MAIL FROM, RCPT TO, DATA); any server will relay mail for anyone, and the sender's address is taken on trust.",
+      "zh": "服务器之间用简单的文本对话（HELO、MAIL FROM、RCPT TO、DATA）传递邮件；任何服务器都愿意替任何人转发，发件地址全凭信任。"
+     },
+     "pros": {
+      "en": [
+       "Federated: any organisation can run its own mail server",
+       "Simple enough to implement and debug by hand"
+      ],
+      "zh": [
+       "联邦式：任何组织都能自建邮件服务器",
+       "简单到可以手工实现和调试"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Trivially spoofed and abused for spam",
+       "Open relays later had to be shut down en masse"
+      ],
+      "zh": [
+       "极易伪造，被大量用来发垃圾邮件",
+       "开放中继后来不得不大规模关闭"
+      ]
+     },
+     "source": {
+      "title": "RFC 821: Simple Mail Transfer Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc821"
+     }
+    },
+    {
+     "id": "dnsbl",
+     "year": 1997,
+     "name": {
+      "en": "Shared blocklists (DNSBL)",
+      "zh": "共享黑名单（DNSBL）"
+     },
+     "where": {
+      "en": "Paul Vixie's MAPS Realtime Blackhole List, 1997; later Spamhaus and others.",
+      "zh": "Paul Vixie 的 MAPS 实时黑洞列表（1997），后有 Spamhaus 等。"
+     },
+     "how": {
+      "en": "A volunteer or private list of IP addresses known to send spam is published through DNS; receiving servers look up each connecting IP and refuse listed ones.",
+      "zh": "由志愿者或私人维护的垃圾邮件来源 IP 名单通过 DNS 发布；收信服务器查询每个连入的 IP，拒收名单上的。"
+     },
+     "pros": {
+      "en": [
+       "Cheap, fast, shared across thousands of servers",
+       "Pressured ISPs to close open relays"
+      ],
+      "zh": [
+       "便宜、快速，可供成千上万台服务器共享",
+       "迫使服务商关闭开放中继"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Private lists act as unaccountable judges",
+       "Innocent neighbours on shared IPs get blocked"
+      ],
+      "zh": [
+       "私人名单成了不受问责的裁判",
+       "共用 IP 的无辜邻居也会被封"
+      ]
+     },
+     "source": {
+      "title": "Domain Name System blocklist, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Domain_Name_System_blocklist"
+     }
+    },
+    {
+     "id": "bayesian",
+     "year": 2002,
+     "name": {
+      "en": "Bayesian content filtering",
+      "zh": "贝叶斯内容过滤"
+     },
+     "where": {
+      "en": "Paul Graham's essay \"A Plan for Spam\" (2002), built into Thunderbird, SpamAssassin and later webmail.",
+      "zh": "Paul Graham 的文章《A Plan for Spam》（2002），后被 Thunderbird、SpamAssassin 和网页邮箱采用。"
+     },
+     "how": {
+      "en": "Each user's filter learns word probabilities from mail they mark as spam or not, and scores new mail; later versions pool signals across millions of users.",
+      "zh": "每个用户的过滤器从其标记为垃圾或正常的邮件中学习词频概率，为新邮件打分；后来的版本汇总数百万用户的信号。"
+     },
+     "pros": {
+      "en": [
+       "Adapts to each user and to new spam",
+       "Very high accuracy at scale"
+      ],
+      "zh": [
+       "能适应每个用户和新型垃圾邮件",
+       "大规模时准确率很高"
+      ]
+     },
+     "cons": {
+      "en": [
+       "False positives silently lose legitimate mail",
+       "Favours big providers with the most data"
+      ],
+      "zh": [
+       "误判会悄无声息地吞掉正常邮件",
+       "数据最多的大服务商占优"
+      ]
+     },
+     "source": {
+      "title": "A Plan for Spam, Paul Graham",
+      "url": "https://paulgraham.com/spam.html"
+     }
+    },
+    {
+     "id": "consent-laws",
+     "year": 2002,
+     "name": {
+      "en": "Consent laws: opt-in and opt-out",
+      "zh": "同意规则立法：选择加入与选择退出"
+     },
+     "where": {
+      "en": "EU ePrivacy Directive (2002, opt-in); US CAN-SPAM Act (2003, opt-out).",
+      "zh": "欧盟《电子隐私指令》（2002，选择加入）；美国 CAN-SPAM 法案（2003，选择退出）。"
+     },
+     "how": {
+      "en": "The EU requires prior consent for marketing email; the US allows unsolicited mail if it carries a real sender, an honest subject and a working unsubscribe link.",
+      "zh": "欧盟要求营销邮件事先取得同意；美国允许未经请求的邮件，但须有真实发件人、诚实标题和有效的退订链接。"
+     },
+     "pros": {
+      "en": [
+       "Gives recipients legal rights and a way out",
+       "Makes legitimate senders follow clear rules"
+      ],
+      "zh": [
+       "赋予收件人法律权利和退出途径",
+       "让正规发件人遵守明确规则"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Hard to enforce across borders",
+       "Opt-out lets the first message through"
+      ],
+      "zh": [
+       "跨境执法困难",
+       "选择退出模式下第一封总能发出来"
+      ]
+     },
+     "source": {
+      "title": "Privacy and Electronic Communications Directive 2002, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Privacy_and_Electronic_Communications_Directive_2002"
+     }
+    },
+    {
+     "id": "spf-dkim-dmarc",
+     "year": 2006,
+     "name": {
+      "en": "SPF, DKIM and DMARC",
+      "zh": "SPF、DKIM 与 DMARC"
+     },
+     "where": {
+      "en": "IETF: SPF (RFC 4408, 2006), DKIM (RFC 4871, 2007), DMARC (RFC 7489, 2015).",
+      "zh": "IETF 标准：SPF（RFC 4408，2006）、DKIM（RFC 4871，2007）、DMARC（RFC 7489，2015）。"
+     },
+     "how": {
+      "en": "A domain publishes in DNS which servers may send for it (SPF) and a public key that signs its mail (DKIM); DMARC tells receivers what to do when both fail and where to send reports.",
+      "zh": "域名在 DNS 中公布哪些服务器可以代其发信（SPF）以及用于签名邮件的公钥（DKIM）；DMARC 告诉收件方两者都不通过时怎么处理，并把报告发往何处。"
+     },
+     "pros": {
+      "en": [
+       "Makes spoofing a brand's domain much harder",
+       "Builds on DNS, with no central registry"
+      ],
+      "zh": [
+       "大大增加冒用品牌域名的难度",
+       "建在 DNS 之上，无需中央登记"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Complex to configure; breaks mailing lists and forwarding",
+       "Proves domain, not honesty: spammers authenticate too"
+      ],
+      "zh": [
+       "配置复杂，会破坏邮件列表和转发",
+       "只证明域名，不证明诚实：垃圾邮件发送者也会认证"
+      ]
+     },
+     "source": {
+      "title": "Email authentication, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Email_authentication"
+     }
+    },
+    {
+     "id": "bulk-sender-rules",
+     "year": 2024,
+     "name": {
+      "en": "Mailbox-provider sender requirements",
+      "zh": "邮箱服务商的群发者规则"
+     },
+     "where": {
+      "en": "Gmail and Yahoo, from February 2024; Microsoft Outlook followed in 2025.",
+      "zh": "Gmail 与 Yahoo 自 2024 年 2 月起执行；微软 Outlook 于 2025 年跟进。"
+     },
+     "how": {
+      "en": "Anyone sending about 5,000+ messages a day to these inboxes must pass SPF, DKIM and DMARC, offer one-click unsubscribe, and keep spam complaints under 0.3%, or mail is rejected.",
+      "zh": "每天向这些邮箱发送约 5000 封以上邮件的发件人，必须通过 SPF、DKIM 和 DMARC，提供一键退订，并把投诉率控制在 0.3% 以下，否则邮件被拒收。"
+     },
+     "pros": {
+      "en": [
+       "Finally made authentication universal",
+       "Unsubscribing becomes one click"
+      ],
+      "zh": [
+       "终于让发件认证普及",
+       "退订变成一键完成"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Rules set privately by a few firms, not a standards body",
+       "Raises the bar for small and self-hosted senders"
+      ],
+      "zh": [
+       "规则由少数公司私下制定，而非标准组织",
+       "提高了小型和自建邮件服务器的门槛"
+      ]
+     },
+     "source": {
+      "title": "New Gmail protections for a safer, less spammy inbox, Google",
+      "url": "https://blog.google/products/gmail/gmail-security-authentication-spam-protection/"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "Spam: A Shadow History of the Internet",
+     "author": "Finn Brunton",
+     "year": 2013,
+     "kind": "book",
+     "url": "https://en.wikipedia.org/wiki/Finn_Brunton",
+     "note": {
+      "en": "History of spam and anti-spam as a fight over who gets to use shared attention.",
+      "zh": "把垃圾邮件与反垃圾邮件史写成一场关于共享注意力归属的斗争。"
+     }
+    },
+    {
+     "title": "A Plan for Spam",
+     "author": "Paul Graham",
+     "year": 2002,
+     "kind": "essay",
+     "url": "https://paulgraham.com/spam.html",
+     "note": {
+      "en": "The essay that launched statistical spam filtering.",
+      "zh": "开启统计式垃圾邮件过滤的那篇文章。"
+     }
+    },
+    {
+     "title": "Email authentication",
+     "author": "Wikipedia",
+     "year": 2024,
+     "kind": "article",
+     "url": "https://en.wikipedia.org/wiki/Email_authentication",
+     "note": {
+      "en": "Compares SPF, DKIM, DMARC, ARC and BIMI and how they fit together.",
+      "zh": "比较 SPF、DKIM、DMARC、ARC 和 BIMI 及其如何配合。"
+     }
+    }
+   ],
+   "work_ids": [
+    "jonah-brucker-cohen--bumplist"
+   ]
+  },
+  {
+   "id": "authentication",
+   "sector": "tech",
+   "name": {
+    "en": "Passwords & login",
+    "zh": "密码与登录认证"
+   },
+   "problem": {
+    "en": "How a system decides that the person at the keyboard is who they claim to be, without making login unbearable.",
+    "zh": "系统如何确认键盘前的人就是其所声称的人，又不让登录变得难以忍受。"
+   },
+   "summary": {
+    "en": "Shared computers introduced the password, and hashing made stolen password files less useful. Because people reuse and leak secrets, a second factor was added: hardware tokens, then SMS codes, then app-generated codes. Federated login let a few large providers vouch for users, and passkeys now replace the shared secret with a device-held key pair that cannot be phished.",
+    "zh": "分时共享计算机带来了密码，哈希处理让被盗的密码文件不那么有用。由于人们会重复使用和泄露密码，又加上了第二因素：硬件令牌、短信验证码、再到应用生成的动态码。联合登录让少数大型服务商为用户担保，如今通行密钥（passkey）用设备上保存的密钥对取代共享秘密，无法被钓鱼。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "password",
+     "year": 1961,
+     "name": {
+      "en": "Shared-secret password",
+      "zh": "共享秘密密码"
+     },
+     "where": {
+      "en": "MIT's Compatible Time-Sharing System (CTSS), Fernando Corbató's group.",
+      "zh": "麻省理工学院兼容分时系统（CTSS），Fernando Corbató 团队。"
+     },
+     "how": {
+      "en": "Each user picks a secret word stored by the system; whoever types the matching word gets the account.",
+      "zh": "每个用户选一个秘密词由系统保存；谁输入匹配的词，谁就能进入账户。"
+     },
+     "pros": {
+      "en": [
+       "Needs no hardware, works anywhere",
+       "Easy to understand and to reset"
+      ],
+      "zh": [
+       "无需硬件，随处可用",
+       "容易理解，容易重置"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Guessable, reused and phished",
+       "Early systems stored them in plain text (CTSS leaked its file in 1966)"
+      ],
+      "zh": [
+       "容易被猜中、被重复使用、被钓鱼",
+       "早期系统明文存储（CTSS 在 1966 年泄露了密码文件）"
+      ]
+     },
+     "source": {
+      "title": "Password: History, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Password#History"
+     }
+    },
+    {
+     "id": "hashed-passwords",
+     "year": 1979,
+     "name": {
+      "en": "Salted, hashed password storage",
+      "zh": "加盐哈希存储密码"
+     },
+     "where": {
+      "en": "Unix, described by Robert Morris and Ken Thompson in \"Password Security: A Case History\" (1979).",
+      "zh": "Unix 系统，Robert Morris 与 Ken Thompson 在《Password Security: A Case History》（1979）中阐述。"
+     },
+     "how": {
+      "en": "The system keeps only a one-way hash of each password plus a random salt; at login it hashes what you type and compares.",
+      "zh": "系统只保存每个密码加随机盐后的单向哈希；登录时把输入内容哈希后比对。"
+     },
+     "pros": {
+      "en": [
+       "A stolen file does not directly reveal passwords",
+       "Salt stops one precomputed table cracking everyone"
+      ],
+      "zh": [
+       "文件被盗也不会直接暴露密码",
+       "加盐让一张预计算表无法破解所有人"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Weak passwords still fall to offline guessing",
+       "Many services long ignored the practice"
+      ],
+      "zh": [
+       "弱密码仍会被离线暴力猜解",
+       "许多服务长期没有采用"
+      ]
+     },
+     "source": {
+      "title": "Password Security: A Case History (Morris & Thompson, 1979)",
+      "url": "https://rist.tech.cornell.edu/6431papers/MorrisThompson1979.pdf"
+     }
+    },
+    {
+     "id": "hardware-token",
+     "year": 1987,
+     "year_label": "late 1980s",
+     "name": {
+      "en": "Hardware one-time-password tokens",
+      "zh": "硬件动态口令令牌"
+     },
+     "where": {
+      "en": "Security Dynamics' SecurID (later RSA SecurID), used by banks, firms and governments.",
+      "zh": "Security Dynamics 公司的 SecurID（后称 RSA SecurID），用于银行、企业和政府。"
+     },
+     "how": {
+      "en": "A key-fob shows a code that changes every minute from a secret seed; login needs the password plus the current code.",
+      "zh": "钥匙扣式设备根据内置种子每分钟显示一个新号码；登录需要密码加当前号码。"
+     },
+     "pros": {
+      "en": [
+       "Stolen passwords alone are no longer enough",
+       "Clear physical possession factor"
+      ],
+      "zh": [
+       "光偷到密码已经不够",
+       "明确的“持有物”因素"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Costly to issue and replace",
+       "Central seed database is a target (RSA breach, 2011)"
+      ],
+      "zh": [
+       "发放与更换成本高",
+       "中央种子数据库成为攻击目标（2011 年 RSA 遭入侵）"
+      ]
+     },
+     "source": {
+      "title": "RSA SecurID, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/RSA_SecurID"
+     }
+    },
+    {
+     "id": "kerberos",
+     "year": 1988,
+     "name": {
+      "en": "Kerberos tickets and single sign-on",
+      "zh": "Kerberos 票据与单点登录"
+     },
+     "where": {
+      "en": "MIT Project Athena; later the basis of Windows domain login.",
+      "zh": "麻省理工学院 Athena 项目；后来成为 Windows 域登录的基础。"
+     },
+     "how": {
+      "en": "A trusted central server checks your password once and issues time-limited tickets that you present to other services, so the password never crosses the network.",
+      "zh": "一台受信任的中央服务器只核对一次密码，然后签发有时限的票据，你凭票据访问其他服务，密码不在网络上传输。"
+     },
+     "pros": {
+      "en": [
+       "One login for a whole organisation",
+       "Passwords never travel to each service"
+      ],
+      "zh": [
+       "整个组织一次登录",
+       "密码不必发给各个服务"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Central server is a single point of failure",
+       "Needs synchronised clocks and an admin domain"
+      ],
+      "zh": [
+       "中央服务器是单点故障",
+       "需要时钟同步和统一管理域"
+      ]
+     },
+     "source": {
+      "title": "Kerberos (protocol), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kerberos_(protocol)"
+     }
+    },
+    {
+     "id": "federated-login",
+     "year": 2007,
+     "name": {
+      "en": "Federated \"Sign in with\" (OpenID, OAuth)",
+      "zh": "联合登录“使用某某账号登录”（OpenID、OAuth）"
+     },
+     "where": {
+      "en": "OpenID (2005) and OAuth (2007); today mostly Google, Apple, Facebook, WeChat and Alipay accounts.",
+      "zh": "OpenID（2005）与 OAuth（2007）；如今主要是 Google、Apple、Facebook、微信和支付宝账号。"
+     },
+     "how": {
+      "en": "A site redirects you to an identity provider you already trust; it confirms who you are and hands back a token with the data you agreed to share.",
+      "zh": "网站把你跳转到你已经信任的身份提供方；对方确认身份，并交回一个包含你同意共享数据的令牌。"
+     },
+     "pros": {
+      "en": [
+       "Fewer passwords for users",
+       "Small sites outsource security to experts"
+      ],
+      "zh": [
+       "用户少记很多密码",
+       "小网站把安全外包给专业方"
+      ]
+     },
+     "cons": {
+      "en": [
+       "A few platforms see and can cut off your logins",
+       "Losing the main account locks you out everywhere"
+      ],
+      "zh": [
+       "少数平台能看到并切断你的登录",
+       "主账号一丢，处处进不去"
+      ]
+     },
+     "source": {
+      "title": "OAuth, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/OAuth"
+     }
+    },
+    {
+     "id": "sms-otp",
+     "year": 2010,
+     "year_label": "2000s-2010s",
+     "name": {
+      "en": "SMS codes and authenticator apps",
+      "zh": "短信验证码与身份验证器应用"
+     },
+     "where": {
+      "en": "Banks and web services from the 2000s; India's Aadhaar OTP; in China phone number plus SMS code is the default login. TOTP standardised as RFC 6238 (2011).",
+      "zh": "2000 年代起银行与网站普及；印度 Aadhaar 使用 OTP；在中国，手机号加短信验证码是默认登录方式。TOTP 于 2011 年成为 RFC 6238。"
+     },
+     "how": {
+      "en": "After (or instead of) the password, the service sends a one-time code by text or the user reads one from an app that computes it from a shared secret and the time.",
+      "zh": "在密码之后（或代替密码），服务通过短信发送一次性验证码，或由用户从应用里读取根据共享密钥和时间算出的验证码。"
+     },
+     "pros": {
+      "en": [
+       "Uses the phone people already carry",
+       "Big cut in account takeovers"
+      ],
+      "zh": [
+       "利用人人随身的手机",
+       "大幅减少账号被盗"
+      ]
+     },
+     "cons": {
+      "en": [
+       "SIM-swap and phishing can steal codes",
+       "Ties identity to a phone number and a carrier"
+      ],
+      "zh": [
+       "SIM 卡劫持和钓鱼都能窃取验证码",
+       "把身份绑定在手机号和运营商上"
+      ]
+     },
+     "source": {
+      "title": "Time-based one-time password, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Time-based_one-time_password"
+     }
+    },
+    {
+     "id": "security-keys",
+     "year": 2014,
+     "name": {
+      "en": "FIDO U2F security keys",
+      "zh": "FIDO U2F 安全密钥"
+     },
+     "where": {
+      "en": "FIDO Alliance, from Google and Yubico's work; Google required them for all employees.",
+      "zh": "FIDO 联盟，源自 Google 与 Yubico 的合作；Google 要求全体员工使用。"
+     },
+     "how": {
+      "en": "A USB or NFC key holds a private key per website and signs a challenge that includes the site's real address, so a fake site gets a useless answer.",
+      "zh": "USB 或 NFC 密钥为每个网站保存一把私钥，对包含网站真实地址的挑战签名，假网站拿到的回答毫无用处。"
+     },
+     "pros": {
+      "en": [
+       "Phishing-resistant by design",
+       "No shared secret on the server to steal"
+      ],
+      "zh": [
+       "从设计上防钓鱼",
+       "服务器上没有可偷的共享秘密"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Extra device to buy, carry and lose",
+       "Recovery after loss is clumsy"
+      ],
+      "zh": [
+       "要额外购买、携带，还可能丢失",
+       "丢失后的恢复流程笨拙"
+      ]
+     },
+     "source": {
+      "title": "Universal 2nd Factor, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Universal_2nd_Factor"
+     }
+    },
+    {
+     "id": "passkeys",
+     "year": 2022,
+     "name": {
+      "en": "Passkeys",
+      "zh": "通行密钥（passkey）"
+     },
+     "where": {
+      "en": "FIDO Alliance with Apple, Google and Microsoft, announced May 2022; built on WebAuthn.",
+      "zh": "FIDO 联盟携手 Apple、Google、微软，2022 年 5 月宣布；基于 WebAuthn。"
+     },
+     "how": {
+      "en": "The phone or computer creates a key pair per site, unlocked by fingerprint, face or PIN; private keys sync through the platform's cloud keychain. No password exists.",
+      "zh": "手机或电脑为每个网站生成密钥对，用指纹、面容或 PIN 解锁；私钥通过平台的云端钥匙串同步。根本没有密码。"
+     },
+     "pros": {
+      "en": [
+       "Unphishable and nothing to remember",
+       "Faster login than password plus code"
+      ],
+      "zh": [
+       "无法被钓鱼，也无需记忆",
+       "比密码加验证码登录更快"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Ties identity to Apple, Google or Microsoft ecosystems",
+       "Moving between ecosystems is still awkward"
+      ],
+      "zh": [
+       "身份被绑在 Apple、Google 或微软的生态里",
+       "跨生态迁移仍然别扭"
+      ]
+     },
+     "source": {
+      "title": "Passkeys, FIDO Alliance",
+      "url": "https://fidoalliance.org/passkeys/"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "The Quest to Replace Passwords",
+     "author": "Joseph Bonneau, Cormac Herley, Paul C. van Oorschot, Frank Stajano",
+     "year": 2012,
+     "kind": "paper",
+     "url": "https://www.cl.cam.ac.uk/~fms27/papers/2012-BonneauHerOorSta-password--oakland.pdf",
+     "note": {
+      "en": "Scores 35 login schemes on 25 usability, deployability and security criteria.",
+      "zh": "按 25 项可用性、可部署性和安全性指标评估 35 种登录方案。"
+     }
+    },
+    {
+     "title": "Password Security: A Case History",
+     "author": "Robert Morris, Ken Thompson",
+     "year": 1979,
+     "kind": "paper",
+     "url": "https://rist.tech.cornell.edu/6431papers/MorrisThompson1979.pdf",
+     "note": {
+      "en": "How Unix learned to hash and salt passwords, with early data on weak choices.",
+      "zh": "Unix 如何学会对密码加盐哈希，并附有关于弱密码的早期数据。"
+     }
+    },
+    {
+     "title": "Passkeys",
+     "author": "FIDO Alliance",
+     "year": 2022,
+     "kind": "article",
+     "url": "https://fidoalliance.org/passkeys/",
+     "note": {
+      "en": "Official explainer of how passkeys work and which platforms support them.",
+      "zh": "官方说明：通行密钥如何运作、哪些平台支持。"
+     }
+    }
+   ],
+   "work_ids": []
+  },
+  {
+   "id": "content-moderation",
+   "sector": "tech",
+   "name": {
+    "en": "Content moderation",
+    "zh": "内容审核"
+   },
+   "problem": {
+    "en": "How a shared online space decides which posts stay, which go and who decides, at a scale no single editor can read.",
+    "zh": "一个共享的网络空间如何决定哪些帖子保留、哪些删除、由谁决定，而规模大到没有任何编辑读得过来。"
+   },
+   "summary": {
+    "en": "Early forums relied on a volunteer moderator per group. Platforms then built private trust-and-safety bureaucracies, with rulebooks, user flags and outsourced reviewers, shielded by intermediary-liability law. Governments answered with deadlines and duties (NetzDG, China's real-name rules, the EU DSA), platforms experimented with courts (Oversight Board) and crowds (Community Notes), and Bluesky split moderation into stackable services users choose.",
+    "zh": "早期论坛依靠每个讨论组的志愿版主。后来平台建立起私人的“信任与安全”科层，有规则手册、用户举报和外包审核员，并受中介责任法保护。政府以删除时限和法定义务回应（德国 NetzDG、中国实名制规则、欧盟 DSA），平台则尝试“法院”（监督委员会）和“群众”（社区笔记），Bluesky 更把审核拆成用户可自行叠加选择的服务。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "usenet-moderator",
+     "year": 1984,
+     "year_label": "1980s",
+     "name": {
+      "en": "Moderated newsgroups",
+      "zh": "有版主的新闻组"
+     },
+     "where": {
+      "en": "Usenet, from the early 1980s; also BBS sysops and mailing-list owners.",
+      "zh": "Usenet，始于 1980 年代初；BBS 站长和邮件列表管理员也类似。"
+     },
+     "how": {
+      "en": "Posts to a moderated group go first to one volunteer moderator, who approves or rejects each; unmoderated groups take everything, and users filter with kill files.",
+      "zh": "发到有版主新闻组的帖子先送到一位志愿版主手里逐条批准或拒绝；无版主的组照单全收，用户用“屏蔽文件”自行过滤。"
+     },
+     "pros": {
+      "en": [
+       "Communities set their own norms",
+       "Users can pick moderated or open groups"
+      ],
+      "zh": [
+       "社群自定规范",
+       "用户可在有版主和开放组之间选择"
+      ]
+     },
+     "cons": {
+      "en": [
+       "One person's bottleneck and bias",
+       "Does not scale; open groups drowned in spam"
+      ],
+      "zh": [
+       "一个人既是瓶颈也有偏见",
+       "无法扩展；开放组被垃圾信息淹没"
+      ]
+     },
+     "source": {
+      "title": "Usenet newsgroup: Moderated newsgroups, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Usenet_newsgroup#Moderated_newsgroups"
+     }
+    },
+    {
+     "id": "intermediary-immunity",
+     "year": 1996,
+     "name": {
+      "en": "Intermediary immunity with platform rules",
+      "zh": "中介豁免加平台规则"
+     },
+     "where": {
+      "en": "US Communications Decency Act Section 230 (1996); EU e-Commerce Directive notice-and-takedown (2000).",
+      "zh": "美国《通信规范法》第 230 条（1996）；欧盟《电子商务指令》通知删除机制（2000）。"
+     },
+     "how": {
+      "en": "Platforms are not liable as publishers for users' posts and may remove content in good faith; they write private community guidelines and act on user flags.",
+      "zh": "平台不因用户帖子承担出版者责任，并可善意删除内容；它们自行撰写社区准则，根据用户举报处理。"
+     },
+     "pros": {
+      "en": [
+       "Let user-generated platforms grow at all",
+       "Platforms can moderate without being sued for it"
+      ],
+      "zh": [
+       "让用户生成内容的平台得以成长",
+       "平台审核内容不会因此被起诉"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Rules are private, opaque and change at will",
+       "Little recourse for wrongly removed users"
+      ],
+      "zh": [
+       "规则私有、不透明、可随意更改",
+       "被误删的用户几乎无处申诉"
+      ]
+     },
+     "source": {
+      "title": "Section 230, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Section_230"
+     }
+    },
+    {
+     "id": "commercial-moderation",
+     "year": 2005,
+     "year_label": "mid-2000s",
+     "name": {
+      "en": "Industrial trust & safety",
+      "zh": "工业化的信任与安全审核"
+     },
+     "where": {
+      "en": "YouTube, Facebook and others from the mid-2000s; tens of thousands of contractors in the Philippines, India, Kenya and elsewhere.",
+      "zh": "YouTube、Facebook 等自 2000 年代中期起；在菲律宾、印度、肯尼亚等地雇用数以万计的外包审核员。"
+     },
+     "how": {
+      "en": "Machine classifiers and user reports queue posts; paid reviewers apply detailed internal policy within seconds; appeals go to another reviewer.",
+      "zh": "机器分类器和用户举报把帖子排进队列；付费审核员在几秒内套用详细的内部政策；申诉交给另一位审核员。"
+     },
+     "pros": {
+      "en": [
+       "Handles billions of posts a day",
+       "Consistent written policy across languages"
+      ],
+      "zh": [
+       "每天处理数十亿条内容",
+       "跨语言统一的成文政策"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Psychological harm to low-paid reviewers",
+       "Context and minority languages often missed"
+      ],
+      "zh": [
+       "低薪审核员承受心理创伤",
+       "常常忽略语境和小语种"
+      ]
+     },
+     "source": {
+      "title": "Content moderation, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Content_moderation"
+     }
+    },
+    {
+     "id": "netzdg",
+     "year": 2017,
+     "name": {
+      "en": "Statutory takedown deadlines (NetzDG)",
+      "zh": "法定删除时限（德国 NetzDG）"
+     },
+     "where": {
+      "en": "Germany's Network Enforcement Act, in force 2017; later models in other countries and the EU DSA.",
+      "zh": "德国《网络执行法》，2017 年生效；后为多国及欧盟 DSA 所借鉴。"
+     },
+     "how": {
+      "en": "Large platforms must remove \"manifestly unlawful\" content within 24 hours of a complaint, other unlawful content within 7 days, and publish transparency reports, or face fines up to €50 million.",
+      "zh": "大型平台须在收到投诉 24 小时内删除“明显违法”内容，其他违法内容 7 天内删除，并发布透明度报告，否则最高罚款 5000 万欧元。"
+     },
+     "pros": {
+      "en": [
+       "Puts national law, not platform taste, in charge",
+       "Forces reporting and complaint channels"
+      ],
+      "zh": [
+       "由国家法律而非平台喜好说了算",
+       "强制建立报告与投诉渠道"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Short deadlines push platforms to over-remove",
+       "Copied by less democratic governments"
+      ],
+      "zh": [
+       "时限太短，平台倾向过度删除",
+       "被一些不那么民主的政府效仿"
+      ]
+     },
+     "source": {
+      "title": "Network Enforcement Act, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Network_Enforcement_Act"
+     }
+    },
+    {
+     "id": "china-real-name",
+     "year": 2017,
+     "name": {
+      "en": "Real-name registration and platform responsibility (China)",
+      "zh": "实名制与平台主体责任（中国）"
+     },
+     "where": {
+      "en": "China's Cybersecurity Law (2017) and Cyberspace Administration rules for comments and accounts.",
+      "zh": "中国《网络安全法》（2017）及国家网信办关于跟帖评论和账号管理的规定。"
+     },
+     "how": {
+      "en": "Users must register with a verified identity, usually a phone number; platforms bear legal responsibility for content and review posts, sometimes before publication, against state rules.",
+      "zh": "用户须以真实身份注册（通常绑定手机号）；平台对内容承担法律责任，按国家规定审核帖子，有时先审后发。"
+     },
+     "pros": {
+      "en": [
+       "Fast removal and traceable accounts",
+       "Clear single authority for rules"
+      ],
+      "zh": [
+       "删除迅速，账号可追溯",
+       "规则来源单一明确"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Chills dissent and anonymous speech",
+       "Platforms over-censor to avoid penalties"
+      ],
+      "zh": [
+       "压制异见和匿名表达",
+       "平台为避免处罚而过度审查"
+      ]
+     },
+     "source": {
+      "title": "Cybersecurity Law of the People's Republic of China, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cybersecurity_Law_of_the_People%27s_Republic_of_China"
+     }
+    },
+    {
+     "id": "oversight-board",
+     "year": 2020,
+     "name": {
+      "en": "Independent appeals board",
+      "zh": "独立申诉委员会"
+     },
+     "where": {
+      "en": "Meta's Oversight Board, first cases decided in January 2021.",
+      "zh": "Meta 监督委员会，2021 年 1 月作出首批裁决。"
+     },
+     "how": {
+      "en": "A funded but independent panel of experts picks a few contested removals, hears both sides and issues binding decisions plus non-binding policy advice.",
+      "zh": "一个由 Meta 出资但独立运作的专家小组挑选少数争议案件，听取双方意见，作出有约束力的裁决并提出非约束性政策建议。"
+     },
+     "pros": {
+      "en": [
+       "Reasoned, public decisions",
+       "Outside check on a platform's rules"
+      ],
+      "zh": [
+       "裁决公开且说理",
+       "对平台规则的外部制衡"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Hears a tiny fraction of cases",
+       "Cannot change the platform's business model"
+      ],
+      "zh": [
+       "只审理极少数案件",
+       "无法改变平台的商业模式"
+      ]
+     },
+     "source": {
+      "title": "Oversight Board (Meta), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Oversight_Board_(Meta)"
+     }
+    },
+    {
+     "id": "community-notes",
+     "year": 2021,
+     "name": {
+      "en": "Community Notes (bridging-based crowd notes)",
+      "zh": "社区笔记（基于桥接的群体注释）"
+     },
+     "where": {
+      "en": "Twitter's Birdwatch pilot (January 2021), renamed Community Notes (2022); adopted by Meta in 2025 in place of US fact-checkers.",
+      "zh": "Twitter 的 Birdwatch 试点（2021 年 1 月），2022 年更名为社区笔记；Meta 于 2025 年用它取代美国的事实核查合作。"
+     },
+     "how": {
+      "en": "Volunteers write notes on misleading posts and rate others' notes; a note is shown only when people who usually disagree both rate it helpful (a bridging algorithm, open source).",
+      "zh": "志愿者为误导性帖子写注释并评价他人的注释；只有平时意见相左的人都认为有帮助时，注释才会显示（桥接算法，开源）。"
+     },
+     "pros": {
+      "en": [
+       "Adds context instead of deleting",
+       "Hard for one faction to capture",
+       "Open data and code"
+      ],
+      "zh": [
+       "补充背景而不是删除",
+       "单一派别难以操控",
+       "数据和代码公开"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Slow: most notes never reach consensus",
+       "Covers few posts on polarised topics"
+      ],
+      "zh": [
+       "慢：大多数注释始终达不成共识",
+       "在高度对立的话题上覆盖很少"
+      ]
+     },
+     "source": {
+      "title": "Birdwatch: Crowd Wisdom and Bridging Algorithms (Wojcik et al., 2022)",
+      "url": "https://arxiv.org/abs/2210.15723"
+     }
+    },
+    {
+     "id": "dsa",
+     "year": 2023,
+     "name": {
+      "en": "EU Digital Services Act",
+      "zh": "欧盟《数字服务法》"
+     },
+     "where": {
+      "en": "European Union; obligations for very large platforms from August 2023, for all platforms from February 2024.",
+      "zh": "欧盟；对超大型平台自 2023 年 8 月起生效，对所有平台自 2024 年 2 月起生效。"
+     },
+     "how": {
+      "en": "Platforms must explain every removal to the user, offer internal appeal and certified out-of-court settlement, work with trusted flaggers, and assess systemic risks under audit.",
+      "zh": "平台须向用户说明每次删除的理由，提供内部申诉和经认证的庭外争议解决，与“可信举报者”合作，并在审计下评估系统性风险。"
+     },
+     "pros": {
+      "en": [
+       "Due process for ordinary users",
+       "Transparency database of moderation decisions"
+      ],
+      "zh": [
+       "普通用户获得正当程序",
+       "公开的审核决定透明数据库"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Heavy compliance cost favours incumbents",
+       "Contested as a lever for state pressure on speech"
+      ],
+      "zh": [
+       "合规成本高，利于既有巨头",
+       "被批评可能成为国家施压言论的杠杆"
+      ]
+     },
+     "source": {
+      "title": "Digital Services Act, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Digital_Services_Act"
+     }
+    },
+    {
+     "id": "stackable-labelers",
+     "year": 2024,
+     "name": {
+      "en": "Stackable moderation and labelers",
+      "zh": "可叠加审核与标注服务"
+     },
+     "where": {
+      "en": "Bluesky and the AT Protocol, opened to third-party labelers in March 2024.",
+      "zh": "Bluesky 与 AT 协议，2024 年 3 月向第三方标注服务开放。"
+     },
+     "how": {
+      "en": "Anyone can run a labeling service that tags posts or accounts; each user subscribes to the labelers they trust and chooses to hide, warn or show each label, on top of the app's base moderation.",
+      "zh": "任何人都可以运营标注服务，为帖子或账号打标签；用户订阅自己信任的标注服务，并选择对每类标签隐藏、警示或显示，叠加在应用的基础审核之上。"
+     },
+     "pros": {
+      "en": [
+       "Users and communities choose their own rules",
+       "No single company decides everything"
+      ],
+      "zh": [
+       "用户和社群自选规则",
+       "不再由一家公司决定一切"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Burdens users with choices most never make",
+       "Illegal content still needs a central backstop"
+      ],
+      "zh": [
+       "把选择负担交给大多数人不会去用的用户",
+       "违法内容仍需中心化兜底"
+      ]
+     },
+     "source": {
+      "title": "Bluesky's Stackable Approach to Moderation, Bluesky",
+      "url": "https://bsky.social/about/blog/03-12-2024-stackable-moderation"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "Custodians of the Internet",
+     "author": "Tarleton Gillespie",
+     "year": 2018,
+     "kind": "book",
+     "url": "https://yalebooks.yale.edu/book/9780300261431/custodians-of-the-internet/",
+     "note": {
+      "en": "Shows moderation is not an add-on but the core product of platforms.",
+      "zh": "论证内容审核不是附属功能，而是平台的核心产品。"
+     }
+    },
+    {
+     "title": "The New Governors: The People, Rules, and Processes Governing Online Speech",
+     "author": "Kate Klonick",
+     "year": 2018,
+     "kind": "paper",
+     "url": "https://web.archive.org/web/20251115192440/https://harvardlawreview.org/print/vol-131/the-new-governors-the-people-rules-and-processes-governing-online-speech/",
+     "note": {
+      "en": "Inside history of how Facebook, YouTube and Twitter built their rulebooks.",
+      "zh": "从内部还原 Facebook、YouTube 和 Twitter 如何建立规则体系。"
+     }
+    },
+    {
+     "title": "Content Moderation as Systems Thinking",
+     "author": "evelyn douek",
+     "year": 2022,
+     "kind": "paper",
+     "url": "https://web.archive.org/web/20261207094117/https://harvardlawreview.org/print/vol-136/content-moderation-as-systems-thinking/",
+     "note": {
+      "en": "Argues moderation should be judged as a system of error rates, not individual cases.",
+      "zh": "主张应把审核当作误差率的系统来评判，而非逐案评判。"
+     }
+    },
+    {
+     "title": "Birdwatch: Crowd Wisdom and Bridging Algorithms can Inform Understanding and Reduce the Spread of Misinformation",
+     "author": "Stefan Wojcik et al.",
+     "year": 2022,
+     "kind": "paper",
+     "url": "https://arxiv.org/abs/2210.15723",
+     "note": {
+      "en": "The design and evaluation of the bridging algorithm behind Community Notes.",
+      "zh": "社区笔记背后桥接算法的设计与评估。"
+     }
+    }
+   ],
+   "work_ids": []
+  },
+  {
+   "id": "domain-names",
+   "sector": "tech",
+   "name": {
+    "en": "Domain names",
+    "zh": "域名"
+   },
+   "problem": {
+    "en": "How to give every machine and organisation a unique, human-readable name, and decide who gets which name.",
+    "zh": "如何给每台机器和每个组织一个唯一、人能读懂的名字，并决定谁能拿到哪个名字。"
+   },
+   "summary": {
+    "en": "Names began as one shared text file kept by a single office. DNS split the namespace into a delegated hierarchy, but its root stayed a political question: first a US contractor sold names first-come, first-served, then ICANN's multistakeholder model added dispute rules, non-Latin scripts and hundreds of new top-level domains, and finally left US government oversight in 2016. Blockchain naming systems try to remove the root keeper altogether.",
+    "zh": "名字起初只是一个由单一机构维护的共享文本文件。DNS 把命名空间拆成层层授权的树，但树根始终是政治问题：先是美国承包商按先到先得出售域名，后来 ICANN 的多利益相关方模式加入了争议规则、非拉丁文字和数百个新顶级域，并于 2016 年脱离美国政府监管。区块链命名系统则试图彻底去掉树根的看守者。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "hosts-txt",
+     "year": 1974,
+     "year_label": "1970s",
+     "name": {
+      "en": "HOSTS.TXT central file",
+      "zh": "HOSTS.TXT 中央文件"
+     },
+     "where": {
+      "en": "Stanford Research Institute's Network Information Center (SRI-NIC), ARPANET.",
+      "zh": "斯坦福研究所网络信息中心（SRI-NIC），ARPANET。"
+     },
+     "how": {
+      "en": "One office keeps a single file mapping every host name to its address; admins email changes to the NIC and each site downloads the whole file regularly.",
+      "zh": "一个机构维护一份把所有主机名对应到地址的文件；管理员通过邮件向 NIC 提交修改，各站点定期下载整份文件。"
+     },
+     "pros": {
+      "en": [
+       "Dead simple and authoritative",
+       "Easy to see every name in use"
+      ],
+      "zh": [
+       "极其简单，权威唯一",
+       "一眼看到所有在用的名字"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Breaks down as hosts grow into thousands",
+       "One office is a bottleneck for every change"
+      ],
+      "zh": [
+       "主机增至上千台时就撑不住",
+       "所有修改都卡在一个机构"
+      ]
+     },
+     "source": {
+      "title": "hosts (file): History, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hosts_(file)#History"
+     }
+    },
+    {
+     "id": "dns",
+     "year": 1983,
+     "name": {
+      "en": "Domain Name System hierarchy",
+      "zh": "域名系统（DNS）层级"
+     },
+     "where": {
+      "en": "Paul Mockapetris, RFCs 882 and 883 (1983); top-level domains such as .com and country codes from 1985.",
+      "zh": "Paul Mockapetris，RFC 882 与 883（1983）；.com 等顶级域与国家代码域自 1985 年起启用。"
+     },
+     "how": {
+      "en": "The namespace is a tree; each level delegates subdomains to whoever runs the next level, and resolvers walk down from the root servers, caching answers.",
+      "zh": "命名空间是一棵树；每一层把子域授权给下一层的管理者，解析器从根服务器往下逐层查询并缓存结果。"
+     },
+     "pros": {
+      "en": [
+       "Scales to hundreds of millions of names",
+       "Each owner manages its own zone"
+      ],
+      "zh": [
+       "可扩展到数亿个名字",
+       "每个持有者自管自己的区域"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Whoever controls the root controls the tree",
+       "Originally no authentication: spoofing and cache poisoning"
+      ],
+      "zh": [
+       "谁控制根，谁就控制整棵树",
+       "最初没有认证：可被伪造和缓存投毒"
+      ]
+     },
+     "source": {
+      "title": "Domain Name System, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Domain_Name_System"
+     }
+    },
+    {
+     "id": "first-come-registration",
+     "year": 1993,
+     "name": {
+      "en": "First-come, first-served registration",
+      "zh": "先到先得注册"
+     },
+     "where": {
+      "en": "Network Solutions under a US National Science Foundation contract; fees introduced in 1995.",
+      "zh": "Network Solutions 公司承接美国国家科学基金会合同；1995 年开始收费。"
+     },
+     "how": {
+      "en": "Any applicant can register any unclaimed name under .com, .net or .org, with no check of rights; from 1995 a yearly fee per name.",
+      "zh": "任何申请者都可以在 .com、.net、.org 下注册任何未被占用的名字，不审查权利；1995 年起每个名字按年收费。"
+     },
+     "pros": {
+      "en": [
+       "Fast and open to anyone",
+       "Funded the registry's growth"
+      ],
+      "zh": [
+       "快捷，对所有人开放",
+       "注册费支撑了注册局的扩张"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Cybersquatting on brand and personal names",
+       "A private monopoly over the most valuable namespace"
+      ],
+      "zh": [
+       "品牌名和人名被恶意抢注",
+       "最有价值的命名空间被私人垄断"
+      ]
+     },
+     "source": {
+      "title": "Network Solutions, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Network_Solutions"
+     }
+    },
+    {
+     "id": "icann-udrp",
+     "year": 1998,
+     "name": {
+      "en": "ICANN multistakeholder governance and UDRP",
+      "zh": "ICANN 多利益相关方治理与 UDRP"
+     },
+     "where": {
+      "en": "ICANN, a California non-profit created in 1998 under a US Commerce Department agreement; UDRP adopted 1999.",
+      "zh": "ICANN，1998 年依美国商务部协议成立的加州非营利机构；UDRP 于 1999 年通过。"
+     },
+     "how": {
+      "en": "Policy is made by consensus among registries, registrars, businesses, governments (advisory) and users; competing registrars sell names, and trademark disputes go to fast online arbitration (UDRP) instead of courts.",
+      "zh": "政策由注册局、注册商、企业、政府（咨询角色）和用户协商一致形成；多家注册商竞争销售域名，商标纠纷交由快速的在线仲裁（UDRP）而非法院处理。"
+     },
+     "pros": {
+      "en": [
+       "Competition cut prices",
+       "Cheap, quick resolution of cybersquatting"
+      ],
+      "zh": [
+       "竞争降低了价格",
+       "抢注纠纷可以低成本快速解决"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Industry dominates the \"community\"",
+       "UDRP tilts toward trademark holders"
+      ],
+      "zh": [
+       "“社群”实际由业界主导",
+       "UDRP 偏向商标持有人"
+      ]
+     },
+     "source": {
+      "title": "Uniform Domain-Name Dispute-Resolution Policy, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Uniform_Domain-Name_Dispute-Resolution_Policy"
+     }
+    },
+    {
+     "id": "idn",
+     "year": 2010,
+     "name": {
+      "en": "Internationalised domain names (e.g. .中国)",
+      "zh": "国际化域名（如 .中国）"
+     },
+     "where": {
+      "en": "ICANN fast-track for non-Latin country codes: Arabic-script ccTLDs first in May 2010, .中国 delegated the same year.",
+      "zh": "ICANN 非拉丁国家代码域快速通道：2010 年 5 月首批阿拉伯文域名上线，.中国 同年授权。"
+     },
+     "how": {
+      "en": "Names in any script are encoded into ASCII (Punycode) so the old DNS can carry them; each country's registry decides local rules, such as treating simplified and traditional Chinese forms as one name.",
+      "zh": "任何文字的名字都被编码为 ASCII（Punycode），以便旧 DNS 承载；各国注册局制定本地规则，例如把简体和繁体中文视为同一个名字。"
+     },
+     "pros": {
+      "en": [
+       "People can use names in their own language",
+       "Ends English-alphabet monopoly on the root"
+      ],
+      "zh": [
+       "人们可以用母语域名",
+       "打破英文字母对根区的垄断"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Lookalike characters enable phishing",
+       "Patchy support in email and apps"
+      ],
+      "zh": [
+       "形近字符可被用来钓鱼",
+       "邮件和应用支持参差不齐"
+      ]
+     },
+     "source": {
+      "title": "Internationalized domain name, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Internationalized_domain_name"
+     }
+    },
+    {
+     "id": "new-gtlds",
+     "year": 2012,
+     "name": {
+      "en": "New generic top-level domains",
+      "zh": "新通用顶级域"
+     },
+     "where": {
+      "en": "ICANN New gTLD Program: applications in 2012, first delegations in 2013; a second round took over 1,600 applications from April to August 2026.",
+      "zh": "ICANN 新通用顶级域计划：2012 年申请，2013 年首批授权；第二轮于 2026 年 4 月至 8 月受理，收到 1600 多份申请。"
+     },
+     "how": {
+      "en": "Any organisation can apply for its own top-level domain (.app, .berlin, .公司) for a fee of $185,000, with objections and auctions to settle competing bids.",
+      "zh": "任何组织都可申请自己的顶级域（如 .app、.berlin、.公司），申请费 18.5 万美元，竞争申请通过异议程序和拍卖解决。"
+     },
+     "pros": {
+      "en": [
+       "Over 1,200 new names, including brand and city domains",
+       "More choice beyond crowded .com"
+      ],
+      "zh": [
+       "新增 1200 多个顶级域，包括品牌和城市域",
+       "在拥挤的 .com 之外有更多选择"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Big money wins contested strings at auction",
+       "Many new domains are little used or abused"
+      ],
+      "zh": [
+       "争议字符串在拍卖中由资本赢得",
+       "许多新域名少有人用或被滥用"
+      ]
+     },
+     "source": {
+      "title": "Generic top-level domain: Expansion, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Generic_top-level_domain#Expansion_of_gTLDs"
+     }
+    },
+    {
+     "id": "iana-transition",
+     "year": 2016,
+     "name": {
+      "en": "IANA stewardship transition",
+      "zh": "IANA 管理权移交"
+     },
+     "where": {
+      "en": "US government handed oversight of the root zone functions to the global multistakeholder community, 1 October 2016.",
+      "zh": "2016 年 10 月 1 日，美国政府把根区职能的监管权移交给全球多利益相关方社群。"
+     },
+     "how": {
+      "en": "Changes to the root zone are approved by ICANN's affiliate PTI under community accountability mechanisms, instead of by contract with the US Commerce Department.",
+      "zh": "根区变更由 ICANN 下属的 PTI 在社群问责机制下批准，不再通过与美国商务部的合同进行。"
+     },
+     "pros": {
+      "en": [
+       "Ends one government's formal hold on the root",
+       "Kept the single global root intact"
+      ],
+      "zh": [
+       "结束了单一政府对根区的正式控制",
+       "保住了全球唯一的根"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Accountability now rests on ICANN's own processes",
+       "States wanting more say (ITU route) remain unsatisfied"
+      ],
+      "zh": [
+       "问责只能依靠 ICANN 自身程序",
+       "希望在 ITU 框架下获得更大话语权的国家仍不满意"
+      ]
+     },
+     "source": {
+      "title": "IANA stewardship transition, ICANN",
+      "url": "https://www.icann.org/stewardship-implementation"
+     }
+    },
+    {
+     "id": "ens",
+     "year": 2017,
+     "name": {
+      "en": "Blockchain naming (ENS)",
+      "zh": "区块链命名（ENS）"
+     },
+     "where": {
+      "en": "Ethereum Name Service, launched May 2017; similar systems include Handshake and Unstoppable Domains.",
+      "zh": "以太坊域名服务（ENS），2017 年 5 月上线；同类还有 Handshake、Unstoppable Domains。"
+     },
+     "how": {
+      "en": "Names like alice.eth are tokens held in a wallet; smart contracts handle registration and renewal, and the owner points the name at addresses or content without any registrar.",
+      "zh": "alice.eth 这样的名字是钱包里持有的代币；注册和续费由智能合约处理，持有者自行把名字指向地址或内容，无需注册商。"
+     },
+     "pros": {
+      "en": [
+       "No registrar can seize or censor a name",
+       "Human-readable names for crypto addresses"
+      ],
+      "zh": [
+       "没有注册商能没收或审查名字",
+       "给加密地址起人能读懂的名字"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Not resolvable by ordinary browsers without bridges",
+       "Lost key means lost name; squatting is easy"
+      ],
+      "zh": [
+       "普通浏览器不借助桥接就无法解析",
+       "私钥丢了名字也就没了；抢注容易"
+      ]
+     },
+     "source": {
+      "title": "ENS documentation",
+      "url": "https://docs.ens.domains/"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "Domain Name System",
+     "author": "Wikipedia",
+     "year": 2024,
+     "kind": "article",
+     "url": "https://en.wikipedia.org/wiki/Domain_Name_System",
+     "note": {
+      "en": "Technical history from HOSTS.TXT to DNSSEC with links to the founding RFCs.",
+      "zh": "从 HOSTS.TXT 到 DNSSEC 的技术史，附奠基性 RFC 链接。"
+     }
+    },
+    {
+     "title": "Protocol: How Control Exists after Decentralization",
+     "author": "Alexander R. Galloway",
+     "year": 2004,
+     "kind": "book",
+     "url": "https://web.archive.org/web/20261009201443/https://mitpress.mit.edu/9780262572330/protocol/",
+     "note": {
+      "en": "Uses DNS as the key example of hierarchy hidden inside a decentralised network.",
+      "zh": "以 DNS 为核心案例，说明分布式网络中隐藏的层级。"
+     }
+    }
+   ],
+   "work_ids": [
+    "alexander-galloway--protocol"
+   ]
+  },
+  {
+   "id": "software-releases",
+   "sector": "tech",
+   "name": {
+    "en": "Software versioning & releases",
+    "zh": "软件版本与发布"
+   },
+   "problem": {
+    "en": "How many developers agree when software is ready, what a version number promises, and how users get updates without breakage.",
+    "zh": "众多开发者如何约定软件何时算准备好、版本号承诺什么、用户如何在不出故障的情况下获得更新。"
+   },
+   "summary": {
+    "en": "Boxed software shipped rare, big numbered releases. Open source brought \"release early, release often\" and community rules for stable versus development lines. As software moved online, releases became calendars (Ubuntu, Chrome) and then continuous streams behind feature flags, while Semantic Versioning turned the version number into a machine-readable promise about compatibility.",
+    "zh": "盒装软件发布稀少，每次都是大版本号。开源带来“早发布、常发布”，以及区分稳定线和开发线的社区规则。软件上线后，发布变成日历（Ubuntu、Chrome），继而变成藏在功能开关后的持续发布流，而语义化版本则把版本号变成机器可读的兼容性承诺。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "boxed-releases",
+     "year": 1980,
+     "year_label": "1980s",
+     "name": {
+      "en": "Gold master and boxed major releases",
+      "zh": "母盘与盒装大版本"
+     },
+     "where": {
+      "en": "Commercial vendors such as Microsoft, Apple and Lotus in the PC era.",
+      "zh": "个人电脑时代的商业软件公司，如微软、苹果、Lotus。"
+     },
+     "how": {
+      "en": "The vendor decides features and date; a final \"gold master\" disk is pressed and shipped; users pay for each major version, with occasional service packs.",
+      "zh": "厂商决定功能和日期；最终“母盘”被压制发货；用户为每个大版本付费，偶尔有补丁包。"
+     },
+     "pros": {
+      "en": [
+       "Clear, tested, finished product",
+       "Version number doubles as a sales event"
+      ],
+      "zh": [
+       "产品清晰、经过测试、完整",
+       "版本号同时是销售节点"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Years between fixes and features",
+       "Big-bang releases are risky and often slip"
+      ],
+      "zh": [
+       "修复和新功能要等好几年",
+       "大爆炸式发布风险高，常常延期"
+      ]
+     },
+     "source": {
+      "title": "Software release life cycle, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Software_release_life_cycle"
+     }
+    },
+    {
+     "id": "even-odd",
+     "year": 1994,
+     "until": 2004,
+     "name": {
+      "en": "Stable/development branches (Linux even-odd)",
+      "zh": "稳定线与开发线（Linux 奇偶版本号）"
+     },
+     "where": {
+      "en": "Linux kernel from 1.0 (1994) to 2.6 (2003); also used by GNOME and others.",
+      "zh": "Linux 内核从 1.0（1994）到 2.6（2003）；GNOME 等项目也采用。"
+     },
+     "how": {
+      "en": "Even minor numbers (2.0, 2.2, 2.4) are stable and get only fixes; odd numbers (2.1, 2.3, 2.5) are development lines where new features land.",
+      "zh": "偶数次版本号（2.0、2.2、2.4）为稳定版，只修 bug；奇数（2.1、2.3、2.5）是开发线，新功能在此合入。"
+     },
+     "pros": {
+      "en": [
+       "Users know which versions are safe",
+       "Developers have a place to experiment"
+      ],
+      "zh": [
+       "用户知道哪些版本可以放心用",
+       "开发者有试验的地方"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Development lines ran for years",
+       "Distributions backported features, causing fragmentation"
+      ],
+      "zh": [
+       "开发线一拖就是好几年",
+       "发行版自行回移功能，造成碎片化"
+      ]
+     },
+     "source": {
+      "title": "Linux kernel version history, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Linux_kernel_version_history"
+     }
+    },
+    {
+     "id": "release-early-often",
+     "year": 1997,
+     "name": {
+      "en": "Release early, release often",
+      "zh": "早发布，常发布"
+     },
+     "where": {
+      "en": "Eric S. Raymond's essay \"The Cathedral and the Bazaar\" (1997), describing Linux and fetchmail.",
+      "zh": "Eric S. Raymond 的文章《大教堂与集市》（1997），描述 Linux 与 fetchmail 的做法。"
+     },
+     "how": {
+      "en": "Publish work-in-progress code frequently so many users test it; \"given enough eyeballs, all bugs are shallow\".",
+      "zh": "频繁公开进行中的代码，让大量用户参与测试；“只要眼睛足够多，所有 bug 都浮于表面”。"
+     },
+     "pros": {
+      "en": [
+       "Fast feedback from users",
+       "Turns users into co-developers"
+      ],
+      "zh": [
+       "用户反馈快",
+       "把用户变成协作开发者"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Users absorb instability",
+       "Not suited to safety-critical software"
+      ],
+      "zh": [
+       "不稳定的代价由用户承担",
+       "不适合安全攸关的软件"
+      ]
+     },
+     "source": {
+      "title": "The Cathedral and the Bazaar, Eric S. Raymond",
+      "url": "http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/"
+     }
+    },
+    {
+     "id": "time-based",
+     "year": 2004,
+     "name": {
+      "en": "Time-based release cycles",
+      "zh": "基于时间的发布周期"
+     },
+     "where": {
+      "en": "Ubuntu (every six months since October 2004, versions named YY.MM); GNOME; Linux kernel's merge window since 2005.",
+      "zh": "Ubuntu（2004 年 10 月起每六个月一版，版本号为“年.月”）；GNOME；Linux 内核自 2005 年起的合并窗口。"
+     },
+     "how": {
+      "en": "Release dates are fixed in advance; whatever features are ready by the freeze ship, the rest wait for the next train. Some releases are marked long-term support.",
+      "zh": "发布日期提前固定；冻结前完成的功能随车发布，其余的等下一班车。部分版本标为长期支持（LTS）。"
+     },
+     "pros": {
+      "en": [
+       "Predictable for users and companies",
+       "No single feature can delay everyone"
+      ],
+      "zh": [
+       "用户和企业可预期",
+       "没有哪个功能能拖累整体"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Half-finished features may be rushed",
+       "Frequent upgrades tire users"
+      ],
+      "zh": [
+       "半成品可能被赶着上车",
+       "频繁升级让用户疲惫"
+      ]
+     },
+     "source": {
+      "title": "Ubuntu version history, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ubuntu_version_history"
+     }
+    },
+    {
+     "id": "continuous-deployment",
+     "year": 2009,
+     "name": {
+      "en": "Continuous deployment with feature flags",
+      "zh": "持续部署与功能开关"
+     },
+     "where": {
+      "en": "Web companies such as Flickr (\"10+ deploys per day\", 2009), Etsy and Facebook.",
+      "zh": "Flickr（2009 年“每天部署十次以上”）、Etsy、Facebook 等互联网公司。"
+     },
+     "how": {
+      "en": "Every change that passes automated tests goes to production; new features hide behind flags and roll out to small percentages (canaries) before everyone.",
+      "zh": "每个通过自动化测试的改动都直接上线；新功能藏在开关后面，先对小比例用户（金丝雀）开放，再推给所有人。"
+     },
+     "pros": {
+      "en": [
+       "Small changes are easy to roll back",
+       "Real users test features gradually"
+      ],
+      "zh": [
+       "小改动容易回滚",
+       "真实用户逐步测试新功能"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Users silently become test subjects",
+       "No meaningful version to cite or reproduce"
+      ],
+      "zh": [
+       "用户在不知情中成为实验对象",
+       "没有可引用、可复现的版本"
+      ]
+     },
+     "source": {
+      "title": "Continuous deployment, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Continuous_deployment"
+     }
+    },
+    {
+     "id": "rapid-release",
+     "year": 2010,
+     "name": {
+      "en": "Rapid release trains with channels",
+      "zh": "快速发布火车与多渠道"
+     },
+     "where": {
+      "en": "Google Chrome (six-week cycle from 2010, four weeks from 2021); Firefox adopted it in 2011.",
+      "zh": "Google Chrome（2010 年起六周一版，2021 年起四周一版）；Firefox 于 2011 年跟进。"
+     },
+     "how": {
+      "en": "Code moves through Canary, Dev, Beta and Stable channels on a fixed schedule; updates install silently in the background, so the version number stops mattering to users.",
+      "zh": "代码按固定时间表依次经过 Canary、Dev、Beta、Stable 渠道；更新在后台静默安装，版本号对用户不再重要。"
+     },
+     "pros": {
+      "en": [
+       "Security fixes reach everyone in days",
+       "Opt-in early channels give real-world testing"
+      ],
+      "zh": [
+       "安全修复几天内送达所有人",
+       "自愿加入的早期渠道提供真实测试"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Users lose control over when things change",
+       "Enterprises and extension authors struggle to keep up"
+      ],
+      "zh": [
+       "用户失去了何时变更的控制权",
+       "企业和扩展开发者疲于跟进"
+      ]
+     },
+     "source": {
+      "title": "Google Chrome: Release channels, cycles and updates, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Google_Chrome#Release_channels,_cycles_and_updates"
+     }
+    },
+    {
+     "id": "semver",
+     "year": 2010,
+     "name": {
+      "en": "Semantic Versioning (SemVer)",
+      "zh": "语义化版本（SemVer）"
+     },
+     "where": {
+      "en": "Proposed by Tom Preston-Werner (GitHub); SemVer 2.0.0 published 2013; used by npm, Cargo and most package managers.",
+      "zh": "GitHub 联合创始人 Tom Preston-Werner 提出；2013 年发布 SemVer 2.0.0；npm、Cargo 等多数包管理器采用。"
+     },
+     "how": {
+      "en": "MAJOR.MINOR.PATCH: bump MAJOR for breaking changes, MINOR for backward-compatible features, PATCH for fixes; package managers auto-upgrade within allowed ranges.",
+      "zh": "主版本.次版本.修订号：不兼容改动升主版本，向后兼容的新功能升次版本，修 bug 升修订号；包管理器在允许范围内自动升级。"
+     },
+     "pros": {
+      "en": [
+       "Machines can resolve dependencies safely",
+       "A shared, simple promise between strangers"
+      ],
+      "zh": [
+       "机器可以安全解析依赖",
+       "陌生人之间共享的简单承诺"
+      ]
+     },
+     "cons": {
+      "en": [
+       "\"Breaking\" is judged by authors and often wrong",
+       "Fear of 1.0 keeps projects at 0.x forever"
+      ],
+      "zh": [
+       "什么算“破坏性”由作者判断，常常判断错",
+       "害怕 1.0 让项目永远停在 0.x"
+      ]
+     },
+     "source": {
+      "title": "Semantic Versioning 2.0.0",
+      "url": "https://semver.org/"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "The Cathedral and the Bazaar",
+     "author": "Eric S. Raymond",
+     "year": 1997,
+     "kind": "essay",
+     "url": "http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/",
+     "note": {
+      "en": "Contrasts closed, planned releases with the open, frequent Linux model.",
+      "zh": "对比封闭计划式发布与 Linux 式开放频繁发布。"
+     }
+    },
+    {
+     "title": "Semantic Versioning 2.0.0",
+     "author": "Tom Preston-Werner",
+     "year": 2013,
+     "kind": "article",
+     "url": "https://semver.org/",
+     "note": {
+      "en": "The spec itself, with an FAQ on what counts as breaking.",
+      "zh": "规范原文，附关于何为破坏性改动的问答。"
+     }
+    },
+    {
+     "title": "Calendar Versioning",
+     "author": "Mahmoud Hashemi",
+     "year": 2016,
+     "kind": "database",
+     "url": "https://calver.org/",
+     "note": {
+      "en": "Catalogues date-based version schemes used by Ubuntu, pip, Unity and others, against SemVer.",
+      "zh": "整理 Ubuntu、pip、Unity 等采用的日期版本方案，并与 SemVer 对比。"
+     }
+    }
+   ],
+   "work_ids": []
+  },
+  {
+   "id": "vulnerability-disclosure",
+   "sector": "tech",
+   "name": {
+    "en": "Vulnerability disclosure",
+    "zh": "漏洞披露"
+   },
+   "problem": {
+    "en": "When someone finds a security hole, who should be told, when, and how the public learns of it so users get protected rather than attacked.",
+    "zh": "有人发现安全漏洞后，应该告诉谁、何时告诉、公众如何得知，才能让用户受到保护而不是遭到攻击。"
+   },
+   "summary": {
+    "en": "Early on, finders quietly told vendors or a response team, and vendors often sat on bugs. Frustrated researchers turned to full disclosure on public lists, which forced fixes but armed attackers. The compromise, coordinated disclosure with deadlines, was then backed by shared identifiers (CVE), paid bug bounties and, from 2021, state rules requiring reporting to government (China) or regulators (EU).",
+    "zh": "早期，发现者私下通知厂商或应急响应组织，厂商常常拖着不修。失望的研究者转向在公开邮件列表上“完全披露”，这逼出了修复，也武装了攻击者。折中方案是有截止期限的“协调披露”，随后又有统一编号（CVE）、付费漏洞赏金，以及 2021 年起要求向政府（中国）或监管机构（欧盟）报告的国家规则。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "cert-private",
+     "year": 1988,
+     "name": {
+      "en": "Private reporting via CERT",
+      "zh": "通过 CERT 私下报告"
+     },
+     "where": {
+      "en": "CERT Coordination Center at Carnegie Mellon, founded after the Morris worm (1988).",
+      "zh": "卡内基梅隆大学 CERT 协调中心，成立于莫里斯蠕虫事件（1988）之后。"
+     },
+     "how": {
+      "en": "Finders report to a neutral response team, which contacts the vendor and publishes an advisory only once a fix exists, with no fixed deadline.",
+      "zh": "发现者向中立的应急响应团队报告，由其联系厂商，等有了修复再发布公告，没有固定期限。"
+     },
+     "pros": {
+      "en": [
+       "Attackers do not learn of the hole first",
+       "Neutral broker between finder and vendor"
+      ],
+      "zh": [
+       "攻击者不会抢先得知漏洞",
+       "在发现者与厂商之间有中立中介"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Vendors could delay fixes for months or years",
+       "Users unaware they are exposed"
+      ],
+      "zh": [
+       "厂商可以拖上数月甚至数年",
+       "用户不知道自己暴露在风险中"
+      ]
+     },
+     "source": {
+      "title": "CERT Coordination Center, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CERT_Coordination_Center"
+     }
+    },
+    {
+     "id": "full-disclosure",
+     "year": 1993,
+     "name": {
+      "en": "Full disclosure",
+      "zh": "完全披露"
+     },
+     "where": {
+      "en": "Bugtraq mailing list (1993) and later the Full-Disclosure list (2002).",
+      "zh": "Bugtraq 邮件列表（1993）及后来的 Full-Disclosure 列表（2002）。"
+     },
+     "how": {
+      "en": "Finders publish complete details, often with exploit code, to a public list at once, so users and admins can defend themselves and vendors are shamed into fixing.",
+      "zh": "发现者立即在公开列表上发布完整细节，常附利用代码，让用户和管理员自我防护，并以公开施压迫使厂商修复。"
+     },
+     "pros": {
+      "en": [
+       "Forces slow vendors to act",
+       "Everyone gets the same information at once"
+      ],
+      "zh": [
+       "逼迫拖延的厂商行动",
+       "所有人同时获得相同信息"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Attackers can strike before any patch exists",
+       "Users pay for the vendor's slowness"
+      ],
+      "zh": [
+       "攻击者可在补丁出来之前下手",
+       "用户为厂商的拖延买单"
+      ]
+     },
+     "source": {
+      "title": "Full disclosure (computer security), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Full_disclosure_(computer_security)"
+     }
+    },
+    {
+     "id": "cve",
+     "year": 1999,
+     "name": {
+      "en": "Common Vulnerabilities and Exposures (CVE)",
+      "zh": "通用漏洞披露编号（CVE）"
+     },
+     "where": {
+      "en": "MITRE with US government funding, 1999; China has its own CNVD and CNNVD databases.",
+      "zh": "MITRE 在美国政府资助下于 1999 年建立；中国另有 CNVD 和 CNNVD 漏洞库。"
+     },
+     "how": {
+      "en": "Each publicly known flaw gets one identifier (CVE-YYYY-NNNN) issued by authorised numbering authorities, so advisories, scanners and patches can refer to the same bug.",
+      "zh": "每个公开漏洞由授权编号机构分配一个编号（CVE-年份-序号），让公告、扫描器和补丁指向同一个漏洞。"
+     },
+     "pros": {
+      "en": [
+       "Shared language across vendors and tools",
+       "Enables automated patch management"
+      ],
+      "zh": [
+       "厂商和工具之间有了共同语言",
+       "使补丁自动化管理成为可能"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Depends on one US-funded program (funding scare, April 2025)",
+       "Counts can be gamed; quality varies"
+      ],
+      "zh": [
+       "依赖单一的美国资助项目（2025 年 4 月曾出现断供危机）",
+       "数量可被刷，质量参差"
+      ]
+     },
+     "source": {
+      "title": "Common Vulnerabilities and Exposures, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures"
+     }
+    },
+    {
+     "id": "patch-tuesday",
+     "year": 2003,
+     "name": {
+      "en": "Scheduled patch days (Patch Tuesday)",
+      "zh": "固定补丁日（“补丁星期二”）"
+     },
+     "where": {
+      "en": "Microsoft, from October 2003; later Adobe, Oracle and others.",
+      "zh": "微软，自 2003 年 10 月起；后来 Adobe、甲骨文等跟进。"
+     },
+     "how": {
+      "en": "Security fixes are bundled and released on the second Tuesday of each month, so IT departments can plan testing and rollout.",
+      "zh": "安全补丁打包在每月第二个星期二发布，让企业 IT 部门可以计划测试和部署。"
+     },
+     "pros": {
+      "en": [
+       "Predictable for administrators",
+       "Fixes tested together"
+      ],
+      "zh": [
+       "管理员可预期",
+       "补丁一起测试"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Known bugs wait up to a month",
+       "Attackers diff patches the next day (\"Exploit Wednesday\")"
+      ],
+      "zh": [
+       "已知漏洞最多要等一个月",
+       "攻击者次日就对比补丁（“漏洞利用星期三”）"
+      ]
+     },
+     "source": {
+      "title": "Patch Tuesday, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Patch_Tuesday"
+     }
+    },
+    {
+     "id": "bug-bounty",
+     "year": 2004,
+     "name": {
+      "en": "Bug bounty programs",
+      "zh": "漏洞赏金计划"
+     },
+     "where": {
+      "en": "Netscape (1995) and Mozilla (2004); platforms HackerOne and Bugcrowd (2012); in China, platforms such as 补天 and vendor SRCs.",
+      "zh": "网景（1995）与 Mozilla（2004）；HackerOne 与 Bugcrowd 平台（2012）；在中国有补天等平台及各厂商的安全应急响应中心（SRC）。"
+     },
+     "how": {
+      "en": "The vendor publishes scope and rules and pays finders who report privately and wait for a fix; payouts scale with severity.",
+      "zh": "厂商公布范围和规则，向私下报告并等待修复的发现者付费；奖金按严重程度分级。"
+     },
+     "pros": {
+      "en": [
+       "Turns hackers into paid allies",
+       "Gives finders a legal safe channel"
+      ],
+      "zh": [
+       "把黑客变成付费盟友",
+       "给发现者合法的安全渠道"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Bounties can be lower than exploit-broker prices",
+       "Floods of low-quality reports; NDAs can bury bugs"
+      ],
+      "zh": [
+       "赏金常低于漏洞掮客的报价",
+       "低质量报告泛滥；保密协议可能埋没漏洞"
+      ]
+     },
+     "source": {
+      "title": "Bug bounty program, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bug_bounty_program"
+     }
+    },
+    {
+     "id": "deadline-cvd",
+     "year": 2014,
+     "name": {
+      "en": "Coordinated disclosure with a fixed deadline",
+      "zh": "有固定期限的协调披露"
+     },
+     "where": {
+      "en": "Google Project Zero's 90-day policy (2014); codified in ISO/IEC 29147 and many national CVD policies.",
+      "zh": "Google Project Zero 的 90 天政策（2014）；写入 ISO/IEC 29147 及多国协调披露政策。"
+     },
+     "how": {
+      "en": "The finder tells the vendor privately and sets a deadline (90 days, 7 days if exploited in the wild); details go public at the deadline or when the patch ships, whichever is first.",
+      "zh": "发现者私下通知厂商并设定期限（90 天；若已遭在野利用则 7 天）；期限到或补丁发布时（以先到者为准）公开细节。"
+     },
+     "pros": {
+      "en": [
+       "Balances time to fix against pressure to fix",
+       "Same rule for every vendor"
+      ],
+      "zh": [
+       "在修复时间与修复压力之间取得平衡",
+       "对所有厂商一视同仁"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Complex supply chains may need longer",
+       "Disclosure while users are slow to patch"
+      ],
+      "zh": [
+       "复杂供应链可能需要更长时间",
+       "用户打补丁慢时信息已经公开"
+      ]
+     },
+     "source": {
+      "title": "Vulnerability Disclosure Policy, Google Project Zero",
+      "url": "https://googleprojectzero.blogspot.com/p/vulnerability-disclosure-policy.html"
+     }
+    },
+    {
+     "id": "state-reporting",
+     "year": 2021,
+     "name": {
+      "en": "Mandatory reporting to the state",
+      "zh": "向国家强制报告"
+     },
+     "where": {
+      "en": "China's Regulations on Network Product Security Vulnerabilities (September 2021); EU Cyber Resilience Act reporting duties (from September 2026).",
+      "zh": "中国《网络产品安全漏洞管理规定》（2021 年 9 月）；欧盟《网络韧性法》报告义务（2026 年 9 月起）。"
+     },
+     "how": {
+      "en": "In China, vendors must report a vulnerability in their product to the MIIT database within two days, and finders may not publish before a fix or give details to foreign parties. Under the EU CRA, makers must notify actively exploited flaws to ENISA and national CSIRTs within 24 hours.",
+      "zh": "在中国，厂商须在两天内向工信部漏洞库报送其产品漏洞，发现者不得在修复前公开，也不得向境外提供细节。根据欧盟 CRA，厂商须在 24 小时内把正遭利用的漏洞通报 ENISA 和本国 CSIRT。"
+     },
+     "pros": {
+      "en": [
+       "Regulators see threats early",
+       "Clear legal duty on manufacturers"
+      ],
+      "zh": [
+       "监管者能及早掌握威胁",
+       "制造商有明确法定义务"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Governments may stockpile bugs for offence",
+       "Chills independent research and publication"
+      ],
+      "zh": [
+       "政府可能囤积漏洞用于进攻",
+       "压制独立研究与发表"
+      ]
+     },
+     "source": {
+      "title": "网络产品安全漏洞管理规定 (Regulations on the Management of Network Product Security Vulnerabilities), gov.cn",
+      "url": "https://www.gov.cn/zhengce/zhengceku/2021-07/14/content_5624965.htm"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "The CERT Guide to Coordinated Vulnerability Disclosure",
+     "author": "Allen D. Householder et al., CERT/CC",
+     "year": 2017,
+     "kind": "report",
+     "url": "https://certcc.github.io/CERT-Guide-to-CVD/",
+     "note": {
+      "en": "The reference guide to roles, phases and trade-offs in coordinated disclosure.",
+      "zh": "关于协调披露中各方角色、阶段与权衡的权威指南。"
+     }
+    },
+    {
+     "title": "Full Disclosure",
+     "author": "Bruce Schneier",
+     "year": 2007,
+     "kind": "essay",
+     "url": "https://web.archive.org/web/20260914133623/https://www.schneier.com/essays/archives/2007/01/schneier_full_disclo.html",
+     "note": {
+      "en": "Why public disclosure forced vendors to take security seriously.",
+      "zh": "为何公开披露逼迫厂商重视安全。"
+     }
+    },
+    {
+     "title": "The Exploit: A Theory of Networks",
+     "author": "Alexander R. Galloway, Eugene Thacker",
+     "year": 2007,
+     "kind": "book",
+     "url": "https://www.upress.umn.edu/book-division/books/the-exploit",
+     "note": {
+      "en": "Theorises exploits as holes inside protocol systems through which power and resistance flow.",
+      "zh": "把漏洞利用理论化为协议系统内部的缝隙，权力与抵抗都由此流动。"
+     }
+    }
+   ],
+   "work_ids": [
+    "alexander-galloway--the-exploit"
+   ]
+  },
+  {
+   "id": "key-exchange",
+   "sector": "tech",
+   "name": {
+    "en": "Encryption & key exchange",
+    "zh": "加密与密钥交换"
+   },
+   "problem": {
+    "en": "How two parties who may never have met agree on a secret key over a channel others can read, and know they are talking to the right person.",
+    "zh": "素未谋面的双方如何在他人可窥听的信道上约定一把秘密密钥，并确认自己在和对的人说话。"
+   },
+   "summary": {
+    "en": "For most of history keys travelled physically, by courier or codebook. Public-key cryptography (1976-77) let strangers agree on keys in the open, which moved the hard problem to trust: whose public key is real? PGP answered with a personal web of trust, the web with certificate authorities, messaging apps with automatic ratchets and safety numbers. Now states set their own algorithms (China's SM2) and everyone is migrating to post-quantum key exchange.",
+    "zh": "在历史上大部分时间里，密钥靠信使或密码本实体传递。公钥密码学（1976-77）让陌生人可以公开协商密钥，难题随之转移到信任上：谁的公钥是真的？PGP 的答案是个人信任网，网页的答案是证书颁发机构，即时通讯的答案是自动棘轮和安全码。如今各国制定自己的算法（如中国 SM2），所有人都在迁移到抗量子的密钥交换。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "one-time-pad",
+     "year": 1917,
+     "name": {
+      "en": "Pre-shared keys by courier (one-time pad)",
+      "zh": "信使预先分发密钥（一次性密码本）"
+     },
+     "where": {
+      "en": "Vernam's teleprinter cipher (1917); pads carried by diplomats and spies, e.g. the Moscow-Washington hotline.",
+      "zh": "Vernam 的电传打字机密码（1917）；由外交官和间谍携带密码本，如莫斯科与华盛顿之间的热线。"
+     },
+     "how": {
+      "en": "Both sides hold identical random key material delivered in person; each piece encrypts one message and is destroyed.",
+      "zh": "双方持有当面交付的相同随机密钥材料；每段只加密一条消息，用后销毁。"
+     },
+     "pros": {
+      "en": [
+       "Provably unbreakable if used correctly",
+       "No mathematics to fail"
+      ],
+      "zh": [
+       "正确使用时可证明无法破解",
+       "不依赖可能被攻破的数学"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Needs a secure courier for every key",
+       "Reusing a pad is fatal (Venona)"
+      ],
+      "zh": [
+       "每份密钥都需要可靠信使",
+       "重复使用密码本是致命的（维诺那计划）"
+      ]
+     },
+     "source": {
+      "title": "One-time pad, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/One-time_pad"
+     }
+    },
+    {
+     "id": "diffie-hellman",
+     "year": 1976,
+     "name": {
+      "en": "Diffie-Hellman key exchange",
+      "zh": "Diffie-Hellman 密钥交换"
+     },
+     "where": {
+      "en": "Whitfield Diffie and Martin Hellman, \"New Directions in Cryptography\" (1976); GCHQ had found it secretly earlier.",
+      "zh": "Whitfield Diffie 与 Martin Hellman，《密码学的新方向》（1976）；英国 GCHQ 此前已秘密发现。"
+     },
+     "how": {
+      "en": "Each side picks a private number and sends a public value derived from it; both can compute the same shared secret, but an eavesdropper cannot.",
+      "zh": "双方各选一个私密数并发送由其导出的公开值；双方都能算出同一个共享秘密，窃听者却不能。"
+     },
+     "pros": {
+      "en": [
+       "Strangers agree on keys in the open",
+       "Fresh keys per session (forward secrecy)"
+      ],
+      "zh": [
+       "陌生人可公开协商密钥",
+       "每次会话生成新密钥（前向保密）"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Says nothing about who is on the other end",
+       "Vulnerable to man-in-the-middle without authentication"
+      ],
+      "zh": [
+       "无法知道对面是谁",
+       "缺乏认证时易受中间人攻击"
+      ]
+     },
+     "source": {
+      "title": "New Directions in Cryptography (Diffie & Hellman, 1976)",
+      "url": "https://ee.stanford.edu/~hellman/publications/24.pdf"
+     }
+    },
+    {
+     "id": "rsa",
+     "year": 1977,
+     "name": {
+      "en": "RSA public-key encryption and signatures",
+      "zh": "RSA 公钥加密与签名"
+     },
+     "where": {
+      "en": "Rivest, Shamir and Adleman at MIT (1977).",
+      "zh": "麻省理工学院的 Rivest、Shamir 与 Adleman（1977）。"
+     },
+     "how": {
+      "en": "Anyone can encrypt to a published public key; only the private-key holder decrypts. The same pair signs messages, so keys can vouch for other keys.",
+      "zh": "任何人都能用公开的公钥加密，只有私钥持有人能解密。同一对密钥还能签名，因此密钥可以为其他密钥担保。"
+     },
+     "pros": {
+      "en": [
+       "Enables digital signatures and certificates",
+       "Simple key distribution: publish and use"
+      ],
+      "zh": [
+       "使数字签名和证书成为可能",
+       "密钥分发简单：公布即可用"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Slow, large keys",
+       "Broken by a future quantum computer"
+      ],
+      "zh": [
+       "慢，密钥大",
+       "未来量子计算机可破解"
+      ]
+     },
+     "source": {
+      "title": "RSA (cryptosystem), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/RSA_(cryptosystem)"
+     }
+    },
+    {
+     "id": "pgp-web-of-trust",
+     "year": 1991,
+     "name": {
+      "en": "PGP and the web of trust",
+      "zh": "PGP 与信任网"
+     },
+     "where": {
+      "en": "Phil Zimmermann's Pretty Good Privacy (1991); key-signing parties at conferences.",
+      "zh": "Phil Zimmermann 的 PGP（1991）；会议上的密钥签名聚会。"
+     },
+     "how": {
+      "en": "Users verify each other's keys in person and sign them; you trust a stranger's key if people you trust have signed it. No central authority.",
+      "zh": "用户当面核验彼此的公钥并签名；如果你信任的人签过某个陌生人的公钥，你就信任它。没有中央机构。"
+     },
+     "pros": {
+      "en": [
+       "No company or state controls trust",
+       "Strong end-to-end email encryption"
+      ],
+      "zh": [
+       "信任不受公司或国家控制",
+       "强端到端邮件加密"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Too hard for ordinary users (\"Why Johnny Can't Encrypt\")",
+       "Signing graphs leak social networks"
+      ],
+      "zh": [
+       "普通用户太难用（《Why Johnny Can't Encrypt》）",
+       "签名关系图暴露社交网络"
+      ]
+     },
+     "source": {
+      "title": "Web of trust, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Web_of_trust"
+     }
+    },
+    {
+     "id": "ca-pki",
+     "year": 1995,
+     "name": {
+      "en": "Certificate authorities and TLS",
+      "zh": "证书颁发机构与 TLS"
+     },
+     "where": {
+      "en": "Netscape's SSL (1995) with X.509 certificates; today TLS with browser-trusted root CAs.",
+      "zh": "网景的 SSL（1995）配合 X.509 证书；如今是 TLS 加浏览器内置信任的根 CA。"
+     },
+     "how": {
+      "en": "Browsers ship a list of trusted authorities; a CA checks that you control a domain and signs a certificate binding it to your public key; the browser checks the signature at every connection.",
+      "zh": "浏览器内置一份受信机构名单；CA 核实你控制某个域名后签发证书，把域名与公钥绑定；每次连接时浏览器验证签名。"
+     },
+     "pros": {
+      "en": [
+       "Invisible to users; scaled to the whole web",
+       "Made online shopping and banking possible"
+      ],
+      "zh": [
+       "对用户无感，覆盖整个网络",
+       "让网上购物和银行成为可能"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Any one of hundreds of CAs can vouch for any site",
+       "Compromised CAs (DigiNotar, 2011) break everyone"
+      ],
+      "zh": [
+       "数百家 CA 中任何一家都能为任何网站担保",
+       "一家 CA 被攻破（DigiNotar，2011）就殃及所有人"
+      ]
+     },
+     "source": {
+      "title": "Public key infrastructure, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Public_key_infrastructure"
+     }
+    },
+    {
+     "id": "sm2",
+     "year": 2010,
+     "name": {
+      "en": "National algorithms: SM2",
+      "zh": "国家商用密码：SM2"
+     },
+     "where": {
+      "en": "China's State Cryptography Administration (published 2010, industry standard 2012, national standard 2016); required for many systems under the 2020 Cryptography Law.",
+      "zh": "中国国家密码管理局（2010 年发布，2012 年成为密码行业标准，2016 年成为国家标准）；2020 年《密码法》施行后许多系统要求采用。"
+     },
+     "how": {
+      "en": "An elliptic-curve algorithm for key exchange, encryption and signatures, used with SM3 hashing and SM4 ciphers and China-issued certificates in place of RSA and NIST curves.",
+      "zh": "一种用于密钥交换、加密和签名的椭圆曲线算法，配合 SM3 哈希、SM4 分组密码和国内签发的证书，替代 RSA 与 NIST 曲线。"
+     },
+     "pros": {
+      "en": [
+       "Domestic control over cryptographic standards",
+       "Published and accepted into ISO/IEC standards"
+      ],
+      "zh": [
+       "本国掌控密码标准",
+       "已公开并被纳入 ISO/IEC 标准"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Fragments global interoperability",
+       "Less independent public scrutiny than older algorithms"
+      ],
+      "zh": [
+       "割裂全球互通",
+       "独立公开审查少于老牌算法"
+      ]
+     },
+     "source": {
+      "title": "SM2 digital signature algorithm, IETF draft / Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/SM2"
+     }
+    },
+    {
+     "id": "signal-protocol",
+     "year": 2013,
+     "name": {
+      "en": "Signal Protocol (double ratchet)",
+      "zh": "Signal 协议（双棘轮）"
+     },
+     "where": {
+      "en": "Open Whisper Systems (TextSecure, 2013); adopted by WhatsApp in 2016 for over a billion users.",
+      "zh": "Open Whisper Systems（TextSecure，2013）；2016 年 WhatsApp 采用，覆盖十亿以上用户。"
+     },
+     "how": {
+      "en": "Apps exchange keys automatically via a server that stores prekeys; every message advances a ratchet to a new key; users may compare safety numbers to rule out an impostor.",
+      "zh": "应用通过存放预密钥的服务器自动交换密钥；每条消息都推动棘轮生成新密钥；用户可比对安全码排除冒充者。"
+     },
+     "pros": {
+      "en": [
+       "End-to-end encryption with zero user effort",
+       "Stolen keys reveal neither past nor future messages"
+      ],
+      "zh": [
+       "用户无需任何操作即可端到端加密",
+       "密钥被盗也无法解密过去和未来的消息"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Users rarely verify safety numbers",
+       "Governments push for backdoors and client-side scanning"
+      ],
+      "zh": [
+       "用户很少核对安全码",
+       "政府施压要求后门和客户端扫描"
+      ]
+     },
+     "source": {
+      "title": "Signal Protocol, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Signal_Protocol"
+     }
+    },
+    {
+     "id": "acme-ct",
+     "year": 2015,
+     "name": {
+      "en": "Free automated certificates and Certificate Transparency",
+      "zh": "免费自动证书与证书透明度"
+     },
+     "where": {
+      "en": "Let's Encrypt and the ACME protocol (2015-16); Certificate Transparency logs (RFC 6962, 2013) required by Chrome from 2018.",
+      "zh": "Let's Encrypt 与 ACME 协议（2015-16）；证书透明度日志（RFC 6962，2013），Chrome 自 2018 年起强制要求。"
+     },
+     "how": {
+      "en": "Servers prove domain control to a free CA by script and renew every few months automatically; every certificate must be logged publicly so wrong ones can be spotted.",
+      "zh": "服务器用脚本向免费 CA 证明域名控制权，每隔几个月自动续期；每张证书都须公开记录，错误签发能被发现。"
+     },
+     "pros": {
+      "en": [
+       "HTTPS became the default for most of the web",
+       "Mis-issuance is publicly auditable"
+      ],
+      "zh": [
+       "HTTPS 成为大部分网站的默认",
+       "错误签发可被公开审计"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Phishing sites get certificates too",
+       "Much of the web depends on one non-profit"
+      ],
+      "zh": [
+       "钓鱼网站也能拿到证书",
+       "大量网站依赖一家非营利机构"
+      ]
+     },
+     "source": {
+      "title": "Let's Encrypt, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Let%27s_Encrypt"
+     }
+    },
+    {
+     "id": "post-quantum",
+     "year": 2024,
+     "name": {
+      "en": "Post-quantum hybrid key exchange (ML-KEM)",
+      "zh": "后量子混合密钥交换（ML-KEM）"
+     },
+     "where": {
+      "en": "NIST FIPS 203 (August 2024); deployed as X25519+ML-KEM hybrid in Chrome, Cloudflare, Signal (PQXDH) and iMessage (PQ3).",
+      "zh": "美国 NIST FIPS 203（2024 年 8 月）；以 X25519+ML-KEM 混合形式部署于 Chrome、Cloudflare、Signal（PQXDH）和 iMessage（PQ3）。"
+     },
+     "how": {
+      "en": "Each handshake runs a classical and a lattice-based key exchange together and mixes both results, so the key stays safe unless both are broken.",
+      "zh": "每次握手同时运行一个传统和一个基于格的密钥交换，并把两者结果混合，只有两者都被攻破密钥才会失守。"
+     },
+     "pros": {
+      "en": [
+       "Protects today's traffic against future quantum decryption",
+       "Hybrid hedges against flaws in new math"
+      ],
+      "zh": [
+       "保护今天的流量免遭未来量子解密",
+       "混合方案防范新数学中的漏洞"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Bigger handshakes break some middleboxes",
+       "Years of migration for embedded and legacy systems"
+      ],
+      "zh": [
+       "握手数据变大，会让部分中间设备出错",
+       "嵌入式和遗留系统需要多年迁移"
+      ]
+     },
+     "source": {
+      "title": "FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard, NIST",
+      "url": "https://csrc.nist.gov/pubs/fips/203/final"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "New Directions in Cryptography",
+     "author": "Whitfield Diffie, Martin E. Hellman",
+     "year": 1976,
+     "kind": "paper",
+     "url": "https://ee.stanford.edu/~hellman/publications/24.pdf",
+     "note": {
+      "en": "The paper that introduced public key exchange and digital signatures.",
+      "zh": "提出公钥交换和数字签名的开山论文。"
+     }
+    },
+    {
+     "title": "Why Johnny Can't Encrypt: A Usability Evaluation of PGP 5.0",
+     "author": "Alma Whitten, J. D. Tygar",
+     "year": 1999,
+     "kind": "paper",
+     "url": "https://www.usenix.org/conference/8th-usenix-security-symposium/why-johnny-cant-encrypt-usability-evaluation-pgp-50",
+     "note": {
+      "en": "Shows why the web of trust failed ordinary users, and launched usable-security research.",
+      "zh": "揭示信任网为何难倒普通用户，开创了可用安全研究。"
+     }
+    },
+    {
+     "title": "The State of the Post-Quantum Internet",
+     "author": "Bas Westerbaan, Cloudflare",
+     "year": 2024,
+     "kind": "article",
+     "url": "https://blog.cloudflare.com/pq-2024/",
+     "note": {
+      "en": "Field report on deploying hybrid post-quantum key exchange at web scale.",
+      "zh": "在全网规模部署混合后量子密钥交换的一线报告。"
+     }
+    }
+   ],
+   "work_ids": []
+  },
+  {
+   "id": "distributed-consensus",
+   "sector": "tech",
+   "name": {
+    "en": "Distributed consensus",
+    "zh": "分布式共识"
+   },
+   "problem": {
+    "en": "How many computers that may crash, lag or lie agree on one shared record without a single trusted boss.",
+    "zh": "许多可能宕机、延迟甚至撒谎的计算机，如何在没有单一可信主管的情况下就同一份记录达成一致。"
+   },
+   "summary": {
+    "en": "Databases first used a coordinator that tells everyone to commit together. Theory then named the harder problems: crashed nodes (Paxos, Raft) and traitorous ones (Byzantine agreement, PBFT), all for known, permissioned members. Bitcoin's proof of work let unknown, anonymous parties agree by burning energy, and proof of stake replaced energy with locked capital, bringing back BFT-style voting among stakers.",
+    "zh": "数据库最早用一个协调者通知所有人一起提交。随后理论界命名了更难的问题：节点宕机（Paxos、Raft）和节点叛变（拜占庭协议、PBFT），都假设成员已知且受许可。比特币的工作量证明让匿名的陌生参与者通过消耗能源达成一致，权益证明再以锁定资本取代能源，把拜占庭式投票带回到质押者之间。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "two-phase-commit",
+     "year": 1978,
+     "name": {
+      "en": "Two-phase commit",
+      "zh": "两阶段提交"
+     },
+     "where": {
+      "en": "Distributed databases; described by Jim Gray (1978).",
+      "zh": "分布式数据库；Jim Gray 于 1978 年阐述。"
+     },
+     "how": {
+      "en": "A coordinator asks every participant to prepare and vote; only if all vote yes does it tell them to commit, otherwise all abort.",
+      "zh": "协调者要求每个参与者准备并投票；只有全体同意才通知提交，否则全部回滚。"
+     },
+     "pros": {
+      "en": [
+       "All-or-nothing transactions across machines",
+       "Simple and widely implemented"
+      ],
+      "zh": [
+       "跨机器的全有或全无事务",
+       "简单，实现广泛"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Blocks if the coordinator crashes",
+       "Assumes nobody lies"
+      ],
+      "zh": [
+       "协调者宕机就会阻塞",
+       "假设没人撒谎"
+      ]
+     },
+     "source": {
+      "title": "Two-phase commit protocol, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Two-phase_commit_protocol"
+     }
+    },
+    {
+     "id": "byzantine-generals",
+     "year": 1982,
+     "name": {
+      "en": "Byzantine agreement",
+      "zh": "拜占庭协议"
+     },
+     "where": {
+      "en": "Leslie Lamport, Robert Shostak and Marshall Pease, \"The Byzantine Generals Problem\" (1982), from fault-tolerant aircraft computers at SRI.",
+      "zh": "Leslie Lamport、Robert Shostak 与 Marshall Pease，《拜占庭将军问题》（1982），源于 SRI 的容错飞行控制计算机研究。"
+     },
+     "how": {
+      "en": "Loyal nodes exchange signed or repeated messages in rounds; agreement is guaranteed as long as fewer than one third are traitors.",
+      "zh": "忠诚节点分轮交换签名或转述的消息；只要叛徒少于三分之一，就保证达成一致。"
+     },
+     "pros": {
+      "en": [
+       "Tolerates arbitrary, even malicious faults",
+       "Precise bound on how many liars a system can survive"
+      ],
+      "zh": [
+       "能容忍任意乃至恶意的故障",
+       "精确给出系统能承受多少说谎者"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Message cost grows fast with members",
+       "Needs a fixed, known membership"
+      ],
+      "zh": [
+       "消息开销随成员数急剧上升",
+       "需要固定且已知的成员"
+      ]
+     },
+     "source": {
+      "title": "The Byzantine Generals Problem (Lamport, Shostak, Pease, 1982)",
+      "url": "https://lamport.azurewebsites.net/pubs/byz.pdf"
+     }
+    },
+    {
+     "id": "paxos",
+     "year": 1989,
+     "name": {
+      "en": "Paxos",
+      "zh": "Paxos 算法"
+     },
+     "where": {
+      "en": "Leslie Lamport (written 1989, published 1998); runs inside Google Chubby, Spanner and many databases.",
+      "zh": "Leslie Lamport（1989 年写成，1998 年发表）；运行于 Google Chubby、Spanner 等众多数据库中。"
+     },
+     "how": {
+      "en": "A proposer asks a majority of acceptors to promise a numbered ballot, then to accept a value; once a majority accepts, the value is chosen even if some nodes crash.",
+      "zh": "提议者先请多数接受者承诺某个编号的投票，再请其接受一个值；一旦多数接受，即使部分节点宕机，这个值也已确定。"
+     },
+     "pros": {
+      "en": [
+       "Safe under crashes and network delays",
+       "Majority quorum: no single point of failure"
+      ],
+      "zh": [
+       "宕机与网络延迟下依然安全",
+       "多数派法定人数：无单点故障"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Famously hard to understand and implement",
+       "Does not handle malicious nodes"
+      ],
+      "zh": [
+       "出了名地难懂难实现",
+       "不能应对恶意节点"
+      ]
+     },
+     "source": {
+      "title": "Paxos (computer science), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Paxos_(computer_science)"
+     }
+    },
+    {
+     "id": "pbft",
+     "year": 1999,
+     "name": {
+      "en": "Practical Byzantine Fault Tolerance (PBFT)",
+      "zh": "实用拜占庭容错（PBFT）"
+     },
+     "where": {
+      "en": "Miguel Castro and Barbara Liskov, MIT (1999); later Tendermint (2014) and many permissioned blockchains.",
+      "zh": "麻省理工学院的 Miguel Castro 与 Barbara Liskov（1999）；后有 Tendermint（2014）及众多许可链。"
+     },
+     "how": {
+      "en": "A leader proposes; replicas run pre-prepare, prepare and commit rounds and need 2f+1 matching votes out of 3f+1; a view change replaces a faulty leader.",
+      "zh": "领导者提议；副本经过预准备、准备、提交三轮，需要 3f+1 个中的 2f+1 张一致票；视图切换可撤换出错的领导者。"
+     },
+     "pros": {
+      "en": [
+       "Byzantine safety fast enough for real systems",
+       "Immediate finality"
+      ],
+      "zh": [
+       "拜占庭安全性首次快到可用于实际系统",
+       "即时最终确定"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Only dozens of nodes, not thousands",
+       "Who the members are must be decided off-protocol"
+      ],
+      "zh": [
+       "只能支持几十个节点而非上千",
+       "成员资格须在协议之外决定"
+      ]
+     },
+     "source": {
+      "title": "Byzantine fault: Practical Byzantine fault tolerance, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Byzantine_fault"
+     }
+    },
+    {
+     "id": "proof-of-work",
+     "year": 2008,
+     "name": {
+      "en": "Nakamoto consensus (proof of work)",
+      "zh": "中本聪共识（工作量证明）"
+     },
+     "where": {
+      "en": "Satoshi Nakamoto's Bitcoin white paper (2008); network live January 2009.",
+      "zh": "中本聪的比特币白皮书（2008）；网络于 2009 年 1 月上线。"
+     },
+     "how": {
+      "en": "Anyone may join; miners race to find a hash below a target, the winner appends a block and earns coins, and everyone follows the chain with the most work.",
+      "zh": "任何人都可加入；矿工竞相寻找低于目标值的哈希，胜者追加区块并获得币奖励，所有人跟随累计工作量最大的链。"
+     },
+     "pros": {
+      "en": [
+       "Open to anonymous strangers, no membership list",
+       "Very hard to rewrite history"
+      ],
+      "zh": [
+       "向匿名陌生人开放，无需成员名单",
+       "极难改写历史"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Burns as much electricity as a mid-sized country",
+       "Mining concentrates in a few pools; finality only probabilistic"
+      ],
+      "zh": [
+       "耗电量相当于一个中等国家",
+       "算力集中于少数矿池；最终性只是概率性的"
+      ]
+     },
+     "source": {
+      "title": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+      "url": "https://bitcoin.org/bitcoin.pdf"
+     }
+    },
+    {
+     "id": "raft",
+     "year": 2014,
+     "name": {
+      "en": "Raft",
+      "zh": "Raft 算法"
+     },
+     "where": {
+      "en": "Diego Ongaro and John Ousterhout, Stanford (2014); used in etcd, Consul and Kubernetes.",
+      "zh": "斯坦福大学的 Diego Ongaro 与 John Ousterhout（2014）；用于 etcd、Consul 和 Kubernetes。"
+     },
+     "how": {
+      "en": "Nodes elect one leader by randomised timeouts and majority vote; the leader appends entries to its log and commits them once a majority has copied them.",
+      "zh": "节点通过随机超时和多数投票选出领导者；领导者向日志追加条目，多数节点复制后即提交。"
+     },
+     "pros": {
+      "en": [
+       "Designed to be understandable",
+       "Many solid open-source implementations"
+      ],
+      "zh": [
+       "以易于理解为设计目标",
+       "有大量成熟的开源实现"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Leader is a throughput bottleneck",
+       "Crash faults only, no liars"
+      ],
+      "zh": [
+       "领导者是吞吐瓶颈",
+       "只防宕机，不防撒谎"
+      ]
+     },
+     "source": {
+      "title": "In Search of an Understandable Consensus Algorithm (Raft)",
+      "url": "https://raft.github.io/raft.pdf"
+     }
+    },
+    {
+     "id": "proof-of-stake",
+     "year": 2022,
+     "name": {
+      "en": "Proof of stake",
+      "zh": "权益证明"
+     },
+     "where": {
+      "en": "Peercoin (2012) first; Ethereum's Merge to proof of stake on 15 September 2022.",
+      "zh": "Peercoin（2012）首创；以太坊于 2022 年 9 月 15 日“合并”转向权益证明。"
+     },
+     "how": {
+      "en": "Validators lock up coins as a deposit; randomly chosen proposers make blocks, committees vote with weight by stake, and provable cheating is punished by slashing the deposit.",
+      "zh": "验证者锁定代币作为押金；随机选出的提议者出块，委员会按质押权重投票，可证明的作弊将被罚没押金。"
+     },
+     "pros": {
+      "en": [
+       "Cut Ethereum's energy use by over 99%",
+       "Explicit finality and penalties for attacks"
+      ],
+      "zh": [
+       "以太坊能耗降低 99% 以上",
+       "明确的最终性和对攻击的惩罚"
+      ]
+     },
+     "cons": {
+      "en": [
+       "The rich get more say and more rewards",
+       "Staking concentrates in a few exchanges and pools"
+      ],
+      "zh": [
+       "富者话语权与收益更多",
+       "质押集中于少数交易所和质押池"
+      ]
+     },
+     "source": {
+      "title": "Proof of stake, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Proof_of_stake"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "The Byzantine Generals Problem",
+     "author": "Leslie Lamport, Robert Shostak, Marshall Pease",
+     "year": 1982,
+     "kind": "paper",
+     "url": "https://lamport.azurewebsites.net/pubs/byz.pdf",
+     "note": {
+      "en": "Founding paper that frames agreement among possibly lying parties.",
+      "zh": "提出“在可能撒谎者之间达成一致”问题的奠基论文。"
+     }
+    },
+    {
+     "title": "In Search of an Understandable Consensus Algorithm",
+     "author": "Diego Ongaro, John Ousterhout",
+     "year": 2014,
+     "kind": "paper",
+     "url": "https://raft.github.io/raft.pdf",
+     "note": {
+      "en": "Introduces Raft and explains why Paxos was so hard to use.",
+      "zh": "提出 Raft，并解释 Paxos 为何如此难用。"
+     }
+    },
+    {
+     "title": "A Proof of Stake Design Philosophy",
+     "author": "Vitalik Buterin",
+     "year": 2016,
+     "kind": "essay",
+     "url": "https://web.archive.org/web/20261216144456/https://medium.com/@VitalikButerin/a-proof-of-stake-design-philosophy-506585978d51",
+     "note": {
+      "en": "Argues for security through penalties rather than burned energy.",
+      "zh": "主张以惩罚而非燃烧能源来换取安全。"
+     }
+    },
+    {
+     "title": "The Unreasonable Sufficiency of Protocols",
+     "author": "Venkatesh Rao, Tim Beiko, Danny Ryan, Josh Stark, Trent Van Epps, Bastian Aue",
+     "year": 2023,
+     "kind": "essay",
+     "url": "https://web.archive.org/web/20260117004221/https://summerofprotocols.com/the-unreasonable-sufficiency-of-protocols-web",
+     "note": {
+      "en": "Ethereum-informed essay on why simple protocols coordinate so much, with blockchains as a case.",
+      "zh": "由以太坊研究者参与的文章，探讨为何简单协议能协调如此多事务，以区块链为例。"
+     }
+    }
+   ],
+   "work_ids": [
+    "venkatesh-rao--unreasonable-sufficiency",
+    "rhea-myers--proof-of-work"
+   ]
+  },
+  {
+   "id": "standards-making",
+   "sector": "tech",
+   "name": {
+    "en": "Internet standards-making",
+    "zh": "互联网标准制定"
+   },
+   "problem": {
+    "en": "How competing companies, governments and engineers agree on shared technical rules that nobody can order the others to adopt.",
+    "zh": "相互竞争的企业、政府和工程师如何就共同的技术规则达成一致，而没有任何一方能命令其他人采用。"
+   },
+   "summary": {
+    "en": "Internet standards began as informal memos among graduate students. Formal bodies (ISO, ITU) used national votes, while the IETF made \"rough consensus and running code\" its rule and won the network layer. The web added member consortia (W3C) and later browser-vendor-led living standards (WHATWG); mobile went to patent-pooling industry partnerships (3GPP); national standards (China's WAPI) tested whether a big market could set its own rules; and blockchains brought open improvement proposals that users adopt by running code.",
+    "zh": "互联网标准起源于研究生之间的非正式备忘录。正式机构（ISO、ITU）按国家投票，而 IETF 以“粗略共识与可运行代码”为准则，赢下了网络层。网页领域增加了会员制联盟（W3C），后来又有浏览器厂商主导的“活标准”（WHATWG）；移动通信走向专利汇集的产业伙伴组织（3GPP）；国家标准（中国 WAPI）测试了大市场能否自定规则；区块链则带来开放的改进提案，用户通过运行代码来采纳。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "rfc",
+     "year": 1969,
+     "name": {
+      "en": "Request for Comments memos",
+      "zh": "征求意见稿（RFC）"
+     },
+     "where": {
+      "en": "Steve Crocker's RFC 1 for the ARPANET Network Working Group (April 1969).",
+      "zh": "Steve Crocker 为 ARPANET 网络工作组撰写的 RFC 1（1969 年 4 月）。"
+     },
+     "how": {
+      "en": "Anyone in the group writes a numbered, public memo proposing or describing a protocol; others reply with new RFCs; nothing is ever deleted, only obsoleted.",
+      "zh": "组内任何人都可以撰写编号公开的备忘录来提出或描述协议；其他人以新的 RFC 回应；文档从不删除，只会被新文档取代。"
+     },
+     "pros": {
+      "en": [
+       "Low barrier, open to all participants",
+       "Permanent public record"
+      ],
+      "zh": [
+       "门槛低，对所有参与者开放",
+       "永久公开的记录"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Informal status: unclear what is binding",
+       "Small insider club at first"
+      ],
+      "zh": [
+       "地位非正式，不清楚什么具有约束力",
+       "起初是小圈子"
+      ]
+     },
+     "source": {
+      "title": "RFC 1: Host Software, IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc1"
+     }
+    },
+    {
+     "id": "iso-itu",
+     "year": 1977,
+     "name": {
+      "en": "National-vote standards bodies (ISO, ITU)",
+      "zh": "按国家投票的标准组织（ISO、ITU）"
+     },
+     "where": {
+      "en": "ISO TC97 began OSI work in 1977; ITU (CCITT) set telecom standards such as X.25 and X.400.",
+      "zh": "ISO TC97 于 1977 年启动 OSI 工作；ITU（CCITT）制定 X.25、X.400 等电信标准。"
+     },
+     "how": {
+      "en": "Delegations of national standards bodies draft documents in committees and adopt them by formal ballot, one country one vote; documents were sold, not free.",
+      "zh": "各国标准机构的代表团在委员会中起草文件，以正式投票通过，一国一票；文件需付费购买，而非免费。"
+     },
+     "pros": {
+      "en": [
+       "Formal legitimacy that governments recognise",
+       "Every country has a seat"
+      ],
+      "zh": [
+       "获得政府认可的正式合法性",
+       "每个国家都有席位"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Slow and paper-first; standards before implementations",
+       "Paywalled documents limit who can build"
+      ],
+      "zh": [
+       "缓慢，先纸面后实现",
+       "文件收费，限制了谁能参与开发"
+      ]
+     },
+     "source": {
+      "title": "International Organization for Standardization, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/International_Organization_for_Standardization"
+     }
+    },
+    {
+     "id": "ieee-802",
+     "year": 1980,
+     "name": {
+      "en": "IEEE 802 working-group ballots",
+      "zh": "IEEE 802 工作组投票"
+     },
+     "where": {
+      "en": "IEEE 802 committee (1980): Ethernet (802.3), Wi-Fi (802.11).",
+      "zh": "IEEE 802 委员会（1980）：以太网（802.3）、Wi-Fi（802.11）。"
+     },
+     "how": {
+      "en": "Individual engineers (in practice, their employers) attend meetings to earn voting rights; drafts pass with 75% approval, and patent holders promise licences on reasonable terms.",
+      "zh": "工程师以个人身份（实际上代表雇主）参会以获得投票权；草案需 75% 赞成才能通过，专利持有人承诺以合理条件许可。"
+     },
+     "pros": {
+      "en": [
+       "Produced Ethernet and Wi-Fi, used by billions",
+       "Clear supermajority rule"
+      ],
+      "zh": [
+       "产出了数十亿人使用的以太网和 Wi-Fi",
+       "明确的超级多数规则"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Company blocs can stall or steer votes",
+       "Costly to attend meetings in person"
+      ],
+      "zh": [
+       "企业集团可以拖延或操纵投票",
+       "亲自参会成本高"
+      ]
+     },
+     "source": {
+      "title": "IEEE 802, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IEEE_802"
+     }
+    },
+    {
+     "id": "ietf-rough-consensus",
+     "year": 1986,
+     "name": {
+      "en": "IETF rough consensus and running code",
+      "zh": "IETF 粗略共识与可运行代码"
+     },
+     "where": {
+      "en": "Internet Engineering Task Force (1986); motto from David Clark's 1992 talk; consensus practice in RFC 7282.",
+      "zh": "互联网工程任务组（1986）；口号出自 David Clark 1992 年的演讲；共识做法见 RFC 7282。"
+     },
+     "how": {
+      "en": "Anyone may join a working group's mailing list; chairs judge rough consensus (sometimes by humming) after objections are addressed, not by counting votes; independent implementations must interoperate.",
+      "zh": "任何人都可以加入工作组邮件列表；在异议得到处理后，由主席判断是否达成粗略共识（有时靠“哼声”），而不是数票；须有相互独立的实现能够互通。"
+     },
+     "pros": {
+      "en": [
+       "Open, free, individual participation",
+       "Standards proven by working code"
+      ],
+      "zh": [
+       "开放、免费、以个人身份参与",
+       "标准由可运行代码验证"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Chairs' judgement can be opaque",
+       "Big firms dominate by sheer staff time"
+      ],
+      "zh": [
+       "主席的判断可能不透明",
+       "大公司靠投入人力占主导"
+      ]
+     },
+     "source": {
+      "title": "RFC 7282: On Consensus and Humming in the IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc7282"
+     }
+    },
+    {
+     "id": "w3c",
+     "year": 1994,
+     "name": {
+      "en": "W3C member consortium",
+      "zh": "W3C 会员联盟"
+     },
+     "where": {
+      "en": "World Wide Web Consortium, founded by Tim Berners-Lee at MIT (1994).",
+      "zh": "万维网联盟，由 Tim Berners-Lee 在麻省理工学院创立（1994）。"
+     },
+     "how": {
+      "en": "Paying member organisations staff working groups; specifications move through drafts to Recommendation, with a royalty-free patent policy; the Director (from 2023, the Board and Council) resolves objections.",
+      "zh": "付费会员组织派员参加工作组；规范从草案逐步推进到正式推荐标准，采用免版税专利政策；异议由总监裁决（2023 年起改由理事会与委员会）。"
+     },
+     "pros": {
+      "en": [
+       "Royalty-free web standards",
+       "Formal process with accessibility and privacy review"
+      ],
+      "zh": [
+       "网页标准免版税",
+       "正式流程，包含无障碍与隐私审查"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Membership fees exclude many",
+       "Lost control of HTML to browser vendors"
+      ],
+      "zh": [
+       "会员费把很多人挡在门外",
+       "HTML 的主导权被浏览器厂商夺走"
+      ]
+     },
+     "source": {
+      "title": "World Wide Web Consortium, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Wide_Web_Consortium"
+     }
+    },
+    {
+     "id": "3gpp",
+     "year": 1998,
+     "name": {
+      "en": "3GPP industry partnership",
+      "zh": "3GPP 产业伙伴组织"
+     },
+     "where": {
+      "en": "3rd Generation Partnership Project (1998), joining standards bodies from Europe, Japan, Korea, China (CCSA), the US and India; produces 3G to 5G.",
+      "zh": "第三代合作伙伴计划（1998），联合欧洲、日本、韩国、中国（CCSA）、美国和印度的标准组织；制定 3G 至 5G 标准。"
+     },
+     "how": {
+      "en": "Member companies submit contributions to working groups, decide by consensus in numbered releases, and declare essential patents to be licensed on FRAND terms.",
+      "zh": "会员企业向工作组提交文稿，以编号版本按共识决策，并声明必要专利以 FRAND（公平、合理、无歧视）条件许可。"
+     },
+     "pros": {
+      "en": [
+       "One global mobile standard across rival nations",
+       "Predictable release roadmap"
+      ],
+      "zh": [
+       "对立国家之间共享一个全球移动标准",
+       "版本路线图可预期"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Patent royalties shape technical choices",
+       "Dominated by a few large vendors"
+      ],
+      "zh": [
+       "专利费左右技术选择",
+       "由少数大型设备商主导"
+      ]
+     },
+     "source": {
+      "title": "3GPP, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/3GPP"
+     }
+    },
+    {
+     "id": "wapi",
+     "year": 2003,
+     "name": {
+      "en": "National mandatory standard (China's WAPI)",
+      "zh": "国家强制标准（中国 WAPI）"
+     },
+     "where": {
+      "en": "China mandated WAPI wireless security in 2003, postponed after US pressure; its ISO fast-track bid lost to IEEE 802.11i in 2006.",
+      "zh": "中国于 2003 年强制要求 WAPI 无线安全标准，在美国施压下推迟；2006 年其 ISO 快速通道申请败给 IEEE 802.11i。"
+     },
+     "how": {
+      "en": "A national government sets its own standard and requires it for products sold in its market, licensing the algorithm only through designated domestic firms.",
+      "zh": "国家政府自定标准，要求在本国市场销售的产品采用，算法仅通过指定的国内企业授权。"
+     },
+     "pros": {
+      "en": [
+       "Domestic control and industry growth",
+       "Leverage in global standards politics"
+      ],
+      "zh": [
+       "本国掌控技术并扶持产业",
+       "在全球标准政治中获得筹码"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Trade conflict and fragmented devices",
+       "Secret algorithm limited outside review"
+      ],
+      "zh": [
+       "引发贸易冲突，设备割裂",
+       "算法保密，外部难以审查"
+      ]
+     },
+     "source": {
+      "title": "WLAN Authentication and Privacy Infrastructure, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/WLAN_Authentication_and_Privacy_Infrastructure"
+     }
+    },
+    {
+     "id": "whatwg-living",
+     "year": 2004,
+     "name": {
+      "en": "Living standards (WHATWG)",
+      "zh": "活标准（WHATWG）"
+     },
+     "where": {
+      "en": "Web Hypertext Application Technology Working Group, founded by Apple, Mozilla and Opera (2004); since 2019 W3C defers to it for HTML and DOM.",
+      "zh": "网页超文本应用技术工作组，由 Apple、Mozilla 和 Opera 创立（2004）；2019 年起 W3C 在 HTML 与 DOM 上以其为准。"
+     },
+     "how": {
+      "en": "Specs are continuously edited on GitHub with no version numbers; a change goes in when editors judge it has implementer interest, usually from two browser engines.",
+      "zh": "规范在 GitHub 上持续编辑，没有版本号；编辑认为有实现者兴趣（通常需两个浏览器引擎）时即并入修改。"
+     },
+     "pros": {
+      "en": [
+       "Spec matches what browsers actually do",
+       "Fast, open, public process"
+      ],
+      "zh": [
+       "规范与浏览器实际行为一致",
+       "快速、开放、公开的流程"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Effective veto for a handful of browser vendors",
+       "No stable snapshot for regulators or archivists"
+      ],
+      "zh": [
+       "少数浏览器厂商实际拥有否决权",
+       "没有稳定版本供监管者或存档者引用"
+      ]
+     },
+     "source": {
+      "title": "WHATWG, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/WHATWG"
+     }
+    },
+    {
+     "id": "improvement-proposals",
+     "year": 2011,
+     "name": {
+      "en": "Open improvement proposals (BIPs, EIPs)",
+      "zh": "开放改进提案（BIP、EIP）"
+     },
+     "where": {
+      "en": "Bitcoin Improvement Proposals (BIP 1, 2011), Ethereum Improvement Proposals (2015), modelled on Python's PEPs.",
+      "zh": "比特币改进提案（BIP 1，2011）、以太坊改进提案（2015），仿照 Python 的 PEP。"
+     },
+     "how": {
+      "en": "Anyone drafts a proposal in a public repository; editors check format, developers debate it on calls and forums, and a protocol change takes effect only when node operators run the client code that includes it.",
+      "zh": "任何人都可在公开仓库起草提案；编辑检查格式，开发者在会议和论坛上辩论，协议改动只有在节点运营者运行包含它的客户端时才生效。"
+     },
+     "pros": {
+      "en": [
+       "Anyone can propose; final say rests with users running code",
+       "Transparent discussion record"
+      ],
+      "zh": [
+       "人人可提案；最终决定权在运行代码的用户手中",
+       "讨论记录透明"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Disputes can split the network (Bitcoin Cash, 2017)",
+       "Core developers hold informal power"
+      ],
+      "zh": [
+       "分歧可能导致网络分裂（比特币现金，2017）",
+       "核心开发者握有非正式权力"
+      ]
+     },
+     "source": {
+      "title": "BIP 1: BIP Purpose and Guidelines",
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0001.mediawiki"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "Standards Make the World",
+     "author": "David Lang",
+     "year": 2023,
+     "kind": "essay",
+     "url": "https://web.archive.org/web/20260207004355/https://summerofprotocols.com/research/standards-make-the-world",
+     "note": {
+      "en": "History and guidebook for making disruptive standards, told through the Bristlemouth connector.",
+      "zh": "以 Bristlemouth 连接器为线索的标准史与制定指南。"
+     }
+    },
+    {
+     "title": "Open Standards and the Digital Age: History, Ideology, and Networks",
+     "author": "Andrew L. Russell",
+     "year": 2014,
+     "kind": "book",
+     "url": "https://doi.org/10.1017/CBO9781139856553",
+     "note": {
+      "en": "How the ideology of open standards emerged from telegraph to internet.",
+      "zh": "从电报到互联网，“开放标准”理念如何形成。"
+     }
+    },
+    {
+     "title": "RFC 7282: On Consensus and Humming in the IETF",
+     "author": "Pete Resnick",
+     "year": 2014,
+     "kind": "article",
+     "url": "https://www.rfc-editor.org/rfc/rfc7282",
+     "note": {
+      "en": "What rough consensus means in practice and why it is not majority voting.",
+      "zh": "粗略共识在实践中意味着什么，为什么它不是多数投票。"
+     }
+    },
+    {
+     "title": "The Unreasonable Sufficiency of Protocols",
+     "author": "Venkatesh Rao et al.",
+     "year": 2023,
+     "kind": "essay",
+     "url": "https://web.archive.org/web/20260117004221/https://summerofprotocols.com/the-unreasonable-sufficiency-of-protocols-web",
+     "note": {
+      "en": "Why protocols, including internet standards, coordinate so much with so little authority.",
+      "zh": "为什么包括互联网标准在内的协议能以极少权威协调如此多事务。"
+     }
+    }
+   ],
+   "work_ids": [
+    "david-lang--standards-make-the-world",
+    "venkatesh-rao--unreasonable-sufficiency"
+   ]
+  },
+  {
+   "id": "open-source-licensing",
+   "sector": "tech",
+   "name": {
+    "en": "Open-source licensing",
+    "zh": "开源许可"
+   },
+   "problem": {
+    "en": "How authors let strangers use, change and share code, while setting what users owe back.",
+    "zh": "作者如何让陌生人使用、修改和分享代码，同时规定使用者需要回报什么。"
+   },
+   "summary": {
+    "en": "Early users shared code freely as a matter of custom. When software became property, licences became the protocol: permissive ones (BSD, MIT) ask only credit, copyleft (GPL) requires sharing changes, and later licences added patent grants (Apache), network clauses (AGPL) and national versions (China's Mulan). Since 2018, cloud competition and AI have pushed firms toward source-available and use-restricted licences that are open in look but not in law.",
+    "zh": "早期用户按惯例自由分享代码。软件成为财产后，许可证就成了协议：宽松许可（BSD、MIT）只要求署名，著佐权（GPL）要求分享修改，后来的许可证又加入专利授权（Apache）、网络条款（AGPL）和国家版本（中国木兰）。2018 年以来，云竞争和 AI 推动企业转向“源码可见”和限制用途的许可证，看起来开放，法律上却不是。"
+   },
+   "featured": false,
+   "protocols": [
+    {
+     "id": "share-commons",
+     "year": 1955,
+     "name": {
+      "en": "Informal sharing (SHARE user group)",
+      "zh": "非正式共享（SHARE 用户组）"
+     },
+     "where": {
+      "en": "SHARE, the IBM user group founded by aerospace firms in Los Angeles (1955); also DECUS and university labs.",
+      "zh": "SHARE，洛杉矶航空航天企业于 1955 年创立的 IBM 用户组；以及 DECUS 和大学实验室。"
+     },
+     "how": {
+      "en": "Members contribute programs to a common library and copy freely; norms, not contracts, govern use, and software is given away with hardware.",
+      "zh": "成员把程序贡献到公共库，自由复制；约束使用的是惯例而非合同，软件随硬件免费提供。"
+     },
+     "pros": {
+      "en": [
+       "Rapid reuse among peers",
+       "No legal overhead"
+      ],
+      "zh": [
+       "同行之间快速复用",
+       "没有法律成本"
+      ]
+     },
+     "cons": {
+      "en": [
+       "No protection once software became a product",
+       "Rights unclear for outsiders"
+      ],
+      "zh": [
+       "软件变成商品后毫无保护",
+       "外人的权利不明确"
+      ]
+     },
+     "source": {
+      "title": "SHARE (computing), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/SHARE_(computing)"
+     }
+    },
+    {
+     "id": "gpl",
+     "year": 1989,
+     "name": {
+      "en": "Copyleft (GNU GPL)",
+      "zh": "著佐权（GNU GPL）"
+     },
+     "where": {
+      "en": "Richard Stallman and the Free Software Foundation, GPL v1 (1989), v2 (1991, used by Linux), v3 (2007).",
+      "zh": "Richard Stallman 与自由软件基金会：GPL v1（1989）、v2（1991，Linux 采用）、v3（2007）。"
+     },
+     "how": {
+      "en": "Anyone may use, study, change and share the code, but if you distribute a modified version you must release its source under the same licence.",
+      "zh": "任何人都可以使用、研究、修改和分享代码，但若分发修改版，必须以同一许可证公开其源码。"
+     },
+     "pros": {
+      "en": [
+       "Keeps improvements in the commons",
+       "Stops proprietary capture of shared work"
+      ],
+      "zh": [
+       "让改进留在公共领域",
+       "防止共享成果被私有化"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Companies avoid it for fear of \"viral\" obligations",
+       "Does not cover software used only over a network"
+      ],
+      "zh": [
+       "企业担心“传染”义务而回避",
+       "不覆盖仅通过网络提供的软件"
+      ]
+     },
+     "source": {
+      "title": "GNU General Public License, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
+     }
+    },
+    {
+     "id": "permissive",
+     "year": 1990,
+     "year_label": "1988-90",
+     "name": {
+      "en": "Permissive licences (BSD, MIT)",
+      "zh": "宽松许可（BSD、MIT）"
+     },
+     "where": {
+      "en": "University of California, Berkeley (BSD, from 1988-90) and MIT (X Window System); MIT is now the most used licence on GitHub.",
+      "zh": "加州大学伯克利分校（BSD，1988-90 年起）与麻省理工学院（X 窗口系统）；MIT 许可证如今是 GitHub 上使用最多的。"
+     },
+     "how": {
+      "en": "Do anything with the code, including closing it in a commercial product, as long as you keep the copyright notice and accept no warranty.",
+      "zh": "对代码可以做任何事，包括放进闭源商业产品，只要保留版权声明并接受无担保条款。"
+     },
+     "pros": {
+      "en": [
+       "Maximum adoption, including by companies",
+       "Short and easy to understand"
+      ],
+      "zh": [
+       "采用率最高，企业也乐于使用",
+       "简短易懂"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Firms can take without giving back",
+       "Maintainers rarely get paid"
+      ],
+      "zh": [
+       "企业可以只取不予",
+       "维护者很少得到报酬"
+      ]
+     },
+     "source": {
+      "title": "Permissive software license, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Permissive_software_license"
+     }
+    },
+    {
+     "id": "osd",
+     "year": 1998,
+     "name": {
+      "en": "Open Source Definition and OSI approval",
+      "zh": "开源定义与 OSI 认证"
+     },
+     "where": {
+      "en": "Open Source Initiative (1998), adapting the Debian Free Software Guidelines.",
+      "zh": "开源促进会（OSI，1998），改编自 Debian 自由软件指导方针。"
+     },
+     "how": {
+      "en": "A licence counts as \"open source\" only if OSI approves it against ten criteria, such as free redistribution and no discrimination against people or fields of use.",
+      "zh": "只有经 OSI 按十项标准（如自由再分发、不得歧视人群或使用领域）审核通过的许可证，才算“开源”。"
+     },
+     "pros": {
+      "en": [
+       "Shared test companies and lawyers can rely on",
+       "Made open source business-friendly"
+      ],
+      "zh": [
+       "企业和律师有了可依赖的共同标准",
+       "让开源对商业友好"
+      ]
+     },
+     "cons": {
+      "en": [
+       "A single gatekeeper for the term",
+       "Forbids ethical use restrictions by design"
+      ],
+      "zh": [
+       "一个机构把守这个词",
+       "从设计上禁止伦理性的用途限制"
+      ]
+     },
+     "source": {
+      "title": "The Open Source Definition, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Open_Source_Definition"
+     }
+    },
+    {
+     "id": "apache-2",
+     "year": 2004,
+     "name": {
+      "en": "Apache 2.0 with patent grant",
+      "zh": "附专利授权的 Apache 2.0"
+     },
+     "where": {
+      "en": "Apache Software Foundation (January 2004); used by Android, Kubernetes and many AI frameworks.",
+      "zh": "Apache 软件基金会（2004 年 1 月）；Android、Kubernetes 及许多 AI 框架采用。"
+     },
+     "how": {
+      "en": "Permissive like MIT, but each contributor grants a patent licence, which ends for anyone who sues over patents in the work.",
+      "zh": "与 MIT 一样宽松，但每位贡献者都授予专利许可；任何就该作品提起专利诉讼的人，其许可随即终止。"
+     },
+     "pros": {
+      "en": [
+       "Protects users from contributors' patent suits",
+       "Corporate-friendly and clear"
+      ],
+      "zh": [
+       "保护用户免受贡献者的专利诉讼",
+       "对企业友好且条款清晰"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Longer and more complex",
+       "Incompatible with GPLv2"
+      ],
+      "zh": [
+       "更长、更复杂",
+       "与 GPLv2 不兼容"
+      ]
+     },
+     "source": {
+      "title": "Apache License, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Apache_License"
+     }
+    },
+    {
+     "id": "agpl",
+     "year": 2007,
+     "name": {
+      "en": "Network copyleft (AGPL)",
+      "zh": "网络著佐权（AGPL）"
+     },
+     "where": {
+      "en": "Affero GPL v1 (2002), GNU AGPLv3 (November 2007).",
+      "zh": "Affero GPL v1（2002）、GNU AGPLv3（2007 年 11 月）。"
+     },
+     "how": {
+      "en": "Like the GPL, but if users interact with a modified version over a network, the operator must offer them its source code.",
+      "zh": "与 GPL 相同，但若用户通过网络与修改版交互，运营方必须向其提供源码。"
+     },
+     "pros": {
+      "en": [
+       "Closes the cloud \"SaaS loophole\"",
+       "Keeps hosted improvements shared"
+      ],
+      "zh": [
+       "堵住云服务的“SaaS 漏洞”",
+       "让托管服务上的改进也能共享"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Many companies ban it outright",
+       "Enforcement against cloud giants is rare"
+      ],
+      "zh": [
+       "许多公司直接禁用",
+       "很少对云巨头执行"
+      ]
+     },
+     "source": {
+      "title": "GNU Affero General Public License, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/GNU_Affero_General_Public_License"
+     }
+    },
+    {
+     "id": "source-available",
+     "year": 2018,
+     "name": {
+      "en": "Source-available licences (SSPL, BSL)",
+      "zh": "源码可见许可（SSPL、BSL）"
+     },
+     "where": {
+      "en": "MongoDB's SSPL (2018); HashiCorp moved Terraform to the Business Source License (2023), prompting the OpenTofu fork.",
+      "zh": "MongoDB 的 SSPL（2018）；HashiCorp 于 2023 年把 Terraform 改为商业源码许可（BSL），引发 OpenTofu 分叉。"
+     },
+     "how": {
+      "en": "Code is public and free for most uses, but offering it as a competing service is banned or requires releasing your whole stack; BSL code turns open source after a few years.",
+      "zh": "代码公开，大多数用途免费，但禁止将其作为竞争性服务提供，或要求公开整个技术栈；BSL 代码在几年后转为开源。"
+     },
+     "pros": {
+      "en": [
+       "Lets companies fund development against cloud resellers",
+       "Source stays readable"
+      ],
+      "zh": [
+       "让公司在云厂商转售面前仍能资助开发",
+       "源码仍可阅读"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Not open source by OSI's definition",
+       "Relicensing breaks contributors' trust and triggers forks"
+      ],
+      "zh": [
+       "不符合 OSI 的开源定义",
+       "更换许可证破坏贡献者信任，引发分叉"
+      ]
+     },
+     "source": {
+      "title": "Server Side Public License, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Server_Side_Public_License"
+     }
+    },
+    {
+     "id": "mulan",
+     "year": 2019,
+     "name": {
+      "en": "Mulan Permissive Software License",
+      "zh": "木兰宽松许可证"
+     },
+     "where": {
+      "en": "China's first open-source licence, by the Mulan community under the China Electronics Standardization Institute (v1 2019, v2 2020, OSI-approved 2020).",
+      "zh": "中国首个开源许可证，由中国电子技术标准化研究院牵头的木兰开源社区发布（v1 2019，v2 2020，2020 年获 OSI 认证）。"
+     },
+     "how": {
+      "en": "A permissive licence with a patent grant, written with equally valid Chinese and English texts so it is enforceable in Chinese courts.",
+      "zh": "带专利授权的宽松许可证，中英文本具有同等效力，可在中国法院执行。"
+     },
+     "pros": {
+      "en": [
+       "Legally clear under Chinese law",
+       "Supports domestic projects such as openEuler"
+      ],
+      "zh": [
+       "在中国法律下明确可执行",
+       "支持 openEuler 等国内项目"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Little used outside China",
+       "Adds yet another licence to check"
+      ],
+      "zh": [
+       "在中国以外很少使用",
+       "又多了一种需要审查的许可证"
+      ]
+     },
+     "source": {
+      "title": "Mulan Permissive Software License v2 (MulanPSL-2.0), SPDX",
+      "url": "https://spdx.org/licenses/MulanPSL-2.0.html"
+     }
+    },
+    {
+     "id": "ai-model-licences",
+     "year": 2022,
+     "name": {
+      "en": "Responsible-AI and open-weight model licences",
+      "zh": "负责任 AI 与开放权重模型许可"
+     },
+     "where": {
+      "en": "BigScience OpenRAIL (2022); Meta's Llama community licences (2023-); many Chinese models (Qwen, DeepSeek) use Apache 2.0 or MIT instead.",
+      "zh": "BigScience 的 OpenRAIL（2022）；Meta 的 Llama 社区许可证（2023 年起）；许多中国模型（通义千问、DeepSeek）则采用 Apache 2.0 或 MIT。"
+     },
+     "how": {
+      "en": "Model weights are free to download and fine-tune, but the licence lists banned uses and passes them to derivatives; Llama also caps free use for services over 700 million monthly users.",
+      "zh": "模型权重可免费下载和微调，但许可证列出禁止的用途并要求衍生模型继承；Llama 还对月活超过 7 亿的服务设限。"
+     },
+     "pros": {
+      "en": [
+       "Lets labs share powerful models with guardrails",
+       "Use restrictions travel with derivatives"
+      ],
+      "zh": [
+       "让实验室在设限的前提下分享强大模型",
+       "用途限制随衍生模型传递"
+      ]
+     },
+     "cons": {
+      "en": [
+       "Not open source under OSI's 2024 Open Source AI Definition",
+       "Unenforceable against bad actors; uncertain legally"
+      ],
+      "zh": [
+       "不符合 OSI 2024 年的开源 AI 定义",
+       "对恶意使用者无法执行；法律效力不确定"
+      ]
+     },
+     "source": {
+      "title": "BigScience Open RAIL-M License, RAIL Initiative",
+      "url": "https://www.licenses.ai/blog/2022/8/26/bigscience-open-rail-m-license"
+     }
+    }
+   ],
+   "reading": [
+    {
+     "title": "Working in Public: The Making and Maintenance of Open Source Software",
+     "author": "Nadia Eghbal",
+     "year": 2020,
+     "kind": "book",
+     "url": "https://press.stripe.com/working-in-public",
+     "note": {
+      "en": "How open source actually runs today: few maintainers, many users, and what licences do not solve.",
+      "zh": "开源今天的真实运作：维护者寥寥、用户众多，以及许可证解决不了的问题。"
+     }
+    },
+    {
+     "title": "SPDX License List",
+     "author": "Linux Foundation SPDX",
+     "year": 2024,
+     "kind": "database",
+     "url": "https://spdx.org/licenses/",
+     "note": {
+      "en": "Standard identifiers and full texts for hundreds of licences, with OSI and FSF status.",
+      "zh": "数百种许可证的标准标识符与全文，并标注 OSI 和 FSF 认证状态。"
+     }
+    },
+    {
+     "title": "Choose an Open Source License",
+     "author": "GitHub",
+     "year": 2024,
+     "kind": "article",
+     "url": "https://choosealicense.com/licenses/",
+     "note": {
+      "en": "Side-by-side comparison of permissions, conditions and limits of common licences.",
+      "zh": "并排比较常见许可证的许可、条件和限制。"
+     }
+    },
+    {
+     "title": "The Open Source Definition",
+     "author": "Open Source Initiative",
+     "year": 1998,
+     "kind": "article",
+     "url": "https://en.wikipedia.org/wiki/The_Open_Source_Definition",
+     "note": {
+      "en": "The ten criteria that decide what counts as open source.",
+      "zh": "判断何为开源的十条标准。"
+     }
+    }
+   ],
+   "work_ids": []
+  }
+ ]
+}

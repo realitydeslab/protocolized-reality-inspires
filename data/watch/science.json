@@ -1,0 +1,2004 @@
+{
+  "sector": "science",
+  "domains": [
+    {
+      "id": "peer-review",
+      "sector": "science",
+      "featured": true,
+      "name": { "en": "Academic peer review", "zh": "学术同行评审" },
+      "problem": {
+        "en": "Deciding which research claims deserve publication, attention or credit when no single reader can check everything and every reader has interests.",
+        "zh": "没有人能独自核查所有研究，而每位读者都有立场：如何决定哪些研究主张值得发表、关注和认可。"
+      },
+      "summary": {
+        "en": "Peer review began as an editor's or a society's private judgement and only became a universal, external, anonymous gate in the 20th century (Nature made it mandatory in 1973). Along the way, designers reworked each hidden variable in turn: who knows the authors (double and triple blind), who knows the reviewers (open identities), what they wrote (published reports, OpenReview), when review happens (preprints, post-publication review, registered reports) and whether it ends in accept or reject at all (eLife). The newest pressures are scale: machine-learning conferences with tens of thousands of submissions now oblige authors to review and are experimenting with LLM help and AI reviewers.",
+        "zh": "同行评审起初只是编辑或学会的私下判断，直到20世纪才变成普遍、外部、匿名的把关环节（Nature 在1973年才强制外审）。在此过程中，设计者逐一改动其中每个隐藏变量：谁知道作者是谁（双盲、三盲）、谁知道审稿人是谁（实名评审）、审稿意见写了什么（公开审稿报告、OpenReview）、何时评审（预印本、发表后评审、注册报告），以及是否还需要“接收或拒稿”的二元结局（eLife）。最新的压力来自规模：投稿量动辄数万的机器学习会议开始强制作者审稿，并试验大模型辅助审稿乃至 AI 审稿人。"
+      },
+      "protocols": [
+        {
+          "id": "editor-judgement",
+          "year": 1665,
+          "name": { "en": "Editor's judgement (Philosophical Transactions)", "zh": "编辑个人判断（《哲学汇刊》）" },
+          "where": { "en": "Henry Oldenburg, secretary of the Royal Society, London", "zh": "伦敦皇家学会秘书亨利·奥尔登堡" },
+          "how": {
+            "en": "One editor collects letters and reports from correspondents, decides alone what to print, and sometimes asks a Fellow's opinion informally. No formal referees, no fixed criteria.",
+            "zh": "由一位编辑收集各地通信和报告，独自决定刊登什么，偶尔非正式地征询会员意见。没有正式审稿人，也没有固定标准。"
+          },
+          "pros": {
+            "en": ["Fast and cheap: one person decides", "Editor can build a network and a coherent journal"],
+            "zh": ["快且便宜：一人拍板", "编辑能经营通信网络，塑造期刊风格"]
+          },
+          "cons": {
+            "en": ["Quality depends on one person's taste and contacts", "Outsiders without patrons rarely get in"],
+            "zh": ["质量取决于一个人的品味和人脉", "没有引荐人的圈外人很难发表"]
+          },
+          "source": { "title": "Philosophical Transactions of the Royal Society (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Philosophical_Transactions_of_the_Royal_Society" }
+        },
+        {
+          "id": "committee-of-papers",
+          "year": 1752,
+          "name": { "en": "Society committee decides (Committee of Papers)", "zh": "学会委员会决定（论文委员会）" },
+          "where": { "en": "Royal Society of London takes over Philosophical Transactions", "zh": "伦敦皇家学会正式接管《哲学汇刊》" },
+          "how": {
+            "en": "Papers read at meetings go to a standing committee of the Society's council, which votes on which to publish; the Society, not one editor, carries responsibility.",
+            "zh": "在例会上宣读过的论文交给学会理事会下设的常设委员会投票决定是否刊印；责任由学会而非个人编辑承担。"
+          },
+          "pros": {
+            "en": ["Institutional responsibility replaces one person's whim", "Gives the journal the society's authority"],
+            "zh": ["以机构责任取代个人好恶", "期刊因此带上学会的权威"]
+          },
+          "cons": {
+            "en": ["Committee members judge papers outside their expertise", "Mainly protected the Society's reputation, not reliability"],
+            "zh": ["委员常需评判自己不懂的领域", "主要维护学会声誉，而非保证结论可靠"]
+          },
+          "source": { "title": "Moxham & Fyfe (2018), The Royal Society and the prehistory of peer review, 1665-1965", "url": "https://research-repository.st-andrews.ac.uk/handle/10023/11178" }
+        },
+        {
+          "id": "single-blind-referee",
+          "year": 1831,
+          "year_label": "1830s",
+          "name": { "en": "Written referee reports, anonymous referees (single-blind)", "zh": "书面审稿报告，审稿人匿名（单盲）" },
+          "where": { "en": "Royal Society, after William Whewell's 1831 proposal; later the default for most journals", "zh": "皇家学会，源于威廉·休厄尔1831年的提议；后来成为大多数期刊的默认做法" },
+          "how": {
+            "en": "Named experts write reports on each paper for the editor. Whewell meant them to be signed and published, but reports soon became confidential: referees know the authors, authors do not know the referees.",
+            "zh": "由指定专家为每篇论文给编辑写书面报告。休厄尔原本希望报告署名并公开，但很快变成保密：审稿人知道作者是谁，作者不知道审稿人是谁。"
+          },
+          "pros": {
+            "en": ["Specialists, not generalists, judge the work", "Anonymity lets juniors criticise seniors safely"],
+            "zh": ["由真正的专家而非泛泛之辈评判", "匿名让年轻学者敢批评资深者"]
+          },
+          "cons": {
+            "en": ["Referees can be biased by author name and institution", "No accountability for careless or hostile reports"],
+            "zh": ["审稿人可能被作者名气和单位左右", "敷衍或恶意的审稿无人追责"]
+          },
+          "source": { "title": "Csiszar (2016), Peer review: troubled from the start, Nature 532", "url": "https://doi.org/10.1038/532306a" }
+        },
+        {
+          "id": "double-blind",
+          "year": 1950,
+          "year_label": "1950s",
+          "name": { "en": "Double-blind review", "zh": "双盲评审" },
+          "where": { "en": "US sociology journals first; now common in social sciences, humanities and many CS conferences", "zh": "最早见于美国社会学期刊；如今常见于社会科学、人文学科和许多计算机会议" },
+          "how": {
+            "en": "Authors strip names and self-identifying references; the editor sends the anonymised manuscript so neither side knows the other. The American Economic Association used it and then dropped it in 2011.",
+            "zh": "作者删去姓名和能暴露身份的自引，编辑把匿名稿件送审，双方互不知晓。美国经济学会曾采用，2011年又放弃。"
+          },
+          "pros": {
+            "en": ["Reduces prestige and gender bias in the review", "Signals fairness to outsiders and newcomers"],
+            "zh": ["减少名气和性别带来的偏见", "向圈外人和新人传达公平"]
+          },
+          "cons": {
+            "en": ["Easy to break: preprints and search engines reveal authors", "Harder to spot conflicts of interest", "Extra work to anonymise"],
+            "zh": ["容易被破解：预印本和搜索引擎会暴露作者", "更难发现利益冲突", "匿名化增加工作量"]
+          },
+          "source": { "title": "Scholarly peer review (Wikipedia): anonymous and attributed review", "url": "https://en.wikipedia.org/wiki/Scholarly_peer_review" }
+        },
+        {
+          "id": "journal-external-review",
+          "year": 1973,
+          "name": { "en": "Standard journal submission: editor triage plus external referees", "zh": "标准期刊投稿：编辑初筛加外部审稿" },
+          "where": { "en": "Nature makes external refereeing mandatory in 1973; it becomes the universal journal pipeline", "zh": "Nature 于1973年强制外部审稿，此后成为全球期刊通行流程" },
+          "how": {
+            "en": "Author submits to one journal at a time; editor desk-rejects or sends to 2-3 anonymous referees; referees recommend accept, revise or reject; editor decides, often after rounds of revision and rebuttal. Reports stay confidential.",
+            "zh": "作者一次只能投一家期刊；编辑直接拒稿或送2至3位匿名审稿人；审稿人建议接收、修改或拒稿，编辑最终决定，常经多轮修改和答复。审稿意见保密。"
+          },
+          "pros": {
+            "en": ["A clear, legible quality stamp for funders and hiring", "Editors filter, referees check details"],
+            "zh": ["给资助方和招聘方一个清晰的质量标签", "编辑把方向，审稿人查细节"]
+          },
+          "cons": {
+            "en": ["Slow: months per journal, repeated after each rejection", "Unpaid reviewer labour, publisher profit", "Referee reports wasted when a paper moves on"],
+            "zh": ["慢：每家期刊耗时数月，被拒后从头再来", "审稿人无偿劳动，出版商获利", "转投时之前的审稿意见白费"]
+          },
+          "source": { "title": "Baldwin (2015), Credibility, peer review, and Nature, 1945-1990, Notes and Records", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4528400/" }
+        },
+        {
+          "id": "conference-program-committee",
+          "year": 1980,
+          "year_label": "1970s-80s",
+          "name": { "en": "Conference program committee (CS model)", "zh": "会议程序委员会（计算机科学模式）" },
+          "where": { "en": "Computer science conferences (STOC, SIGGRAPH, NeurIPS, CVPR), where the conference paper is the main publication", "zh": "计算机科学会议（STOC、SIGGRAPH、NeurIPS、CVPR 等），会议论文即主要发表形式" },
+          "how": {
+            "en": "Hard deadline; reviewers bid on papers, are matched by algorithm, score in parallel; authors get one short rebuttal; area chairs write meta-reviews; a fixed cut decides acceptance. The 2014 NeurIPS experiment sent 10% of papers to two committees and found they disagreed on about 57% of each other's accepts.",
+            "zh": "统一截稿；审稿人竞标论文，由算法匹配，同时打分；作者有一次简短答辩（rebuttal）；领域主席写元评审；按名额切线决定录用。2014年 NeurIPS 实验把10%的论文交给两个委员会独立评审，发现双方各自录用的论文约57%不一致。"
+          },
+          "pros": {
+            "en": ["Fast, fixed timeline: decision in about three months", "Scales to thousands of papers", "Rebuttal lets authors correct misreadings"],
+            "zh": ["快且时间固定：约三个月出结果", "可扩展到数千篇投稿", "答辩环节让作者纠正误读"]
+          },
+          "cons": {
+            "en": ["Accept/reject near the cut is close to random", "Overloaded, junior reviewers", "Resubmission churn across deadlines"],
+            "zh": ["切线附近的录用结果接近随机", "审稿人超负荷且越来越年轻", "论文在各会议截稿间反复改投"]
+          },
+          "source": { "title": "Shah (2022), Challenges, experiments, and computational solutions in peer review, CACM", "url": "https://par.nsf.gov/servlets/purl/10393990" }
+        },
+        {
+          "id": "preprint-server",
+          "year": 1991,
+          "name": { "en": "Preprint first, review later (arXiv)", "zh": "先发预印本，后评审（arXiv）" },
+          "where": { "en": "arXiv, started by Paul Ginsparg at Los Alamos for physics; later bioRxiv (2013), medRxiv, SSRN", "zh": "arXiv，由保罗·金斯帕格在洛斯阿拉莫斯为物理学创建；后有 bioRxiv（2013）、medRxiv、SSRN 等" },
+          "how": {
+            "en": "Authors post a manuscript publicly before or during journal review; moderators only check that it is on-topic and scholarly. Readers, not referees, do the first filtering; the timestamp records priority.",
+            "zh": "作者在期刊评审之前或同时公开发布稿件；管理员只检查是否切题、是否属于学术内容。由读者而非审稿人做第一轮筛选，时间戳记录优先权。"
+          },
+          "pros": {
+            "en": ["Results circulate in days, free to read", "Establishes priority without waiting for review"],
+            "zh": ["几天内传播，免费阅读", "无需等待评审即可确立优先权"]
+          },
+          "cons": {
+            "en": ["Unreviewed claims reach press and public", "Breaks double-blind review downstream"],
+            "zh": ["未经评审的结论会直接流向媒体和公众", "使后续的双盲评审形同虚设"]
+          },
+          "source": { "title": "arXiv (Wikipedia)", "url": "https://en.wikipedia.org/wiki/ArXiv" }
+        },
+        {
+          "id": "open-identities",
+          "year": 1999,
+          "name": { "en": "Open identities (signed reviews)", "zh": "实名评审（审稿人署名）" },
+          "where": { "en": "BMJ, announced by editor Richard Smith in January 1999", "zh": "BMJ，主编理查德·史密斯于1999年1月宣布" },
+          "how": {
+            "en": "Reviewers must sign their reports, so authors know who reviewed them. Reports may still stay unpublished.",
+            "zh": "审稿人必须在报告上署名，作者知道是谁审的稿；报告本身可以不公开。"
+          },
+          "pros": {
+            "en": ["Reviewers are accountable and more courteous", "Reviewing becomes visible, creditable work"],
+            "zh": ["审稿人需负责，语气更克制", "审稿成为可见、可计入成果的工作"]
+          },
+          "cons": {
+            "en": ["Juniors fear retaliation for criticising seniors", "More reviewers decline to review"],
+            "zh": ["年轻学者批评资深者时担心报复", "更多人拒绝审稿"]
+          },
+          "source": { "title": "Smith (1999), Opening up BMJ peer review, BMJ 318:4", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1114535/" }
+        },
+        {
+          "id": "published-reports",
+          "year": 2009,
+          "name": { "en": "Transparent review: reports published with the paper", "zh": "透明评审：审稿报告随论文公开" },
+          "where": { "en": "EMBO Journal (2009); Nature Communications (2016); Nature optional in 2020, standard for new submissions from June 2025", "zh": "EMBO Journal（2009）；Nature Communications（2016）；Nature 2020年起可选，2025年6月起对新投稿成为标准" },
+          "how": {
+            "en": "After acceptance, the referee reports, author responses and editor letters are published alongside the article; reviewers stay anonymous unless they choose to sign.",
+            "zh": "论文录用后，审稿报告、作者答复和编辑信件随文发表；审稿人默认匿名，可自愿署名。"
+          },
+          "pros": {
+            "en": ["Readers see how the claims were tested", "Teaches early-career researchers how review works"],
+            "zh": ["读者能看到结论如何被质询", "让青年学者学会怎样审稿"]
+          },
+          "cons": {
+            "en": ["Only accepted papers' reviews become public", "Reviewers may soften criticism they know will be read"],
+            "zh": ["只有被录用论文的审稿意见会公开", "审稿人知道会被公开，可能弱化批评"]
+          },
+          "source": { "title": "Pulverer (2010), Transparency showcases strength of peer review, Nature 468", "url": "https://doi.org/10.1038/468029a" }
+        },
+        {
+          "id": "post-publication-review",
+          "year": 2012,
+          "name": { "en": "Post-publication review (F1000Research, PubPeer)", "zh": "发表后评审（F1000Research、PubPeer）" },
+          "where": { "en": "F1000Research (publish first, then invited signed reviews, launched 2012-13); PubPeer (anonymous comments on any paper, 2012)", "zh": "F1000Research（先发表，再邀请实名评审，2012至2013年上线）；PubPeer（可对任何论文匿名评论，2012）" },
+          "how": {
+            "en": "The paper is public first. At F1000Research invited reviewers post signed reports and status marks; once enough approve, it is indexed. On PubPeer anyone can comment, often anonymously, and authors are notified.",
+            "zh": "论文先公开。F1000Research 邀请审稿人发布署名报告和评级，获足够认可后才被数据库收录。PubPeer 上任何人都可评论，常为匿名，并通知作者。"
+          },
+          "pros": {
+            "en": ["Review never closes: errors found years later still count", "PubPeer exposed many image manipulations"],
+            "zh": ["评审永不关闭，多年后发现的错误仍可记录", "PubPeer 揭露了大量图像造假"]
+          },
+          "cons": {
+            "en": ["Most papers receive no comments at all", "Anonymous accusations can be unfair and hard to answer"],
+            "zh": ["大多数论文根本没人评论", "匿名指控可能不公，被指控者难以回应"]
+          },
+          "source": { "title": "F1000 (publisher) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/F1000_(publisher)" }
+        },
+        {
+          "id": "openreview-iclr",
+          "year": 2013,
+          "name": { "en": "Fully open conference review (ICLR on OpenReview)", "zh": "全公开会议评审（ICLR 与 OpenReview）" },
+          "where": { "en": "International Conference on Learning Representations, on the OpenReview platform, since its first edition in 2013", "zh": "国际学习表征会议（ICLR），自2013年首届起使用 OpenReview 平台" },
+          "how": {
+            "en": "Submissions are public on posting; anonymous reviewers post reviews and scores openly; authors reply in a public thread and anyone signed in may comment; decisions and reviews (now also of rejected papers) stay online.",
+            "zh": "投稿一经提交即公开；匿名审稿人公开发布评审和分数；作者在公开讨论串中回复，任何登录用户都可评论；录用决定和评审意见（如今包括被拒论文）永久在线。"
+          },
+          "pros": {
+            "en": ["Whole community can audit reviewers and chairs", "Public discussion fixes misunderstandings", "Huge open dataset for research on review"],
+            "zh": ["整个社区可监督审稿人和主席", "公开讨论能纠正误解", "为评审研究留下大规模公开数据"]
+          },
+          "cons": {
+            "en": ["Rejected papers are publicly marked", "Score-watching and social-media pile-ons", "Authors are effectively known, so not truly blind"],
+            "zh": ["被拒论文会被公开标记", "盯分数、社交媒体围观", "作者身份往往可被识别，并非真正匿名"]
+          },
+          "source": { "title": "International Conference on Learning Representations (Wikipedia)", "url": "https://en.wikipedia.org/wiki/International_Conference_on_Learning_Representations" }
+        },
+        {
+          "id": "registered-reports",
+          "year": 2013,
+          "name": { "en": "Registered reports (review before results)", "zh": "注册报告（先审设计，后出结果）" },
+          "where": { "en": "Cortex, launched by Chris Chambers in 2013; now offered by 300+ journals", "zh": "Cortex 期刊，由克里斯·钱伯斯于2013年发起；如今300多家期刊提供" },
+          "how": {
+            "en": "Stage 1: reviewers judge the question and methods before data exist; a good design gets in-principle acceptance. Stage 2: the paper is published whatever the result, if the authors followed the plan.",
+            "zh": "第一阶段：在收集数据前评审研究问题和方法，设计合格即“原则上接收”。第二阶段：只要作者按计划执行，无论结果如何都发表。"
+          },
+          "pros": {
+            "en": ["Removes publication bias against null results", "Reviewers can still improve the design"],
+            "zh": ["消除对阴性结果的发表偏见", "审稿人还能在实验前改进设计"]
+          },
+          "cons": {
+            "en": ["Fits confirmatory, not exploratory, research", "Two review rounds and a long timeline"],
+            "zh": ["适合验证性研究，不适合探索性研究", "两轮评审，周期长"]
+          },
+          "source": { "title": "Registered Reports (Center for Open Science)", "url": "https://www.cos.io/initiatives/registered-reports" }
+        },
+        {
+          "id": "distributed-review",
+          "year": 2018,
+          "name": { "en": "Distributed peer review (applicants review each other)", "zh": "分布式同行评审（申请者互评）" },
+          "where": { "en": "European Southern Observatory telescope-time proposals: experiment in 2018, standard for small proposals since Period 110 (2022); also ALMA", "zh": "欧洲南方天文台望远镜观测时间申请：2018年试验，自第110期（2022）起用于小型申请；ALMA 也已采用" },
+          "how": {
+            "en": "Every applicant who submits a proposal must review a set of other proposals, assigned partly by machine-learning matching; their rankings are combined into the allocation, replacing a small panel.",
+            "zh": "每位提交申请的人都必须评审若干份他人的申请，部分由机器学习匹配分配；汇总这些排名来分配观测时间，取代小型评审组。"
+          },
+          "pros": {
+            "en": ["Reviewer supply grows with submissions", "Many independent opinions per proposal"],
+            "zh": ["审稿人数量随申请量自动增长", "每份申请得到多份独立意见"]
+          },
+          "cons": {
+            "en": ["Competitors judging competitors invites strategic marking", "Junior applicants may lack judgement"],
+            "zh": ["竞争者评竞争者，可能策略性打低分", "资历浅的申请者判断力不足"]
+          },
+          "source": { "title": "Kerzendorf et al. (2020), Distributed peer review enhanced with natural language processing and machine learning, Nature Astronomy", "url": "https://arxiv.org/abs/2004.04165" }
+        },
+        {
+          "id": "triple-blind",
+          "year": 2021,
+          "year_label": "2010s-2020s (a few journals; formally advocated 2021)",
+          "name": { "en": "Triple-blind review", "zh": "三盲评审" },
+          "where": { "en": "A minority of journals in ecology, management and other fields; argued for in Trends in Ecology & Evolution (2021)", "zh": "生态学、管理学等领域的少数期刊；2021年《生态与进化趋势》撰文倡导" },
+          "how": {
+            "en": "An editorial assistant anonymises the submission so that the handling editor, as well as the referees, does not know who the authors are until after the first decision.",
+            "zh": "由编辑助理先做匿名化处理，使负责的编辑和审稿人在第一次决定之前都不知道作者是谁。"
+          },
+          "pros": {
+            "en": ["Removes bias at the desk-reject stage too", "Protects authors from less-known institutions and countries"],
+            "zh": ["连编辑初筛环节的偏见也一并去除", "保护来自非名校、非发达国家的作者"]
+          },
+          "cons": {
+            "en": ["Editors cannot check conflicts of interest or fit with author track record", "Anonymity still leaks through preprints"],
+            "zh": ["编辑难以核查利益冲突或作者背景", "预印本仍会泄露身份"]
+          },
+          "source": { "title": "Equity in science: advocating for a triple-blind review system (Trends Ecol. Evol. 2021), NOAA repository", "url": "https://pubmed.ncbi.nlm.nih.gov/34456068/" }
+        },
+        {
+          "id": "reviewed-preprint",
+          "year": 2023,
+          "name": { "en": "Reviewed preprint, no accept/reject (eLife model)", "zh": "评审后的预印本，不设接收或拒稿（eLife 模式）" },
+          "where": { "en": "eLife, from January 2023", "zh": "eLife，2023年1月起" },
+          "how": {
+            "en": "Editors choose which preprints to review; every reviewed paper is published as a Reviewed Preprint with public reviews and an editorial assessment rating significance and strength of evidence. Authors, not editors, decide when to make it the final version of record.",
+            "zh": "编辑挑选要评审的预印本；凡经评审的论文都以“评审后预印本”发表，附公开审稿意见和编辑评估（对重要性和证据强度分级）。何时定为正式版本由作者而非编辑决定。"
+          },
+          "pros": {
+            "en": ["Ends the accept/reject lottery and serial resubmission", "Readers get a nuanced verdict, not a binary stamp"],
+            "zh": ["终结“录用彩票”和反复改投", "读者得到细致评价而非二元标签"]
+          },
+          "cons": {
+            "en": ["Hiring committees still want a binary signal", "Lost impact factor; editorial selection becomes the gate"],
+            "zh": ["招聘委员会仍想要明确的二元信号", "被取消影响因子；编辑选稿成了新门槛"]
+          },
+          "source": { "title": "eLife (Wikipedia)", "url": "https://en.wikipedia.org/wiki/ELife" }
+        },
+        {
+          "id": "reciprocal-reviewing",
+          "year": 2025,
+          "name": { "en": "Reciprocal reviewing obligation", "zh": "互惠审稿义务" },
+          "where": { "en": "CVPR 2025, NeurIPS 2025, ICCV 2025 and other machine-learning venues", "zh": "CVPR 2025、NeurIPS 2025、ICCV 2025 等机器学习会议" },
+          "how": {
+            "en": "Every submission must name qualified authors who will review; reviewer-authors who are late or grossly negligent may lose access to their own reviews or have their own papers desk-rejected (NeurIPS 2025 rejected 11 such cases, CVPR 2025 19).",
+            "zh": "每篇投稿必须指定合格的作者担任审稿人；迟交或严重失职的审稿作者可能看不到自己论文的评审意见，甚至自己的论文被直接拒稿（NeurIPS 2025 有11例，CVPR 2025 有19例）。"
+          },
+          "pros": {
+            "en": ["Reviewer pool scales with submissions", "Free-riding authors finally pay a cost"],
+            "zh": ["审稿人数量随投稿量同步增长", "只投稿不审稿的人终于要付出代价"]
+          },
+          "cons": {
+            "en": ["Many inexperienced, reluctant reviewers", "Collective punishment of innocent co-authors"],
+            "zh": ["大量缺乏经验、不情愿的审稿人", "连坐无辜的合作者"]
+          },
+          "source": { "title": "Responsible Reviewing Initiative for NeurIPS 2025 (NeurIPS blog)", "url": "https://blog.neurips.cc/2025/05/02/responsible-reviewing-initiative-for-neurips-2025/" }
+        },
+        {
+          "id": "llm-review-feedback",
+          "year": 2025,
+          "name": { "en": "LLM feedback on reviews, and LLM-use policies", "zh": "大模型给审稿意见提建议，及大模型使用规则" },
+          "where": { "en": "ICLR 2025 Review Feedback Agent (randomised trial on about 20,000 reviews); NeurIPS, ICML, CVPR and journals' LLM policies 2023-26", "zh": "ICLR 2025 审稿反馈智能体（对约2万份评审做随机试验）；NeurIPS、ICML、CVPR 及各期刊2023至2026年的大模型政策" },
+          "how": {
+            "en": "Human reviewers write the review; an LLM agent checks it for vague claims, misreadings of the paper and unprofessional tone and suggests fixes, which the reviewer may ignore. Most venues forbid uploading confidential submissions to an LLM or letting it write the review, but allow help with wording.",
+            "zh": "评审仍由人来写；大模型智能体检查其中的含糊表述、对论文的误读和不专业语气，并提出修改建议，审稿人可以不采纳。多数会议和期刊禁止把保密稿件上传给大模型或让它代写评审，但允许润色语言。"
+          },
+          "pros": {
+            "en": ["27% of reviewers who got feedback improved their reviews", "Cheap check that scales to any volume"],
+            "zh": ["收到反馈的审稿人中有27%修改了评审", "成本低，可覆盖任意规模"]
+          },
+          "cons": {
+            "en": ["Policies are hard to enforce; hidden LLM use is common", "Prompt-injection text hidden in papers can game LLM readers"],
+            "zh": ["规则难执行，私下使用大模型很普遍", "论文中隐藏的提示注入可操纵大模型审稿"]
+          },
+          "source": { "title": "Leveraging LLM feedback to enhance review quality (ICLR blog, 2025)", "url": "https://blog.iclr.cc/2025/04/15/leveraging-llm-feedback-to-enhance-review-quality/" }
+        },
+        {
+          "id": "ai-reviewer-venue",
+          "year": 2025,
+          "name": { "en": "AI reviewers as first round (Agents4Science)", "zh": "AI 审稿人做第一轮评审（Agents4Science）" },
+          "where": { "en": "Agents4Science 2025, Stanford-led virtual conference, 22 October 2025", "zh": "Agents4Science 2025，斯坦福牵头的线上会议，2025年10月22日" },
+          "how": {
+            "en": "AI agents had to be first authors; several LLM reviewers (based on GPT-5, Gemini 2.5, Claude) reviewed all 300+ submissions, then humans reviewed the top ones; all papers, reviews and prompts were published.",
+            "zh": "AI 智能体必须是第一作者；多个大模型审稿人（基于 GPT-5、Gemini 2.5、Claude）评审了全部300余篇投稿，再由人类评审排名靠前者；所有论文、评审意见和提示词全部公开。"
+          },
+          "pros": {
+            "en": ["Tests openly what AI review can and cannot catch", "Instant, consistent first-pass reviews"],
+            "zh": ["公开检验 AI 审稿能发现什么、漏掉什么", "即时、标准一致的初审"]
+          },
+          "cons": {
+            "en": ["AI reviewers miss errors humans then had to catch", "Who is accountable for an AI's verdict is unclear"],
+            "zh": ["AI 审稿会漏掉错误，仍需人工补位", "AI 结论由谁负责并不清楚"]
+          },
+          "source": { "title": "Exploring the use of AI authors and reviewers at Agents4Science (arXiv 2511.15534)", "url": "https://arxiv.org/abs/2511.15534" }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Untangling Academic Publishing: A history of the relationship between commercial interests, academic prestige and the circulation of research",
+          "author": "Aileen Fyfe, Kelly Coate, Stephen Curry, Stuart Lawson, Noah Moxham, Camilla Mørk Røstvik",
+          "year": 2017,
+          "kind": "report",
+          "url": "https://doi.org/10.5281/zenodo.546100",
+          "note": { "en": "Short, free history of journals and refereeing from the Royal Society to today, showing peer review is younger than it looks.", "zh": "简短的免费报告，梳理从皇家学会到今天的期刊与审稿史，说明同行评审比人们以为的年轻得多。" }
+        },
+        {
+          "title": "Scientific Autonomy, Public Accountability, and the Rise of \"Peer Review\" in the Cold War United States",
+          "author": "Melinda Baldwin",
+          "year": 2018,
+          "kind": "paper",
+          "url": "https://doi.org/10.1086/700070",
+          "note": { "en": "How 'peer review' became the badge of legitimate science only in the 1970s, under US political pressure on funding.", "zh": "讲述“同行评审”如何在1970年代美国科研经费的政治压力下，才成为“正当科学”的标志。" }
+        },
+        {
+          "title": "What is open peer review? A systematic review",
+          "author": "Tony Ross-Hellauer",
+          "year": 2017,
+          "kind": "paper",
+          "url": "https://doi.org/10.12688/f1000research.11369.2",
+          "note": { "en": "Untangles 122 definitions of 'open peer review' into seven traits (open identities, open reports, open participation...).", "zh": "把122种“开放评审”定义归纳为七个特征（实名、公开报告、开放参与等），是开放评审的分类地图。" }
+        },
+        {
+          "title": "Challenges, experiments, and computational solutions in peer review",
+          "author": "Nihar B. Shah",
+          "year": 2022,
+          "kind": "paper",
+          "url": "https://par.nsf.gov/servlets/purl/10393990",
+          "note": { "en": "Survey of the evidence on reviewer assignment, bias, strategic behaviour, miscalibration and the NeurIPS experiments, with algorithmic fixes.", "zh": "综述审稿分配、偏见、策略行为、打分尺度不一致和 NeurIPS 实验等证据，并介绍算法化的改进方案。" }
+        },
+        {
+          "title": "The Royal Society and the prehistory of peer review, 1665-1965",
+          "author": "Noah Moxham, Aileen Fyfe",
+          "year": 2018,
+          "kind": "paper",
+          "url": "https://research-repository.st-andrews.ac.uk/handle/10023/11178",
+          "note": { "en": "Archive-based account of what the Royal Society's committees and referees actually did for three centuries.", "zh": "基于档案，还原皇家学会的委员会和审稿人三百年间实际在做什么。" }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "authorship",
+      "sector": "science",
+      "featured": false,
+      "name": { "en": "Authorship & credit", "zh": "作者署名与贡献认定" },
+      "problem": {
+        "en": "Turning collective research work into individual credit that hiring and funding can read, while keeping someone accountable for every claim.",
+        "zh": "如何把集体完成的研究转化为招聘和资助能读懂的个人功劳，同时让每个结论都有人负责。"
+      },
+      "summary": {
+        "en": "The byline was once a simple list; as teams grew from two to thousands, fields invented rules for who qualifies (ICMJE), how to order names (alphabetical vs. contribution), and finally replaced 'author' with itemised contributor roles (CRediT). Persistent IDs (ORCID) made credit machine-readable, and in 2023 journals agreed that AI tools cannot be authors because they cannot be held accountable.",
+        "zh": "署名曾只是一串名字；随着团队从两人扩大到数千人，各领域发明了规则：谁有资格署名（ICMJE）、怎样排序（字母序或贡献序），最后干脆用逐项列出的贡献角色（CRediT）替代“作者”概念。ORCID 等永久标识让功劳可被机器读取；2023年各期刊一致认定 AI 工具不能署名，因为它无法承担责任。"
+      },
+      "protocols": [
+        {
+          "id": "alphabetical-order",
+          "year": 1900,
+          "year_label": "20th c.",
+          "name": { "en": "Alphabetical author order", "zh": "按姓氏字母排序" },
+          "where": { "en": "Mathematics (the 'Hardy-Littlewood rule'), economics, high-energy physics", "zh": "数学（所谓“哈代-李特尔伍德规则”）、经济学、高能物理" },
+          "how": {
+            "en": "Co-authors are listed alphabetically by surname and presumed to have contributed equally; order carries no signal.",
+            "zh": "合作者按姓氏字母排列，默认贡献相等，排序本身不传达任何信息。"
+          },
+          "pros": {
+            "en": ["No fights over order", "Encourages collaboration as equals"],
+            "zh": ["不必为排名争吵", "鼓励平等合作"]
+          },
+          "cons": {
+            "en": ["Readers credit the first-listed name anyway (A-surnames benefit)", "Hides who did what"],
+            "zh": ["读者仍会把功劳归给第一个名字（姓氏靠前者占便宜）", "看不出谁做了什么"]
+          },
+          "source": { "title": "Academic authorship (Wikipedia): order of authors", "url": "https://en.wikipedia.org/wiki/Academic_authorship" }
+        },
+        {
+          "id": "contribution-order",
+          "year": 1950,
+          "year_label": "20th c.",
+          "name": { "en": "Contribution order: first author and senior last author", "zh": "按贡献排序：第一作者与末位通讯作者" },
+          "where": { "en": "Biomedicine, life sciences, much of engineering; in China the 第一作者 / 通讯作者 pair is counted in evaluations", "zh": "生物医学、生命科学和大部分工程领域；在中国，“第一作者”和“通讯作者”在考评中被分别计算" },
+          "how": {
+            "en": "The person who did most of the work goes first, the lab head who supervised and funded goes last and is usually corresponding author; positions in between signal less. Equal-contribution marks split first place.",
+            "zh": "做了主要工作的人排第一，负责指导和出资的课题组长排最后，通常任通讯作者；中间位置意味着贡献较小。“共同第一作者”标记用来平分首位。"
+          },
+          "pros": {
+            "en": ["Order carries readable credit", "Rewards the junior who did the work"],
+            "zh": ["排序本身就传达功劳", "做实事的年轻人得到回报"]
+          },
+          "cons": {
+            "en": ["Bitter order disputes", "Middle authors' work is invisible", "Gift authorship for bosses"],
+            "zh": ["排序纠纷激烈", "中间作者的贡献不可见", "给领导“挂名”"]
+          },
+          "source": { "title": "Academic authorship (Wikipedia): order of authors", "url": "https://en.wikipedia.org/wiki/Academic_authorship" }
+        },
+        {
+          "id": "icmje-criteria",
+          "year": 1985,
+          "name": { "en": "Authorship criteria (ICMJE / Vancouver)", "zh": "署名资格标准（ICMJE / 温哥华标准）" },
+          "where": { "en": "International Committee of Medical Journal Editors; first authorship guidelines 1985, four criteria since 2013", "zh": "国际医学期刊编辑委员会；1985年首次发布署名指南，2013年起为四条标准" },
+          "how": {
+            "en": "Only people who meet all criteria may be authors: substantial contribution to design, data or analysis; drafting or critical revision; approval of the final version; accountability for the whole. Everyone else goes to acknowledgements.",
+            "zh": "只有同时满足全部条件的人才能署名：对设计、数据或分析有实质贡献；起草或批判性修改；批准终稿；对整体工作负责。其他人列入致谢。"
+          },
+          "pros": {
+            "en": ["Clear test against gift and guest authors", "Ties credit to accountability"],
+            "zh": ["明确排除挂名作者", "把功劳与责任绑定"]
+          },
+          "cons": {
+            "en": ["Excludes technicians and data collectors from the byline", "Widely ignored in practice"],
+            "zh": ["技术员和数据采集者被排除在署名外", "实践中常被无视"]
+          },
+          "source": { "title": "ICMJE (1985), Guidelines on authorship, BMJ 291:722", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1416675/" }
+        },
+        {
+          "id": "hyperauthorship",
+          "year": 1990,
+          "year_label": "1990s",
+          "name": { "en": "Collaboration-wide author lists (hyperauthorship)", "zh": "合作组全员署名（超级作者署名）" },
+          "where": { "en": "Particle physics collaborations (CERN), genome consortia; the 2015 ATLAS-CMS Higgs paper had 5,154 authors", "zh": "粒子物理合作组（CERN）、基因组联盟；2015年 ATLAS 与 CMS 的希格斯论文有5154位作者" },
+          "how": {
+            "en": "A collaboration keeps a standing author list: every member who has served a qualifying period signs every paper, alphabetically, whatever their part in it; internal review replaces individual sign-off.",
+            "zh": "合作组维护一份常设作者名单：凡工作满规定期限的成员，按字母序署名于每一篇论文，不论其具体参与多少；以内部审查代替个人确认。"
+          },
+          "pros": {
+            "en": ["Credits builders of detectors and software, not just analysts", "No negotiation per paper"],
+            "zh": ["探测器和软件的建设者也得到署名，不只是分析者", "无需每篇论文重新谈判"]
+          },
+          "cons": {
+            "en": ["Authorship stops meaning individual responsibility", "Individual contributions invisible to hiring committees"],
+            "zh": ["署名不再意味着个人负责", "招聘委员会看不出个人贡献"]
+          },
+          "source": { "title": "Cronin (2001), Hyperauthorship: a postmodern perversion or evidence of a structural shift in scholarly communication practices?, JASIST", "url": "https://doi.org/10.1002/asi.1097" }
+        },
+        {
+          "id": "contributorship",
+          "year": 1997,
+          "name": { "en": "Contributorship statements", "zh": "贡献声明" },
+          "where": { "en": "Proposed by Rennie, Yank and Emanuel in JAMA 1997; adopted by BMJ, The Lancet, Nature, PNAS", "zh": "雷尼、扬克与伊曼纽尔1997年在 JAMA 提出；BMJ、柳叶刀、Nature、PNAS 等采用" },
+          "how": {
+            "en": "Each paper prints a short statement of who did what, and names one or more guarantors who take responsibility for the whole.",
+            "zh": "每篇论文附一段说明，写明每人做了什么，并指定一位或多位“担保人”对整体负责。"
+          },
+          "pros": {
+            "en": ["Makes credit and blame specific", "Lets non-writers be credited honestly"],
+            "zh": ["功劳与责任具体到人", "不执笔的贡献者也能如实获得认可"]
+          },
+          "cons": {
+            "en": ["Free text is inconsistent and unsearchable", "Still self-reported by the team"],
+            "zh": ["自由文本格式不一，无法检索", "仍由团队自行申报"]
+          },
+          "source": { "title": "Rennie, Yank & Emanuel (1997), When authorship fails: a proposal to make contributors accountable, JAMA", "url": "https://pubmed.ncbi.nlm.nih.gov/9268280/" }
+        },
+        {
+          "id": "orcid",
+          "year": 2012,
+          "name": { "en": "Persistent researcher identifiers (ORCID)", "zh": "研究者永久标识（ORCID）" },
+          "where": { "en": "ORCID, nonprofit registry launched October 2012; required by many funders and publishers", "zh": "ORCID，2012年10月上线的非营利注册系统；许多资助方和出版商要求使用" },
+          "how": {
+            "en": "Each researcher gets a unique 16-digit ID that publishers, funders and universities attach to works, so credit follows the person rather than a name string.",
+            "zh": "每位研究者获得一个唯一的16位编号，出版商、资助方和大学把它挂在成果上，让功劳跟着人走，而不是跟着一串姓名。"
+          },
+          "pros": {
+            "en": ["Solves name ambiguity (many Wang Wei, Kim, Smith)", "Credit survives name changes and transliteration"],
+            "zh": ["解决重名问题（大量“王伟”、Kim、Smith）", "改名和音译不再丢失成果"]
+          },
+          "cons": {
+            "en": ["Makes researchers easier to count and rank", "Profiles are only as complete as people keep them"],
+            "zh": ["让研究者更容易被计数和排名", "档案完整度取决于本人维护"]
+          },
+          "source": { "title": "ORCID (Wikipedia)", "url": "https://en.wikipedia.org/wiki/ORCID" }
+        },
+        {
+          "id": "credit-taxonomy",
+          "year": 2014,
+          "name": { "en": "CRediT contributor roles", "zh": "CRediT 贡献者角色分类" },
+          "where": { "en": "Developed 2014 by CASRAI and publishers; ANSI/NISO standard in 2022; used by Elsevier, PLOS, Cell Press and others", "zh": "2014年由 CASRAI 与出版商共同制定；2022年成为 ANSI/NISO 标准；Elsevier、PLOS、Cell Press 等采用" },
+          "how": {
+            "en": "Contributors are tagged with any of 14 standard roles (conceptualisation, data curation, software, supervision, writing...) in machine-readable metadata.",
+            "zh": "用14种标准角色（构思、数据整理、软件、指导、写作等）在机器可读的元数据中标注每位贡献者。"
+          },
+          "pros": {
+            "en": ["Credits software and data work explicitly", "Comparable across journals"],
+            "zh": ["明确认可软件和数据工作", "跨期刊可比"]
+          },
+          "cons": {
+            "en": ["Roles say nothing about size of contribution", "Byline order still dominates evaluation"],
+            "zh": ["角色不反映贡献大小", "评价时仍主要看署名顺序"]
+          },
+          "source": { "title": "CRediT: Contributor Roles Taxonomy (NISO)", "url": "https://credit.niso.org/" }
+        },
+        {
+          "id": "no-ai-authors",
+          "year": 2023,
+          "name": { "en": "AI tools cannot be authors", "zh": "AI 工具不能署名" },
+          "where": { "en": "Nature and Springer Nature (January 2023), Science, ICMJE (May 2023), COPE", "zh": "Nature 与 Springer Nature（2023年1月）、Science、ICMJE（2023年5月）、COPE" },
+          "how": {
+            "en": "LLMs may not be listed as authors because they cannot take responsibility; any use must be disclosed in methods or acknowledgements.",
+            "zh": "大模型不能列为作者，因为它无法承担责任；任何使用都须在方法或致谢部分披露。"
+          },
+          "pros": {
+            "en": ["Keeps a human accountable for every claim", "Disclosure helps readers judge the work"],
+            "zh": ["保证每个结论都有人负责", "披露帮助读者判断研究"]
+          },
+          "cons": {
+            "en": ["Disclosure is unverifiable", "Hides how much intellectual work tools now do"],
+            "zh": ["是否披露无法核实", "掩盖了工具实际承担的智力劳动"]
+          },
+          "source": { "title": "Tools such as ChatGPT threaten transparent science; here are our ground rules for their use (Nature editorial, 2023)", "url": "https://doi.org/10.1038/d41586-023-00191-1" }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Scientific Authorship: Credit and Intellectual Property in Science",
+          "author": "Mario Biagioli, Peter Galison (eds.)",
+          "year": 2003,
+          "kind": "book",
+          "url": "https://www.routledge.com/Scientific-Authorship-Credit-and-Intellectual-Property-in-Science/Biagioli-Galison/p/book/9780415942935",
+          "note": { "en": "Historians and scientists on how authorship evolved from early modern patronage to big-physics collaborations.", "zh": "历史学家和科学家合写，讲署名如何从近代早期的赞助体制演变为大科学合作组。" }
+        },
+        {
+          "title": "Hyperauthorship: A postmodern perversion or evidence of a structural shift in scholarly communication practices?",
+          "author": "Blaise Cronin",
+          "year": 2001,
+          "kind": "paper",
+          "url": "https://doi.org/10.1002/asi.1097",
+          "note": { "en": "Classic analysis of what happens to the idea of an author when bylines reach hundreds or thousands.", "zh": "经典分析：当署名达到数百上千人时，“作者”这个概念发生了什么变化。" }
+        },
+        {
+          "title": "Beyond authorship: attribution, contribution, collaboration, and credit",
+          "author": "Amy Brand, Liz Allen, Micah Altman, Marjorie Hlava, Jo Scott",
+          "year": 2015,
+          "kind": "paper",
+          "url": "https://doi.org/10.1087/20150211",
+          "note": { "en": "The paper that introduced the CRediT taxonomy and argues why byline order fails.", "zh": "提出 CRediT 分类的论文，论证为什么署名顺序不再够用。" }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "grant-funding",
+      "sector": "science",
+      "featured": false,
+      "name": { "en": "Research funding allocation", "zh": "科研经费分配" },
+      "problem": {
+        "en": "Deciding who gets scarce research money before anyone knows which projects will pay off.",
+        "zh": "在没人知道哪个项目会成功之前，决定把稀缺的科研经费给谁。"
+      },
+      "summary": {
+        "en": "Funding moved from royal patronage and salaried academies, through prizes for solved problems, to the 20th-century model of scientists judging scientists' proposals (Haldane principle, NIH study sections). Because panel review is slow, costly and noisy at the margin, funders since 2015 have tried lotteries among fundable proposals, funding people rather than projects, and fast small grants.",
+        "zh": "科研经费从王室赞助和带薪学院，经过“解决问题领奖金”，发展到20世纪由科学家评审科学家申请书的模式（霍尔丹原则、NIH 评审组）。由于评审组慢、贵且在边缘处充满噪声，2015年以来资助方开始尝试在合格申请中抽签、资助人而非项目，以及快速小额资助。"
+      },
+      "protocols": [
+        {
+          "id": "academy-pensions",
+          "year": 1666,
+          "name": { "en": "Salaried state academy", "zh": "国家供养的科学院" },
+          "where": { "en": "Académie royale des sciences, Paris, founded by Colbert for Louis XIV", "zh": "巴黎皇家科学院，由科尔贝尔为路易十四创立" },
+          "how": {
+            "en": "The crown pays pensions to a fixed number of elected academicians and funds their instruments; in return the academy advises the state and examines inventions.",
+            "zh": "王室为固定名额的当选院士发放年金并资助仪器；作为回报，科学院为国家提供咨询并审查发明。"
+          },
+          "pros": {
+            "en": ["Stable income for long-term work", "Science becomes a profession"],
+            "zh": ["收入稳定，可做长期研究", "科学成为一种职业"]
+          },
+          "cons": {
+            "en": ["Few seats, filled by co-option", "Research agenda follows the state's needs"],
+            "zh": ["名额少，靠内部推选", "研究议程跟着国家需求走"]
+          },
+          "source": { "title": "French Academy of Sciences (Wikipedia)", "url": "https://en.wikipedia.org/wiki/French_Academy_of_Sciences" }
+        },
+        {
+          "id": "inducement-prize",
+          "year": 1714,
+          "name": { "en": "Inducement prize for a solved problem", "zh": "悬赏奖金（解决指定问题）" },
+          "where": { "en": "British Longitude Act (1714), Board of Longitude; later X Prize and similar", "zh": "英国《经度法案》（1714）与经度委员会；后来的 X Prize 等" },
+          "how": {
+            "en": "The state names a problem and a reward; anyone may try at their own cost, and a board pays only when a solution meets the stated test.",
+            "zh": "国家指定问题和奖金；任何人可自费尝试，委员会只在方案通过既定检验后付款。"
+          },
+          "pros": {
+            "en": ["Pays only for results", "Open to outsiders (Harrison was a carpenter)"],
+            "zh": ["只为结果付钱", "对圈外人开放（哈里森本是木匠）"]
+          },
+          "cons": {
+            "en": ["Entrants bear all the risk and cost", "Judges can move the goalposts (Harrison waited decades)"],
+            "zh": ["参赛者承担全部风险和成本", "评委可能临时改标准（哈里森等了几十年）"]
+          },
+          "source": { "title": "Longitude Act (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Longitude_Act" }
+        },
+        {
+          "id": "haldane-principle",
+          "year": 1918,
+          "name": { "en": "Haldane principle: researchers decide, at arm's length", "zh": "霍尔丹原则：由研究者自己决定，与政府保持距离" },
+          "where": { "en": "UK Haldane Report (1918), basis of the research councils", "zh": "英国《霍尔丹报告》（1918），英国各研究理事会的基础" },
+          "how": {
+            "en": "Government sets the total budget and broad priorities; councils of researchers, not ministers, choose which projects to fund.",
+            "zh": "政府决定总预算和大方向；由研究者组成的理事会而非部长选择资助哪些项目。"
+          },
+          "pros": {
+            "en": ["Protects science from short-term politics", "Expert judgement on technical merit"],
+            "zh": ["使科学免受短期政治干扰", "由专家判断技术价值"]
+          },
+          "cons": {
+            "en": ["Insiders fund insiders", "Weak public accountability"],
+            "zh": ["圈内人资助圈内人", "对公众问责较弱"]
+          },
+          "source": { "title": "Haldane principle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Haldane_principle" }
+        },
+        {
+          "id": "study-section",
+          "year": 1946,
+          "name": { "en": "Proposal peer review by study sections", "zh": "评审组对申请书的同行评审" },
+          "where": { "en": "US NIH Division of Research Grants (1946), later NSF merit review (1950s); now the global default", "zh": "美国 NIH 研究资助处（1946），后来的 NSF 择优评审（1950年代）；如今为全球通行做法" },
+          "how": {
+            "en": "Applicants submit detailed proposals; a panel of external scientists scores each, discusses, and ranks them; the agency funds from the top down to a payline.",
+            "zh": "申请人提交详细申请书；外部科学家组成的评审组逐份打分、讨论、排名；资助机构从高分往下资助到分数线为止。"
+          },
+          "pros": {
+            "en": ["Peers judge feasibility", "Transparent scoring and feedback"],
+            "zh": ["同行判断可行性", "打分与反馈相对透明"]
+          },
+          "cons": {
+            "en": ["Huge time cost: writing and reviewing", "Conservative: risky ideas score low", "Rankings near the payline are noisy"],
+            "zh": ["写和审都极耗时间", "偏保守：冒险想法得分低", "分数线附近的排名噪声大"]
+          },
+          "source": { "title": "Center for Scientific Review (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Center_for_Scientific_Review" }
+        },
+        {
+          "id": "nsfc-peer-review",
+          "year": 1986,
+          "name": { "en": "Competitive peer-reviewed grants in China (NSFC)", "zh": "中国自然科学基金的竞争性评审" },
+          "where": { "en": "National Natural Science Foundation of China, founded 1986", "zh": "国家自然科学基金委员会，1986年成立" },
+          "how": {
+            "en": "Replaces top-down allocation with open calls: written reviews by mail (通讯评审) followed by panel meetings (会议评审), under the motto 'rely on experts, promote democracy, support the best, be fair'.",
+            "zh": "以公开申报取代自上而下的拨款：先通讯评审，再会议评审，方针为“依靠专家、发扬民主、择优支持、公正合理”。"
+          },
+          "pros": {
+            "en": ["Opened funding to young and non-elite researchers", "Built a national peer-review culture"],
+            "zh": ["让青年和非名校研究者也能拿到经费", "建立起全国性的同行评审文化"]
+          },
+          "cons": {
+            "en": ["Lobbying of reviewers (打招呼) has been a persistent problem", "Pressure toward safe, publishable topics"],
+            "zh": ["向评审专家“打招呼”问题长期存在", "倾向于安全、易发论文的选题"]
+          },
+          "source": { "title": "National Natural Science Foundation of China (Wikipedia)", "url": "https://en.wikipedia.org/wiki/National_Natural_Science_Foundation_of_China" }
+        },
+        {
+          "id": "fund-people",
+          "year": 2007,
+          "name": { "en": "Fund the investigator, excellence only (ERC)", "zh": "资助人，唯一标准是卓越（ERC）" },
+          "where": { "en": "European Research Council (2007); similar to HHMI investigators in the US", "zh": "欧洲研究理事会（2007）；类似美国 HHMI 研究员计划" },
+          "how": {
+            "en": "Single principal investigators propose any topic; panels judge only the scientific excellence of the person and idea, with no thematic or national quotas; grants are large and long (5 years).",
+            "zh": "由单个首席研究员自选课题申请；评审组只看人和想法的科学卓越性，不设主题或国别配额；资助额大、周期长（5年）。"
+          },
+          "pros": {
+            "en": ["Freedom to change direction", "Long horizon suits risky work"],
+            "zh": ["可以自由调整方向", "周期长，适合高风险研究"]
+          },
+          "cons": {
+            "en": ["Concentrates money in already-strong countries and institutions", "Success rates around 10-15%"],
+            "zh": ["经费集中到本已强势的国家和机构", "成功率约10%至15%"]
+          },
+          "source": { "title": "European Research Council (Wikipedia)", "url": "https://en.wikipedia.org/wiki/European_Research_Council" }
+        },
+        {
+          "id": "partial-lottery",
+          "year": 2015,
+          "name": { "en": "Partial lottery (modified lottery)", "zh": "部分抽签（改良抽签）" },
+          "where": { "en": "Health Research Council of New Zealand Explorer grants (2015); Volkswagen Foundation, Swiss NSF, British Academy", "zh": "新西兰健康研究理事会 Explorer 资助（2015）；大众基金会、瑞士国家科学基金、英国国家学术院" },
+          "how": {
+            "en": "Reviewers only sort proposals into fundable or not; among the fundable, winners are drawn at random.",
+            "zh": "评审只把申请分成“可资助”和“不可资助”；在可资助的申请中随机抽取获资助者。"
+          },
+          "pros": {
+            "en": ["Honest about noise in rankings", "Less reviewer time and less bias near the cut"],
+            "zh": ["坦诚承认排名中的噪声", "节省评审时间，减少切线附近的偏见"]
+          },
+          "cons": {
+            "en": ["Feels arbitrary to applicants", "Still needs a first-stage review"],
+            "zh": ["申请者觉得结果随意", "仍需第一轮评审"]
+          },
+          "source": { "title": "Adam (2019), Science funders gamble on grant lotteries, Nature", "url": "https://doi.org/10.1038/d41586-019-03572-7" }
+        },
+        {
+          "id": "fast-grants",
+          "year": 2020,
+          "name": { "en": "Fast grants decided in days", "zh": "数日内决定的快速资助" },
+          "where": { "en": "Fast Grants (Emergent Ventures, Patrick Collison, Tyler Cowen) for COVID-19 research, April 2020", "zh": "Fast Grants（Emergent Ventures、帕特里克·科里森、泰勒·考恩），2020年4月为新冠研究设立" },
+          "how": {
+            "en": "Short online application; a small group of reviewers decides within 48 hours to two weeks; money arrives quickly with light reporting.",
+            "zh": "简短的在线申请；一小组评审在48小时到两周内决定；资金快速到账，汇报要求很少。"
+          },
+          "pros": {
+            "en": ["Speed matters in emergencies", "Low overhead for applicants"],
+            "zh": ["紧急情况下速度至关重要", "申请成本很低"]
+          },
+          "cons": {
+            "en": ["Depends on a few deciders' judgement and networks", "Hard to scale or institutionalise"],
+            "zh": ["取决于少数决策者的判断和人脉", "难以扩大或制度化"]
+          },
+          "source": { "title": "Fast Grants", "url": "https://en.wikipedia.org/wiki/Fast_Grants" }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Scientific Grant Funding (NBER working paper 26889)",
+          "author": "Pierre Azoulay, Danielle Li",
+          "year": 2020,
+          "kind": "paper",
+          "url": "https://www.nber.org/papers/w26889",
+          "note": { "en": "Economists' survey of how grant systems are designed and what evidence says about peer review, people vs. projects and risk.", "zh": "经济学家的综述：科研资助体系如何设计，关于同行评审、资助人还是资助项目、风险偏好有哪些证据。" }
+        },
+        {
+          "title": "Contest models highlight inherent inefficiencies of scientific funding competitions",
+          "author": "Kevin Gross, Carl T. Bergstrom",
+          "year": 2019,
+          "kind": "paper",
+          "url": "https://doi.org/10.1371/journal.pbio.3000065",
+          "note": { "en": "Shows how proposal writing can waste most of the value of the money awarded, and why lotteries help.", "zh": "论证写申请书可能耗掉资助经费的大部分价值，以及抽签为何有帮助。" }
+        },
+        {
+          "title": "Science funders gamble on grant lotteries",
+          "author": "David Adam",
+          "year": 2019,
+          "kind": "article",
+          "url": "https://doi.org/10.1038/d41586-019-03572-7",
+          "note": { "en": "Readable tour of the funders that adopted partial lotteries and why.", "zh": "通俗介绍哪些资助机构采用了部分抽签，以及原因。" }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "thesis-defense",
+      "sector": "science",
+      "featured": false,
+      "name": { "en": "Doctoral examination", "zh": "博士论文答辩" },
+      "problem": {
+        "en": "Certifying that a candidate can do independent research and may join the guild, in a way others outside the room will trust.",
+        "zh": "如何认证候选人具备独立研究能力、可以加入学术行会，且让场外的人也信得过这一认证。"
+      },
+      "summary": {
+        "en": "The doctorate began as a licence to teach won in oral public disputation. The 19th-century German research university made the written dissertation the core, and each country then built its own ritual of trust: public defenses with an appointed opponent in the Nordic countries and the Netherlands, private vivas with an external examiner in Britain, committees in the US, and secret-ballot committees plus anonymous external review in China.",
+        "zh": "博士学位最初是通过公开口头论辩获得的执教资格。19世纪德国研究型大学让书面论文成为核心，随后各国发展出各自建立信任的仪式：北欧和荷兰有指定论辩对手的公开答辩，英国有含校外考官的闭门口试，美国有导师委员会，中国则是无记名投票的答辩委员会加匿名外审。"
+      },
+      "protocols": [
+        {
+          "id": "disputatio",
+          "year": 1200,
+          "year_label": "13th c.",
+          "name": { "en": "Public disputation for the licence to teach", "zh": "为获执教资格而进行的公开论辩" },
+          "where": { "en": "Medieval universities of Paris, Bologna and Oxford", "zh": "中世纪巴黎、博洛尼亚和牛津等大学" },
+          "how": {
+            "en": "The candidate posts theses and defends them orally against objections from masters in a formal, public, rule-bound debate; success brings the licentia docendi and admission to the masters' guild.",
+            "zh": "候选人公布论题，在正式、公开、有规则的辩论中口头回应教师们的诘难；成功即获得执教许可（licentia docendi）并加入教师行会。"
+          },
+          "pros": {
+            "en": ["Tests quick reasoning in public", "Guild vouches for its new members"],
+            "zh": ["当众检验思辨能力", "行会为新成员背书"]
+          },
+          "cons": {
+            "en": ["Rewards rhetoric over discovery", "Costly feasts and fees excluded the poor"],
+            "zh": ["重口才轻发现", "昂贵的宴请和费用把穷人挡在门外"]
+          },
+          "source": { "title": "Disputation (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Disputation" }
+        },
+        {
+          "id": "research-dissertation",
+          "year": 1810,
+          "name": { "en": "Research dissertation (German PhD)", "zh": "研究型博士论文（德国模式）" },
+          "where": { "en": "University of Berlin (1810) and German universities; copied by Yale (first US PhD, 1861) and worldwide", "zh": "柏林大学（1810）及德国各大学；耶鲁大学（1861年授予美国首个博士学位）及全世界效仿" },
+          "how": {
+            "en": "The degree requires an original written contribution to knowledge, judged by faculty referees, followed by an oral examination.",
+            "zh": "学位要求一份对知识有原创贡献的书面论文，由教授评审，再加口试。"
+          },
+          "pros": {
+            "en": ["Certifies ability to produce new knowledge", "Leaves a citable, public work"],
+            "zh": ["认证产出新知识的能力", "留下可引用的公开成果"]
+          },
+          "cons": {
+            "en": ["Supervisor holds great power over the candidate", "Standards vary widely between departments"],
+            "zh": ["导师对学生权力过大", "各院系标准差异很大"]
+          },
+          "source": { "title": "Doctor of Philosophy (Wikipedia): history", "url": "https://en.wikipedia.org/wiki/Doctor_of_Philosophy" }
+        },
+        {
+          "id": "public-defense-opponent",
+          "year": 1824,
+          "year_label": "19th c.",
+          "name": { "en": "Public defense against an appointed opponent", "zh": "公开答辩，与指定论辩对手交锋" },
+          "where": { "en": "Nordic countries (disputas), the Netherlands and Belgium (with paranymphs)", "zh": "北欧国家（disputas）、荷兰和比利时（有“陪辩人”）" },
+          "how": {
+            "en": "The thesis is printed before the event; in a public ceremony an external opponent (often from abroad) cross-examines the candidate for hours; in the Netherlands two paranymphs stand beside the candidate and a committee in gowns rules.",
+            "zh": "论文在答辩前印刷出版；在公开仪式上由校外论辩对手（常来自国外）对候选人连续质询数小时；荷兰的候选人身旁有两位陪辩人，身着长袍的委员会主持裁决。"
+          },
+          "pros": {
+            "en": ["Public scrutiny keeps standards visible", "External opponent limits local favouritism"],
+            "zh": ["公开审视让标准可见", "校外对手限制本地偏袒"]
+          },
+          "cons": {
+            "en": ["By the defense day the outcome is almost always settled", "Ritual and printing costs"],
+            "zh": ["到答辩日结果几乎早已确定", "仪式和印刷费用高"]
+          },
+          "source": { "title": "Thesis (Wikipedia): thesis defense by country", "url": "https://en.wikipedia.org/wiki/Thesis" }
+        },
+        {
+          "id": "viva-voce",
+          "year": 1917,
+          "name": { "en": "Private viva with an external examiner", "zh": "含校外考官的闭门口试（viva）" },
+          "where": { "en": "United Kingdom, from the introduction of the PhD/DPhil in 1917; also Australia, India and others", "zh": "英国，自1917年引入 PhD/DPhil 起；澳大利亚、印度等地也采用" },
+          "how": {
+            "en": "An internal and an external examiner read the thesis and question the candidate in a closed room for about three hours; they recommend pass, minor or major corrections, or fail. The supervisor usually does not examine.",
+            "zh": "一位校内、一位校外考官审读论文，并在闭门房间里向候选人提问约三小时；建议通过、小修、大修或不通过。导师通常不担任考官。"
+          },
+          "pros": {
+            "en": ["Real examination: outcome not predetermined", "External examiner guards national standards"],
+            "zh": ["是真正的考试，结果未定", "校外考官维护全国统一标准"]
+          },
+          "cons": {
+            "en": ["Opaque: no witnesses if it goes badly", "Depends heavily on the two examiners chosen"],
+            "zh": ["不透明：出问题时无人见证", "极度依赖所选的两位考官"]
+          },
+          "source": { "title": "Doctor of Philosophy (Wikipedia): history in the United Kingdom", "url": "https://en.wikipedia.org/wiki/Doctor_of_Philosophy" }
+        },
+        {
+          "id": "china-blind-review-ballot",
+          "year": 1980,
+          "name": { "en": "Anonymous external review plus secret-ballot committee", "zh": "匿名外审加无记名投票答辩委员会" },
+          "where": { "en": "China, under the 1980 Regulations on Academic Degrees; blind external review (盲审) spread in the 2000s", "zh": "中国，依据1980年《学位条例》；论文盲审在2000年代普及" },
+          "how": {
+            "en": "Before the defense, the thesis is sent with names removed to outside experts, and a failing review stops the process. A defense committee then votes by secret ballot; two-thirds must approve before the degree committee confers the degree.",
+            "zh": "答辩前，论文隐去姓名送校外专家评阅，评阅不合格即中止程序。之后答辩委员会无记名投票，须三分之二以上同意，再由学位评定委员会授予学位。"
+          },
+          "pros": {
+            "en": ["Blind review curbs favours between supervisors", "Several independent checks before the degree"],
+            "zh": ["盲审抑制导师之间的人情", "授位前有多道独立把关"]
+          },
+          "cons": {
+            "en": ["Unknown reviewers can't be questioned or answered", "Defense itself often ceremonial"],
+            "zh": ["匿名评阅人无法追问或申辩", "答辩本身常流于形式"]
+          },
+          "source": { "title": "中华人民共和国学位条例 (Wikipedia)", "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AD%A6%E4%BD%8D%E6%9D%A1%E4%BE%8B" }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Academic Charisma and the Origins of the Research University",
+          "author": "William Clark",
+          "year": 2006,
+          "kind": "book",
+          "url": "https://www.press.uchicago.edu/ucp/books/book/chicago/A/bo3637024.html",
+          "note": { "en": "History of the disputation, the doctorate and the dissertation from the Middle Ages to the German research university.", "zh": "从中世纪到德国研究型大学，讲述论辩、博士学位和学位论文的演变史。" }
+        },
+        {
+          "title": "Education: The PhD factory",
+          "author": "David Cyranoski, Natasha Gilbert, Heidi Ledford, Anjali Nayar, Mohammed Yahia",
+          "year": 2011,
+          "kind": "article",
+          "url": "https://doi.org/10.1038/472276a",
+          "note": { "en": "Compares how doctoral systems work, and strain, in the US, China, Japan, Germany, India and other countries.", "zh": "比较美国、中国、日本、德国、印度等国博士培养体系的运作方式和压力。" }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "tenure",
+      "sector": "science",
+      "featured": false,
+      "name": { "en": "Academic hiring & tenure", "zh": "学术招聘与终身教职" },
+      "problem": {
+        "en": "Choosing who gets scarce permanent academic posts while protecting their freedom to say unpopular things.",
+        "zh": "如何挑选稀缺的长期学术职位的人选，同时保障他们说出不受欢迎观点的自由。"
+      },
+      "summary": {
+        "en": "Europe certified readiness through a second thesis (habilitation) or national competitive exams (concours). The US invented a probation-then-permanence bargain in 1940 to protect academic freedom. Britain abolished tenure for new staff in 1988; Germany and China imported the American tenure track in the 2000s; and crowded job markets added their own matching protocols, such as economists' signalling system.",
+        "zh": "欧洲通过第二篇论文（教授资格）或全国竞争性考试（concours）来认证任职资格。美国在1940年发明了“先试用、后终身”的交换，以保护学术自由。英国1988年对新聘教师取消终身制；德国和中国在2000年代引入美式预聘制；拥挤的就业市场还发展出自己的匹配规则，例如经济学的求职信号系统。"
+      },
+      "protocols": [
+        {
+          "id": "habilitation",
+          "year": 1652,
+          "year_label": "c. 1652",
+          "name": { "en": "Habilitation: a second thesis for the right to teach", "zh": "教授资格（Habilitation）：为获授课权写第二篇论文" },
+          "where": { "en": "Holy Roman Empire (Leipzig, c. 1652); Germany, Austria, Switzerland, France, Poland and others", "zh": "神圣罗马帝国（约1652年莱比锡）；德国、奥地利、瑞士、法国、波兰等" },
+          "how": {
+            "en": "After the doctorate, the candidate writes a second, independent major work and gives a public lecture; the faculty grants the venia legendi, the right to be appointed professor.",
+            "zh": "获得博士学位后，候选人独立完成第二部重要著作并作公开讲座；院系授予“授课许可”（venia legendi），从此具备受聘教授的资格。"
+          },
+          "pros": {
+            "en": ["Proves independence from the doctoral supervisor", "One national-quality credential"],
+            "zh": ["证明脱离博士导师后能独立研究", "一个全国认可的资格证书"]
+          },
+          "cons": {
+            "en": ["Adds years of insecure employment into one's forties", "Dependence on the habilitation supervisor"],
+            "zh": ["多出数年不稳定的就业，往往拖到四十多岁", "依附于教授资格指导者"]
+          },
+          "source": { "title": "Habilitation (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Habilitation" }
+        },
+        {
+          "id": "agregation-concours",
+          "year": 1766,
+          "name": { "en": "National competitive exam (agrégation, concours)", "zh": "全国竞争性考试（agrégation，concours）" },
+          "where": { "en": "France, from 1766; the agrégation du supérieur still selects professors in law, economics and management", "zh": "法国，始于1766年；高等教育教师资格考试至今仍用于选拔法学、经济学和管理学教授" },
+          "how": {
+            "en": "A national jury runs written and oral exams and ranks candidates; the number of posts is fixed in advance and top-ranked winners choose their positions in rank order.",
+            "zh": "全国评审团组织笔试和口试并给考生排名；职位数事先确定，名列前茅者按名次依次挑选职位。"
+          },
+          "pros": {
+            "en": ["Impersonal, merit-ranked, hard to rig locally", "Same standard nationwide"],
+            "zh": ["不讲人情、按成绩排名，地方难以操纵", "全国统一标准"]
+          },
+          "cons": {
+            "en": ["Rewards exam performance over research", "Winners may be sent far from home"],
+            "zh": ["奖励应试能力多于研究能力", "胜出者可能被派到远方任职"]
+          },
+          "source": { "title": "Agrégation (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Agr%C3%A9gation" }
+        },
+        {
+          "id": "aaup-tenure",
+          "year": 1940,
+          "name": { "en": "Probation then tenure (up or out)", "zh": "试用期后终身制（非升即走）" },
+          "where": { "en": "US, AAUP and AAC 1940 Statement of Principles on Academic Freedom and Tenure", "zh": "美国，美国大学教授协会与美国学院协会《1940年学术自由与终身教职原则声明》" },
+          "how": {
+            "en": "Probation of at most seven years; then a dossier with external letters is judged by department, dean and president; success means dismissal only for cause, failure means leaving.",
+            "zh": "试用期最长七年；之后由系、院长和校长审议含校外推荐信的材料；通过则只能因正当理由被解聘，不通过则离开。"
+          },
+          "pros": {
+            "en": ["Protects academic freedom once granted", "Forces a clear decision on each person"],
+            "zh": ["一旦获得即保障学术自由", "迫使学校对每个人做出明确决定"]
+          },
+          "cons": {
+            "en": ["Probation pushes safe, fast publication", "Fewer tenure lines; growing adjunct underclass"],
+            "zh": ["试用期逼人做安全、快出成果的研究", "终身岗越来越少，兼职教师成为底层"]
+          },
+          "source": { "title": "1940 Statement of Principles on Academic Freedom and Tenure (AAUP)", "url": "https://www.aaup.org/report/1940-statement-principles-academic-freedom-and-tenure" }
+        },
+        {
+          "id": "uk-abolition",
+          "year": 1988,
+          "name": { "en": "Tenure abolished for new appointments", "zh": "新聘人员取消终身制" },
+          "where": { "en": "United Kingdom, Education Reform Act 1988", "zh": "英国，《1988年教育改革法》" },
+          "how": {
+            "en": "Staff appointed or promoted after 1987 can be dismissed for redundancy; academic freedom is protected by statute and university statutes instead of job security.",
+            "zh": "1987年后受聘或晋升的教职人员可因冗员被解雇；学术自由改由法律和大学章程而非职位保障来保护。"
+          },
+          "pros": {
+            "en": ["Universities can restructure departments", "No single high-stakes probation decision"],
+            "zh": ["大学可以重组院系", "没有一锤定音的终身评审"]
+          },
+          "cons": {
+            "en": ["Departments closed for financial reasons", "Academic freedom weaker in practice"],
+            "zh": ["院系可能因财务原因被关闭", "学术自由在实践中被削弱"]
+          },
+          "source": { "title": "Education Reform Act 1988 (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Education_Reform_Act_1988" }
+        },
+        {
+          "id": "junior-professorship",
+          "year": 2002,
+          "name": { "en": "Junior professorship with tenure track (Germany)", "zh": "带预聘轨道的青年教授（德国）" },
+          "where": { "en": "Germany, Juniorprofessur (2002); federal tenure-track programme for 1,000 posts (2016)", "zh": "德国，青年教授制度（2002）；联邦1000个预聘教职计划（2016）" },
+          "how": {
+            "en": "Early-career researchers become independent professors for up to six years without habilitation; tenure-track posts promise a permanent chair after a positive evaluation.",
+            "zh": "青年研究者无需教授资格即可担任最长六年的独立教授；带预聘轨道的职位在评估合格后保证转为终身教授。"
+          },
+          "pros": {
+            "en": ["Independence earlier in career", "Clear path instead of serial short contracts"],
+            "zh": ["更早获得学术独立", "有清晰路径，不再一连串短合同"]
+          },
+          "cons": {
+            "en": ["Many junior posts still lack tenure track", "Coexists awkwardly with habilitation"],
+            "zh": ["许多青年教授职位仍无预聘承诺", "与教授资格制度并存，关系尴尬"]
+          },
+          "source": { "title": "Juniorprofessur (Wikipedia, German)", "url": "https://de.wikipedia.org/wiki/Juniorprofessur" }
+        },
+        {
+          "id": "china-up-or-out",
+          "year": 2003,
+          "name": { "en": "Up-or-out tenure track in China (预聘-长聘)", "zh": "中国的“非升即走”预聘-长聘制" },
+          "where": { "en": "Chinese Academy of Sciences Institute of Neuroscience (1999), Peking University reform (2003), then most research universities", "zh": "中科院神经科学研究所（1999）、北京大学人事改革（2003），后推广至大多数研究型大学" },
+          "how": {
+            "en": "New faculty sign fixed-term contracts (often six years) with publication and grant targets; those promoted get long-term appointment (长聘), others must leave, replacing the lifetime 'iron rice bowl'.",
+            "zh": "新教师签固定期限合同（常为六年），附论文和项目指标；晋升者获得长聘，其余须离开，以此取代终身“铁饭碗”。"
+          },
+          "pros": {
+            "en": ["Opened hiring to returnees and outsiders", "Clear performance standards"],
+            "zh": ["向海归和外校人才开放招聘", "考核标准明确"]
+          },
+          "cons": {
+            "en": ["Intense metric pressure and burnout", "Targets favour quantity of papers"],
+            "zh": ["指标压力大，易倦怠", "考核偏重论文数量"]
+          },
+          "source": { "title": "For young Chinese academics, it's either get promoted, or else (Sixth Tone)", "url": "https://www.sixthtone.com/news/1008120" }
+        },
+        {
+          "id": "job-market-signals",
+          "year": 2006,
+          "name": { "en": "Centralised job market with signals (economics)", "zh": "带信号机制的集中求职市场（经济学）" },
+          "where": { "en": "American Economic Association job market: JOE listings, ASSA interviews, signalling service since 2006", "zh": "美国经济学会求职市场：JOE 职位发布、ASSA 年会面试，2006年起增设信号服务" },
+          "how": {
+            "en": "All jobs are posted on one board on one schedule; candidates may send a costless 'signal' of special interest to at most two departments; interviews happen at one meeting, then fly-outs and offers.",
+            "zh": "所有职位在同一平台、同一时间表发布；求职者最多可向两个系发送表示特别兴趣的“信号”；面试集中在同一次年会，之后校园面试和发录用。"
+          },
+          "pros": {
+            "en": ["Reduces congestion: departments see genuine interest", "Same timeline for everyone"],
+            "zh": ["缓解拥堵，院系能看到真实意向", "所有人时间表一致"]
+          },
+          "cons": {
+            "en": ["Costly travel and one-shot timing", "Placement still driven by advisor networks"],
+            "zh": ["差旅成本高，时机只有一次", "去向仍很依赖导师人脉"]
+          },
+          "source": { "title": "Coles et al. (2010), The Job Market for New Economists: A Market Design Perspective, JEP", "url": "https://doi.org/10.1257/jep.24.4.187" }
+        }
+      ],
+      "reading": [
+        {
+          "title": "The Job Market for New Economists: A Market Design Perspective",
+          "author": "Peter Coles, John Cawley, Phillip B. Levine, Muriel Niederle, Alvin E. Roth, John J. Siegfried",
+          "year": 2010,
+          "kind": "paper",
+          "url": "https://doi.org/10.1257/jep.24.4.187",
+          "note": { "en": "Market designers explain how an academic hiring market was redesigned, a template for thinking of hiring as protocol.", "zh": "市场设计学者解释一个学术招聘市场如何被重新设计，是把招聘当作协议来思考的范本。" }
+        },
+        {
+          "title": "1940 Statement of Principles on Academic Freedom and Tenure, with interpretive comments",
+          "author": "AAUP",
+          "year": 1940,
+          "kind": "report",
+          "url": "https://www.aaup.org/report/1940-statement-principles-academic-freedom-and-tenure",
+          "note": { "en": "The founding text of US tenure, with later comments on how the rules were meant to work.", "zh": "美国终身教职制度的奠基文本，附后来关于规则本意的解释。" }
+        },
+        {
+          "title": "Habilitation (Wikipedia)",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Habilitation",
+          "note": { "en": "Good comparative overview of habilitation and its equivalents country by country.", "zh": "按国家比较教授资格制度及其替代形式的概览。" }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "preregistration",
+      "sector": "science",
+      "featured": false,
+      "name": { "en": "Replication & preregistration", "zh": "重复验证与预注册" },
+      "problem": {
+        "en": "Making sure published findings are real, when researchers can choose analyses after seeing the data and journals prefer positive results.",
+        "zh": "研究者可以看了数据再选分析方法、期刊又偏爱阳性结果，如何确保发表的发现是真实的。"
+      },
+      "summary": {
+        "en": "Early experimental science relied on repeating demonstrations before credible witnesses. Twentieth-century journals trusted the paper itself, until hidden negative trials and the 2010s replication crisis showed how much was lost. The response was to fix plans in public before data exist (trial registries, preregistration, registered reports) and to check results after publication at scale (mass replications, prediction markets, journal data editors).",
+        "zh": "早期实验科学依靠在可信见证人面前重复演示。20世纪的期刊信任论文本身，直到被隐藏的阴性试验和2010年代的重复危机暴露出巨大损失。应对之道是在数据产生前公开锁定计划（临床试验注册、预注册、注册报告），并在发表后大规模核查结果（大规模重复、预测市场、期刊数据编辑）。"
+      },
+      "protocols": [
+        {
+          "id": "witnessed-experiment",
+          "year": 1660,
+          "year_label": "1660s",
+          "name": { "en": "Witnessed experiment and replication", "zh": "有见证人的实验与重复" },
+          "where": { "en": "Robert Boyle's air-pump experiments, Royal Society, London", "zh": "罗伯特·玻意耳的空气泵实验，伦敦皇家学会" },
+          "how": {
+            "en": "Experiments are performed before gentlemen witnesses who attest the result, written up in detailed 'virtual witnessing' prose so readers elsewhere can imagine or repeat them; other sites build pumps to replicate.",
+            "zh": "在作为见证人的绅士面前做实验并由他们证明结果，再用详尽的“虚拟见证”文字写出来，让远方读者能想象或重复；其他地方自造空气泵进行复制。"
+          },
+          "pros": {
+            "en": ["Matters of fact settled by shared observation", "Detailed method writing begins here"],
+            "zh": ["事实通过共同观察确立", "详细书写实验方法由此开始"]
+          },
+          "cons": {
+            "en": ["Credibility tied to social status of witnesses", "Few could afford to replicate"],
+            "zh": ["可信度取决于见证人的社会地位", "很少有人负担得起重复实验"]
+          },
+          "source": { "title": "Leviathan and the Air-Pump (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Leviathan_and_the_Air-Pump" }
+        },
+        {
+          "id": "trial-registration",
+          "year": 2004,
+          "name": { "en": "Mandatory clinical trial registration", "zh": "临床试验强制注册" },
+          "where": { "en": "ICMJE requirement announced 2004 (effective 2005), using ClinicalTrials.gov (2000) and WHO registries; China's ChiCTR (2005)", "zh": "ICMJE 于2004年宣布（2005年生效），依托 ClinicalTrials.gov（2000）和世卫组织注册平台；中国临床试验注册中心（2005）" },
+          "how": {
+            "en": "A trial must be publicly registered, with its primary outcome, before the first patient is enrolled, or member journals will not publish it.",
+            "zh": "试验必须在纳入首位受试者前公开注册并写明主要终点，否则成员期刊不予发表。"
+          },
+          "pros": {
+            "en": ["Unpublished negative trials become visible", "Outcome switching can be detected"],
+            "zh": ["未发表的阴性试验也能被看到", "可以发现偷换终点"]
+          },
+          "cons": {
+            "en": ["Registrations are often vague or updated late", "Result reporting compliance is still poor"],
+            "zh": ["注册内容常含糊或事后修改", "结果报告的执行率仍然很低"]
+          },
+          "source": { "title": "De Angelis et al. (2004), Clinical trial registration: a statement from the ICMJE, NEJM", "url": "https://pubmed.ncbi.nlm.nih.gov/15356289/" }
+        },
+        {
+          "id": "preregistration",
+          "year": 2013,
+          "name": { "en": "Preregistration of hypotheses and analysis plans", "zh": "预注册假设与分析计划" },
+          "where": { "en": "Open Science Framework (2013), AsPredicted (2015), mostly psychology, economics and political science", "zh": "开放科学框架 OSF（2013）、AsPredicted（2015），主要用于心理学、经济学和政治学" },
+          "how": {
+            "en": "Before seeing data, researchers post a time-stamped, frozen plan: hypotheses, sample size, exclusion rules and analyses. The paper then reports deviations and labels unplanned analyses as exploratory.",
+            "zh": "研究者在看到数据之前，发布一份带时间戳、不可更改的计划：假设、样本量、剔除规则和分析方法。论文再报告偏离之处，并把计划外的分析标为探索性。"
+          },
+          "pros": {
+            "en": ["Separates confirmation from exploration", "Makes p-hacking and story-changing visible"],
+            "zh": ["区分验证与探索", "让 p 值操纵和改故事变得可见"]
+          },
+          "cons": {
+            "en": ["Plans are often vague and deviations unreported", "Journals still reward positive results"],
+            "zh": ["计划常写得含糊，偏离未被报告", "期刊仍偏爱阳性结果"]
+          },
+          "source": { "title": "Preregistration (science) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Preregistration_(science)" }
+        },
+        {
+          "id": "registered-report-acceptance",
+          "year": 2013,
+          "name": { "en": "Results-blind acceptance (registered reports)", "zh": "不看结果的录用（注册报告）" },
+          "where": { "en": "Cortex (2013), then hundreds of journals", "zh": "Cortex（2013），之后数百家期刊" },
+          "how": {
+            "en": "The journal peer-reviews and accepts the study plan before data collection, committing to publish whatever the result if the protocol is followed.",
+            "zh": "期刊在收集数据前评审并录用研究计划，承诺只要按计划执行，无论结果如何都发表。"
+          },
+          "pros": {
+            "en": ["Null results get published", "Removes the incentive to massage data"],
+            "zh": ["阴性结果也能发表", "消除了修饰数据的动机"]
+          },
+          "cons": {
+            "en": ["Slow; poorly suited to exploratory work", "Still a small share of all papers"],
+            "zh": ["慢，不适合探索性研究", "在全部论文中占比仍小"]
+          },
+          "source": { "title": "Registered Reports (Center for Open Science)", "url": "https://www.cos.io/initiatives/registered-reports" }
+        },
+        {
+          "id": "mass-replication",
+          "year": 2015,
+          "name": { "en": "Large-scale coordinated replication", "zh": "大规模协同重复研究" },
+          "where": { "en": "Open Science Collaboration's Reproducibility Project: Psychology (2015), Many Labs, Reproducibility Project: Cancer Biology (2021)", "zh": "开放科学合作组织“心理学可重复性项目”（2015）、Many Labs、“癌症生物学可重复性项目”（2021）" },
+          "how": {
+            "en": "Many labs each repeat published studies with preregistered protocols, often checked with the original authors, and pool results; in 2015 only about 36% of 100 psychology findings replicated significantly.",
+            "zh": "众多实验室按预注册方案重复已发表研究，常与原作者核对方案，并汇总结果；2015年100项心理学发现中只有约36%得到显著重复。"
+          },
+          "pros": {
+            "en": ["Measures a field's reliability, not one study's", "Credits replication as real work"],
+            "zh": ["衡量整个领域而非单项研究的可靠性", "让重复研究被认可为真正的工作"]
+          },
+          "cons": {
+            "en": ["Expensive and slow", "Disputes over whether a replication was faithful"],
+            "zh": ["昂贵且缓慢", "对重复是否忠实于原研究常有争议"]
+          },
+          "source": { "title": "Open Science Collaboration (2015), Estimating the reproducibility of psychological science, Science", "url": "https://pubmed.ncbi.nlm.nih.gov/26315443/" }
+        },
+        {
+          "id": "replication-markets",
+          "year": 2015,
+          "name": { "en": "Prediction markets on replication", "zh": "预测重复结果的市场" },
+          "where": { "en": "Dreber et al. (2015) alongside the psychology replication project; later DARPA SCORE / Replication Markets (2019-20)", "zh": "德雷伯等（2015）配合心理学重复项目；后有 DARPA SCORE / Replication Markets（2019至2020）" },
+          "how": {
+            "en": "Researchers trade contracts that pay out if a study replicates; market prices estimate each finding's probability of being true, before costly replications are run.",
+            "zh": "研究者交易“若某研究被成功重复即兑付”的合约；在昂贵的重复实验之前，市场价格就给出每项发现为真的概率估计。"
+          },
+          "pros": {
+            "en": ["Cheap forecast of which findings to doubt", "Aggregates the community's tacit knowledge"],
+            "zh": ["低成本预判哪些发现可疑", "汇集同行的默会知识"]
+          },
+          "cons": {
+            "en": ["Needs real replications to settle bets", "Can encode prestige bias"],
+            "zh": ["仍需真实重复来结算", "可能固化名气偏见"]
+          },
+          "source": { "title": "Dreber et al. (2015), Using prediction markets to estimate the reproducibility of scientific research, PNAS", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4687569/" }
+        },
+        {
+          "id": "data-editor",
+          "year": 2019,
+          "name": { "en": "Pre-publication reproducibility check (data editor)", "zh": "发表前可重复性核查（数据编辑）" },
+          "where": { "en": "American Economic Association Data Editor (2019); also Institute for Replication (2022)", "zh": "美国经济学会数据编辑制度（2019）；另有复制研究所 I4R（2022）" },
+          "how": {
+            "en": "Before final acceptance, a data editor's team runs the authors' code on their data and checks that every table and figure reproduces; the paper is not published until it does.",
+            "zh": "在最终录用前，数据编辑团队用作者的数据运行其代码，核对每张表格和图是否能复现；不能复现就不发表。"
+          },
+          "pros": {
+            "en": ["Catches coding errors before publication", "Code and data become public by default"],
+            "zh": ["在发表前发现代码错误", "代码和数据默认公开"]
+          },
+          "cons": {
+            "en": ["Checks computation, not whether the design is sound", "Costly; confidential data are hard to check"],
+            "zh": ["只查计算，不查研究设计是否合理", "成本高，保密数据难以核查"]
+          },
+          "source": { "title": "AEA Data Editor", "url": "https://aeadataeditor.github.io/" }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Leviathan and the Air-Pump: Hobbes, Boyle, and the Experimental Life",
+          "author": "Steven Shapin, Simon Schaffer",
+          "year": 1985,
+          "kind": "book",
+          "url": "https://en.wikipedia.org/wiki/Leviathan_and_the_Air-Pump",
+          "note": { "en": "The classic study of how witnessing, replication and written method became the protocol for producing facts.", "zh": "经典研究：见证、重复和书面方法如何成为生产“事实”的协议。" }
+        },
+        {
+          "title": "A manifesto for reproducible science",
+          "author": "Marcus R. Munafò et al.",
+          "year": 2017,
+          "kind": "paper",
+          "url": "https://doi.org/10.1038/s41562-016-0021",
+          "note": { "en": "Maps the threats to reproducibility and the protocol fixes (preregistration, registered reports, open data, team science).", "zh": "梳理可重复性的威胁及各种协议化对策（预注册、注册报告、开放数据、团队科学）。" }
+        },
+        {
+          "title": "The preregistration revolution",
+          "author": "Brian A. Nosek, Charles R. Ebersole, Alexander C. DeHaven, David T. Mellor",
+          "year": 2018,
+          "kind": "paper",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500/",
+          "note": { "en": "Clear account of why preregistration works, its variants and common objections.", "zh": "清晰阐述预注册为何有效、有哪些变体以及常见反对意见。" }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "ethics-review",
+      "sector": "science",
+      "featured": false,
+      "name": { "en": "Research ethics review", "zh": "科研伦理审查" },
+      "problem": {
+        "en": "Protecting people and communities who are studied from researchers whose curiosity, careers or sponsors may override their interests.",
+        "zh": "保护被研究的个人和社群，使其利益不被研究者的好奇心、职业利益或资助方压过。"
+      },
+      "summary": {
+        "en": "Each step followed a scandal: Nazi experiments produced the Nuremberg Code, and US abuses such as the Tuskegee syphilis study produced institutional review boards and the Belmont principles. Review then spread from medicine to all human-subject research, to Indigenous communities' collective consent, to national technology-ethics committees in China, and to AI conferences' ethics reviews.",
+        "zh": "每一步都源于丑闻：纳粹人体实验催生了《纽伦堡守则》，塔斯基吉梅毒研究等美国丑闻催生了机构审查委员会和《贝尔蒙报告》原则。此后审查从医学扩展到一切涉及人的研究，扩展到原住民社群的集体同意、中国的科技伦理委员会，以及 AI 会议的伦理审查。"
+      },
+      "protocols": [
+        {
+          "id": "nuremberg-code",
+          "year": 1947,
+          "name": { "en": "Voluntary informed consent (Nuremberg Code)", "zh": "自愿知情同意（《纽伦堡守则》）" },
+          "where": { "en": "US military tribunal at Nuremberg, Doctors' Trial", "zh": "纽伦堡美国军事法庭“医生审判”" },
+          "how": {
+            "en": "Ten principles, starting with 'the voluntary consent of the human subject is absolutely essential'; the researcher personally bears responsibility, with no committee.",
+            "zh": "十条原则，第一条即“受试者的自愿同意绝对必要”；由研究者本人负责，没有审查委员会。"
+          },
+          "pros": {
+            "en": ["Puts the subject's consent first", "Clear, universal statement"],
+            "zh": ["把受试者的同意放在首位", "清晰、普适的宣言"]
+          },
+          "cons": {
+            "en": ["No enforcement or review body", "Seen at first as a rule only for Nazis"],
+            "zh": ["没有执行或审查机构", "起初被视为只针对纳粹的规则"]
+          },
+          "source": { "title": "Nuremberg Code (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nuremberg_Code" }
+        },
+        {
+          "id": "helsinki",
+          "year": 1964,
+          "name": { "en": "Professional self-regulation (Declaration of Helsinki)", "zh": "行业自律（《赫尔辛基宣言》）" },
+          "where": { "en": "World Medical Association; the 1975 Tokyo revision added independent committee review", "zh": "世界医学会；1975年东京修订版加入独立委员会审查" },
+          "how": {
+            "en": "Physicians' own international body sets rules for medical research; protocols must be reviewed by an independent ethics committee before the study starts.",
+            "zh": "由医生自己的国际组织制定医学研究规则；研究方案须在开始前经独立伦理委员会审查。"
+          },
+          "pros": {
+            "en": ["Adopted worldwide by journals and regulators", "Revised as practice changes"],
+            "zh": ["被全世界期刊和监管机构采纳", "随实践不断修订"]
+          },
+          "cons": {
+            "en": ["Not law; relies on uptake", "Disputes over placebo use in poorer countries"],
+            "zh": ["不是法律，依赖各方采纳", "在贫困国家使用安慰剂的争议"]
+          },
+          "source": { "title": "Declaration of Helsinki (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Declaration_of_Helsinki" }
+        },
+        {
+          "id": "irb",
+          "year": 1974,
+          "name": { "en": "Institutional review board (IRB)", "zh": "机构审查委员会（IRB）" },
+          "where": { "en": "United States, National Research Act 1974, after the Tuskegee study was exposed", "zh": "美国，塔斯基吉研究曝光后颁布的《1974年国家研究法》" },
+          "how": {
+            "en": "Every institution receiving federal funds sets up a board of scientists, non-scientists and community members that must approve each human-subjects protocol before it starts and can suspend it.",
+            "zh": "每个接受联邦资助的机构设立由科学家、非科学家和社区成员组成的委员会，涉及人的研究方案须事先获其批准，委员会也可叫停研究。"
+          },
+          "pros": {
+            "en": ["Independent check before harm happens", "Local knowledge of the setting"],
+            "zh": ["在伤害发生前独立把关", "了解当地情况"]
+          },
+          "cons": {
+            "en": ["Bureaucratic delay, medical rules imposed on social science", "Protects the institution from liability as much as subjects"],
+            "zh": ["官僚拖延，用医学规则套社会科学", "保护机构免于追责不亚于保护受试者"]
+          },
+          "source": { "title": "Institutional review board (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Institutional_review_board" }
+        },
+        {
+          "id": "belmont",
+          "year": 1979,
+          "name": { "en": "Principles-based review (Belmont Report)", "zh": "基于原则的审查（《贝尔蒙报告》）" },
+          "where": { "en": "US National Commission for the Protection of Human Subjects", "zh": "美国保护人类受试者国家委员会" },
+          "how": {
+            "en": "Reviews apply three principles: respect for persons (consent), beneficence (risk-benefit) and justice (fair selection of subjects).",
+            "zh": "审查依据三项原则：尊重个人（知情同意）、有利（风险收益权衡）和公正（公平选择受试者）。"
+          },
+          "pros": {
+            "en": ["Short shared vocabulary for hard cases", "Basis of later regulations worldwide"],
+            "zh": ["为疑难案例提供简短的共同语言", "成为后来各国法规的基础"]
+          },
+          "cons": {
+            "en": ["Individualist: little about communities", "Principles can conflict with no tie-break rule"],
+            "zh": ["偏重个人，很少涉及社群", "原则之间冲突时没有取舍规则"]
+          },
+          "source": { "title": "Belmont Report (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Belmont_Report" }
+        },
+        {
+          "id": "common-rule",
+          "year": 1991,
+          "name": { "en": "One rule for all federal agencies (Common Rule)", "zh": "联邦各部门统一规则（Common Rule）" },
+          "where": { "en": "US Federal Policy for the Protection of Human Subjects, 1991; revised 2018", "zh": "美国《联邦人类受试者保护政策》，1991年；2018年修订" },
+          "how": {
+            "en": "Fifteen-plus agencies adopt the same IRB rules, risk tiers (exempt, expedited, full board) and consent elements; the 2018 revision added single IRBs for multi-site studies.",
+            "zh": "十五个以上联邦部门采用相同的 IRB 规则、风险分级（豁免、快速审查、全会审查）和知情同意要素；2018年修订版为多中心研究引入单一 IRB。"
+          },
+          "pros": {
+            "en": ["Consistency across funders", "Risk tiers save effort on minimal-risk work"],
+            "zh": ["各资助方规则一致", "风险分级让低风险研究省事"]
+          },
+          "cons": {
+            "en": ["Slow to update (27 years to revise)", "Does not cover privately funded research"],
+            "zh": ["更新缓慢（27年才修订）", "不覆盖私人资助的研究"]
+          },
+          "source": { "title": "Common Rule (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Common_Rule" }
+        },
+        {
+          "id": "community-consent",
+          "year": 2010,
+          "name": { "en": "Community engagement and collective consent (Indigenous research)", "zh": "社群参与与集体同意（原住民研究）" },
+          "where": { "en": "Canada TCPS2 Chapter 9 (2010) on First Nations, Inuit and Métis research; also Māori and Australian Aboriginal guidelines", "zh": "加拿大《三理事会政策声明》第二版第9章（2010），针对第一民族、因纽特人和梅蒂人的研究；新西兰毛利人与澳大利亚原住民也有类似准则" },
+          "how": {
+            "en": "Research affecting a community requires engagement with its own governing bodies, not just individual consent; communities can shape questions, access data and review results.",
+            "zh": "影响某一社群的研究，除个人同意外，还须与社群自身的治理机构协商；社群可参与设定问题、获取数据并审阅结果。"
+          },
+          "pros": {
+            "en": ["Answers a history of extractive research", "Communities share in benefits"],
+            "zh": ["回应长期以来的掠夺式研究", "社群可分享研究收益"]
+          },
+          "cons": {
+            "en": ["Slower; who speaks for a community can be contested", "Researchers may avoid such work"],
+            "zh": ["更慢；谁能代表社群可能有争议", "研究者可能因此回避此类研究"]
+          },
+          "source": { "title": "TCPS 2 (2022), Chapter 9: Research involving the First Nations, Inuit and Métis Peoples of Canada", "url": "https://ethics.gc.ca/eng/tcps2-eptc2_2022_chapter9-chapitre9.html" }
+        },
+        {
+          "id": "ai-conference-ethics",
+          "year": 2020,
+          "name": { "en": "Broader-impact statements and ethics review at AI conferences", "zh": "AI 会议的广泛影响声明与伦理审查" },
+          "where": { "en": "NeurIPS 2020 broader-impact requirement, later paper checklist and ethics reviewers", "zh": "NeurIPS 2020 起要求“广泛影响”声明，后改为论文清单加伦理审稿人" },
+          "how": {
+            "en": "Authors must discuss possible societal harms; technical reviewers flag papers for a separate pool of ethics reviewers, whose concerns can lead to conditional acceptance or rejection.",
+            "zh": "作者必须讨论可能的社会危害；技术审稿人可把论文标记给独立的伦理审稿人，其意见可导致有条件录用或拒稿。"
+          },
+          "pros": {
+            "en": ["Covers research with no human subjects but large societal effects", "Makes authors think about misuse"],
+            "zh": ["覆盖没有人类受试者但社会影响大的研究", "促使作者思考滥用风险"]
+          },
+          "cons": {
+            "en": ["Boilerplate statements", "Reviewers lack ethics training and power"],
+            "zh": ["声明容易流于套话", "审稿人缺乏伦理训练和权力"]
+          },
+          "source": { "title": "Prunkl et al. (2021), Institutionalizing ethics in AI through broader impact requirements, Nature Machine Intelligence", "url": "https://doi.org/10.1038/s42256-021-00298-y" }
+        },
+        {
+          "id": "china-st-ethics",
+          "year": 2023,
+          "name": { "en": "Science and technology ethics committees (China)", "zh": "科技伦理审查委员会（中国）" },
+          "where": { "en": "China, (Trial) Measures for Science and Technology Ethics Reviews, in force 1 December 2023", "zh": "中国，《科技伦理审查办法（试行）》，2023年12月1日施行" },
+          "how": {
+            "en": "Universities, institutes and firms doing research in life sciences, medicine or AI must set up registered ethics committees; listed high-risk activities need an extra expert review by authorities.",
+            "zh": "从事生命科学、医学、人工智能等研究的高校、科研机构和企业须设立并登记科技伦理委员会；清单所列高风险活动还须经主管部门组织专家复核。"
+          },
+          "pros": {
+            "en": ["Extends review beyond medicine to AI and tech", "National registration makes committees traceable"],
+            "zh": ["把审查从医学扩展到 AI 和技术领域", "全国登记，委员会可追溯"]
+          },
+          "cons": {
+            "en": ["Committee independence from the institution is limited", "Implementation uneven and new"],
+            "zh": ["委员会相对本单位的独立性有限", "刚起步，执行不均衡"]
+          },
+          "source": { "title": "China's Science and Technology Ethics Review (Trial) Measures, CSET translation", "url": "https://cset.georgetown.edu/publication/china-science-ethics-review-trial-measures/" }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Ethical Imperialism: Institutional Review Boards and the Social Sciences, 1965-2009",
+          "author": "Zachary M. Schrag",
+          "year": 2010,
+          "kind": "book",
+          "url": "https://www.press.jhu.edu/books/title/10137/ethical-imperialism",
+          "note": { "en": "History of how medical ethics review was extended to social science, and what went wrong.", "zh": "讲述医学伦理审查如何被扩展到社会科学，以及其中的问题。" }
+        },
+        {
+          "title": "Behind Closed Doors: IRBs and the Making of Ethical Research",
+          "author": "Laura Stark",
+          "year": 2011,
+          "kind": "book",
+          "url": "https://www.degruyterbrill.com/document/doi/10.7208/9780226770888/html",
+          "note": { "en": "Ethnography of IRB meetings plus the 1950s NIH origins of committee review.", "zh": "对 IRB 会议的民族志研究，并追溯委员会审查在1950年代 NIH 的起源。" }
+        },
+        {
+          "title": "What makes clinical research ethical?",
+          "author": "Ezekiel J. Emanuel, David Wendler, Christine Grady",
+          "year": 2000,
+          "kind": "paper",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10819955/",
+          "note": { "en": "Synthesises the codes (Nuremberg, Helsinki, Belmont, CIOMS) into seven requirements.", "zh": "把各大守则（纽伦堡、赫尔辛基、贝尔蒙、CIOMS）综合为七项要求。" }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "data-sharing",
+      "sector": "science",
+      "featured": false,
+      "name": { "en": "Research data sharing", "zh": "科研数据共享" },
+      "problem": {
+        "en": "Getting researchers to share data others can reuse, when the effort is theirs and the credit and benefits often go to someone else.",
+        "zh": "整理数据的辛苦归自己，功劳和收益却常归别人：如何让研究者共享可供他人复用的数据。"
+      },
+      "summary": {
+        "en": "Sharing began with international data centres for geophysics and community databases whose journals required deposit (PDB, GenBank). The Human Genome Project's Bermuda Principles set the norm of release within 24 hours. Funders then made data plans mandatory, FAIR principles defined machine-usable sharing, and Indigenous (CARE) and national (China 2018) rules added that open is not always right: who controls the data matters.",
+        "zh": "数据共享始于地球物理的国际数据中心，以及期刊要求提交数据的学科数据库（PDB、GenBank）。人类基因组计划的“百慕大原则”确立了24小时内公开的规范。此后资助方强制要求数据计划，FAIR 原则定义了机器可用的共享，而原住民（CARE）和国家（中国2018）规则则补充：开放并非总是对的，谁控制数据同样重要。"
+      },
+      "protocols": [
+        {
+          "id": "world-data-centers",
+          "year": 1957,
+          "name": { "en": "World Data Centres", "zh": "世界数据中心" },
+          "where": { "en": "International Geophysical Year 1957-58, ICSU; centres in the US, USSR and elsewhere", "zh": "1957至1958年国际地球物理年，国际科学理事会；美国、苏联等地设立中心" },
+          "how": {
+            "en": "Participating countries agree to send observations to several mirrored centres on both sides of the Cold War, which give them free to any scientist.",
+            "zh": "参与国约定把观测数据送到冷战双方设立的多个镜像中心，中心免费提供给任何科学家。"
+          },
+          "pros": {
+            "en": ["Global data despite geopolitics", "Redundant copies protect the record"],
+            "zh": ["跨越地缘政治获得全球数据", "多份副本保护数据记录"]
+          },
+          "cons": {
+            "en": ["Paper and tape formats hard to reuse", "Depends on states' willingness to send data"],
+            "zh": ["纸质和磁带格式难以复用", "取决于各国是否愿意提交"]
+          },
+          "source": { "title": "World Data Center (Wikipedia)", "url": "https://en.wikipedia.org/wiki/World_Data_Center" }
+        },
+        {
+          "id": "community-database-deposit",
+          "year": 1971,
+          "name": { "en": "Deposit in a community database as condition of publication", "zh": "以提交学科数据库作为发表条件" },
+          "where": { "en": "Protein Data Bank (1971), GenBank (1982); journals later required accession numbers", "zh": "蛋白质数据库 PDB（1971）、GenBank（1982）；期刊后来要求提供登录号" },
+          "how": {
+            "en": "Structures or sequences go into a single public archive with a standard format; journals refuse papers without a deposit ID.",
+            "zh": "结构或序列以标准格式存入统一的公共数据库；没有登录号的论文期刊不予发表。"
+          },
+          "pros": {
+            "en": ["Enabled whole fields (AlphaFold trained on the PDB)", "Journal gate makes compliance near-total"],
+            "zh": ["成就了整个领域（AlphaFold 即用 PDB 训练）", "期刊把关，执行率接近百分之百"]
+          },
+          "cons": {
+            "en": ["Works only where data are standardised", "Depositors get little direct credit"],
+            "zh": ["只适用于数据高度标准化的领域", "提交者几乎得不到直接功劳"]
+          },
+          "source": { "title": "Protein Data Bank (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Protein_Data_Bank" }
+        },
+        {
+          "id": "bermuda-principles",
+          "year": 1996,
+          "name": { "en": "Rapid pre-publication release (Bermuda Principles)", "zh": "发表前快速公开（百慕大原则）" },
+          "where": { "en": "Human Genome Project sequencing centres, Bermuda meeting 1996", "zh": "人类基因组计划各测序中心，1996年百慕大会议" },
+          "how": {
+            "en": "Sequence assemblies over 1 kb are posted publicly within 24 hours, before any paper; later the Fort Lauderdale agreement (2003) asked users to respect producers' right to publish first.",
+            "zh": "长度超过1 kb 的序列组装须在24小时内公开，早于任何论文；2003年劳德代尔堡协议进一步要求使用者尊重数据产出者优先发表的权利。"
+          },
+          "pros": {
+            "en": ["Blocked patenting of raw sequence", "Everyone builds on the newest data"],
+            "zh": ["阻止了对原始序列的专利垄断", "所有人都能用上最新数据"]
+          },
+          "cons": {
+            "en": ["Producers risk being scooped", "Relies on community norms, not enforcement"],
+            "zh": ["数据产出者有被抢先发表的风险", "依靠社群规范而非强制执行"]
+          },
+          "source": { "title": "Bermuda Principles (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bermuda_Principles" }
+        },
+        {
+          "id": "fair-principles",
+          "year": 2016,
+          "name": { "en": "FAIR principles", "zh": "FAIR 原则" },
+          "where": { "en": "Wilkinson et al., Scientific Data 2016; adopted by EU, G20 and many funders", "zh": "威尔金森等，《科学数据》2016；被欧盟、二十国集团和许多资助方采纳" },
+          "how": {
+            "en": "Data should be Findable, Accessible, Interoperable and Reusable, by machines as well as people: persistent IDs, rich metadata, open protocols, clear licences. FAIR does not require openness.",
+            "zh": "数据应可被人和机器“查找、访问、互操作、复用”：永久标识、丰富元数据、开放协议、明确许可。FAIR 并不要求必须公开。"
+          },
+          "pros": {
+            "en": ["Shared checklist for repositories", "Allows controlled access for sensitive data"],
+            "zh": ["为数据仓储提供共同清单", "允许敏感数据受控访问"]
+          },
+          "cons": {
+            "en": ["Vague: 'FAIR-washing' claims", "Curation costs fall on researchers"],
+            "zh": ["标准模糊，存在“伪 FAIR”声称", "整理成本落在研究者身上"]
+          },
+          "source": { "title": "Wilkinson et al. (2016), The FAIR Guiding Principles for scientific data management and stewardship", "url": "https://doi.org/10.1038/sdata.2016.18" }
+        },
+        {
+          "id": "china-scientific-data",
+          "year": 2018,
+          "name": { "en": "National scientific data measures (China)", "zh": "国家科学数据管理办法（中国）" },
+          "where": { "en": "China State Council, Measures for the Management of Scientific Data, March 2018", "zh": "中国国务院办公厅《科学数据管理办法》，2018年3月" },
+          "how": {
+            "en": "Publicly funded projects must deposit data in designated national data centres and share them domestically by default; data involving state secrets or security need approval before going abroad or into foreign journals.",
+            "zh": "财政资助项目须把数据汇交到指定的国家科学数据中心，并默认在国内开放共享；涉及国家秘密或安全的数据出境或向境外期刊提交前须经审批。"
+          },
+          "pros": {
+            "en": ["Builds national data infrastructure", "Data from public money stay usable"],
+            "zh": ["建设国家数据基础设施", "公共资金产生的数据得以持续利用"]
+          },
+          "cons": {
+            "en": ["Export review slows international collaboration", "Broad security categories create uncertainty"],
+            "zh": ["出境审查拖慢国际合作", "安全类别宽泛，带来不确定性"]
+          },
+          "source": { "title": "China's Scientific Data Management Measures, CSET translation", "url": "https://cset.georgetown.edu/publication/china-scientific-data-management-measures/" }
+        },
+        {
+          "id": "care-principles",
+          "year": 2019,
+          "name": { "en": "CARE principles for Indigenous data governance", "zh": "原住民数据治理的 CARE 原则" },
+          "where": { "en": "Global Indigenous Data Alliance (2019), alongside Māori and First Nations (OCAP) data sovereignty", "zh": "全球原住民数据联盟（2019），与毛利人及加拿大第一民族（OCAP）的数据主权运动并行" },
+          "how": {
+            "en": "Data about Indigenous peoples should serve Collective benefit, respect their Authority to control, carry Responsibility and follow Ethics; communities decide access, not just the depositing researcher.",
+            "zh": "关于原住民的数据应带来集体利益（Collective benefit），尊重其控制权（Authority），履行责任（Responsibility），遵守伦理（Ethics）；访问权由社群决定，而不只是提交数据的研究者。"
+          },
+          "pros": {
+            "en": ["Corrects open data's blind spot about power", "Communities share in benefits"],
+            "zh": ["纠正开放数据在权力问题上的盲点", "社群分享数据收益"]
+          },
+          "cons": {
+            "en": ["Can conflict with open-by-default mandates", "Needs community governance capacity"],
+            "zh": ["可能与“默认开放”的强制要求冲突", "需要社群具备治理能力"]
+          },
+          "source": { "title": "CARE Principles for Indigenous Data Governance (Wikipedia)", "url": "https://en.wikipedia.org/wiki/CARE_Principles_for_Indigenous_Data_Governance" }
+        },
+        {
+          "id": "funder-dms-plans",
+          "year": 2023,
+          "name": { "en": "Mandatory data management and sharing plans", "zh": "强制数据管理与共享计划" },
+          "where": { "en": "US NIH Data Management and Sharing Policy (January 2023), following NIH 2003, NSF 2011 and UKRI policies", "zh": "美国 NIH《数据管理与共享政策》（2023年1月），此前有 NIH 2003、NSF 2011 和英国 UKRI 等政策" },
+          "how": {
+            "en": "Every grant application includes a plan saying what data will be shared, where and when; compliance becomes a term of the award and is checked in progress reports.",
+            "zh": "每份资助申请都须附计划，说明将共享哪些数据、在哪里、何时共享；执行情况成为资助条款，并在进度报告中检查。"
+          },
+          "pros": {
+            "en": ["Sharing planned and budgeted from the start", "Funder has leverage to enforce"],
+            "zh": ["从一开始就规划并编列预算", "资助方有执行的抓手"]
+          },
+          "cons": {
+            "en": ["Plans become boilerplate", "Little checking of actual reuse or quality"],
+            "zh": ["计划容易流于模板", "很少检查实际复用情况和数据质量"]
+          },
+          "source": { "title": "NIH Data Management and Sharing Policy", "url": "https://sharing.nih.gov/data-management-and-sharing-policy" }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Big Data, Little Data, No Data: Scholarship in the Networked World",
+          "author": "Christine L. Borgman",
+          "year": 2015,
+          "kind": "book",
+          "url": "https://mitpress.mit.edu/9780262529914/big-data-little-data-no-data/",
+          "note": { "en": "Comparative study of how data are made, shared or hoarded across sciences and humanities.", "zh": "比较研究不同学科中数据如何生产、共享或囤积。" }
+        },
+        {
+          "title": "Collecting Experiments: Making Big Data Biology",
+          "author": "Bruno J. Strasser",
+          "year": 2019,
+          "kind": "book",
+          "url": "https://www.degruyterbrill.com/document/doi/10.7208/9780226635187/html",
+          "note": { "en": "History of GenBank, the PDB and earlier collecting traditions, showing data sharing as a moral economy.", "zh": "讲述 GenBank、PDB 及更早的收藏传统，把数据共享视为一种道德经济。" }
+        },
+        {
+          "title": "The FAIR Guiding Principles for scientific data management and stewardship",
+          "author": "Mark D. Wilkinson et al.",
+          "year": 2016,
+          "kind": "paper",
+          "url": "https://doi.org/10.1038/sdata.2016.18",
+          "note": { "en": "The short founding text of FAIR, now the common reference for data policies.", "zh": "FAIR 原则的简短奠基文本，如今各类数据政策的共同参照。" }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "scientific-conferences",
+      "sector": "science",
+      "featured": false,
+      "name": { "en": "Scientific conferences", "zh": "学术会议" },
+      "problem": {
+        "en": "Bringing scattered researchers together to exchange unfinished ideas, judge each other and form a community, at a cost in time and travel.",
+        "zh": "如何让分散各地的研究者聚在一起，交流未成熟的想法、相互评判并形成共同体，同时承担时间和差旅成本。"
+      },
+      "summary": {
+        "en": "From weekly society meetings in one city, conferences became itinerant national congresses open to all (1820s-30s), then elite invitation-only meetings (Solvay) and off-the-record retreats (Gordon). In computer science the conference became the main publication venue. Unconferences let participants set the agenda, and the 2020 pandemic forced virtual formats that widened access but thinned informal contact.",
+        "zh": "学术会议从一座城市里的学会周会，发展为向所有人开放的巡回全国大会（1820至1830年代），再到精英邀请制会议（索尔维）和不留记录的闭门会（戈登）。在计算机科学中，会议成了主要发表渠道。“非会议”让参与者自己定议程，2020年疫情又迫使会议线上化，扩大了参与，却稀释了非正式交流。"
+      },
+      "protocols": [
+        {
+          "id": "society-weekly-meeting",
+          "year": 1660,
+          "name": { "en": "Weekly society meeting with readings and demonstrations", "zh": "学会周会：宣读论文与演示实验" },
+          "where": { "en": "Royal Society of London (1660), Paris Académie (1666)", "zh": "伦敦皇家学会（1660）、巴黎科学院（1666）" },
+          "how": {
+            "en": "Elected fellows meet weekly; letters and papers are read aloud, experiments shown by a curator, discussion minuted; publication follows.",
+            "zh": "当选会员每周聚会；宣读来信和论文，由实验管理员演示实验，讨论记入会议记录，之后再发表。"
+          },
+          "pros": {
+            "en": ["Regular, face-to-face scrutiny", "Minutes create a public record"],
+            "zh": ["定期当面审视", "会议记录形成公共档案"]
+          },
+          "cons": {
+            "en": ["Only locals and fellows take part", "Social rank shapes who is heard"],
+            "zh": ["只有本地会员能参加", "社会地位决定谁的话被听到"]
+          },
+          "source": { "title": "Royal Society (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Royal_Society" }
+        },
+        {
+          "id": "itinerant-congress",
+          "year": 1822,
+          "name": { "en": "Itinerant annual congress open to all", "zh": "向所有人开放的巡回年会" },
+          "where": { "en": "Gesellschaft Deutscher Naturforscher und Ärzte (Leipzig, 1822); British Association for the Advancement of Science (York, 1831)", "zh": "德国自然科学家与医生协会（1822年莱比锡）；英国科学促进会（1831年约克）" },
+          "how": {
+            "en": "Each year the meeting moves to a different city; anyone interested can join, papers are presented in disciplinary sections, and the host city provides hospitality.",
+            "zh": "每年在不同城市举行；任何感兴趣者都可参加，论文按学科分组报告，由东道城市负责接待。"
+          },
+          "pros": {
+            "en": ["Builds a national scientific community", "Brings science to provincial cities and the public"],
+            "zh": ["形成全国性的科学共同体", "把科学带到地方城市和公众中"]
+          },
+          "cons": {
+            "en": ["Large and showy, little deep discussion", "Women long excluded from full membership"],
+            "zh": ["规模大、重排场，深入讨论少", "女性长期不能成为正式会员"]
+          },
+          "source": { "title": "British Science Association (Wikipedia)", "url": "https://en.wikipedia.org/wiki/British_Science_Association" }
+        },
+        {
+          "id": "invitation-only-summit",
+          "year": 1911,
+          "name": { "en": "Invitation-only expert summit", "zh": "邀请制专家峰会" },
+          "where": { "en": "Solvay Conferences on physics, Brussels, from 1911", "zh": "索尔维物理学会议，布鲁塞尔，1911年起" },
+          "how": {
+            "en": "A small scientific committee picks one open problem and invites a few dozen leading figures; reports are pre-circulated and the discussion is published.",
+            "zh": "由小型科学委员会选定一个悬而未决的问题，邀请几十位顶尖人物；报告预先分发，讨论内容随后出版。"
+          },
+          "pros": {
+            "en": ["Deep, focused debate (Bohr vs. Einstein, 1927)", "Sets the agenda of a field"],
+            "zh": ["深入聚焦的辩论（1927年玻尔对爱因斯坦）", "为整个领域设定议程"]
+          },
+          "cons": {
+            "en": ["Closed elite; newcomers excluded", "Reinforces existing hierarchies"],
+            "zh": ["封闭的精英圈，新人进不去", "强化既有等级"]
+          },
+          "source": { "title": "Solvay Conference (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Solvay_Conference" }
+        },
+        {
+          "id": "off-the-record-retreat",
+          "year": 1931,
+          "name": { "en": "Off-the-record residential retreat", "zh": "不留记录的封闭式会议" },
+          "where": { "en": "Gordon Research Conferences (from 1931, named after Neil Gordon); Dagstuhl seminars (1990)", "zh": "戈登研究会议（1931年起，以尼尔·戈登命名）；达格斯图尔研讨会（1990）" },
+          "how": {
+            "en": "About 100-200 people stay together for a week in a remote venue; mornings and evenings for talks, afternoons free; no recording, no citing of what is said, to encourage sharing unpublished work.",
+            "zh": "约100至200人在偏远场地同住一周；上午和晚上报告，下午自由交流；禁止录音，不得引用会上内容，以鼓励分享未发表的成果。"
+          },
+          "pros": {
+            "en": ["Unpublished results shared early", "Informal time builds collaborations"],
+            "zh": ["未发表的成果得以提前分享", "非正式时间促成合作"]
+          },
+          "cons": {
+            "en": ["Week-long travel hard for carers", "Rules can't prevent idea leakage"],
+            "zh": ["为期一周的出行对有照护责任者困难", "规则无法防止想法外泄"]
+          },
+          "source": { "title": "Gordon Research Conferences (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gordon_Research_Conferences" }
+        },
+        {
+          "id": "unconference",
+          "year": 2003,
+          "name": { "en": "Unconference (participant-set agenda)", "zh": "非会议（由参与者设定议程）" },
+          "where": { "en": "O'Reilly Foo Camp (2003), BarCamp (2005); Science Foo Camp (2006); Open Space Technology roots (1985)", "zh": "O'Reilly 的 Foo Camp（2003）、BarCamp（2005）；Science Foo Camp（2006）；源于开放空间技术（1985）" },
+          "how": {
+            "en": "No program in advance: participants propose sessions on a wall grid on the first morning, attend whatever they like and leave sessions freely ('law of two feet').",
+            "zh": "不预设日程：第一天早上参与者在墙上的时间表格中提出议题，想去哪场就去哪场，随时可以离开（“双脚法则”）。"
+          },
+          "pros": {
+            "en": ["Agenda follows real interests", "Flattens hierarchy between speakers and audience"],
+            "zh": ["议程跟着真实兴趣走", "消解讲者与听众的等级"]
+          },
+          "cons": {
+            "en": ["Loud and confident voices claim the slots", "Little lasting record"],
+            "zh": ["嗓门大、自信的人占据时段", "几乎不留持久记录"]
+          },
+          "source": { "title": "Unconference (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Unconference" }
+        },
+        {
+          "id": "virtual-hybrid",
+          "year": 2020,
+          "name": { "en": "Virtual and hybrid conferences", "zh": "线上与混合式会议" },
+          "where": { "en": "COVID-19 pandemic: ICLR 2020 and most major meetings moved online; many stayed hybrid", "zh": "新冠疫情期间：ICLR 2020 及多数大型会议转为线上，许多此后保持混合形式" },
+          "how": {
+            "en": "Pre-recorded talks, live Q&A across time zones, virtual poster rooms and chat; registration is cheap or free and no visa is needed.",
+            "zh": "预录报告、跨时区的实时问答、虚拟海报厅和聊天室；注册费低廉或免费，无需签证。"
+          },
+          "pros": {
+            "en": ["Far wider access for the Global South, carers and the disabled", "Much lower carbon footprint"],
+            "zh": ["全球南方学者、照护者和残障人士更易参与", "碳足迹大幅降低"]
+          },
+          "cons": {
+            "en": ["Weak hallway networking", "Time-zone burden falls on some regions"],
+            "zh": ["走廊式社交很弱", "时区负担落在部分地区"]
+          },
+          "source": { "title": "Niner & Wassermann (2021), Better for Whom? Leveling the Injustices of International Conferences by Moving Online, Frontiers in Marine Science", "url": "https://www.frontiersin.org/articles/10.3389/fmars.2021.638025" }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Conferences in the history of science: introduction (BJHS special issue)",
+          "author": "British Journal for the History of Science",
+          "year": 2023,
+          "kind": "paper",
+          "url": "https://doi.org/10.1017/s0007087423000638",
+          "note": { "en": "Proposes a typology of 19th- and 20th-century scientific congresses and conferences as objects of study.", "zh": "把19至20世纪的科学大会与会议当作研究对象，提出一套分类。" }
+        },
+        {
+          "title": "Better for Whom? Leveling the Injustices of International Conferences by Moving Online",
+          "author": "Holly J. Niner, Sophia N. Wassermann",
+          "year": 2021,
+          "kind": "paper",
+          "url": "https://www.frontiersin.org/articles/10.3389/fmars.2021.638025",
+          "note": { "en": "Who conferences exclude (by visa, cost, care and carbon) and what moving online changed.", "zh": "分析会议因签证、费用、照护和碳排放排斥了谁，以及线上化改变了什么。" }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "priority-disputes",
+      "sector": "science",
+      "featured": false,
+      "name": { "en": "Scientific priority & discovery claims", "zh": "科学优先权与发现认定" },
+      "problem": {
+        "en": "Deciding who discovered something first, so credit goes to the right person, without forcing everyone to publish half-finished work.",
+        "zh": "如何确定谁最先发现了某个东西，让功劳归于正确的人，又不逼迫所有人发表半成品。"
+      },
+      "summary": {
+        "en": "Because science pays in recognition, being first matters. Early scientists hid claims in anagrams or sealed envelopes; journals turned dated publication into the standard registry of priority; learned societies and later prize committees arbitrated disputes. Today preprint timestamps record priority in days, and patent law has moved from first-to-invent to first-to-file.",
+        "zh": "科学以认可为报酬，所以“第一”至关重要。早期科学家把主张藏在字谜或密封信中；期刊让带日期的发表成为优先权的标准登记方式；学会和后来的奖项委员会负责裁决争端。如今预印本的时间戳可以把优先权精确到天，而专利法也从“先发明制”转向“先申请制”。"
+      },
+      "protocols": [
+        {
+          "id": "registration-by-publication",
+          "year": 1665,
+          "name": { "en": "Dated publication as priority register", "zh": "以带日期的发表登记优先权" },
+          "where": { "en": "Henry Oldenburg's Philosophical Transactions and Royal Society register", "zh": "亨利·奥尔登堡的《哲学汇刊》与皇家学会登记簿" },
+          "how": {
+            "en": "Claims sent to the secretary are dated on receipt and printed; the date of receipt, not of later development, fixes who was first.",
+            "zh": "寄给学会秘书的主张在收到时标注日期并刊印；以收稿日期而非后续完善的时间来确定谁是第一。"
+          },
+          "pros": {
+            "en": ["Rewards sharing: credit only for what you disclose", "Public, dated, checkable"],
+            "zh": ["奖励分享：只有公开了的才算功劳", "公开、有日期、可核查"]
+          },
+          "cons": {
+            "en": ["Pushes premature publication", "Depends on the journal's honesty about dates"],
+            "zh": ["逼人过早发表", "依赖期刊如实记录日期"]
+          },
+          "source": { "title": "Zuckerman & Merton (1971), Patterns of evaluation in science: institutionalisation, structure and functions of the referee system, Minerva", "url": "https://doi.org/10.1007/BF01553188" }
+        },
+        {
+          "id": "anagram",
+          "year": 1676,
+          "name": { "en": "Coded announcement (anagram)", "zh": "加密宣告（字谜）" },
+          "where": { "en": "Galileo (1610), Huygens (1656), Robert Hooke's 'ceiiinosssttuv' for his law of elasticity (1676)", "zh": "伽利略（1610）、惠更斯（1656），罗伯特·胡克以“ceiiinosssttuv”宣告弹性定律（1676）" },
+          "how": {
+            "en": "The discoverer publishes a scrambled sentence stating the result, revealing the key later; the dated anagram proves priority without giving the idea away.",
+            "zh": "发现者公布一个打乱字母的句子来陈述结果，之后再公布答案；带日期的字谜既证明优先权，又不泄露想法。"
+          },
+          "pros": {
+            "en": ["Claim credit while still working", "Cheap and private"],
+            "zh": ["边做研究边占住功劳", "成本低且保密"]
+          },
+          "cons": {
+            "en": ["Others gain nothing until decoded", "Ambiguous anagrams invite later reinterpretation"],
+            "zh": ["解码前他人毫无收获", "含糊的字谜可被事后重新解释"]
+          },
+          "source": { "title": "Hooke's law (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hooke%27s_law" }
+        },
+        {
+          "id": "society-commission",
+          "year": 1712,
+          "name": { "en": "Learned-society commission adjudicates", "zh": "学会委员会裁决" },
+          "where": { "en": "Royal Society committee on the Newton-Leibniz calculus dispute, 1712", "zh": "皇家学会就牛顿与莱布尼茨微积分之争设立的委员会，1712年" },
+          "how": {
+            "en": "A society appoints a committee to examine letters and papers and publishes a verdict on who was first.",
+            "zh": "学会任命委员会审查往来信件和论文，并公布谁是第一的裁决。"
+          },
+          "pros": {
+            "en": ["Ends disputes with an authoritative ruling", "Gathers documentary evidence"],
+            "zh": ["以权威裁决终结争端", "收集书面证据"]
+          },
+          "cons": {
+            "en": ["Judges can be partisan (Newton, the Society's president, drafted the report)", "Nationalist split lasted a century"],
+            "zh": ["裁判可能偏袒（报告由时任会长牛顿亲自起草）", "英德民族对立延续了一个世纪"]
+          },
+          "source": { "title": "Leibniz-Newton calculus controversy (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Leibniz%E2%80%93Newton_calculus_controversy" }
+        },
+        {
+          "id": "sealed-envelope",
+          "year": 1735,
+          "name": { "en": "Sealed envelope deposit (pli cacheté)", "zh": "密封信存档（pli cacheté）" },
+          "where": { "en": "Académie des sciences, Paris, since 1735 (over 18,000 deposits); copied by the French medical and pharmacy academies", "zh": "巴黎科学院，1735年起（存档逾1.8万封）；法国医学院和药学院也效仿" },
+          "how": {
+            "en": "A researcher deposits a sealed, dated letter describing an idea; it is opened at the author's request to prove priority, or by the Academy after 100 years.",
+            "zh": "研究者把描述想法的密封信存入科学院并记录日期；可应作者要求开启以证明优先权，否则百年后由科学院开启。"
+          },
+          "pros": {
+            "en": ["Protects ideas not ready to publish", "Dated by a trusted third party"],
+            "zh": ["保护尚未成熟的想法", "由可信第三方记录日期"]
+          },
+          "cons": {
+            "en": ["Hidden knowledge helps no one meanwhile", "Not a patent: no legal rights"],
+            "zh": ["隐藏期间知识对他人毫无用处", "不等于专利，没有法律权利"]
+          },
+          "source": { "title": "France's sealed scientific secrets are unlocked 100 years after submission (Connexion)", "url": "https://www.connexionfrance.com/practical/frances-sealed-scientific-secrets-are-unlocked-100-years-after-submission/679112" }
+        },
+        {
+          "id": "joint-presentation",
+          "year": 1858,
+          "name": { "en": "Joint presentation of simultaneous discoveries", "zh": "同时发现的联合宣读" },
+          "where": { "en": "Darwin and Wallace's papers read together at the Linnean Society, London, 1 July 1858", "zh": "达尔文与华莱士的论文于1858年7月1日在伦敦林奈学会一并宣读" },
+          "how": {
+            "en": "When two people reach the same result independently, mutual friends arrange for both claims to be presented together, ordered by dated evidence (Darwin's 1844 sketch, an 1857 letter).",
+            "zh": "当两人独立得出相同结论时，由共同的朋友安排把两份主张一并发表，并按带日期的证据排序（达尔文1844年的草稿、1857年的一封信）。"
+          },
+          "pros": {
+            "en": ["Shares credit instead of a fight", "Preserves both records"],
+            "zh": ["以共享功劳取代争斗", "保留双方的记录"]
+          },
+          "cons": {
+            "en": ["Arranged by the better-connected party's friends", "The absent party (Wallace) was not consulted"],
+            "zh": ["由人脉更广一方的朋友安排", "不在场的一方（华莱士）未被征询意见"]
+          },
+          "source": { "title": "On the Tendency of Species to form Varieties (Wikipedia)", "url": "https://en.wikipedia.org/wiki/On_the_Tendency_of_Species_to_form_Varieties%3B_and_on_the_Perpetuation_of_Varieties_and_Species_by_Natural_Means_of_Selection" }
+        },
+        {
+          "id": "prize-committee",
+          "year": 1901,
+          "name": { "en": "Prize committee with secret nominations and a three-person cap", "zh": "秘密提名、限三人的奖项委员会" },
+          "where": { "en": "Nobel Prizes, from 1901; the statutes limit each prize to at most three people", "zh": "诺贝尔奖，1901年起；章程规定每个奖项最多三人分享" },
+          "how": {
+            "en": "Invited nominators propose candidates; a committee consults experts in secret and the academy votes; records stay sealed for 50 years.",
+            "zh": "受邀提名人推荐候选人；委员会秘密咨询专家，再由学院投票；档案封存50年。"
+          },
+          "pros": {
+            "en": ["Shields deliberation from lobbying", "Gives a widely accepted final word"],
+            "zh": ["保护评议免受游说", "提供广为接受的最终结论"]
+          },
+          "cons": {
+            "en": ["Three-person cap erases large teams and junior contributors", "Long history of overlooked women (e.g. Lise Meitner)"],
+            "zh": ["三人上限抹去大团队和年轻贡献者", "长期忽视女性（如莉泽·迈特纳）"]
+          },
+          "source": { "title": "Nobel Prize (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nobel_Prize" }
+        },
+        {
+          "id": "first-to-file",
+          "year": 2013,
+          "name": { "en": "First inventor to file (patents)", "zh": "先申请制（专利）" },
+          "where": { "en": "US America Invents Act, effective March 2013; most other countries already used first-to-file", "zh": "美国《发明法案》，2013年3月生效；其他大多数国家早已实行先申请制" },
+          "how": {
+            "en": "Between independent inventors, the earliest filing date wins, not the earliest proof of invention in lab notebooks; a one-year grace period covers the inventor's own disclosures.",
+            "zh": "在独立发明人之间，以最早的申请日为准，而不是实验记录本里最早的发明证据；发明人自己的公开享有一年宽限期。"
+          },
+          "pros": {
+            "en": ["Simple, cheap to verify", "Aligns with the rest of the world"],
+            "zh": ["规则简单，核查成本低", "与世界其他国家接轨"]
+          },
+          "cons": {
+            "en": ["Favours well-funded filers over lone inventors", "Rush to file early, thin applications"],
+            "zh": ["有利于资金雄厚的申请人而非个人发明者", "抢先提交，申请内容单薄"]
+          },
+          "source": { "title": "Leahy-Smith America Invents Act (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Leahy%E2%80%93Smith_America_Invents_Act" }
+        },
+        {
+          "id": "preprint-timestamp",
+          "year": 2013,
+          "name": { "en": "Preprint timestamp and scoop protection", "zh": "预印本时间戳与防抢先政策" },
+          "where": { "en": "bioRxiv (2013) after arXiv (1991); journals such as EMBO Press, PLOS and eLife adopted 'scoop protection' policies", "zh": "arXiv（1991）之后的 bioRxiv（2013）；EMBO Press、PLOS、eLife 等期刊采纳“防抢先”政策" },
+          "how": {
+            "en": "Posting a preprint gives a public, dated record of a claim in a day; journals pledge not to reject a paper because a similar one was published after the preprint was posted.",
+            "zh": "发布预印本即可在一天内获得公开、带日期的主张记录；期刊承诺不会因为预印本发布后出现了类似论文而拒稿。"
+          },
+          "pros": {
+            "en": ["Priority without months of review", "Removes the fear that drives secrecy"],
+            "zh": ["无需等待数月评审即可确立优先权", "消除了导致保密的恐惧"]
+          },
+          "cons": {
+            "en": ["Encourages posting thin, early claims", "Not all journals or evaluators honour preprint dates"],
+            "zh": ["鼓励发布单薄、过早的主张", "并非所有期刊和评价者都承认预印本日期"]
+          },
+          "source": { "title": "bioRxiv (Wikipedia)", "url": "https://en.wikipedia.org/wiki/BioRxiv" }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Priorities in Scientific Discovery: A Chapter in the Sociology of Science",
+          "author": "Robert K. Merton",
+          "year": 1957,
+          "kind": "paper",
+          "url": "https://doi.org/10.2307/2089193",
+          "note": { "en": "The classic argument that priority fights are built into science's reward system, with dozens of historical cases.", "zh": "经典论证：优先权之争内嵌于科学的奖励体系，书中列举数十个历史案例。" }
+        },
+        {
+          "title": "The Matthew Effect in Science",
+          "author": "Robert K. Merton",
+          "year": 1968,
+          "kind": "paper",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5634379/",
+          "note": { "en": "Why credit for simultaneous or joint discoveries flows to the already famous.", "zh": "为何同时或合作发现的功劳总流向已成名者。" }
+        },
+        {
+          "title": "Multiple discovery (Wikipedia)",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "database",
+          "url": "https://en.wikipedia.org/wiki/Multiple_discovery",
+          "note": { "en": "Long list of simultaneous independent discoveries and how credit was settled.", "zh": "收录大量同时独立发现的案例及功劳如何分配。" }
+        }
+      ],
+      "work_ids": []
+    }
+  ]
+}

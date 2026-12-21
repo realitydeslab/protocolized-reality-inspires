@@ -1,0 +1,3861 @@
+{
+  "sector": "governance",
+  "domains": [
+    {
+      "id": "voting-rules",
+      "sector": "governance",
+      "name": {
+        "en": "Voting rules",
+        "zh": "投票计票规则"
+      },
+      "problem": {
+        "en": "How to turn many individual preferences into one collective choice or one set of representatives.",
+        "zh": "如何把许多人各自的偏好，变成一个集体选择或一组代表。"
+      },
+      "summary": {
+        "en": "Counting began with loudness and raised hands, settled on 'most votes wins', and was then challenged by French academicians who showed that plurality can elect a candidate most voters rank last. The nineteenth century added proportional formulas so that seats follow vote shares; the twenty-first revived approval voting and added quadratic voting, which lets people express how strongly they care, an idea now common in on-chain governance.",
+        "zh": "计票最早靠喊声大小和举手，后来固定为“得票最多者胜”。18 世纪法国学者指出，相对多数制可能选出多数人最不喜欢的候选人。19 世纪出现了让席位按得票比例分配的比例代表制；21 世纪则复兴了认可投票，并发明了让人表达偏好强度的二次方投票，这一思路如今在链上治理中很常见。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "acclamation",
+          "year": -650,
+          "year_label": "c. 7th c. BCE",
+          "name": {
+            "en": "Election by acclamation (shouting)",
+            "zh": "呼喊表决"
+          },
+          "where": {
+            "en": "Sparta: the citizen assembly chose members of the Gerousia (council of elders) this way.",
+            "zh": "斯巴达：公民大会用这种方式选举长老会（Gerousia）成员。"
+          },
+          "how": {
+            "en": "Candidates pass one by one before the assembly; judges shut in a nearby building, unable to see who is passing, note which candidate drew the loudest shout. The loudest wins.",
+            "zh": "候选人依次走过公民大会；关在附近屋内、看不到是谁经过的评判员，记录哪位候选人引起的喊声最响，最响者当选。"
+          },
+          "pros": {
+            "en": [
+              "Fast, needs no writing or counting",
+              "Visible, collective show of support"
+            ],
+            "zh": [
+              "快速，无需书写和点票",
+              "集体支持当场可见"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Easy to pack with a loud faction",
+              "No record, no recount, no secrecy",
+              "Aristotle called it childish"
+            ],
+            "zh": [
+              "容易被嗓门大的派系操纵",
+              "无记录、无法重点、无秘密可言",
+              "亚里士多德称之为幼稚"
+            ]
+          },
+          "source": {
+            "title": "Gerousia (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Gerousia"
+          }
+        },
+        {
+          "id": "plurality",
+          "year": 1430,
+          "name": {
+            "en": "Plurality: most votes wins (first-past-the-post)",
+            "zh": "相对多数制（领先者当选）"
+          },
+          "where": {
+            "en": "English county elections under the 1430 statute of Henry VI; later the default for single-member districts in Britain, the US, India and Canada.",
+            "zh": "英格兰亨利六世 1430 年法令下的郡选举；后来成为英国、美国、印度、加拿大等单一选区的默认规则。"
+          },
+          "how": {
+            "en": "Each voter marks one candidate; the candidate with more votes than any other wins, even without a majority.",
+            "zh": "每位选民只选一人；得票多于其他任何人者当选，即使未过半数。"
+          },
+          "pros": {
+            "en": [
+              "Simple to vote and to count",
+              "Ties each representative to one place",
+              "Tends to produce single-party governments"
+            ],
+            "zh": [
+              "投票和点票都简单",
+              "每位代表对应一个地方",
+              "容易产生单一政党执政"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Splits similar candidates (spoiler effect)",
+              "Seats can diverge sharply from vote shares",
+              "Pushes toward two parties"
+            ],
+            "zh": [
+              "相近候选人互相分票（搅局效应）",
+              "席位可能与得票比例严重脱节",
+              "把政治推向两党制"
+            ]
+          },
+          "source": {
+            "title": "Forty-shilling freeholders (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Forty-shilling_freeholders"
+          }
+        },
+        {
+          "id": "borda-count",
+          "year": 1770,
+          "name": {
+            "en": "Borda count",
+            "zh": "博尔达计数法"
+          },
+          "where": {
+            "en": "Proposed by Jean-Charles de Borda to the French Academy of Sciences in 1770; the Academy used it from 1784 until about 1800. Used today in Nauru and for Slovenia's minority seats.",
+            "zh": "让-夏尔·德·博尔达 1770 年向法国科学院提出，科学院在 1784 年至约 1800 年间采用。今天用于瑙鲁以及斯洛文尼亚的少数民族议席。"
+          },
+          "how": {
+            "en": "Voters rank all candidates; each rank earns points (last place 0, next 1, and so on); the highest total wins.",
+            "zh": "选民为全部候选人排序；每个名次得分（末位 0 分，倒数第二 1 分，依此类推），总分最高者当选。"
+          },
+          "pros": {
+            "en": [
+              "Rewards broadly acceptable compromise candidates",
+              "Uses the whole ranking, not just first choices"
+            ],
+            "zh": [
+              "有利于广受接受的折中候选人",
+              "利用完整排序，而非只看第一选择"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Easy to game by ranking strong rivals last",
+              "Adding a clone candidate changes the result",
+              "Borda: 'only for honest men'"
+            ],
+            "zh": [
+              "把强劲对手排末位即可操纵",
+              "加入一个相似候选人就会改变结果",
+              "博尔达自称“只适用于诚实的人”"
+            ]
+          },
+          "source": {
+            "title": "Borda count (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Borda_count"
+          }
+        },
+        {
+          "id": "condorcet",
+          "year": 1785,
+          "name": {
+            "en": "Condorcet method (pairwise majority)",
+            "zh": "孔多塞方法（两两多数比较）"
+          },
+          "where": {
+            "en": "Set out by the Marquis de Condorcet in his 1785 Essay (anticipated by Ramon Llull in 1299); used today by Debian and other open-source projects via the Schulze variant.",
+            "zh": "孔多塞侯爵在 1785 年的《论文》中提出（拉蒙·柳利 1299 年已有类似设想）；今天 Debian 等开源项目以 Schulze 变体使用。"
+          },
+          "how": {
+            "en": "Voters rank candidates; every pair is compared head to head. A candidate who beats every other in these one-on-one contests wins; variants decide what to do when no such winner exists.",
+            "zh": "选民为候选人排序，任意两人逐对比较。能在一对一比较中胜过所有其他人的候选人当选；各变体规定了不存在这样的胜者时如何处理。"
+          },
+          "pros": {
+            "en": [
+              "Elects the candidate a majority prefers to each rival",
+              "Resists spoiler effects"
+            ],
+            "zh": [
+              "选出多数人相对每个对手都更喜欢的人",
+              "不易受搅局效应影响"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Majority preferences can cycle (Condorcet paradox)",
+              "Cycle-breaking rules are hard to explain",
+              "Rare in public elections"
+            ],
+            "zh": [
+              "多数偏好可能循环（孔多塞悖论）",
+              "破解循环的规则难以向公众解释",
+              "公共选举中很少采用"
+            ]
+          },
+          "source": {
+            "title": "Condorcet method (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Condorcet_method"
+          }
+        },
+        {
+          "id": "single-transferable-vote",
+          "year": 1856,
+          "name": {
+            "en": "Single transferable vote (STV)",
+            "zh": "单记可让渡投票制（STV）"
+          },
+          "where": {
+            "en": "Devised by Carl Andræ and first used in Denmark in 1856, independently by Thomas Hare in England (1857); used in Ireland, Malta, Tasmania and the Australian Senate.",
+            "zh": "由卡尔·安德烈设计，1856 年首次用于丹麦，英国的托马斯·黑尔于 1857 年独立提出；用于爱尔兰、马耳他、塔斯马尼亚和澳大利亚参议院。"
+          },
+          "how": {
+            "en": "In multi-seat districts voters rank candidates. Anyone reaching a quota is elected and their surplus votes move to next preferences; the weakest candidate is eliminated and their votes move on, until all seats are filled.",
+            "zh": "在多席位选区，选民为候选人排序。达到当选基数者当选，其多余票数按下一偏好转移；得票最少者被淘汰，其选票继续转移，直到选满所有席位。"
+          },
+          "pros": {
+            "en": [
+              "Proportional without party lists",
+              "Few wasted votes",
+              "Voters choose among candidates of the same party"
+            ],
+            "zh": [
+              "无需政党名单即可实现比例代表",
+              "浪费的选票少",
+              "选民可在同党候选人之间挑选"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Counting is long and opaque to many voters",
+              "Large districts mean long ballots",
+              "Same-party candidates compete with each other"
+            ],
+            "zh": [
+              "点票过程冗长，许多选民难以理解",
+              "大选区意味着很长的选票",
+              "同党候选人相互竞争"
+            ]
+          },
+          "source": {
+            "title": "Single transferable vote (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Single_transferable_vote"
+          }
+        },
+        {
+          "id": "dhondt-list-pr",
+          "year": 1899,
+          "name": {
+            "en": "Party-list proportional representation (D'Hondt)",
+            "zh": "政党名单比例代表制（顿特法）"
+          },
+          "where": {
+            "en": "Formula by Belgian jurist Victor D'Hondt (1878); Belgium became the first country to elect its parliament by list PR in 1899. Now the most common system in Europe and Latin America.",
+            "zh": "公式由比利时法学家维克托·顿特于 1878 年提出；1899 年比利时成为第一个以名单比例代表制选举议会的国家。如今是欧洲和拉美最常见的制度。"
+          },
+          "how": {
+            "en": "Voters choose a party list. Seats go one by one to the party with the highest quotient of votes divided by (seats already won + 1).",
+            "zh": "选民投票给政党名单。席位逐一分配给“得票数 ÷（已获席位 + 1）”商数最高的政党。"
+          },
+          "pros": {
+            "en": [
+              "Seats track vote shares",
+              "Small parties and minorities get a voice"
+            ],
+            "zh": [
+              "席位与得票比例相符",
+              "小党和少数群体能获得代表"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Party leaders control who sits",
+              "Coalition deals made after the vote",
+              "D'Hondt slightly favours large parties"
+            ],
+            "zh": [
+              "由党魁决定谁进入议会",
+              "联合执政在投票后才谈判",
+              "顿特法略微偏向大党"
+            ]
+          },
+          "source": {
+            "title": "D'Hondt method (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/D%27Hondt_method"
+          }
+        },
+        {
+          "id": "approval-voting",
+          "year": 2018,
+          "year_label": "2018",
+          "name": {
+            "en": "Approval voting",
+            "zh": "认可投票制"
+          },
+          "where": {
+            "en": "Studied since the 1970s (Brams and Fishburn); adopted for city elections by Fargo, North Dakota, in 2018 and St. Louis in 2020.",
+            "zh": "自 1970 年代起由布拉姆斯与菲什伯恩等研究；2018 年美国北达科他州法戈市、2020 年圣路易斯市采用于市选举。"
+          },
+          "how": {
+            "en": "Voters mark every candidate they find acceptable; the candidate approved by the most voters wins.",
+            "zh": "选民勾选所有自己认可的候选人；获得认可人数最多者当选。"
+          },
+          "pros": {
+            "en": [
+              "As simple as plurality but no spoilers",
+              "Can show the true breadth of support"
+            ],
+            "zh": [
+              "与相对多数制一样简单但无搅局者",
+              "能显示真实的支持广度"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No way to express strength of preference",
+              "Strategic 'bullet voting' for one candidate",
+              "Few large-scale trials"
+            ],
+            "zh": [
+              "无法表达偏好强弱",
+              "可能出现只投一人的策略投票",
+              "大规模实践很少"
+            ]
+          },
+          "source": {
+            "title": "Approval voting (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Approval_voting"
+          }
+        },
+        {
+          "id": "quadratic-voting",
+          "year": 2019,
+          "name": {
+            "en": "Quadratic voting",
+            "zh": "二次方投票"
+          },
+          "where": {
+            "en": "Proposed by Glen Weyl and Steven Lalley (2012); used by the Colorado House Democratic caucus in 2019 to rank bills, by Taiwan's presidential hackathon, and in many DAO and Gitcoin polls.",
+            "zh": "由 Glen Weyl 与 Steven Lalley 于 2012 年提出；2019 年美国科罗拉多州众议院民主党党团用它为法案排序，台湾总统盃黑客松以及许多 DAO 和 Gitcoin 投票也使用它。"
+          },
+          "how": {
+            "en": "Each voter gets a budget of credits to spread across issues; casting n votes on one issue costs n squared credits, so strong preferences can be expressed but at rising cost.",
+            "zh": "每位选民获得一定额度的点数，可分配到多个议题；在一个议题上投 n 票需花费 n² 点，因此可以表达强烈偏好，但成本递增。"
+          },
+          "pros": {
+            "en": [
+              "Captures intensity, not just direction",
+              "Protects passionate minorities",
+              "Works well for ranking many options"
+            ],
+            "zh": [
+              "既记录立场，也记录强度",
+              "保护热切的少数派",
+              "适合在多个选项间排序"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Vulnerable to collusion and fake identities (Sybil attacks)",
+              "Needs identity verification online",
+              "Harder to explain than one person one vote"
+            ],
+            "zh": [
+              "容易被串谋和虚假身份（女巫攻击）破坏",
+              "线上使用需要身份验证",
+              "比一人一票更难解释"
+            ]
+          },
+          "source": {
+            "title": "Quadratic voting (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Quadratic_voting"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Voting Methods",
+          "author": "Eric Pacuit",
+          "year": 2011,
+          "kind": "article",
+          "url": "https://plato.stanford.edu/entries/voting-methods/",
+          "note": {
+            "en": "Stanford Encyclopedia survey of the major voting rules, their paradoxes and the theorems that compare them.",
+            "zh": "斯坦福哲学百科全书词条，系统梳理主要投票规则、其悖论以及比较它们的定理。"
+          }
+        },
+        {
+          "title": "Gaming the Vote: Why Elections Aren't Fair (and What We Can Do About It)",
+          "author": "William Poundstone",
+          "year": 2008,
+          "kind": "book",
+          "url": "https://en.wikipedia.org/wiki/William_Poundstone",
+          "note": {
+            "en": "Readable history of plurality, Borda, Condorcet, Arrow and range voting, told through real spoiler elections (book listed on the author's page).",
+            "zh": "通俗讲述相对多数制、博尔达、孔多塞、阿罗定理和评分投票的历史，以真实的搅局选举为例（书目见作者页面）。"
+          }
+        },
+        {
+          "title": "Electoral System Design: The New International IDEA Handbook",
+          "author": "Andrew Reynolds, Ben Reilly, Andrew Ellis",
+          "year": 2005,
+          "kind": "report",
+          "url": "https://www.idea.int/publications/catalogue/electoral-system-design-new-international-idea-handbook",
+          "note": {
+            "en": "Practitioner handbook comparing the world's electoral systems family by family, with country cases.",
+            "zh": "面向实务者的手册，按类别比较世界各国选举制度，并附国别案例。"
+          }
+        },
+        {
+          "title": "Plurality in Practice",
+          "author": "Martin Benedikt Busch, Rich McDowell",
+          "year": 2024,
+          "kind": "report",
+          "url": "https://web.archive.org/web/20251010092002/https://summerofprotocols.com/wp-content/uploads/2024/10/Plurality-in-Practice-Case-File.pdf",
+          "note": {
+            "en": "Summer of Protocols case file that field-tests quadratic voting against plural alternatives such as cluster match.",
+            "zh": "Summer of Protocols 案例文件，在真实群体中把二次方投票与聚类匹配等多元方案进行对比测试。"
+          }
+        }
+      ],
+      "work_ids": [
+        "martin-benedikt-busch--plurality-in-practice",
+        "rhea-myers--democratic-palette"
+      ]
+    },
+    {
+      "id": "secret-ballot",
+      "sector": "governance",
+      "name": {
+        "en": "Ballots & casting votes",
+        "zh": "选票与投票方式"
+      },
+      "problem": {
+        "en": "How to let each voter cast a vote that is counted correctly, cannot be bought or coerced, and can be checked afterwards.",
+        "zh": "如何让每位选民投下一票：被正确计入、不能被收买或胁迫、事后还能核验。"
+      },
+      "summary": {
+        "en": "The physical form of the vote has swung between openness and secrecy. Ancient potsherds and Roman tablets, then the state-printed Australian ballot, aimed to stop intimidation and vote buying; machines from levers to India's EVMs aimed at speed and fraud resistance; internet and blockchain voting trade the polling booth's privacy for convenience and verifiability, and cryptography such as MACI tries to win the secrecy back.",
+        "zh": "投票的物理形式一直在公开与秘密之间摆动。古代陶片、罗马蜡板，再到由国家统一印制的澳大利亚式选票，都是为了防止恐吓和买票；从杠杆投票机到印度电子投票机，追求的是速度与防舞弊；互联网投票和区块链投票以牺牲投票间的隐私换取便利和可验证性，MACI 等密码学方案则试图把秘密性重新找回来。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "ostraka",
+          "year": -487,
+          "name": {
+            "en": "Potsherd ballots (ostracism)",
+            "zh": "陶片放逐投票"
+          },
+          "where": {
+            "en": "Athens; first ostracism held in 487 BCE.",
+            "zh": "雅典；首次陶片放逐于公元前 487 年举行。"
+          },
+          "how": {
+            "en": "Once a year the assembly could call an ostracism. Citizens scratched a name on a potsherd (ostrakon) and dropped it in an enclosure; if at least 6,000 were cast, the man named most often was exiled for ten years.",
+            "zh": "公民大会每年可决定是否举行陶片放逐。公民在陶片上刻下一个人名投入围栏；若总数至少 6000 片，被写最多的人被放逐十年。"
+          },
+          "pros": {
+            "en": [
+              "Cheap, durable ballots",
+              "A quorum guards against small cliques",
+              "Removes a feared leader without bloodshed"
+            ],
+            "zh": [
+              "选票廉价耐用",
+              "法定票数防止小圈子操纵",
+              "不流血地驱逐令人忧惧的领袖"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Pre-written sherds found in bulk suggest organised campaigns",
+              "Illiterate voters needed help",
+              "Not secret: names were visible"
+            ],
+            "zh": [
+              "出土的大批预先写好的陶片显示有组织拉票",
+              "不识字者需要别人代写",
+              "并不保密，名字人人可见"
+            ]
+          },
+          "source": {
+            "title": "Ostracism (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Ostracism"
+          }
+        },
+        {
+          "id": "roman-tabella",
+          "year": -139,
+          "name": {
+            "en": "Written ballot tablets (leges tabellariae)",
+            "zh": "罗马书面选票法"
+          },
+          "where": {
+            "en": "Roman Republic: the Lex Gabinia of 139 BCE introduced the written ballot for elections; later laws extended it to trials and legislation.",
+            "zh": "罗马共和国：公元前 139 年的《加比尼乌斯法》在选举中引入书面投票，后续法律推广到审判和立法。"
+          },
+          "how": {
+            "en": "Instead of telling a teller their choice aloud, citizens crossed a narrow raised walkway (pons) and dropped a wax tablet marked with their choice into an urn.",
+            "zh": "公民不再向计票员口头报出选择，而是走过一条狭窄的高架通道（pons），把写有选择的蜡板投入票瓮。"
+          },
+          "pros": {
+            "en": [
+              "Weakened patrons' control over clients' votes",
+              "Early legal right to secrecy"
+            ],
+            "zh": [
+              "削弱了庇护人对门客选票的控制",
+              "较早以法律确立秘密投票"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Aristocrats attacked it as cowardly",
+              "Guards on the bridges could still watch voters"
+            ],
+            "zh": [
+              "贵族抨击其为懦弱之举",
+              "通道上的守卫仍可监视投票人"
+            ]
+          },
+          "source": {
+            "title": "Ballot laws of the Roman Republic (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Ballot_laws_of_the_Roman_Republic"
+          }
+        },
+        {
+          "id": "australian-ballot",
+          "year": 1856,
+          "name": {
+            "en": "Australian (state-printed secret) ballot",
+            "zh": "澳大利亚式秘密选票"
+          },
+          "where": {
+            "en": "Colonies of Victoria and South Australia, 1856; adopted by Britain (Ballot Act 1872) and most US states by the 1890s.",
+            "zh": "1856 年维多利亚和南澳大利亚殖民地；英国（1872 年《选票法》）和美国大多数州在 1890 年代前相继采用。"
+          },
+          "how": {
+            "en": "The state prints one uniform ballot listing all candidates, hands it out only at the polling place, and voters mark it alone in a booth before placing it in a sealed box.",
+            "zh": "由国家统一印制列有全部候选人的选票，只在投票站发放；选民在隔间内独自填写，再投入密封票箱。"
+          },
+          "pros": {
+            "en": [
+              "Ends open intimidation and checkable vote buying",
+              "Equal ballot for all candidates"
+            ],
+            "zh": [
+              "终结公开恐吓和可核实的买票",
+              "所有候选人在选票上平等"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Literacy hurdle (used to disenfranchise in the US South)",
+              "Voters cannot verify their own vote was counted"
+            ],
+            "zh": [
+              "设置了识字门槛（在美国南方被用来剥夺投票权）",
+              "选民无法核实自己的票是否被计入"
+            ]
+          },
+          "source": {
+            "title": "Secret ballot (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Secret_ballot"
+          }
+        },
+        {
+          "id": "lever-machine",
+          "year": 1892,
+          "name": {
+            "en": "Mechanical lever voting machine",
+            "zh": "机械杠杆投票机"
+          },
+          "where": {
+            "en": "Jacob Myers's machine, first used in Lockport, New York, in 1892; dominant in US cities for most of the 20th century.",
+            "zh": "雅各布·迈尔斯发明，1892 年首次用于纽约州洛克波特；20 世纪大部分时间主导美国城市选举。"
+          },
+          "how": {
+            "en": "Inside a curtained booth, the voter flips a lever next to each choice; pulling the main handle records the votes on counters and resets the levers. There is no paper ballot.",
+            "zh": "选民在拉上帘子的隔间内拨动选项旁的小杠杆；拉动主手柄即在计数器上记录选票并复位杠杆，没有纸质选票。"
+          },
+          "pros": {
+            "en": [
+              "Fast counts, no spoiled ballots",
+              "Blocks ballot-box stuffing"
+            ],
+            "zh": [
+              "计票快，没有废票",
+              "杜绝往票箱塞票"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No paper trail, so no real recount",
+              "Tampering with counters is hard to detect"
+            ],
+            "zh": [
+              "没有纸质记录，无法真正重新点票",
+              "篡改计数器难以察觉"
+            ]
+          },
+          "source": {
+            "title": "Voting machine (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Voting_machine"
+          }
+        },
+        {
+          "id": "india-evm",
+          "year": 1982,
+          "name": {
+            "en": "Electronic voting machines (India)",
+            "zh": "电子投票机（印度）"
+          },
+          "where": {
+            "en": "First trialled in Paravur, Kerala, in 1982; used in every constituency of India's general election from 2004, with paper audit trails (VVPAT) added from 2013.",
+            "zh": "1982 年在喀拉拉邦帕拉武尔首次试用；自 2004 年起用于印度大选全部选区，2013 年起加装纸质核验记录（VVPAT）。"
+          },
+          "how": {
+            "en": "A battery-powered standalone unit: the voter presses a button next to a party symbol; the VVPAT shows a printed slip for seven seconds before it drops into a sealed box.",
+            "zh": "电池供电的独立设备：选民按下政党标志旁的按钮；VVPAT 打印出纸条展示七秒后落入密封箱。"
+          },
+          "pros": {
+            "en": [
+              "Counts hundreds of millions of votes in a day",
+              "Party symbols work for non-literate voters",
+              "Ended booth capture of paper ballots"
+            ],
+            "zh": [
+              "一天内清点数亿张选票",
+              "政党标志方便不识字的选民",
+              "终结了抢占投票站、强塞纸票的现象"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Trust depends on the election commission",
+              "Only a sample of VVPAT slips is counted"
+            ],
+            "zh": [
+              "信任取决于选举委员会",
+              "只抽查部分 VVPAT 纸条"
+            ]
+          },
+          "source": {
+            "title": "Electronic voting in India (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Electronic_voting_in_India"
+          }
+        },
+        {
+          "id": "estonia-i-voting",
+          "year": 2005,
+          "name": {
+            "en": "Internet voting with re-voting (Estonia)",
+            "zh": "可改票的网络投票（爱沙尼亚）"
+          },
+          "where": {
+            "en": "Estonia, local elections 2005 and parliamentary elections from 2007; now used by about half of voters.",
+            "zh": "爱沙尼亚，2005 年地方选举起采用，2007 年起用于议会选举；如今约半数选民网上投票。"
+          },
+          "how": {
+            "en": "Voters sign in with the national ID card or mobile ID during an advance voting window. They may vote again as often as they like (and in person); only the last vote counts, which weakens coercion.",
+            "zh": "选民在提前投票期内用国民身份证或移动身份认证登录投票，可多次重投（也可到现场投），只计最后一票，以此削弱胁迫。"
+          },
+          "pros": {
+            "en": [
+              "Vote from anywhere, including abroad",
+              "Re-voting counters vote buying"
+            ],
+            "zh": [
+              "随处可投，包括海外",
+              "可改票以对抗买票"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Security researchers dispute its verifiability",
+              "Relies on a national digital ID system",
+              "Home voting loses booth privacy"
+            ],
+            "zh": [
+              "安全研究者质疑其可验证性",
+              "依赖全国数字身份系统",
+              "在家投票失去了投票间的隐私"
+            ]
+          },
+          "source": {
+            "title": "Electronic voting in Estonia (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Electronic_voting_in_Estonia"
+          }
+        },
+        {
+          "id": "maci",
+          "year": 2019,
+          "name": {
+            "en": "Minimal Anti-Collusion Infrastructure (MACI)",
+            "zh": "最小反串谋基础设施（MACI）"
+          },
+          "where": {
+            "en": "Proposed by Vitalik Buterin in 2019 and built by Ethereum's Privacy and Scaling Explorations team; used in clr.fund and Gitcoin quadratic funding rounds.",
+            "zh": "由 Vitalik Buterin 于 2019 年提出，以太坊 Privacy and Scaling Explorations 团队开发；用于 clr.fund 和 Gitcoin 的二次方资助轮次。"
+          },
+          "how": {
+            "en": "Votes are encrypted to a coordinator. Voters can secretly change their key, so a vote shown to a briber may already be void; the coordinator tallies and publishes a zero-knowledge proof that the count is correct.",
+            "zh": "选票用协调者的公钥加密。选民可以秘密更换密钥，因此出示给买票者的那一票可能早已作废；协调者计票并公布零知识证明，证明计票正确。"
+          },
+          "pros": {
+            "en": [
+              "Restores receipt-freeness online",
+              "Anyone can verify the tally"
+            ],
+            "zh": [
+              "在网上恢复“无法出示收据”的特性",
+              "任何人都能验证计票"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Coordinator can see votes",
+              "Complex and costly to run"
+            ],
+            "zh": [
+              "协调者能看到选票",
+              "运行复杂且成本高"
+            ]
+          },
+          "source": {
+            "title": "MACI documentation (PSE)",
+            "url": "https://maci.pse.dev/"
+          }
+        },
+        {
+          "id": "token-voting-snapshot",
+          "year": 2020,
+          "year_label": "2020",
+          "name": {
+            "en": "Token-weighted off-chain voting (Snapshot)",
+            "zh": "代币加权链下投票（Snapshot）"
+          },
+          "where": {
+            "en": "Snapshot, launched 2020; used by thousands of DAOs such as Uniswap, Aave and ENS.",
+            "zh": "Snapshot 于 2020 年上线；被 Uniswap、Aave、ENS 等数千个 DAO 使用。"
+          },
+          "how": {
+            "en": "A proposal records a block number; each wallet signs a vote message for free, weighted by the tokens it held at that block. Results are tallied off-chain and stored on IPFS.",
+            "zh": "提案记录一个区块高度；每个钱包免费签名投票，权重为其在该区块持有的代币数量。结果在链下统计并存储于 IPFS。"
+          },
+          "pros": {
+            "en": [
+              "Gas-free, so anyone can vote",
+              "Snapshot block prevents buying tokens to vote twice",
+              "Flexible strategies (delegation, quadratic)"
+            ],
+            "zh": [
+              "无需 gas 费，人人可投",
+              "快照区块防止临时买币重复投票",
+              "策略灵活（委托、二次方等）"
+            ]
+          },
+          "cons": {
+            "en": [
+              "One token one vote favours whales",
+              "Votes are public and can be bought",
+              "Results need trusted execution on-chain"
+            ],
+            "zh": [
+              "一币一票有利于巨鲸",
+              "投票公开，可被收买",
+              "结果需由可信方在链上执行"
+            ]
+          },
+          "source": {
+            "title": "Snapshot documentation",
+            "url": "https://docs.snapshot.box/"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "A Brief Illustrated History of Voting",
+          "author": "Douglas W. Jones",
+          "year": 2003,
+          "kind": "article",
+          "url": "http://homepage.cs.uiowa.edu/~jones/voting/pictures/",
+          "note": {
+            "en": "Pictures and notes on ballots and machines from paper to levers, punch cards and touch screens, by a voting-technology expert.",
+            "zh": "投票技术专家整理的图文史：从纸票到杠杆机、打孔卡和触屏。"
+          }
+        },
+        {
+          "title": "Broken Ballots: Will Your Vote Count?",
+          "author": "Douglas W. Jones, Barbara Simons",
+          "year": 2012,
+          "kind": "book",
+          "url": "https://web.stanford.edu/group/cslipublications/cslipublications/site/9781575866369.shtml",
+          "note": {
+            "en": "History and critique of voting technology, especially the move from paper to electronic and internet voting.",
+            "zh": "投票技术的历史与批评，尤其是从纸质到电子和网络投票的转变。"
+          }
+        },
+        {
+          "title": "Blockchain voting is overrated among uninformed people but underrated among informed people",
+          "author": "Vitalik Buterin",
+          "year": 2021,
+          "kind": "essay",
+          "url": "https://vitalik.eth.limo/general/2021/05/25/voting2.html",
+          "note": {
+            "en": "Explains what secrecy, coercion resistance and verifiability require, and where cryptography such as MACI helps.",
+            "zh": "解释秘密性、抗胁迫和可验证性分别需要什么，以及 MACI 等密码学方案能在哪里帮上忙。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "parliamentary-procedure",
+      "sector": "governance",
+      "name": {
+        "en": "Parliamentary procedure",
+        "zh": "议事规则"
+      },
+      "problem": {
+        "en": "How a group that meets together decides who may speak, what is on the table and when debate ends in a decision.",
+        "zh": "一群人开会时，如何决定谁可以发言、讨论什么、何时结束讨论并作出决定。"
+      },
+      "summary": {
+        "en": "Assemblies built up rules so that a majority can act while a minority is heard: the Westminster stages of a bill, Jefferson's and Robert's manuals of motions, and the Senate's cloture rule. Consensus traditions from Quaker meetings to Occupy refused to vote at all. Since 2015 digital tools such as vTaiwan map opinion clusters before lawmaking, and DAOs encode proposal thresholds, quorums and timelocks in smart contracts.",
+        "zh": "议会逐步积累了一套规则，让多数能够行动、少数能被听到：威斯敏斯特的法案三读、杰斐逊和罗伯特的动议手册、美国参议院的终止辩论规则。从贵格会到“占领”运动的共识传统则干脆拒绝投票。2015 年以来，vTaiwan 等数字工具在立法前先绘制意见群体地图，DAO 则把提案门槛、法定人数和时间锁写进智能合约。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "three-readings",
+          "year": 1550,
+          "year_label": "16th c.",
+          "name": {
+            "en": "Three readings of a bill",
+            "zh": "法案三读"
+          },
+          "where": {
+            "en": "English House of Commons, settled by the 16th century; spread to parliaments across the Commonwealth and beyond (including Taiwan's Legislative Yuan).",
+            "zh": "英格兰下议院，16 世纪时已定型；传播到英联邦及其他国家的议会（包括台湾立法院）。"
+          },
+          "how": {
+            "en": "A bill is introduced (first reading), debated in principle (second reading), examined clause by clause in committee, then passed or rejected as a whole (third reading).",
+            "zh": "法案提出（一读），就原则辩论（二读），交委员会逐条审议，最后整体通过或否决（三读）。"
+          },
+          "pros": {
+            "en": [
+              "Several chances to amend or stop a bill",
+              "Separates principle from detail"
+            ],
+            "zh": [
+              "多次修改或阻止法案的机会",
+              "把原则与细节分开讨论"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Slow; urgent bills skip stages",
+              "Government controls the timetable"
+            ],
+            "zh": [
+              "缓慢，紧急法案会跳过程序",
+              "日程由政府控制"
+            ]
+          },
+          "source": {
+            "title": "Reading (legislature) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Reading_(legislature)"
+          }
+        },
+        {
+          "id": "quaker-sense-of-meeting",
+          "year": 1660,
+          "year_label": "1660s",
+          "name": {
+            "en": "Quaker 'sense of the meeting'",
+            "zh": "贵格会“会议共识”"
+          },
+          "where": {
+            "en": "Religious Society of Friends, England, from the 1660s; the model for many later consensus processes.",
+            "zh": "公谊会（贵格会），英格兰，1660 年代起；后来许多共识决策流程的原型。"
+          },
+          "how": {
+            "en": "No votes are taken. Members speak after silence; the clerk listens for the unity of the meeting and proposes a minute, which is adopted only when no one stands in the way.",
+            "zh": "不投票。成员在静默后发言；书记员体察会议的一致意见并提出一条记录，只有无人反对时才采纳。"
+          },
+          "pros": {
+            "en": [
+              "No losing minority",
+              "Slows hasty decisions",
+              "Builds shared ownership"
+            ],
+            "zh": [
+              "没有输掉的少数",
+              "减缓草率决定",
+              "让人共同承担决定"
+            ]
+          },
+          "cons": {
+            "en": [
+              "One person can block for a long time",
+              "Depends on trust and a skilled clerk",
+              "Hard to scale"
+            ],
+            "zh": [
+              "一个人可以长期阻挡",
+              "依赖信任和有经验的书记员",
+              "难以扩大规模"
+            ]
+          },
+          "source": {
+            "title": "Quaker decision-making (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Quaker_decision-making"
+          }
+        },
+        {
+          "id": "jeffersons-manual",
+          "year": 1801,
+          "name": {
+            "en": "Jefferson's Manual",
+            "zh": "《杰斐逊手册》"
+          },
+          "where": {
+            "en": "Written by Thomas Jefferson as Vice President for the US Senate (1801); part of the House of Representatives' rules since 1837.",
+            "zh": "托马斯·杰斐逊任副总统时为美国参议院编写（1801 年）；自 1837 年起成为众议院议事规则的一部分。"
+          },
+          "how": {
+            "en": "Codifies British parliamentary precedent for an elected chamber: order of motions, amendments, committees, and the duty to protect the minority through fixed rules.",
+            "zh": "把英国议会先例整理成适用于民选议院的规则：动议顺序、修正案、委员会，以及以固定规则保护少数的义务。"
+          },
+          "pros": {
+            "en": [
+              "Written rules replace the chair's whim",
+              "Precedent gives predictability"
+            ],
+            "zh": [
+              "成文规则取代主席的任意",
+              "先例带来可预期性"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Arcane for newcomers",
+              "Rules can be bent by majorities"
+            ],
+            "zh": [
+              "对新人晦涩难懂",
+              "多数可以变通规则"
+            ]
+          },
+          "source": {
+            "title": "Jefferson's Manual (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Jefferson%27s_Manual"
+          }
+        },
+        {
+          "id": "roberts-rules",
+          "year": 1876,
+          "name": {
+            "en": "Robert's Rules of Order",
+            "zh": "罗伯特议事规则"
+          },
+          "where": {
+            "en": "Henry Martyn Robert, US Army engineer, 1876; used by clubs, councils and associations worldwide, translated into Chinese (罗伯特议事规则) and used in village governance experiments in China.",
+            "zh": "美国陆军工程师亨利·马丁·罗伯特于 1876 年出版；被世界各地的社团、委员会和协会采用，已译成中文，并在中国的村级治理实验中使用。"
+          },
+          "how": {
+            "en": "One motion at a time: a member moves, another seconds, the chair states the question, debate alternates for and against, then a vote. Ranked motions (amend, refer, close debate) decide what may interrupt what.",
+            "zh": "一次只处理一个动议：有人提议、有人附议、主席宣布议题、正反方轮流辩论，然后表决。动议有优先级（修正、交付委员会、终止辩论），决定谁可以打断谁。"
+          },
+          "pros": {
+            "en": [
+              "Portable rules any group can adopt",
+              "Protects minority right to speak",
+              "Keeps meetings to one topic"
+            ],
+            "zh": [
+              "任何团体都能采用的通用规则",
+              "保护少数的发言权",
+              "让会议一次只讨论一件事"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Long and technical; experts can dominate",
+              "Majority still wins in the end"
+            ],
+            "zh": [
+              "篇幅长且技术化，熟手容易主导",
+              "最终仍是多数决"
+            ]
+          },
+          "source": {
+            "title": "Robert's Rules of Order (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Robert%27s_Rules_of_Order"
+          }
+        },
+        {
+          "id": "cloture",
+          "year": 1917,
+          "name": {
+            "en": "Cloture and the filibuster",
+            "zh": "终止辩论与冗长发言"
+          },
+          "where": {
+            "en": "US Senate Rule XXII, 1917; threshold cut from two thirds to three fifths in 1975, and to a simple majority for nominations in 2013 and 2017.",
+            "zh": "美国参议院第二十二条规则，1917 年；门槛于 1975 年由三分之二降至五分之三，2013 年与 2017 年对人事提名改为简单多数。"
+          },
+          "how": {
+            "en": "Debate is unlimited unless a supermajority votes to end it, so a determined minority can stall a bill by talking or threatening to.",
+            "zh": "辩论不设时限，除非超级多数投票终止，因此坚决的少数可以靠发言或威胁发言来拖住法案。"
+          },
+          "pros": {
+            "en": [
+              "Forces broad coalitions on major laws",
+              "Strong veto for the minority"
+            ],
+            "zh": [
+              "重大法律必须建立广泛联盟",
+              "少数拥有强有力的否决权"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Gridlock; most bills effectively need 60 votes",
+              "Used historically to block civil rights laws"
+            ],
+            "zh": [
+              "造成僵局，多数法案实际需要 60 票",
+              "历史上曾被用来阻挠民权立法"
+            ]
+          },
+          "source": {
+            "title": "Filibuster in the United States Senate (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Filibuster_in_the_United_States_Senate"
+          }
+        },
+        {
+          "id": "occupy-general-assembly",
+          "year": 2011,
+          "name": {
+            "en": "General assembly with hand signals and the people's mic",
+            "zh": "手势与“人民麦克风”的全体大会"
+          },
+          "where": {
+            "en": "Occupy Wall Street and the 15-M movement in Spain, 2011, drawing on anarchist and Quaker consensus practice.",
+            "zh": "2011 年“占领华尔街”和西班牙 15-M 运动，借鉴无政府主义和贵格会的共识实践。"
+          },
+          "how": {
+            "en": "Facilitators keep a 'stack' of speakers; the crowd repeats each phrase so all can hear; twinkling fingers show agreement and crossed arms a block. Proposals pass by consensus or a modified supermajority (often 90%).",
+            "zh": "主持人维护发言排队名单；人群逐句复述，让所有人都听得见；摇动手指表示同意，交叉双臂表示阻挡。提案以共识或修正的超级多数（常为 90%）通过。"
+          },
+          "pros": {
+            "en": [
+              "Open to anyone present",
+              "Visible feedback without interrupting"
+            ],
+            "zh": [
+              "在场任何人都能参与",
+              "无需打断即可表达意见"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Exhausting; favours those who can stay for hours",
+              "Easy to stall by a few blockers"
+            ],
+            "zh": [
+              "耗时耗力，有利于能待上几小时的人",
+              "少数阻挡者就能拖住决议"
+            ]
+          },
+          "source": {
+            "title": "Human microphone (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Human_microphone"
+          }
+        },
+        {
+          "id": "vtaiwan-polis",
+          "year": 2015,
+          "name": {
+            "en": "vTaiwan and Pol.is opinion mapping",
+            "zh": "vTaiwan 与 Pol.is 意见地图"
+          },
+          "where": {
+            "en": "Taiwan, launched 2015 by the g0v civic-tech community with the government; used for the 2016 rules on Uber and online alcohol sales.",
+            "zh": "台湾，2015 年由 g0v 公民科技社群与政府合作推出；用于 2016 年 Uber 和网上售酒等规则的制定。"
+          },
+          "how": {
+            "en": "Participants post short statements and vote agree or disagree on others' statements, but cannot reply. Pol.is clusters people by voting pattern and highlights statements that win support across clusters; these feed into face-to-face meetings and the draft law.",
+            "zh": "参与者提出简短陈述，并对他人的陈述投同意或不同意，但不能回复。Pol.is 按投票模式把人分群，并突出跨群体获得支持的陈述；这些成果进入线下会议和法律草案。"
+          },
+          "pros": {
+            "en": [
+              "Rewards bridging rather than loud statements",
+              "Scales to thousands without flame wars"
+            ],
+            "zh": [
+              "奖励能弥合分歧的观点，而非最大声的观点",
+              "数千人参与也不会演变成骂战"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Government is not bound by the result",
+              "Participants are self-selected"
+            ],
+            "zh": [
+              "政府不受结果约束",
+              "参与者是自我选择的"
+            ]
+          },
+          "source": {
+            "title": "vTaiwan (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/VTaiwan"
+          }
+        },
+        {
+          "id": "dao-governor",
+          "year": 2020,
+          "name": {
+            "en": "On-chain governor contracts (DAO proposals)",
+            "zh": "链上治理合约（DAO 提案）"
+          },
+          "where": {
+            "en": "Compound's Governor contract, 2020; copied as OpenZeppelin Governor by Uniswap, ENS and many other DAOs.",
+            "zh": "Compound 于 2020 年推出 Governor 合约；被 OpenZeppelin Governor 采纳，并为 Uniswap、ENS 等众多 DAO 沿用。"
+          },
+          "how": {
+            "en": "Anyone holding or delegated enough tokens may submit a proposal containing executable code. After a delay, token holders vote during a fixed window; if a quorum is met and yes wins, the code waits in a timelock and then executes automatically.",
+            "zh": "持有或获委托足够代币者可以提交包含可执行代码的提案。经过延迟期后，持币人在固定窗口内投票；若达到法定人数且赞成占优，代码进入时间锁等待，然后自动执行。"
+          },
+          "pros": {
+            "en": [
+              "Rules enforced by code, not a chair",
+              "Timelock lets dissenters exit",
+              "Delegation lets experts vote for others"
+            ],
+            "zh": [
+              "规则由代码而非主席执行",
+              "时间锁让反对者有时间退出",
+              "委托机制让专家代他人投票"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Low turnout; a few whales decide",
+              "Flash-loan and vote-buying attacks",
+              "Little room for debate or amendment"
+            ],
+            "zh": [
+              "投票率低，少数巨鲸说了算",
+              "闪电贷和买票攻击",
+              "几乎没有辩论和修正的空间"
+            ]
+          },
+          "source": {
+            "title": "Compound Governance documentation",
+            "url": "https://docs.compound.finance/v2/governance/"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "The simple but ingenious system Taiwan uses to crowdsource its laws",
+          "author": "Chris Horton",
+          "year": 2018,
+          "kind": "article",
+          "url": "https://www.technologyreview.com/2018/08/21/240284/the-simple-but-ingenious-system-taiwan-uses-to-crowdsource-its-laws/",
+          "note": {
+            "en": "How vTaiwan combines Pol.is clustering with in-person meetings, and where it has and has not changed laws.",
+            "zh": "介绍 vTaiwan 如何把 Pol.is 分群与线下会议结合，以及它在哪些地方改变了法律、哪些地方没有。"
+          }
+        },
+        {
+          "title": "Plurality: The Future of Collaborative Technology and Democracy",
+          "author": "E. Glen Weyl, Audrey Tang",
+          "year": 2024,
+          "kind": "book",
+          "url": "https://www.plurality.net/",
+          "note": {
+            "en": "Open book placing vTaiwan, Pol.is and quadratic mechanisms in a wider program for digital democracy.",
+            "zh": "开放出版的书，把 vTaiwan、Pol.is 和二次方机制放进更大的数字民主图景中。"
+          }
+        },
+        {
+          "title": "Moving beyond coin voting governance",
+          "author": "Vitalik Buterin",
+          "year": 2021,
+          "kind": "essay",
+          "url": "https://vitalik.eth.limo/general/2021/08/16/voting3.html",
+          "note": {
+            "en": "Catalogues the failure modes of DAO token voting and compares alternatives such as delegation, futarchy and proof of personhood.",
+            "zh": "梳理 DAO 代币投票的失败模式，并比较委托、预测市场治理和人格证明等替代方案。"
+          }
+        },
+        {
+          "title": "A Prehistory of DAOs",
+          "author": "Kei Kreutler",
+          "year": 2021,
+          "kind": "essay",
+          "url": "https://gnosisguild.mirror.xyz/t4F5rItMw4-mlpLZf5JQhElbDfQ2JRVKAzEpanyxW1Q",
+          "note": {
+            "en": "Traces DAO procedures back to cooperative principles and game guild rules, a longer history than smart contracts.",
+            "zh": "把 DAO 的议事方式追溯到合作社原则和游戏公会规则，历史比智能合约长得多。"
+          }
+        }
+      ],
+      "work_ids": [
+        "kei-kreutler--prehistory-of-daos",
+        "jonas-lund--consensus-architects-inc"
+      ]
+    },
+    {
+      "id": "sortition",
+      "sector": "governance",
+      "name": {
+        "en": "Sortition & citizens' assemblies",
+        "zh": "抽签与公民大会"
+      },
+      "problem": {
+        "en": "How to pick people to decide for the public without letting wealth, faction or campaigning decide who is picked.",
+        "zh": "如何挑选替公众做决定的人，而不让财富、派系或竞选决定谁被选中。"
+      },
+      "summary": {
+        "en": "Athens filled most offices by lot with a stone allotment machine, Chola villages drew names from a pot, and Venice mixed lot and vote to stop families capturing the dogeship. Lot then faded behind elections until political scientists revived it as deliberative polls and citizens' assemblies; since 2004 randomly selected panels have drafted electoral reforms in Canada, set budgets in China, prepared Ireland's abortion referendum and become a permanent body in Belgium.",
+        "zh": "雅典用石制抽签机以抽签方式填补大部分官职，朱罗王朝的村庄从陶罐里抽取名字，威尼斯把抽签与投票混合使用，防止家族把持总督之位。此后抽签让位于选举，直到政治学者以协商民意调查和公民大会的形式让它复兴；2004 年以来，随机抽选的小组在加拿大起草选举改革，在中国参与确定预算，为爱尔兰堕胎公投做准备，并在比利时成为常设机构。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "kleroterion",
+          "year": -370,
+          "year_label": "4th c. BCE",
+          "name": {
+            "en": "Allotment machine (kleroterion)",
+            "zh": "抽签机（kleroterion）"
+          },
+          "where": {
+            "en": "Athens, 4th century BCE, to draw the daily jury panels and many magistrates.",
+            "zh": "雅典，公元前 4 世纪，用来抽选每日的陪审团和众多官员。"
+          },
+          "how": {
+            "en": "Citizens' bronze ID tokens were slotted into columns of a stone slab; bronze balls released down a tube decided which rows served that day, so no one could know in advance who would sit on which court.",
+            "zh": "公民的青铜身份牌插入石板的一列列槽中；从管道放下的黑白铜球决定哪几行当天任职，没人能事先知道谁会坐在哪个法庭。"
+          },
+          "pros": {
+            "en": [
+              "Prevents bribing jurors in advance",
+              "Equal chance for every eligible citizen"
+            ],
+            "zh": [
+              "防止事先贿赂陪审员",
+              "每位合格公民机会均等"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Excluded women, slaves and foreigners",
+              "Chosen officials may lack skill"
+            ],
+            "zh": [
+              "排除了妇女、奴隶和外邦人",
+              "抽中的官员可能缺乏能力"
+            ]
+          },
+          "source": {
+            "title": "Kleroterion (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Kleroterion"
+          }
+        },
+        {
+          "id": "kudavolai",
+          "year": 920,
+          "year_label": "c. 920",
+          "name": {
+            "en": "Kudavolai: palm leaves in a pot",
+            "zh": "陶罐棕榈叶抽签（Kudavolai）"
+          },
+          "where": {
+            "en": "Uttaramerur, Tamil Nadu, under the Chola king Parantaka I; rules carved in temple inscriptions of about 920 CE.",
+            "zh": "泰米尔纳德邦乌塔拉梅鲁尔，朱罗王朝帕兰塔卡一世时期；规则刻于约公元 920 年的神庙碑铭。"
+          },
+          "how": {
+            "en": "Each ward wrote the names of qualified men (property, age, learning, no record of corruption) on palm leaves and put them in a pot; a young boy drew one per ward in front of the assembly to serve on village committees for a year.",
+            "zh": "每个区把符合资格者（财产、年龄、学识、无贪腐记录）的名字写在棕榈叶上放入陶罐；由一个小男孩在全体集会面前为每个区抽出一人，担任一年的村务委员。"
+          },
+          "pros": {
+            "en": [
+              "Rules for disqualification written publicly",
+              "Rotation stops entrenched families"
+            ],
+            "zh": [
+              "取消资格的条件公开刻写",
+              "轮换阻止家族世袭把持"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Eligibility limited to propertied, learned men",
+              "Pot draw is easy to rig without witnesses"
+            ],
+            "zh": [
+              "资格限于有财产、有学识的男性",
+              "缺少见证时陶罐抽签容易作弊"
+            ]
+          },
+          "source": {
+            "title": "Uttaramerur (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Uttaramerur"
+          }
+        },
+        {
+          "id": "venetian-doge-election",
+          "year": 1268,
+          "until": 1797,
+          "name": {
+            "en": "Venetian election of the doge",
+            "zh": "威尼斯总督选举"
+          },
+          "where": {
+            "en": "Republic of Venice, procedure fixed in 1268 and used until the republic fell in 1797.",
+            "zh": "威尼斯共和国，1268 年定型，一直沿用到 1797 年共和国灭亡。"
+          },
+          "how": {
+            "en": "Ten alternating rounds: 30 Great Council members drawn by lot, cut by lot to 9, who elect 40, cut by lot to 12, who elect 25, and so on, until 41 electors choose the doge with at least 25 votes.",
+            "zh": "交替进行十轮：从大议会抽签选出 30 人，再抽签减为 9 人，由他们选出 40 人，再抽签减为 12 人，由他们选出 25 人，依此类推，最后 41 名选举人以至少 25 票选出总督。"
+          },
+          "pros": {
+            "en": [
+              "Very hard for one family to control the outcome",
+              "Combines chance with judgement"
+            ],
+            "zh": [
+              "任何家族都很难控制结果",
+              "把运气与判断结合"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Elaborate and slow",
+              "Electorate was a closed noble class"
+            ],
+            "zh": [
+              "繁复而缓慢",
+              "选民是封闭的贵族阶层"
+            ]
+          },
+          "source": {
+            "title": "Doge of Venice (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Doge_of_Venice"
+          }
+        },
+        {
+          "id": "deliberative-polling",
+          "year": 1994,
+          "name": {
+            "en": "Deliberative polling",
+            "zh": "协商民意调查"
+          },
+          "where": {
+            "en": "Designed by James Fishkin (proposed 1988); first held in Manchester, UK, in 1994; later run in more than 50 countries.",
+            "zh": "由詹姆斯·费什金设计（1988 年提出）；1994 年在英国曼彻斯特首次举办，此后在 50 多个国家开展。"
+          },
+          "how": {
+            "en": "A random, representative sample is polled, given balanced briefing material, deliberates in small moderated groups and questions experts over a weekend, then is polled again. The change in opinion is the result.",
+            "zh": "抽取有代表性的随机样本先做调查，发放平衡的背景材料，在一个周末里分小组在主持下讨论并向专家提问，然后再次调查。前后意见的变化就是结果。"
+          },
+          "pros": {
+            "en": [
+              "Shows what the public would think if informed",
+              "Random sample resists capture"
+            ],
+            "zh": [
+              "显示公众在充分知情后会怎么想",
+              "随机样本不易被俘获"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Usually advisory only",
+              "Costly; small samples"
+            ],
+            "zh": [
+              "通常只有咨询作用",
+              "成本高，样本小"
+            ]
+          },
+          "source": {
+            "title": "Deliberative opinion poll (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Deliberative_opinion_poll"
+          }
+        },
+        {
+          "id": "bc-citizens-assembly",
+          "year": 2004,
+          "name": {
+            "en": "Citizens' Assembly on electoral reform (British Columbia)",
+            "zh": "选举改革公民大会（不列颠哥伦比亚）"
+          },
+          "where": {
+            "en": "British Columbia, Canada, 2004: 160 randomly chosen citizens (one man and one woman per district, plus two Indigenous members).",
+            "zh": "加拿大不列颠哥伦比亚省，2004 年：随机抽选 160 名公民（每选区一男一女，另加两名原住民成员）。"
+          },
+          "how": {
+            "en": "Members learned about electoral systems for months, held public hearings, and recommended STV; their proposal went straight to a referendum, where 57.7% approved but the 60% threshold was missed.",
+            "zh": "成员用数月学习选举制度、举行公众听证，并建议采用单记可让渡投票制；提案直接交付公投，获 57.7% 支持，但未达 60% 门槛。"
+          },
+          "pros": {
+            "en": [
+              "Ordinary citizens set the agenda, not parties",
+              "Template copied in Ontario, the Netherlands, Ireland"
+            ],
+            "zh": [
+              "由普通公民而非政党设定议程",
+              "被安大略、荷兰、爱尔兰效仿"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Voters outside the assembly knew little about it",
+              "Supermajority threshold killed the proposal"
+            ],
+            "zh": [
+              "大会之外的选民所知甚少",
+              "超级多数门槛使提案落空"
+            ]
+          },
+          "source": {
+            "title": "Citizens' Assembly on Electoral Reform (British Columbia) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Citizens%27_Assembly_on_Electoral_Reform_(British_Columbia)"
+          }
+        },
+        {
+          "id": "zeguo-deliberative-budget",
+          "year": 2005,
+          "name": {
+            "en": "Randomly selected budget panels (Zeguo, Wenling)",
+            "zh": "泽国镇随机抽样民主恳谈"
+          },
+          "where": {
+            "en": "Zeguo township, Wenling, Zhejiang, China, from 2005, with James Fishkin and He Baogang.",
+            "zh": "中国浙江温岭泽国镇，2005 年起，与费什金、何包钢合作。"
+          },
+          "how": {
+            "en": "About 250 residents drawn by lot deliberated on which of some 30 proposed public works to fund, using deliberative-polling methods; the township people's congress adopted their ranking.",
+            "zh": "约 250 名抽签选出的居民，以协商民意调查的方法讨论约 30 个拟建公共工程应资助哪些；镇人大采纳了他们的排序。"
+          },
+          "pros": {
+            "en": [
+              "Real money followed the result",
+              "Lot sidesteps local patronage networks"
+            ],
+            "zh": [
+              "结果真正决定资金去向",
+              "抽签绕开了地方关系网"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Depends on the will of local officials",
+              "Scope limited to local works"
+            ],
+            "zh": [
+              "依赖地方官员的意愿",
+              "范围仅限地方工程"
+            ]
+          },
+          "source": {
+            "title": "Deliberative opinion poll (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Deliberative_opinion_poll"
+          }
+        },
+        {
+          "id": "irish-citizens-assembly",
+          "year": 2016,
+          "name": {
+            "en": "Irish Citizens' Assembly",
+            "zh": "爱尔兰公民大会"
+          },
+          "where": {
+            "en": "Ireland, 2016-2018: 99 randomly selected citizens and a chair (after the 2012-2014 Constitutional Convention).",
+            "zh": "爱尔兰，2016-2018 年：99 名随机抽选公民加一名主席（继 2012-2014 年制宪会议之后）。"
+          },
+          "how": {
+            "en": "Members heard experts and advocates over weekends and voted on recommendations. On abortion they recommended repealing the Eighth Amendment; parliament put it to a referendum, passed 66% to 34% in 2018.",
+            "zh": "成员在多个周末听取专家和倡导者意见，并就建议投票。关于堕胎，他们建议废除宪法第八修正案；议会将其交付公投，2018 年以 66% 对 34% 通过。"
+          },
+          "pros": {
+            "en": [
+              "Broke a political deadlock on a divisive issue",
+              "Gave politicians cover to act"
+            ],
+            "zh": [
+              "打破了分裂议题上的政治僵局",
+              "为政客采取行动提供了依据"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Government chooses topics and can ignore results",
+              "Critics question expert selection"
+            ],
+            "zh": [
+              "政府选择议题，也可以无视结果",
+              "批评者质疑专家的遴选"
+            ]
+          },
+          "source": {
+            "title": "Citizens' Assembly (Ireland) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Citizens%27_Assembly_(Ireland)"
+          }
+        },
+        {
+          "id": "ostbelgien-model",
+          "year": 2019,
+          "name": {
+            "en": "Permanent citizens' council (Ostbelgien model)",
+            "zh": "常设公民理事会（东比利时模式）"
+          },
+          "where": {
+            "en": "German-speaking Community of Belgium, by decree of 2019.",
+            "zh": "比利时德语区，2019 年法令设立。"
+          },
+          "how": {
+            "en": "A standing Citizens' Council of 24 people drawn by lot sets topics and convenes short-lived citizens' assemblies; parliament must debate their recommendations and explain any it rejects.",
+            "zh": "由抽签产生的 24 人常设公民理事会选定议题，并召集临时公民大会；议会必须讨论其建议，拒绝时须说明理由。"
+          },
+          "pros": {
+            "en": [
+              "Institutionalised, not one-off",
+              "Citizens choose the agenda"
+            ],
+            "zh": [
+              "制度化，而非一次性",
+              "公民自行设定议程"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Small region; untested at scale",
+              "Recommendations are not binding"
+            ],
+            "zh": [
+              "地区很小，未经大规模检验",
+              "建议不具约束力"
+            ]
+          },
+          "source": {
+            "title": "Bürgerdialog in Ostbelgien (official site)",
+            "url": "https://www.buergerdialog.be/"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Innovative Citizen Participation and New Democratic Institutions: Catching the Deliberative Wave",
+          "author": "OECD",
+          "year": 2020,
+          "kind": "report",
+          "url": "https://web.archive.org/web/20261212014657/https://www.oecd.org/en/publications/innovative-citizen-participation-and-new-democratic-institutions_339306da-en.html",
+          "note": {
+            "en": "Database-backed comparison of nearly 300 randomly selected deliberative bodies and the design choices they made.",
+            "zh": "基于数据库，比较近 300 个随机抽选的协商机构及其设计选择。"
+          }
+        },
+        {
+          "title": "Against Elections: The Case for Democracy",
+          "author": "David Van Reybrouck",
+          "year": 2016,
+          "kind": "book",
+          "url": "https://en.wikipedia.org/wiki/David_Van_Reybrouck",
+          "note": {
+            "en": "Short history of sortition from Athens and Venice to modern citizens' assemblies, arguing for its return (book listed on the author's page).",
+            "zh": "简明梳理从雅典、威尼斯到现代公民大会的抽签史，并主张让抽签回归（书目见作者页面）。"
+          }
+        },
+        {
+          "title": "Participedia",
+          "author": "Participedia project",
+          "year": 2009,
+          "kind": "database",
+          "url": "https://participedia.net/",
+          "note": {
+            "en": "Crowdsourced global database of cases and methods of participatory and deliberative democracy.",
+            "zh": "众包的全球数据库，收录参与式和协商民主的案例与方法。"
+          }
+        }
+      ],
+      "work_ids": [
+        "rhea-myers--lottery-symbol"
+      ]
+    },
+    {
+      "id": "participatory-budgeting",
+      "sector": "governance",
+      "name": {
+        "en": "Participatory budgeting",
+        "zh": "参与式预算"
+      },
+      "problem": {
+        "en": "How residents, rather than only officials, decide how a share of public money is spent.",
+        "zh": "如何让居民而不只是官员，决定一部分公共资金怎么花。"
+      },
+      "summary": {
+        "en": "Participatory budgeting began in Porto Alegre in 1989 as neighbourhood assemblies that set investment priorities, and spread to Kerala's village plans, then to thousands of cities. European capitals moved it online with idea platforms and ballots. Crypto communities rebuilt it for public goods with quadratic funding, conviction voting and retroactive funding, which change who proposes, how support is weighed and when money is paid.",
+        "zh": "参与式预算 1989 年始于阿雷格里港，由社区大会确定投资优先顺序，随后传到喀拉拉邦的村级规划，再推广到数千座城市。欧洲首都把它搬到线上，采用征集提案平台和在线投票。加密社区则以二次方资助、信念投票和追溯式资助为公共物品重建了这一机制，改变了谁来提案、支持如何加权以及何时付款。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "porto-alegre",
+          "year": 1989,
+          "name": {
+            "en": "Porto Alegre participatory budget",
+            "zh": "阿雷格里港参与式预算"
+          },
+          "where": {
+            "en": "Porto Alegre, Brazil, under the Workers' Party city government, 1989.",
+            "zh": "巴西阿雷格里港，劳工党市政府，1989 年。"
+          },
+          "how": {
+            "en": "Each year open neighbourhood assemblies rank investment priorities (sewers, paving, housing) and elect delegates to a citywide council, which allocates capital spending by a formula weighting need and population.",
+            "zh": "每年由开放的社区大会对投资项目（下水道、道路、住房）排序并选出代表进入全市预算委员会，委员会按兼顾需求和人口的公式分配资本支出。"
+          },
+          "pros": {
+            "en": [
+              "Shifted spending to poor districts",
+              "Reduced clientelism",
+              "Copied by thousands of cities"
+            ],
+            "zh": [
+              "支出向贫困区倾斜",
+              "减少了恩庇政治",
+              "被数千个城市效仿"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Covers only a slice of the budget",
+              "Weakened when later governments lost interest"
+            ],
+            "zh": [
+              "只覆盖预算的一小部分",
+              "后来的政府失去兴趣后逐渐衰弱"
+            ]
+          },
+          "source": {
+            "title": "Participatory budgeting (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Participatory_budgeting"
+          }
+        },
+        {
+          "id": "kerala-peoples-plan",
+          "year": 1996,
+          "name": {
+            "en": "People's Plan Campaign (Kerala)",
+            "zh": "人民规划运动（喀拉拉邦）"
+          },
+          "where": {
+            "en": "Kerala, India, from 1996.",
+            "zh": "印度喀拉拉邦，1996 年起。"
+          },
+          "how": {
+            "en": "About a third of the state's development plan funds were devolved to local governments; village assemblies (grama sabhas) identified needs, volunteer task forces drafted projects, and elected panchayats approved the local plan.",
+            "zh": "邦发展计划资金的约三分之一下放给地方政府；村民大会（grama sabha）提出需求，志愿工作组起草项目，民选的潘查亚特批准地方计划。"
+          },
+          "pros": {
+            "en": [
+              "Large share of real money devolved",
+              "Mobilised hundreds of thousands of volunteers"
+            ],
+            "zh": [
+              "真正下放了大量资金",
+              "动员了数十万志愿者"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Local elites and parties dominated some assemblies",
+              "Turnout fell after the first years"
+            ],
+            "zh": [
+              "部分村民大会被地方精英和政党主导",
+              "头几年后参与度下降"
+            ]
+          },
+          "source": {
+            "title": "People's Planning in Kerala (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/People%27s_Planning_in_Kerala"
+          }
+        },
+        {
+          "id": "paris-budget-participatif",
+          "year": 2014,
+          "name": {
+            "en": "Paris participatory budget",
+            "zh": "巴黎参与式预算"
+          },
+          "where": {
+            "en": "Paris, launched 2014 by Mayor Anne Hidalgo; about 5% of the city's investment budget.",
+            "zh": "巴黎，2014 年由市长安娜·伊达尔戈推出；约占城市投资预算的 5%。"
+          },
+          "how": {
+            "en": "Any resident, of any age or nationality, submits ideas online; city staff check feasibility and cost; residents then vote online or on paper, and the top projects in each district and citywide are funded.",
+            "zh": "任何居民（不限年龄和国籍）都可在线提交想法；市府人员评估可行性和成本；居民随后在线或纸质投票，各区和全市得票最高的项目获得资助。"
+          },
+          "pros": {
+            "en": [
+              "Large budget, open to non-citizens and children",
+              "Simple propose-then-vote cycle"
+            ],
+            "zh": [
+              "预算规模大，向非公民和儿童开放",
+              "简单的“提案再投票”流程"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Organised groups win more",
+              "Feasibility review gives staff a filter"
+            ],
+            "zh": [
+              "有组织的团体更容易胜出",
+              "可行性审查让官员握有筛选权"
+            ]
+          },
+          "source": {
+            "title": "Participatory budgeting (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Participatory_budgeting"
+          }
+        },
+        {
+          "id": "decide-madrid",
+          "year": 2015,
+          "name": {
+            "en": "Decide Madrid and the Consul platform",
+            "zh": "Decide Madrid 与 Consul 平台"
+          },
+          "where": {
+            "en": "Madrid City Council, 2015; its open-source Consul software is used by over 100 governments.",
+            "zh": "马德里市议会，2015 年；其开源软件 Consul 被 100 多个政府使用。"
+          },
+          "how": {
+            "en": "An online platform for citizen proposals, debates and participatory budgets: residents propose spending projects, support them to shortlist, then vote within a budget that is filled from the top down.",
+            "zh": "一个用于公民提案、讨论和参与式预算的线上平台：居民提出支出项目，通过支持进入候选名单，再在预算范围内投票，从得票最高者依次填满预算。"
+          },
+          "pros": {
+            "en": [
+              "Free software lowers the cost of copying",
+              "Transparent tallies"
+            ],
+            "zh": [
+              "免费软件降低了推广成本",
+              "计票透明"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Digital divide skews who takes part",
+              "Low turnout relative to population"
+            ],
+            "zh": [
+              "数字鸿沟影响参与者构成",
+              "参与人数相对人口偏低"
+            ]
+          },
+          "source": {
+            "title": "Consul Democracy (project site)",
+            "url": "https://consuldemocracy.org/"
+          }
+        },
+        {
+          "id": "quadratic-funding",
+          "year": 2019,
+          "name": {
+            "en": "Quadratic funding (Gitcoin Grants)",
+            "zh": "二次方资助（Gitcoin Grants）"
+          },
+          "where": {
+            "en": "Mechanism by Buterin, Hitzig and Weyl (2018); first run as Gitcoin Grants in 2019 for Ethereum open-source projects.",
+            "zh": "由 Buterin、Hitzig 与 Weyl 于 2018 年提出；2019 年在 Gitcoin Grants 首次用于以太坊开源项目。"
+          },
+          "how": {
+            "en": "Individuals donate to projects; a matching pool tops them up in proportion to the square of the sum of the square roots of contributions, so many small donors attract far more matching than one large donor.",
+            "zh": "个人向项目捐款；配捐池按“各笔捐款平方根之和的平方”比例追加资金，因此众多小额捐款者获得的配捐远多于一位大额捐款者。"
+          },
+          "pros": {
+            "en": [
+              "Rewards breadth of support",
+              "Anyone can propose a project"
+            ],
+            "zh": [
+              "奖励支持的广度",
+              "任何人都可提出项目"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Sybil attacks with fake accounts",
+              "Collusion between donors and projects",
+              "Needs an outside matching pool"
+            ],
+            "zh": [
+              "用假账户发动女巫攻击",
+              "捐款者与项目方串谋",
+              "需要外部配捐资金"
+            ]
+          },
+          "source": {
+            "title": "Quadratic funding (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Quadratic_funding"
+          }
+        },
+        {
+          "id": "conviction-voting",
+          "year": 2019,
+          "year_label": "2019-2020",
+          "name": {
+            "en": "Conviction voting",
+            "zh": "信念投票"
+          },
+          "where": {
+            "en": "Designed by Commons Stack and BlockScience (2019); run by the 1Hive DAO from 2020 and by the Token Engineering Commons.",
+            "zh": "由 Commons Stack 与 BlockScience 设计（2019 年）；2020 年起由 1Hive DAO 及 Token Engineering Commons 使用。"
+          },
+          "how": {
+            "en": "Token holders stake tokens on funding proposals at any time; each proposal's 'conviction' grows the longer stake stays on it. A proposal passes when conviction crosses a threshold that rises with the share of the treasury it requests.",
+            "zh": "持币人可随时把代币质押到资助提案上；质押时间越长，提案的“信念值”越高。当信念值超过门槛时提案通过，门槛随申请金额占资金库比例而升高。"
+          },
+          "pros": {
+            "en": [
+              "No voting deadlines; continuous decisions",
+              "Hard to swing by last-minute whales",
+              "Large requests need more support"
+            ],
+            "zh": [
+              "没有投票截止期，持续决策",
+              "巨鲸难以在最后一刻翻盘",
+              "申请越多需要越多支持"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Slow to react in emergencies",
+              "Still token-weighted",
+              "Hard for voters to read"
+            ],
+            "zh": [
+              "紧急情况下反应慢",
+              "仍按代币加权",
+              "选民难以理解"
+            ]
+          },
+          "source": {
+            "title": "Conviction voting (BlockScience, GitHub)",
+            "url": "https://github.com/BlockScience/conviction"
+          }
+        },
+        {
+          "id": "retro-funding",
+          "year": 2021,
+          "name": {
+            "en": "Retroactive public goods funding (Optimism)",
+            "zh": "追溯式公共物品资助（Optimism）"
+          },
+          "where": {
+            "en": "Optimism Collective; first round in late 2021 ($1 million to 58 projects), with later rounds run by its Citizens' House.",
+            "zh": "Optimism Collective；首轮于 2021 年底（100 万美元资助 58 个项目），后续轮次由其公民院（Citizens' House）运行。"
+          },
+          "how": {
+            "en": "Instead of funding proposals for future work, a panel of 'badgeholders' votes on how much impact already-delivered projects had, and the funds are split accordingly.",
+            "zh": "不资助对未来工作的提案，而是由“徽章持有者”小组投票评估已完成项目产生了多大影响，并据此分配资金。"
+          },
+          "pros": {
+            "en": [
+              "Pays for results, not promises",
+              "Easier to judge impact after the fact"
+            ],
+            "zh": [
+              "为成果而非承诺付款",
+              "事后评估影响更容易"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Builders must pre-fund their own work",
+              "Badgeholders favour visible technical projects",
+              "Hard to measure impact fairly"
+            ],
+            "zh": [
+              "建设者必须先自筹资金",
+              "徽章持有者偏好显眼的技术项目",
+              "难以公平衡量影响"
+            ]
+          },
+          "source": {
+            "title": "RetroPGF Round 1 (Optimism docs)",
+            "url": "https://community.optimism.io/docs/governance/retropgf-1/"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Transnational Models of Citizen Participation: The Case of Participatory Budgeting",
+          "author": "Yves Sintomer, Carsten Herzberg, Anja Röcke, Giovanni Allegretti",
+          "year": 2012,
+          "kind": "paper",
+          "url": "https://delibdemjournal.org/articles/10.16997/jdd.141",
+          "note": {
+            "en": "Open-access typology of six participatory budgeting models worldwide, from Porto Alegre to Kerala and Europe.",
+            "zh": "开放获取论文，把全球参与式预算归纳为六种模式，从阿雷格里港到喀拉拉邦再到欧洲。"
+          }
+        },
+        {
+          "title": "A Flexible Design for Funding Public Goods",
+          "author": "Vitalik Buterin, Zoë Hitzig, E. Glen Weyl",
+          "year": 2018,
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/1809.06421",
+          "note": {
+            "en": "The paper that introduced quadratic funding (liberal radicalism) and its theory.",
+            "zh": "提出二次方资助（自由激进主义）及其理论的论文。"
+          }
+        },
+        {
+          "title": "Plurality in Practice",
+          "author": "Martin Benedikt Busch, Rich McDowell",
+          "year": 2024,
+          "kind": "report",
+          "url": "https://web.archive.org/web/20251010092002/https://summerofprotocols.com/wp-content/uploads/2024/10/Plurality-in-Practice-Case-File.pdf",
+          "note": {
+            "en": "Case file comparing quadratic funding with cluster-match allocation in real groups.",
+            "zh": "在真实群体中比较二次方资助与聚类匹配分配的案例文件。"
+          }
+        },
+        {
+          "title": "Participedia",
+          "author": "Participedia project",
+          "year": 2009,
+          "kind": "database",
+          "url": "https://participedia.net/",
+          "note": {
+            "en": "Database with hundreds of documented participatory budgeting cases worldwide.",
+            "zh": "收录全球数百个参与式预算案例的数据库。"
+          }
+        }
+      ],
+      "work_ids": [
+        "martin-benedikt-busch--plurality-in-practice"
+      ]
+    },
+    {
+      "id": "referendums",
+      "sector": "governance",
+      "name": {
+        "en": "Referendums & initiatives",
+        "zh": "公投与公民倡议"
+      },
+      "problem": {
+        "en": "How citizens can decide a question directly, or force one onto the agenda, instead of leaving it to representatives.",
+        "zh": "公民如何直接就某个问题作出决定，或迫使其进入议程，而不是全部交给代表。"
+      },
+      "summary": {
+        "en": "Direct votes run from Roman plebeian assemblies and Swiss open-air Landsgemeinden to Napoleon's top-down plebiscites, which showed how a ruler can use a yes/no vote to legitimise power. Switzerland turned the vote into a citizen tool with mandatory referendums and signature-triggered initiatives; US states, Italy and the EU copied the idea, each adding thresholds (signatures, turnout quorums) to balance access against capture.",
+        "zh": "直接投票从罗马平民大会、瑞士露天的州民大会，一直到拿破仑自上而下的全民公决；后者表明统治者可以用“是/否”投票为权力背书。瑞士把投票变成公民手中的工具，设立强制公投和凭签名发起的倡议；美国各州、意大利和欧盟纷纷效仿，并各自加入签名数、投票率门槛等条件，在开放与防止被操纵之间取得平衡。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "plebiscitum",
+          "year": -287,
+          "name": {
+            "en": "Plebiscite of the Plebeian Council",
+            "zh": "罗马平民会议决议"
+          },
+          "where": {
+            "en": "Roman Republic: the Lex Hortensia of 287 BCE made resolutions of the plebeian assembly binding on all Romans.",
+            "zh": "罗马共和国：公元前 287 年的《霍腾西乌斯法》规定平民会议的决议对全体罗马人具有约束力。"
+          },
+          "how": {
+            "en": "A tribune put a proposal to the plebeians, who voted by tribe; a majority of tribes made it law without needing the Senate's approval.",
+            "zh": "保民官向平民提出议案，平民按部落投票；多数部落赞成即成为法律，无需元老院批准。"
+          },
+          "pros": {
+            "en": [
+              "Gave commoners binding lawmaking power",
+              "Ended a long class conflict"
+            ],
+            "zh": [
+              "赋予平民具有约束力的立法权",
+              "结束了长期的阶级冲突"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Tribal units were unequal in size",
+              "Tribunes could be co-opted by elites"
+            ],
+            "zh": [
+              "各部落人数不等",
+              "保民官可能被精英收编"
+            ]
+          },
+          "source": {
+            "title": "Lex Hortensia (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Lex_Hortensia"
+          }
+        },
+        {
+          "id": "landsgemeinde",
+          "year": 1231,
+          "name": {
+            "en": "Landsgemeinde (open-air cantonal assembly)",
+            "zh": "州民大会（Landsgemeinde）"
+          },
+          "where": {
+            "en": "Central Switzerland, first attested in Uri in 1231; still held in Glarus and Appenzell Innerrhoden.",
+            "zh": "瑞士中部，最早见于 1231 年的乌里；格拉鲁斯和内阿彭策尔至今仍在举行。"
+          },
+          "how": {
+            "en": "Once a year all voters gather in a town square; laws and officials are decided by a show of hands, which the chair estimates by eye.",
+            "zh": "每年一次，全体选民聚集在镇广场上；以举手表决法律和人选，由主持人目测判断多寡。"
+          },
+          "pros": {
+            "en": [
+              "Direct, face-to-face, festive",
+              "Everyone sees the decision being made"
+            ],
+            "zh": [
+              "直接、面对面、具有节庆感",
+              "人人亲眼看到决定的形成"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No secret ballot; social pressure",
+              "Women excluded in Appenzell Innerrhoden until 1990"
+            ],
+            "zh": [
+              "没有秘密投票，存在社会压力",
+              "内阿彭策尔直到 1990 年才允许女性参加"
+            ]
+          },
+          "source": {
+            "title": "Landsgemeinde (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Landsgemeinde"
+          }
+        },
+        {
+          "id": "napoleonic-plebiscite",
+          "year": 1800,
+          "name": {
+            "en": "Top-down plebiscite",
+            "zh": "自上而下的全民公决"
+          },
+          "where": {
+            "en": "France: plebiscite on Napoleon's Constitution of the Year VIII (1800), followed by those of 1802 and 1804.",
+            "zh": "法国：1800 年就拿破仑共和八年宪法举行的公决，此后又有 1802 年和 1804 年的公决。"
+          },
+          "how": {
+            "en": "The ruler sets a single yes/no question, usually after taking power; the vote is open or poorly supervised, and the announced result is overwhelmingly yes.",
+            "zh": "统治者设定单一的“是/否”问题，通常在掌权之后；投票公开或缺乏监督，公布的结果是压倒性的“是”。"
+          },
+          "pros": {
+            "en": [
+              "Claims direct popular legitimacy",
+              "Simple question, mass participation"
+            ],
+            "zh": [
+              "宣称获得人民的直接授权",
+              "问题简单，参与面广"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Figures were inflated (1800)",
+              "No real alternative on the ballot",
+              "Template for authoritarian votes since"
+            ],
+            "zh": [
+              "数字被夸大（1800 年）",
+              "选票上没有真正的替代选项",
+              "此后成为威权投票的模板"
+            ]
+          },
+          "source": {
+            "title": "French constitutional referendum, 1800 (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/1800_French_constitutional_referendum"
+          }
+        },
+        {
+          "id": "swiss-mandatory-referendum",
+          "year": 1848,
+          "name": {
+            "en": "Mandatory constitutional referendum (Switzerland)",
+            "zh": "强制性宪法公投（瑞士）"
+          },
+          "where": {
+            "en": "Swiss Federal Constitution of 1848; optional referendum on laws added in 1874.",
+            "zh": "1848 年瑞士联邦宪法；1874 年增设针对法律的任择性公投。"
+          },
+          "how": {
+            "en": "Every constitutional change must be approved by a double majority: a majority of voters nationwide and a majority of cantons. Since 1874, any federal law can also be put to a vote if enough citizens sign within 100 days (now 50,000 signatures).",
+            "zh": "所有修宪须获双重多数批准：全国选民多数和州的多数。自 1874 年起，只要足够多的公民在 100 天内签名（目前为 5 万），任何联邦法律都可交付公投。"
+          },
+          "pros": {
+            "en": [
+              "Constitution cannot change without the people",
+              "Double majority protects small cantons",
+              "Threat of referendum forces broad compromise"
+            ],
+            "zh": [
+              "未经人民同意宪法不能修改",
+              "双重多数保护小州",
+              "公投威胁迫使各方广泛妥协"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Frequent votes cause fatigue and low turnout",
+              "Slows reform",
+              "Minorities' rights can be voted on"
+            ],
+            "zh": [
+              "投票频繁导致疲劳和低投票率",
+              "拖慢改革",
+              "少数群体的权利可能被付诸表决"
+            ]
+          },
+          "source": {
+            "title": "Referendums in Switzerland (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Referendums_in_Switzerland"
+          }
+        },
+        {
+          "id": "swiss-popular-initiative",
+          "year": 1891,
+          "name": {
+            "en": "Popular initiative (Switzerland)",
+            "zh": "人民倡议（瑞士）"
+          },
+          "where": {
+            "en": "Switzerland, partial revision of the federal constitution by initiative from 1891.",
+            "zh": "瑞士，1891 年起可经倡议对联邦宪法进行局部修改。"
+          },
+          "how": {
+            "en": "Citizens draft a constitutional amendment; if they gather enough signatures (100,000 within 18 months since 1977), it goes to a national vote, with the government allowed to offer a counter-proposal.",
+            "zh": "公民起草修宪提案；若收集到足够签名（1977 年起为 18 个月内 10 万个），即交付全国投票，政府可提出反提案。"
+          },
+          "pros": {
+            "en": [
+              "Outsiders can put issues on the agenda",
+              "Forces parliament to respond"
+            ],
+            "zh": [
+              "体制外的人能把议题推上议程",
+              "迫使议会作出回应"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Well-funded groups gather signatures more easily",
+              "Can produce rules that clash with treaties"
+            ],
+            "zh": [
+              "资金充足的团体更容易收集签名",
+              "可能产生与国际条约冲突的条款"
+            ]
+          },
+          "source": {
+            "title": "Popular initiative (Switzerland) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Popular_initiative_(Switzerland)"
+          }
+        },
+        {
+          "id": "oregon-initiative",
+          "year": 1902,
+          "name": {
+            "en": "State ballot initiative (the Oregon System)",
+            "zh": "州公民倡议（俄勒冈制度）"
+          },
+          "where": {
+            "en": "South Dakota 1898 and Oregon 1902 (the 'Oregon System'); now in about half the US states, notably California.",
+            "zh": "南达科他州 1898 年、俄勒冈州 1902 年（“俄勒冈制度”）；如今约半数美国州采用，尤以加州为著。"
+          },
+          "how": {
+            "en": "Citizens file a proposed law or amendment and gather signatures equal to a set percentage of past votes; if they qualify, voters decide it directly at the next election, bypassing the legislature.",
+            "zh": "公民提交法律或修宪草案，并收集达到上次选举票数一定比例的签名；达标后在下次选举中由选民直接表决，绕过州议会。"
+          },
+          "pros": {
+            "en": [
+              "Bypasses a captured or stalled legislature",
+              "Delivered reforms such as women's suffrage"
+            ],
+            "zh": [
+              "绕开被俘获或停滞的议会",
+              "推动了妇女选举权等改革"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Paid signature industry",
+              "Complex measures decided by slogans",
+              "Can lock in budgets"
+            ],
+            "zh": [
+              "出现付费收集签名的产业",
+              "复杂议题被口号左右",
+              "可能把预算锁死"
+            ]
+          },
+          "source": {
+            "title": "Initiatives and referendums in the United States (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Initiatives_and_referendums_in_the_United_States"
+          }
+        },
+        {
+          "id": "italian-abrogative-referendum",
+          "year": 1974,
+          "name": {
+            "en": "Abrogative referendum with turnout quorum (Italy)",
+            "zh": "设投票率门槛的废止性公投（意大利）"
+          },
+          "where": {
+            "en": "Italian Constitution Article 75, implemented by law in 1970; first used in 1974 on divorce.",
+            "zh": "意大利宪法第 75 条，1970 年立法实施；1974 年首次用于离婚问题。"
+          },
+          "how": {
+            "en": "500,000 voters or five regional councils can call a vote to repeal all or part of an existing law; it is valid only if more than half of eligible voters turn out.",
+            "zh": "50 万选民或五个大区议会可发起投票，全部或部分废除现行法律；只有超过半数合格选民投票，结果才有效。"
+          },
+          "pros": {
+            "en": [
+              "Citizens' veto on existing laws",
+              "Quorum prevents tiny minorities deciding"
+            ],
+            "zh": [
+              "公民可否决现行法律",
+              "门槛防止极少数人作出决定"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Opponents win by urging abstention",
+              "Many votes fail on turnout"
+            ],
+            "zh": [
+              "反对者只需号召弃权就能获胜",
+              "大量公投因投票率不足而无效"
+            ]
+          },
+          "source": {
+            "title": "Referendums in Italy (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Referendums_in_Italy"
+          }
+        },
+        {
+          "id": "european-citizens-initiative",
+          "year": 2012,
+          "name": {
+            "en": "European Citizens' Initiative",
+            "zh": "欧洲公民倡议"
+          },
+          "where": {
+            "en": "European Union, created by the Lisbon Treaty and in force from 2012.",
+            "zh": "欧盟，由《里斯本条约》设立，2012 年起实施。"
+          },
+          "how": {
+            "en": "One million EU citizens from at least seven member states, collected online or on paper within a year, can ask the European Commission to propose a law; the Commission must reply but need not act.",
+            "zh": "来自至少七个成员国的 100 万欧盟公民，在一年内以线上或纸质方式签名，即可要求欧盟委员会提出立法；委员会必须答复，但不必采取行动。"
+          },
+          "pros": {
+            "en": [
+              "First transnational agenda-setting tool",
+              "Online signature collection"
+            ],
+            "zh": [
+              "首个跨国议程设定工具",
+              "可在线收集签名"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Not binding; few have led to laws",
+              "High cost to organise across countries"
+            ],
+            "zh": [
+              "没有约束力，促成立法的很少",
+              "跨国组织成本高"
+            ]
+          },
+          "source": {
+            "title": "European Citizens' Initiative (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/European_Citizens%27_Initiative"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Direct Democracy: The International IDEA Handbook",
+          "author": "Virginia Beramendi et al.",
+          "year": 2008,
+          "kind": "report",
+          "url": "https://www.idea.int/publications/catalogue/direct-democracy-international-idea-handbook",
+          "note": {
+            "en": "Global comparison of referendums, citizens' initiatives and recall: rules, thresholds and outcomes.",
+            "zh": "全球比较公投、公民倡议和罢免：规则、门槛和结果。"
+          }
+        },
+        {
+          "title": "Centre for Research on Direct Democracy (C2D) database",
+          "author": "Centre for Research on Direct Democracy",
+          "year": 1993,
+          "kind": "database",
+          "url": "https://c2d.ch/",
+          "note": {
+            "en": "Database of thousands of national and subnational referendums worldwide since the 18th century.",
+            "zh": "收录 18 世纪以来全球数千次全国和地方公投的数据库。"
+          }
+        },
+        {
+          "title": "Direct democracy in Switzerland",
+          "author": "Swiss Federal Chancellery (ch.ch)",
+          "year": 2023,
+          "kind": "article",
+          "url": "https://www.ch.ch/en/political-system/political-rights/",
+          "note": {
+            "en": "Official plain-language guide to Swiss referendums and initiatives, with current thresholds.",
+            "zh": "瑞士官方的通俗指南，说明公投和倡议及现行门槛。"
+          }
+        }
+      ],
+      "work_ids": [
+        "joseph-beuys--direct-democracy-office"
+      ]
+    },
+    {
+      "id": "petitions",
+      "sector": "governance",
+      "name": {
+        "en": "Petitions",
+        "zh": "请愿"
+      },
+      "problem": {
+        "en": "How people without power can bring a grievance or request to those who hold it, and get an answer.",
+        "zh": "无权者如何把冤情或诉求送到掌权者面前，并得到回应。"
+      },
+      "summary": {
+        "en": "For most of history petitions were individual appeals to a ruler: a drum at the palace gate in China, a locked box in Edo Japan, a right guaranteed to the subject in England. The nineteenth century made them mass political acts counted in signatures, and China's xinfang turned them into a bureaucracy. Online platforms since 2007 made signing nearly free, so governments added thresholds that trigger a reply or a debate.",
+        "zh": "在大部分历史中，请愿是个人向统治者的申诉：中国宫门前的鼓、江户日本上锁的箱子、英格兰保障臣民的权利。19 世纪请愿变成以签名数计算的群众政治行动，中国的信访则把它变成一套官僚体系。2007 年以来的网络平台让签名几乎零成本，于是政府加设门槛，达到门槛才触发答复或辩论。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "dengwen-drum",
+          "year": 300,
+          "year_label": "c. 3rd-4th c.",
+          "until": 1912,
+          "name": {
+            "en": "Petition drum (登闻鼓)",
+            "zh": "登闻鼓"
+          },
+          "where": {
+            "en": "Imperial China; a drum outside the palace or court, attested from the Jin dynasty (with roots claimed in the Zhou) and kept until the Qing.",
+            "zh": "中国古代；设于宫门或官署外的鼓，见于晋代（传说可追溯至周代），一直延续到清代。"
+          },
+          "how": {
+            "en": "Anyone with a grievance the courts had failed to redress could beat the drum; guards had to accept the complaint at once and pass it up to the throne or a designated office.",
+            "zh": "冤情未得到司法纠正的人可以击鼓；看守官吏必须立即受理，并上呈皇帝或指定机构。"
+          },
+          "pros": {
+            "en": [
+              "Direct channel past local officials",
+              "Public, symbolic access to the ruler"
+            ],
+            "zh": [
+              "绕过地方官员的直达渠道",
+              "公开而具象征性地接近君主"
+            ]
+          },
+          "cons": {
+            "en": [
+              "False or petty claims were punished, deterring use",
+              "Became largely ceremonial by the Qing"
+            ],
+            "zh": [
+              "诬告或琐事会受罚，令人望而却步",
+              "到清代基本流于形式"
+            ]
+          },
+          "source": {
+            "title": "登闻鼓 (Chinese Wikipedia)",
+            "url": "https://zh.wikipedia.org/wiki/%E7%99%BB%E9%97%BB%E9%BC%93"
+          }
+        },
+        {
+          "id": "bill-of-rights-petition",
+          "year": 1689,
+          "name": {
+            "en": "Right to petition (English Bill of Rights)",
+            "zh": "请愿权（英国《权利法案》）"
+          },
+          "where": {
+            "en": "England, Bill of Rights 1689; later the US First Amendment (1791).",
+            "zh": "英格兰 1689 年《权利法案》；后见于美国宪法第一修正案（1791 年）。"
+          },
+          "how": {
+            "en": "Subjects have a legal right to petition the king, and any prosecution for petitioning is illegal; parliaments receive petitions as a formal part of their business.",
+            "zh": "臣民享有向国王请愿的法定权利，因请愿而被起诉属违法；议会把接收请愿作为正式事务。"
+          },
+          "pros": {
+            "en": [
+              "Protects petitioners from punishment",
+              "Creates a formal channel into lawmaking"
+            ],
+            "zh": [
+              "保护请愿者不受惩罚",
+              "建立进入立法的正式渠道"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No duty to act on petitions",
+              "Parliament later limited petitions on money bills"
+            ],
+            "zh": [
+              "没有据请愿采取行动的义务",
+              "议会后来限制涉及财政法案的请愿"
+            ]
+          },
+          "source": {
+            "title": "Right to petition (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Right_to_petition"
+          }
+        },
+        {
+          "id": "meyasubako",
+          "year": 1721,
+          "name": {
+            "en": "Complaint box (meyasubako)",
+            "zh": "目安箱"
+          },
+          "where": {
+            "en": "Edo, Japan, set up by shogun Tokugawa Yoshimune in 1721.",
+            "zh": "日本江户，1721 年由将军德川吉宗设立。"
+          },
+          "how": {
+            "en": "A locked box outside the court of judicature received signed written petitions from commoners; only the shogun held the key and read them himself. A 1722 petition led to the founding of the Koishikawa public infirmary.",
+            "zh": "评定所门前设一只上锁的箱子，接收平民署名的书面请愿；只有将军本人持有钥匙并亲自阅读。1722 年的一份请愿促成了小石川养生所的设立。"
+          },
+          "pros": {
+            "en": [
+              "Bypasses officials who might suppress complaints",
+              "Led to concrete reforms"
+            ],
+            "zh": [
+              "绕过可能压下投诉的官员",
+              "带来了具体改革"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Anonymous petitions were burned unread",
+              "Depends on one ruler's attention"
+            ],
+            "zh": [
+              "匿名请愿不读即焚",
+              "依赖一位统治者的关注"
+            ]
+          },
+          "source": {
+            "title": "目安箱 (Japanese Wikipedia)",
+            "url": "https://ja.wikipedia.org/wiki/%E7%9B%AE%E5%AE%89%E7%AE%B1"
+          }
+        },
+        {
+          "id": "chartist-mass-petition",
+          "year": 1839,
+          "name": {
+            "en": "Mass signature petition (Chartists)",
+            "zh": "群众签名请愿（宪章运动）"
+          },
+          "where": {
+            "en": "Britain, Chartist National Petitions of 1839, 1842 (over 3 million signatures claimed) and 1848.",
+            "zh": "英国宪章运动的全国请愿：1839 年、1842 年（号称逾 300 万签名）和 1848 年。"
+          },
+          "how": {
+            "en": "Activists gathered signatures nationwide for one shared text demanding universal male suffrage and the secret ballot, then carried the huge scroll to Parliament in procession.",
+            "zh": "活动者在全国为同一份要求男性普选和秘密投票的文本收集签名，再以游行方式把巨大的卷轴送到议会。"
+          },
+          "pros": {
+            "en": [
+              "Turns numbers into visible political pressure",
+              "Organises a movement around one text"
+            ],
+            "zh": [
+              "把人数变成可见的政治压力",
+              "围绕一份文本组织起一场运动"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Parliament rejected all three",
+              "Fake names were used to discredit it"
+            ],
+            "zh": [
+              "议会三次全部否决",
+              "假名被用来抹黑请愿"
+            ]
+          },
+          "source": {
+            "title": "Chartism (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Chartism"
+          }
+        },
+        {
+          "id": "xinfang",
+          "year": 1951,
+          "name": {
+            "en": "Letters and visits system (信访)",
+            "zh": "信访制度"
+          },
+          "where": {
+            "en": "People's Republic of China, formalised in 1951; regulations of 1995, 2005 and 2022.",
+            "zh": "中华人民共和国，1951 年制度化；1995 年、2005 年、2022 年相继出台条例。"
+          },
+          "how": {
+            "en": "Citizens write letters or visit bureaus at each level of government to report grievances; local officials are assessed partly on keeping petition numbers down.",
+            "zh": "公民向各级政府的信访部门写信或走访反映问题；地方官员的考核部分取决于信访数量是否得到控制。"
+          },
+          "pros": {
+            "en": [
+              "Accessible without lawyers or courts",
+              "Gives the centre information on local abuses"
+            ],
+            "zh": [
+              "不需要律师或法院即可使用",
+              "让中央了解地方的问题"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Petitioners intercepted and detained ('black jails')",
+              "Target system rewards suppression over solving"
+            ],
+            "zh": [
+              "上访者遭截访和关押（“黑监狱”）",
+              "考核指标奖励压制而非解决问题"
+            ]
+          },
+          "source": {
+            "title": "Petitioning (China) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Petitioning_(China)"
+          }
+        },
+        {
+          "id": "change-org",
+          "year": 2007,
+          "name": {
+            "en": "Online petition platform (Change.org)",
+            "zh": "网络请愿平台（Change.org）"
+          },
+          "where": {
+            "en": "Change.org, founded 2007 in the US; claims hundreds of millions of users worldwide.",
+            "zh": "Change.org，2007 年创立于美国；自称全球用户数以亿计。"
+          },
+          "how": {
+            "en": "Anyone starts a petition to any target (a company, a school, a government); signing takes a click and an email; the platform helps campaigns spread and contacts the target.",
+            "zh": "任何人都可以向任何对象（公司、学校、政府）发起请愿；签名只需一次点击和一个邮箱；平台帮助传播并联系请愿对象。"
+          },
+          "pros": {
+            "en": [
+              "Near-zero cost to start or sign",
+              "Reaches targets beyond government"
+            ],
+            "zh": [
+              "发起和签名几乎零成本",
+              "对象不限于政府"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Target has no obligation to respond",
+              "'Slacktivism': clicks replace action",
+              "Platform monetises signer data"
+            ],
+            "zh": [
+              "对象没有回应义务",
+              "“懒人行动主义”：点击代替行动",
+              "平台利用签名者数据牟利"
+            ]
+          },
+          "source": {
+            "title": "Change.org (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Change.org"
+          }
+        },
+        {
+          "id": "uk-e-petitions",
+          "year": 2011,
+          "name": {
+            "en": "Threshold e-petitions (UK Parliament)",
+            "zh": "设门槛的电子请愿（英国议会）"
+          },
+          "where": {
+            "en": "UK government e-petitions from 2011; joint site with the House of Commons Petitions Committee from 2015.",
+            "zh": "英国政府自 2011 年开设电子请愿；2015 年起与下议院请愿委员会联合运营。"
+          },
+          "how": {
+            "en": "Petitions are checked and published; at 10,000 signatures the government must respond in writing, and at 100,000 the Petitions Committee considers it for a debate in Parliament.",
+            "zh": "请愿经审核后发布；达到 1 万签名，政府必须书面答复；达到 10 万签名，请愿委员会考虑安排议会辩论。"
+          },
+          "pros": {
+            "en": [
+              "Clear, automatic triggers",
+              "Public counts show support live"
+            ],
+            "zh": [
+              "触发条件明确、自动",
+              "公开计数实时显示支持"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Debate does not mean a vote or a law change",
+              "Bots and duplicate signatures"
+            ],
+            "zh": [
+              "辩论不等于表决或修法",
+              "机器人和重复签名"
+            ]
+          },
+          "source": {
+            "title": "UK Parliament petitions website (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/UK_Parliament_petitions_website"
+          }
+        },
+        {
+          "id": "taiwan-join",
+          "year": 2015,
+          "name": {
+            "en": "Join platform (Taiwan)",
+            "zh": "公共政策网络参与平台 Join（台湾）"
+          },
+          "where": {
+            "en": "Taiwan's National Development Council, launched 2015 alongside vTaiwan.",
+            "zh": "台湾国家发展委员会，2015 年与 vTaiwan 同期推出。"
+          },
+          "how": {
+            "en": "Anyone with a verified phone number posts a proposal; if it gets 5,000 seconds within 60 days, the responsible ministry must reply point by point within two months, often after meeting the proposer.",
+            "zh": "任何经手机验证的人都可提交提案；若在 60 天内获得 5000 人附议，主管部门必须在两个月内逐点回应，往往还会与提案人会面。"
+          },
+          "pros": {
+            "en": [
+              "Low threshold with a binding duty to reply",
+              "Led to policies such as a ban on plastic straws"
+            ],
+            "zh": [
+              "门槛低且有回应义务",
+              "促成了限用塑料吸管等政策"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Reply is not acceptance",
+              "Viral or joke proposals take staff time"
+            ],
+            "zh": [
+              "回应不等于采纳",
+              "爆红或恶搞提案耗费公务人力"
+            ]
+          },
+          "source": {
+            "title": "Join platform (National Development Council)",
+            "url": "https://join.gov.tw/"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Democracy by Petition: Popular Politics in Transformation, 1790-1870",
+          "author": "Daniel Carpenter",
+          "year": 2021,
+          "kind": "book",
+          "url": "https://doi.org/10.4159/9780674258921",
+          "note": {
+            "en": "History of how petitioning became mass politics in North America, and what it did for those without the vote.",
+            "zh": "讲述请愿如何在北美变成群众政治，以及它为没有选举权的人带来了什么。"
+          }
+        },
+        {
+          "title": "Political Turbulence: How Social Media Shape Collective Action",
+          "author": "Helen Margetts, Peter John, Scott Hale, Taha Yasseri",
+          "year": 2016,
+          "kind": "book",
+          "url": "https://doi.org/10.1515/9781400873555",
+          "note": {
+            "en": "Uses UK and US e-petition data to show how online signing spreads, and why most petitions fail.",
+            "zh": "以英美电子请愿数据说明网络签名如何扩散，以及为何多数请愿失败。"
+          }
+        },
+        {
+          "title": "Xinfang: An Alternative to Formal Chinese Legal Institutions",
+          "author": "Carl F. Minzner",
+          "year": 2006,
+          "kind": "paper",
+          "url": "https://ir.lawnet.fordham.edu/faculty_scholarship/440/",
+          "note": {
+            "en": "Classic legal study of China's letters-and-visits system, its incentives and its problems.",
+            "zh": "研究中国信访制度及其激励与问题的经典法学论文。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "treaty-making",
+      "sector": "governance",
+      "name": {
+        "en": "Diplomacy & treaty-making",
+        "zh": "外交与缔约"
+      },
+      "problem": {
+        "en": "How independent powers, with no authority above them, make agreements they can trust each other to keep.",
+        "zh": "互不隶属、上无权威的政治体，如何达成彼此相信会被遵守的协议。"
+      },
+      "summary": {
+        "en": "Early treaties bound kings through gods, oaths and marriages; East Asia ran a hierarchy of tribute around China. Europe's congresses at Westphalia and Vienna invented rules for multilateral talks and rank among equals, and the 1969 Vienna Convention codified signature, ratification and reservations. Colonial treaties such as Waitangi show how translation can break a deal, and the Paris Agreement replaced binding targets with pledges and review.",
+        "zh": "早期条约通过神明、誓言和联姻约束君主；东亚则以中国为中心运行朝贡等级体系。欧洲的威斯特伐利亚和维也纳会议发明了多边谈判和平等国家之间排位的规则，1969 年《维也纳条约法公约》把签署、批准和保留等程序法典化。《怀唐伊条约》等殖民条约说明翻译可以毁掉一份协议，而《巴黎协定》则以自主承诺加定期审评取代了有约束力的减排目标。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "kadesh-treaty",
+          "year": -1259,
+          "year_label": "c. 1259 BCE",
+          "name": {
+            "en": "Oath-bound peace treaty (Egypt and Hatti)",
+            "zh": "神明见证的和约（埃及与赫梯）"
+          },
+          "where": {
+            "en": "Ramesses II of Egypt and Hattusili III of the Hittites, c. 1259 BCE, after the Battle of Kadesh; the oldest surviving peace treaty text in both parties' versions.",
+            "zh": "埃及拉美西斯二世与赫梯哈图西里三世，约公元前 1259 年，卡迭石战役之后；现存最早、双方文本都保留下来的和约。"
+          },
+          "how": {
+            "en": "Each side drafted its own version (Egyptian hieroglyphs, Akkadian cuneiform on a silver tablet); clauses on non-aggression, mutual defence and return of fugitives were sworn before a thousand gods of both lands, who would curse the breaker.",
+            "zh": "双方各自起草文本（埃及象形文字、刻在银板上的阿卡德楔形文字）；互不侵犯、共同防御、遣返逃亡者等条款在两国千神面前宣誓，违约者将受神明诅咒。"
+          },
+          "pros": {
+            "en": [
+              "Reciprocal, written, and lasting decades",
+              "Shared religious enforcement"
+            ],
+            "zh": [
+              "对等、成文，维持了数十年",
+              "以共同的宗教信仰保障执行"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Each side's text presents itself as the winner",
+              "No enforcement beyond the gods and power"
+            ],
+            "zh": [
+              "双方文本都把自己写成胜利者",
+              "除神明和实力外没有执行机制"
+            ]
+          },
+          "source": {
+            "title": "Egyptian-Hittite peace treaty (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Egyptian%E2%80%93Hittite_peace_treaty"
+          }
+        },
+        {
+          "id": "heqin",
+          "year": -198,
+          "name": {
+            "en": "Marriage alliance (heqin)",
+            "zh": "和亲"
+          },
+          "where": {
+            "en": "Han China and the Xiongnu, from 198 BCE after the Han defeat at Baideng; used by later dynasties such as the Tang with Tibet.",
+            "zh": "汉朝与匈奴，自公元前 198 年白登之围后开始；唐朝与吐蕃等后世王朝也采用。"
+          },
+          "how": {
+            "en": "The emperor sent a princess (often a relative given the title) as bride to the nomad ruler, with annual gifts of silk, grain and wine; in return the nomads were to stop raiding.",
+            "zh": "皇帝把公主（常为宗室女子赐以公主名号）嫁给游牧君主，并每年赠送丝绸、粮食和酒；游牧方则承诺停止劫掠。"
+          },
+          "pros": {
+            "en": [
+              "Bought peace cheaper than war",
+              "Kinship ties linked the two courts"
+            ],
+            "zh": [
+              "以低于战争的代价换取和平",
+              "通过姻亲把两个朝廷联系起来"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Raids often continued",
+              "Women traded as diplomatic goods",
+              "Seen as humiliating, abandoned under Emperor Wu"
+            ],
+            "zh": [
+              "劫掠往往并未停止",
+              "女性被当作外交筹码",
+              "被视为屈辱，汉武帝时放弃"
+            ]
+          },
+          "source": {
+            "title": "Heqin (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Heqin"
+          }
+        },
+        {
+          "id": "tributary-system",
+          "year": -100,
+          "year_label": "Han dynasty onward",
+          "until": 1895,
+          "name": {
+            "en": "Tributary system",
+            "zh": "朝贡体系"
+          },
+          "where": {
+            "en": "China and its neighbours (Korea, Vietnam, Ryukyu, and others), from the Han dynasty to the late 19th century.",
+            "zh": "中国与周边国家（朝鲜、越南、琉球等），从汉代到 19 世纪末。"
+          },
+          "how": {
+            "en": "Foreign rulers sent envoys with tribute and performed the kowtow; the emperor granted investiture, a calendar, and gifts often worth more than the tribute, plus licensed trade. Relations were hierarchical, not between equals.",
+            "zh": "外国君主派遣使节进贡并行叩头礼；皇帝授予册封、颁赐历法，回赐常常多于贡物，并允许特许贸易。关系是等级式的，而非平等的。"
+          },
+          "pros": {
+            "en": [
+              "Long periods of regional peace",
+              "Trade access for small states",
+              "Clear ritual script for contact"
+            ],
+            "zh": [
+              "区域长期和平",
+              "小国获得贸易机会",
+              "交往有明确的礼仪脚本"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Formal inferiority for neighbours",
+              "Collapsed against European treaty system"
+            ],
+            "zh": [
+              "邻国在形式上处于从属地位",
+              "在欧洲条约体系冲击下瓦解"
+            ]
+          },
+          "source": {
+            "title": "Tributary system of China (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Tributary_system_of_China"
+          }
+        },
+        {
+          "id": "westphalia-congress",
+          "year": 1648,
+          "year_label": "1643-1648",
+          "name": {
+            "en": "Multilateral peace congress (Westphalia)",
+            "zh": "多边和会（威斯特伐利亚）"
+          },
+          "where": {
+            "en": "Münster and Osnabrück, 1643-1648, ending the Thirty Years' War.",
+            "zh": "明斯特与奥斯纳布吕克，1643-1648 年，结束三十年战争。"
+          },
+          "how": {
+            "en": "Delegations of nearly all European powers met in two neighbouring towns, negotiating through mediators and in parallel; the treaties recognised territorial sovereignty and religious settlements, guaranteed by the signatories.",
+            "zh": "几乎所有欧洲强国的代表团在两座相邻城镇会面，通过调停人并行谈判；条约承认领土主权和宗教安排，并由签约方共同担保。"
+          },
+          "pros": {
+            "en": [
+              "Settled a continent-wide war at one table",
+              "Model for later peace congresses"
+            ],
+            "zh": [
+              "在一张桌上解决全欧战争",
+              "成为后来和会的范本"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Years of talks over precedence and titles",
+              "Small and non-European voices absent"
+            ],
+            "zh": [
+              "为排位和头衔争论多年",
+              "小国和非欧洲声音缺席"
+            ]
+          },
+          "source": {
+            "title": "Peace of Westphalia (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Peace_of_Westphalia"
+          }
+        },
+        {
+          "id": "vienna-diplomatic-rank",
+          "year": 1815,
+          "name": {
+            "en": "Rules of diplomatic rank (Congress of Vienna)",
+            "zh": "外交位次规则（维也纳会议）"
+          },
+          "where": {
+            "en": "Congress of Vienna, 1815, regulation on the classes of diplomatic agents; codified again in the Vienna Convention on Diplomatic Relations (1961).",
+            "zh": "1815 年维也纳会议关于外交代表等级的章程；1961 年《维也纳外交关系公约》再次法典化。"
+          },
+          "how": {
+            "en": "Envoys are sorted into fixed classes (ambassadors, ministers, chargés d'affaires); within a class, precedence goes by date of arrival, not by the prestige of the sovereign.",
+            "zh": "外交使节分为固定等级（大使、公使、代办）；同一等级内按到任日期排序，而非按君主的威望。"
+          },
+          "pros": {
+            "en": [
+              "Ended endless quarrels over who goes first",
+              "Treats states as formally equal"
+            ],
+            "zh": [
+              "终结了关于谁先谁后的无休止争吵",
+              "在形式上平等对待各国"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Great powers still dominated substance",
+              "Formalism slows practical talks"
+            ],
+            "zh": [
+              "实质问题仍由大国主导",
+              "形式主义拖慢实际谈判"
+            ]
+          },
+          "source": {
+            "title": "Diplomatic rank (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Diplomatic_rank"
+          }
+        },
+        {
+          "id": "treaty-of-waitangi",
+          "year": 1840,
+          "name": {
+            "en": "Bilingual colonial treaty (Waitangi)",
+            "zh": "双语殖民条约（怀唐伊）"
+          },
+          "where": {
+            "en": "New Zealand, signed 1840 by the British Crown and over 500 Māori chiefs; Waitangi Tribunal set up 1975 to hear breaches.",
+            "zh": "新西兰，1840 年由英国王室与 500 多位毛利酋长签署；1975 年设立怀唐伊法庭审理违约事项。"
+          },
+          "how": {
+            "en": "An English text and a Māori text were circulated for signing. The English ceded 'sovereignty'; the Māori used kāwanatanga (governance) and guaranteed chiefs' tino rangatiratanga (full chieftainship), so the parties signed different deals.",
+            "zh": "条约同时有英文本和毛利文本供签署。英文本写的是让渡“主权”；毛利文本用的是 kāwanatanga（治理），并保证酋长的 tino rangatiratanga（完全的首领权），双方因此签下的是不同的协议。"
+          },
+          "pros": {
+            "en": [
+              "Founding document still invoked in law",
+              "Later tribunal allows redress"
+            ],
+            "zh": [
+              "至今仍在法律中援引的建国文件",
+              "后设法庭提供补救途径"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Translation hid the core disagreement",
+              "Crown breaches led to land loss and wars"
+            ],
+            "zh": [
+              "翻译掩盖了核心分歧",
+              "王室违约导致土地丧失和战争"
+            ]
+          },
+          "source": {
+            "title": "Treaty of Waitangi (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Treaty_of_Waitangi"
+          }
+        },
+        {
+          "id": "vienna-convention-treaties",
+          "year": 1969,
+          "name": {
+            "en": "Vienna Convention on the Law of Treaties",
+            "zh": "《维也纳条约法公约》"
+          },
+          "where": {
+            "en": "Adopted 1969 at a UN conference, in force 1980; treated as customary law even by non-parties.",
+            "zh": "1969 年在联合国会议上通过，1980 年生效；连非缔约国也将其视为习惯法。"
+          },
+          "how": {
+            "en": "Defines the life of a treaty: adoption of the text, signature, ratification and entry into force, reservations, interpretation in good faith, and grounds for invalidity or termination. Pacta sunt servanda: treaties in force must be kept.",
+            "zh": "规定条约的整个生命周期：文本通过、签署、批准与生效、保留、善意解释，以及无效或终止的理由。“条约必须遵守”原则：生效的条约必须履行。"
+          },
+          "pros": {
+            "en": [
+              "Shared procedure for every treaty",
+              "Reservations let more states join"
+            ],
+            "zh": [
+              "所有条约共享一套程序",
+              "保留制度让更多国家得以加入"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No court to enforce it by default",
+              "Reservations can hollow out commitments"
+            ],
+            "zh": [
+              "默认没有执行它的法院",
+              "保留可能掏空承诺"
+            ]
+          },
+          "source": {
+            "title": "Vienna Convention on the Law of Treaties (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Vienna_Convention_on_the_Law_of_Treaties"
+          }
+        },
+        {
+          "id": "paris-pledge-and-review",
+          "year": 2015,
+          "name": {
+            "en": "Pledge and review (Paris Agreement)",
+            "zh": "自主承诺与审评（《巴黎协定》）"
+          },
+          "where": {
+            "en": "UNFCCC COP21, Paris, 2015, adopted by consensus of nearly 200 parties.",
+            "zh": "《联合国气候变化框架公约》第 21 次缔约方大会，巴黎，2015 年，由近 200 个缔约方以协商一致通过。"
+          },
+          "how": {
+            "en": "Each country sets its own climate target (nationally determined contribution), reports progress under a common transparency framework, and must submit stronger targets every five years after a global stocktake.",
+            "zh": "各国自定气候目标（国家自主贡献），按共同的透明度框架报告进展，并在每五年一次的全球盘点后提交更有力的目标。"
+          },
+          "pros": {
+            "en": [
+              "Universal participation, including the US and China",
+              "Ratchet mechanism builds ambition over time"
+            ],
+            "zh": [
+              "几乎普遍参与，包括美国和中国",
+              "棘轮机制逐步提升力度"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Targets are not legally binding",
+              "Sum of pledges falls short of 1.5 °C",
+              "Consensus rule lets any party block"
+            ],
+            "zh": [
+              "目标不具法律约束力",
+              "承诺总和达不到 1.5°C 目标",
+              "协商一致规则让任何一方都能阻挡"
+            ]
+          },
+          "source": {
+            "title": "Paris Agreement (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Paris_Agreement"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Treaty Handbook",
+          "author": "United Nations Office of Legal Affairs",
+          "year": 2012,
+          "kind": "report",
+          "url": "https://treaties.un.org/doc/source/publications/THB/English.pdf",
+          "note": {
+            "en": "Step-by-step guide to how multilateral treaties are signed, ratified, reserved and registered today.",
+            "zh": "逐步说明当代多边条约如何签署、批准、保留和登记。"
+          }
+        },
+        {
+          "title": "A Guide to Diplomatic Practice",
+          "author": "Ernest Satow",
+          "year": 1917,
+          "kind": "book",
+          "url": "https://archive.org/details/guidetodiplomati01satouoft",
+          "note": {
+            "en": "Classic diplomat's manual collecting the rules of rank, precedence, full powers, ratification and treaty forms, with historical cases.",
+            "zh": "外交官的经典手册，汇集位次、优先权、全权证书、批准和条约形式等规则，并附历史案例。"
+          }
+        },
+        {
+          "title": "The Chinese World Order: Traditional China's Foreign Relations",
+          "author": "John K. Fairbank (ed.)",
+          "year": 1968,
+          "kind": "book",
+          "url": "https://archive.org/details/chineseworldorde0000unse",
+          "note": {
+            "en": "Classic, now debated, account of the tributary system and its rituals.",
+            "zh": "关于朝贡体系及其礼仪的经典论述，至今仍有争论。"
+          }
+        }
+      ],
+      "work_ids": [
+        "furtherfield--treaty-of-finsbury-park"
+      ]
+    },
+    {
+      "id": "succession",
+      "sector": "governance",
+      "name": {
+        "en": "Succession of power",
+        "zh": "权力交接"
+      },
+      "problem": {
+        "en": "How to hand supreme power to a new holder without a civil war every time the old one dies or leaves.",
+        "zh": "如何把最高权力交给新的掌权者，而不是每次旧主去世或离任都打一场内战。"
+      },
+      "summary": {
+        "en": "Every regime needs a rule for who comes next, and each rule trades one risk for another. Staged abdication dressed usurpation as virtue; conclaves and electoral colleges let a small body choose; primogeniture made the heir predictable but left the throne to chance; the Ottomans let brothers fight it out, the Qing hid the heir's name in a box, and the Qing also used a golden urn to pick reincarnated lamas. Modern republics replaced bloodlines with fixed terms, elections and term limits, and monarchies made the eldest child, not the eldest son, the heir.",
+        "zh": "每个政权都需要一条“谁来接班”的规则，而每条规则都是用一种风险换另一种风险。禅让仪式把篡位包装成美德；枢机主教秘密会议和选帝侯制度让少数人作选择；长子继承让继承人可预期，却把王位交给了运气；奥斯曼让兄弟们互相厮杀，清朝把储君之名藏进匣中，又以金瓶掣签选定转世活佛。现代共和国以固定任期、选举和任期限制取代血统，君主国则让长子女而非长子继承王位。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "shanrang-abdication",
+          "year": 220,
+          "name": {
+            "en": "Ritual abdication (禅让)",
+            "zh": "禅让"
+          },
+          "where": {
+            "en": "China: modelled on the legendary Yao and Shun; staged by Cao Pi when the last Han emperor yielded the throne in 220 CE, and repeated in later dynastic changes.",
+            "zh": "中国：以传说中的尧舜为范本；220 年汉献帝让位于曹丕，此后多次王朝更替都沿用此仪式。"
+          },
+          "how": {
+            "en": "The reigning emperor 'voluntarily' yields to a more virtuous man; the candidate refuses several times before accepting on a purpose-built altar, signalling that Heaven's mandate has moved.",
+            "zh": "在位皇帝“自愿”让位于更有德行之人；受禅者数次辞让后，才在专门修筑的坛上接受，表示天命已经转移。"
+          },
+          "pros": {
+            "en": [
+              "Avoids a bloody final battle",
+              "Gives the new dynasty moral legitimacy"
+            ],
+            "zh": [
+              "避免了最后的流血决战",
+              "为新王朝提供道德正当性"
+            ]
+          },
+          "cons": {
+            "en": [
+              "A fiction covering a coup",
+              "Former emperors often later killed"
+            ],
+            "zh": [
+              "掩盖政变的虚构",
+              "退位的皇帝后来常被杀害"
+            ]
+          },
+          "source": {
+            "title": "禅让 (Chinese Wikipedia)",
+            "url": "https://zh.wikipedia.org/wiki/%E7%A6%85%E8%AE%93"
+          }
+        },
+        {
+          "id": "papal-conclave",
+          "year": 1274,
+          "name": {
+            "en": "Papal conclave",
+            "zh": "教宗选举秘密会议"
+          },
+          "where": {
+            "en": "Catholic Church; Gregory X's decree Ubi periculum (1274), after a vacancy of almost three years; two-thirds rule since 1179.",
+            "zh": "天主教会；格列高利十世 1274 年颁布《Ubi periculum》，起因是此前近三年的教宗空缺；三分之二多数规则自 1179 年起实行。"
+          },
+          "how": {
+            "en": "Cardinals are locked in (cum clave, 'with a key') and cut off from the world; they vote by secret written ballot until one candidate has two thirds. Black smoke means no result, white smoke a new pope.",
+            "zh": "枢机主教被锁在一处（cum clave，“用钥匙锁上”）与外界隔绝；以秘密书面投票表决，直至某候选人获得三分之二票数。黑烟表示未果，白烟表示新教宗产生。"
+          },
+          "pros": {
+            "en": [
+              "Forces a timely decision",
+              "Supermajority yields a broadly accepted pope",
+              "Resists outside pressure"
+            ],
+            "zh": [
+              "迫使及时作出决定",
+              "超级多数选出广受接受的教宗",
+              "抵御外部压力"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Tiny, self-selected electorate",
+              "Historically exposed to vetoes by Catholic monarchs"
+            ],
+            "zh": [
+              "选民极少且自我遴选",
+              "历史上曾受天主教君主否决权干预"
+            ]
+          },
+          "source": {
+            "title": "Papal conclave (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Papal_conclave"
+          }
+        },
+        {
+          "id": "golden-bull-electors",
+          "year": 1356,
+          "until": 1806,
+          "name": {
+            "en": "Prince-electors (Golden Bull)",
+            "zh": "选帝侯（《金玺诏书》）"
+          },
+          "where": {
+            "en": "Holy Roman Empire, Golden Bull of Charles IV, 1356; used until 1806.",
+            "zh": "神圣罗马帝国，查理四世 1356 年颁布《金玺诏书》；沿用至 1806 年。"
+          },
+          "how": {
+            "en": "Seven named prince-electors (three archbishops, four lay princes) meet in Frankfurt and elect the King of the Romans by majority; electorates are indivisible and pass by primogeniture.",
+            "zh": "指定的七位选帝侯（三位大主教、四位世俗诸侯）在法兰克福集会，以多数选出罗马人民的国王；选侯领地不可分割并按长子继承。"
+          },
+          "pros": {
+            "en": [
+              "Fixed electorate ended disputed double elections",
+              "Majority rule instead of unanimity"
+            ],
+            "zh": [
+              "固定的选举团终结了双重选举的争端",
+              "以多数决取代全体一致"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Electors sold their votes for concessions",
+              "Habsburgs captured it for centuries"
+            ],
+            "zh": [
+              "选帝侯以选票换取特权",
+              "哈布斯堡家族把持数百年"
+            ]
+          },
+          "source": {
+            "title": "Golden Bull of 1356 (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Golden_Bull_of_1356"
+          }
+        },
+        {
+          "id": "ottoman-open-succession",
+          "year": 1477,
+          "year_label": "c. 1477",
+          "name": {
+            "en": "Open succession and fratricide (Ottoman)",
+            "zh": "开放继承与杀兄弟法（奥斯曼）"
+          },
+          "where": {
+            "en": "Ottoman Empire; legalised in the law code (kanunname) of Mehmed II, c. 1477; replaced from 1617 by seniority, with princes confined in the palace 'cage' (kafes).",
+            "zh": "奥斯曼帝国；约 1477 年由穆罕默德二世法典（kanunname）合法化；1617 年起改为按年长继承，王子被软禁在宫中“鸟笼”（kafes）。"
+          },
+          "how": {
+            "en": "Any son of the sultan could claim the throne; princes governed provinces to prove themselves, and the one who seized the capital and treasury first could execute his brothers 'for the order of the world'.",
+            "zh": "苏丹的任何儿子都可以争夺王位；王子们在各省任职以证明能力，最先控制首都和国库者可以“为了世界秩序”处死兄弟。"
+          },
+          "pros": {
+            "en": [
+              "Winner was usually a proven, capable ruler",
+              "Prevented long-running rival claimants"
+            ],
+            "zh": [
+              "胜者通常是经过考验的能干君主",
+              "避免了长期存在的竞争者"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Brutal: Mehmed III killed 19 brothers in 1595",
+              "Later cage system produced inexperienced sultans"
+            ],
+            "zh": [
+              "极其残酷：穆罕默德三世 1595 年处死 19 个兄弟",
+              "后来的鸟笼制度培养出缺乏经验的苏丹"
+            ]
+          },
+          "source": {
+            "title": "Fratricide: Ottoman Empire section (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Fratricide"
+          }
+        },
+        {
+          "id": "secret-heir-designation",
+          "year": 1723,
+          "name": {
+            "en": "Secret designation of the heir (秘密立储)",
+            "zh": "秘密立储"
+          },
+          "where": {
+            "en": "Qing China, introduced by the Yongzheng Emperor in 1723.",
+            "zh": "清朝，1723 年由雍正帝创立。"
+          },
+          "how": {
+            "en": "The emperor writes the heir's name twice: one copy is sealed in a box behind the 'Upright and Bright' (正大光明) plaque in the Palace of Heavenly Purity, the other kept on his person. On his death the two are opened and compared.",
+            "zh": "皇帝把储君名字写两份：一份密封于乾清宫“正大光明”匾后的匣中，另一份随身携带。皇帝驾崩后两份同时开启核对。"
+          },
+          "pros": {
+            "en": [
+              "Stops princes forming factions around a known heir",
+              "Emperor can change his choice quietly"
+            ],
+            "zh": [
+              "防止诸皇子围绕已知储君结党",
+              "皇帝可以悄悄改变人选"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Heir gets no open training",
+              "Relies on the emperor naming someone in time"
+            ],
+            "zh": [
+              "储君无法公开历练",
+              "依赖皇帝及时指定人选"
+            ]
+          },
+          "source": {
+            "title": "Palace of Heavenly Purity (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Palace_of_Heavenly_Purity"
+          }
+        },
+        {
+          "id": "golden-urn",
+          "year": 1793,
+          "name": {
+            "en": "Golden Urn lottery",
+            "zh": "金瓶掣签"
+          },
+          "where": {
+            "en": "Qing China, the 29-Article Ordinance for Tibet of 1793, for recognising reincarnations of high lamas such as the Dalai and Panchen Lamas.",
+            "zh": "清朝 1793 年《钦定藏内善后章程二十九条》，用于认定达赖、班禅等大活佛的转世。"
+          },
+          "how": {
+            "en": "Names of candidate children, found by search and signs, are written on ivory slips and placed in a golden urn; the one drawn in front of the imperial resident (amban) is recognised.",
+            "zh": "经寻访和征兆找到的候选灵童名字写在象牙签上放入金瓶；在驻藏大臣面前抽出的那一个即被认定。"
+          },
+          "pros": {
+            "en": [
+              "Limits manipulation by noble families",
+              "Visible, procedural decision"
+            ],
+            "zh": [
+              "限制贵族家庭操纵",
+              "决定过程可见、程序化"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Asserts imperial control over religion",
+              "Often bypassed; its use remains politically contested"
+            ],
+            "zh": [
+              "体现皇权对宗教的控制",
+              "常被绕过，其使用至今仍有政治争议"
+            ]
+          },
+          "source": {
+            "title": "Golden Urn (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Golden_Urn"
+          }
+        },
+        {
+          "id": "presidential-term-limits",
+          "year": 1951,
+          "name": {
+            "en": "Fixed terms and term limits",
+            "zh": "固定任期与任期限制"
+          },
+          "where": {
+            "en": "US Twenty-second Amendment (1951), codifying the two-term custom set by Washington; Mexico's 'no re-election' rule dates from 1917. Now in most presidential constitutions.",
+            "zh": "美国宪法第二十二修正案（1951 年），把华盛顿开创的两任惯例写入宪法；墨西哥“不得连任”规则始于 1917 年。如今多数总统制宪法都有类似规定。"
+          },
+          "how": {
+            "en": "The office passes at a fixed date to the winner of an election, and no one may hold it more than a set number of terms, so even a popular incumbent must leave.",
+            "zh": "职位在固定日期移交给选举获胜者，任何人都不得超过规定任期，即使深受欢迎的在任者也必须离开。"
+          },
+          "pros": {
+            "en": [
+              "Routine, peaceful handover",
+              "Prevents entrenchment of one leader"
+            ],
+            "zh": [
+              "例行、和平的交接",
+              "防止个人长期把持权力"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Forces out effective leaders",
+              "Often evaded by rewriting constitutions"
+            ],
+            "zh": [
+              "迫使有能力的领导人下台",
+              "常被以修宪的方式规避"
+            ]
+          },
+          "source": {
+            "title": "Term limit (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Term_limit"
+          }
+        },
+        {
+          "id": "absolute-primogeniture",
+          "year": 1980,
+          "name": {
+            "en": "Absolute (equal) primogeniture",
+            "zh": "绝对长嗣继承"
+          },
+          "where": {
+            "en": "Sweden, Act of Succession amended in 1980; followed by the Netherlands (1983), Norway (1990), Belgium (1991), Denmark (2009) and the Commonwealth realms (2015).",
+            "zh": "瑞典 1980 年修改《王位继承法》；随后荷兰（1983）、挪威（1990）、比利时（1991）、丹麦（2009）及英联邦王国（2015）跟进。"
+          },
+          "how": {
+            "en": "The throne passes to the monarch's eldest child regardless of sex, replacing male-preference primogeniture in which sons came before daughters.",
+            "zh": "王位传给君主的长子女，不论性别，取代了儿子优先于女儿的男性优先长嗣继承。"
+          },
+          "pros": {
+            "en": [
+              "Predictable heir from birth",
+              "Ends sex discrimination in the line"
+            ],
+            "zh": [
+              "继承人一出生即可预知",
+              "消除继承顺位中的性别歧视"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Still hereditary: ability plays no role",
+              "Retroactive change displaced an heir (Sweden 1980)"
+            ],
+            "zh": [
+              "仍是世袭，能力不起作用",
+              "追溯适用使原继承人失去地位（瑞典 1980 年）"
+            ]
+          },
+          "source": {
+            "title": "Primogeniture (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Primogeniture"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Delivering Stability: Primogeniture and Autocratic Survival in European Monarchies 1000-1800",
+          "author": "Andrej Kokkonen, Anders Sundell",
+          "year": 2014,
+          "kind": "paper",
+          "url": "https://doi.org/10.1017/S000305541400015X",
+          "note": {
+            "en": "Data on 961 European monarchs showing that primogeniture made rulers survive longer than elective or open rules.",
+            "zh": "基于 961 位欧洲君主的数据，说明长子继承比选举或开放继承让君主在位更久。"
+          }
+        },
+        {
+          "title": "Succession to High Office",
+          "author": "Jack Goody (ed.)",
+          "year": 1966,
+          "kind": "book",
+          "url": "https://archive.org/details/successiontohigh0000unse",
+          "note": {
+            "en": "Anthropological comparison of succession rules across Africa, Asia and Europe, and the conflicts each produces.",
+            "zh": "以人类学视角比较非洲、亚洲和欧洲的继承规则及其各自引发的冲突。"
+          }
+        },
+        {
+          "title": "Order of succession",
+          "author": "Wikipedia contributors",
+          "year": 2024,
+          "kind": "database",
+          "url": "https://en.wikipedia.org/wiki/Order_of_succession",
+          "note": {
+            "en": "Overview and comparison of hereditary, elective, appointive and lateral succession rules with links to each system.",
+            "zh": "概述并比较世袭、选举、指定和兄终弟及等继承规则，附各制度的链接。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "constitutional-amendment",
+      "sector": "governance",
+      "name": {
+        "en": "Constitutional amendment",
+        "zh": "修宪"
+      },
+      "problem": {
+        "en": "How to change a society's highest rules so they can adapt, without letting a passing majority rewrite them at will.",
+        "zh": "如何修改一个社会的最高规则，使其能够适应变化，又不让一时的多数随意改写。"
+      },
+      "summary": {
+        "en": "The basic tension is between rigidity and adaptability. Athens moved lawmaking to a sortitioned panel; the US Constitution set a double supermajority; Ireland and Switzerland require a referendum. After the Second World War some constitutions declared parts unamendable, and Indian judges invented an implied 'basic structure'. Recent attempts crowdsourced drafts (Iceland) or used elected conventions (Chile), and DAOs now write constitutions whose amendments need higher on-chain quorums.",
+        "zh": "核心矛盾在于刚性与适应性之间。雅典把立法交给抽签产生的小组；美国宪法设定了双重超级多数；爱尔兰和瑞士要求公投。二战后，一些宪法宣布部分条款不可修改，印度法官则提出了隐含的“基本结构”。近年的尝试有众包起草（冰岛）或民选制宪会议（智利），DAO 也开始撰写宪章，修改它需要更高的链上法定人数。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "nomothetai",
+          "year": -403,
+          "name": {
+            "en": "Lawmaking panels (nomothetai)",
+            "zh": "立法委员会（nomothetai）"
+          },
+          "where": {
+            "en": "Athens, after the restoration of democracy in 403 BCE.",
+            "zh": "雅典，公元前 403 年恢复民主制之后。"
+          },
+          "how": {
+            "en": "The assembly could no longer change the laws (nomoi) by itself. A proposed change was tried like a lawsuit before a large panel of nomothetai drawn by lot from sworn jurors, with officials defending the existing law; a proposer of an illegal decree could also be prosecuted (graphe paranomon).",
+            "zh": "公民大会不能再自行修改法律（nomoi）。修法提议须像诉讼一样，交给从宣誓陪审员中抽签产生的大型立法委员会审理，由官员为现行法律辩护；提出违法决议的人还可能被起诉（graphe paranomon）。"
+          },
+          "pros": {
+            "en": [
+              "Slows hasty changes after the oligarchic coups",
+              "Lot keeps the panel independent"
+            ],
+            "zh": [
+              "在寡头政变之后减缓草率修改",
+              "抽签保证委员会独立"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Cumbersome for routine updates",
+              "Still exposed to persuasive orators"
+            ],
+            "zh": [
+              "日常更新很繁琐",
+              "仍受雄辩者影响"
+            ]
+          },
+          "source": {
+            "title": "Nomothetai (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Nomothetai"
+          }
+        },
+        {
+          "id": "us-article-five",
+          "year": 1788,
+          "name": {
+            "en": "Double supermajority (US Article V)",
+            "zh": "双重超级多数（美国宪法第五条）"
+          },
+          "where": {
+            "en": "United States Constitution, Article V, ratified 1788; 27 amendments since.",
+            "zh": "美国宪法第五条，1788 年批准；此后共通过 27 条修正案。"
+          },
+          "how": {
+            "en": "An amendment is proposed by two thirds of both houses of Congress (or a convention called by two thirds of the states) and must be ratified by three quarters of the states.",
+            "zh": "修正案由国会两院各三分之二议员提出（或由三分之二的州要求召开的制宪会议提出），并须经四分之三的州批准。"
+          },
+          "pros": {
+            "en": [
+              "Very stable framework",
+              "Protects small states and broad consensus"
+            ],
+            "zh": [
+              "框架非常稳定",
+              "保护小州，要求广泛共识"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Almost impossible to amend today",
+              "Change shifts to courts' interpretation"
+            ],
+            "zh": [
+              "如今几乎无法修改",
+              "变革转向法院解释"
+            ]
+          },
+          "source": {
+            "title": "Article Five of the United States Constitution (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Article_Five_of_the_United_States_Constitution"
+          }
+        },
+        {
+          "id": "irish-constitutional-referendum",
+          "year": 1937,
+          "name": {
+            "en": "Amendment only by referendum (Ireland)",
+            "zh": "必须公投修宪（爱尔兰）"
+          },
+          "where": {
+            "en": "Constitution of Ireland (Bunreacht na hÉireann), Article 46, 1937; similar rules in Switzerland, Australia, Denmark, Japan.",
+            "zh": "爱尔兰宪法第 46 条，1937 年；瑞士、澳大利亚、丹麦、日本也有类似规定。"
+          },
+          "how": {
+            "en": "Both houses of parliament pass an amendment bill, but it becomes part of the constitution only if a majority of voters approve it in a referendum.",
+            "zh": "议会两院通过修宪法案，但只有在公投中获得多数选民赞成，才成为宪法的一部分。"
+          },
+          "pros": {
+            "en": [
+              "People hold the final say",
+              "Has allowed big social changes (divorce, marriage equality, abortion)"
+            ],
+            "zh": [
+              "人民拥有最终决定权",
+              "促成了重大社会变革（离婚、婚姻平权、堕胎）"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Simple majority can affect minority rights",
+              "Technical changes need costly national votes"
+            ],
+            "zh": [
+              "简单多数可能影响少数群体权利",
+              "技术性修改也需要昂贵的全国投票"
+            ]
+          },
+          "source": {
+            "title": "Amendments to the Constitution of Ireland (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Amendments_to_the_Constitution_of_Ireland"
+          }
+        },
+        {
+          "id": "eternity-clause",
+          "year": 1949,
+          "name": {
+            "en": "Eternity clause (Germany)",
+            "zh": "永久条款（德国）"
+          },
+          "where": {
+            "en": "German Basic Law, Article 79(3), 1949, written after the Nazi seizure of power through legal means.",
+            "zh": "德国《基本法》第 79 条第 3 款，1949 年，针对纳粹通过合法手段夺权的教训而设。"
+          },
+          "how": {
+            "en": "Amendments need two thirds of both the Bundestag and the Bundesrat, but no amendment may touch human dignity, democracy, federalism or the rule of law; the Constitutional Court enforces the limit.",
+            "zh": "修宪需联邦议院和联邦参议院各三分之二多数，但任何修正都不得触及人的尊严、民主、联邦制或法治；由宪法法院执行这一限制。"
+          },
+          "pros": {
+            "en": [
+              "Blocks a legal path to dictatorship",
+              "Core values beyond majority reach"
+            ],
+            "zh": [
+              "堵住通往独裁的合法途径",
+              "核心价值不受多数左右"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Binds future generations",
+              "Gives unelected judges the last word"
+            ],
+            "zh": [
+              "约束后代",
+              "让非民选法官拥有最终决定权"
+            ]
+          },
+          "source": {
+            "title": "Eternity clause (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Eternity_clause"
+          }
+        },
+        {
+          "id": "basic-structure-doctrine",
+          "year": 1973,
+          "name": {
+            "en": "Basic structure doctrine (India)",
+            "zh": "基本结构原则（印度）"
+          },
+          "where": {
+            "en": "Supreme Court of India, Kesavananda Bharati v. State of Kerala, 1973; later adopted by courts in Bangladesh, Pakistan and elsewhere.",
+            "zh": "印度最高法院，1973 年 Kesavananda Bharati 诉喀拉拉邦案；后被孟加拉国、巴基斯坦等国法院采纳。"
+          },
+          "how": {
+            "en": "Parliament may amend any article with a special majority (and state ratification for federal provisions), but the courts strike down amendments that destroy the constitution's 'basic structure', a list the judges define case by case.",
+            "zh": "议会可以特别多数修改任何条款（涉及联邦的条款还需各邦批准），但若修正案破坏宪法的“基本结构”，法院将宣布其无效，而基本结构的内容由法官逐案界定。"
+          },
+          "pros": {
+            "en": [
+              "Stopped Emergency-era amendments shielding the prime minister",
+              "Flexible protection of core values"
+            ],
+            "zh": [
+              "阻止了紧急状态时期保护总理的修正案",
+              "以灵活方式保护核心价值"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Unwritten limits defined by judges",
+              "Tension between courts and parliament"
+            ],
+            "zh": [
+              "界限不成文，由法官界定",
+              "法院与议会关系紧张"
+            ]
+          },
+          "source": {
+            "title": "Basic structure doctrine (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Basic_structure_doctrine"
+          }
+        },
+        {
+          "id": "iceland-crowdsourced-constitution",
+          "year": 2011,
+          "name": {
+            "en": "Crowdsourced constitution (Iceland)",
+            "zh": "众包宪法（冰岛）"
+          },
+          "where": {
+            "en": "Iceland, after the 2008 financial crash: a national forum of 950 randomly selected citizens (2010) and a 25-member Constitutional Council (2011).",
+            "zh": "冰岛，2008 年金融危机之后：由 950 名随机抽选公民组成的全国论坛（2010 年）和 25 人宪法委员会（2011 年）。"
+          },
+          "how": {
+            "en": "The council posted drafts online each week and took comments via Facebook, Twitter and email; in a 2012 advisory referendum two thirds backed the draft as a basis, but parliament never adopted it.",
+            "zh": "委员会每周在网上公布草案，并通过 Facebook、Twitter 和电子邮件征求意见；2012 年的咨询性公投中三分之二选民支持以该草案为基础，但议会始终没有通过。"
+          },
+          "pros": {
+            "en": [
+              "Unprecedented public input to drafting",
+              "Rebuilt trust after the crisis"
+            ],
+            "zh": [
+              "起草过程中的公众参与前所未有",
+              "危机后重建信任"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Parliament kept the final veto",
+              "Court annulled the council's election on technical grounds"
+            ],
+            "zh": [
+              "议会保留最终否决权",
+              "最高法院以技术理由宣布委员会选举无效"
+            ]
+          },
+          "source": {
+            "title": "2010-2013 Icelandic constitutional reform (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/2010%E2%80%932013_Icelandic_constitutional_reform"
+          }
+        },
+        {
+          "id": "chile-constitutional-convention",
+          "year": 2021,
+          "name": {
+            "en": "Elected constitutional convention with parity (Chile)",
+            "zh": "性别对等的民选制宪会议（智利）"
+          },
+          "where": {
+            "en": "Chile: 78% voted for a new constitution in 2020; the 155-member Constitutional Convention met 2021-2022.",
+            "zh": "智利：2020 年 78% 的选民赞成制定新宪法；155 人的制宪会议于 2021-2022 年召开。"
+          },
+          "how": {
+            "en": "Delegates were elected with gender parity and 17 seats reserved for Indigenous peoples; each article needed two thirds of the convention, and the full draft went to a compulsory-vote referendum, where 62% rejected it in 2022. A second draft was rejected in 2023.",
+            "zh": "代表按性别对等原则选出，并为原住民保留 17 席；每项条款须经制宪会议三分之二通过，完整草案交付强制投票的公投，2022 年遭 62% 的选民否决。2023 年的第二份草案也被否决。"
+          },
+          "pros": {
+            "en": [
+              "Highly representative body",
+              "Clear exit: the people ratify or reject"
+            ],
+            "zh": [
+              "机构代表性很高",
+              "出口明确：由人民批准或否决"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Many independents, little coalition discipline",
+              "Long, ambitious draft lost broad support"
+            ],
+            "zh": [
+              "独立人士众多，缺乏联盟纪律",
+              "冗长而雄心勃勃的草案失去广泛支持"
+            ]
+          },
+          "source": {
+            "title": "Chilean Constitutional Convention (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Chilean_Constitutional_Convention"
+          }
+        },
+        {
+          "id": "dao-constitution",
+          "year": 2023,
+          "name": {
+            "en": "On-chain DAO constitution (Arbitrum)",
+            "zh": "链上 DAO 宪章（Arbitrum）"
+          },
+          "where": {
+            "en": "Arbitrum DAO, constitution ratified on-chain in 2023.",
+            "zh": "Arbitrum DAO，2023 年在链上批准宪章。"
+          },
+          "how": {
+            "en": "The constitution's hash is stored on-chain. 'Constitutional' proposals need a higher quorum (5% of votable tokens, versus 3% for ordinary ones) and pass through long delays and timelocks on two chains before executing; a 12-member elected Security Council can act in emergencies with 9 of 12 signatures.",
+            "zh": "宪章哈希值存储在链上。“宪法性”提案需要更高的法定人数（可投票代币的 5%，普通提案为 3%），并须经两条链上的长延迟和时间锁后才执行；由 12 人选举产生的安全委员会在紧急情况下凭 12 人中 9 人签名即可行动。"
+          },
+          "pros": {
+            "en": [
+              "Amendment rules enforced by code",
+              "Long delays let holders exit before changes"
+            ],
+            "zh": [
+              "修宪规则由代码执行",
+              "长延迟让持币人在变更前有时间退出"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Token-weighted: large holders dominate",
+              "Security Council is a powerful trusted group"
+            ],
+            "zh": [
+              "按代币加权，大户主导",
+              "安全委员会是权力很大的受信任小组"
+            ]
+          },
+          "source": {
+            "title": "Arbitrum DAO Constitution",
+            "url": "https://docs.arbitrum.foundation/dao-constitution"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Constitute Project",
+          "author": "Comparative Constitutions Project",
+          "year": 2013,
+          "kind": "database",
+          "url": "https://www.constituteproject.org/",
+          "note": {
+            "en": "Searchable texts of the world's constitutions, tagged by topic, including every country's amendment procedure.",
+            "zh": "可检索的世界各国宪法全文，按主题标注，包括各国的修宪程序。"
+          }
+        },
+        {
+          "title": "Constitutional Amendments: Making, Breaking, and Changing Constitutions",
+          "author": "Richard Albert",
+          "year": 2019,
+          "kind": "book",
+          "url": "https://global.oup.com/academic/product/constitutional-amendments-9780190640484",
+          "note": {
+            "en": "Comparative study of amendment rules worldwide: thresholds, unamendable clauses and 'dismemberment'.",
+            "zh": "比较研究世界各国修宪规则：门槛、不可修改条款以及“宪法肢解”。"
+          }
+        },
+        {
+          "title": "Unconstitutional Constitutional Amendments: The Limits of Amendment Powers",
+          "author": "Yaniv Roznai",
+          "year": 2017,
+          "kind": "book",
+          "url": "https://global.oup.com/academic/product/unconstitutional-constitutional-amendments-9780198768791",
+          "note": {
+            "en": "Traces eternity clauses and basic-structure doctrines across countries and explains why they spread.",
+            "zh": "追溯各国的永久条款和基本结构原则，并解释其扩散原因。"
+          }
+        },
+        {
+          "title": "The Endurance of National Constitutions",
+          "author": "Zachary Elkins, Tom Ginsburg, James Melton",
+          "year": 2009,
+          "kind": "book",
+          "url": "https://doi.org/10.1017/CBO9780511817595",
+          "note": {
+            "en": "Data on all national constitutions since 1789 showing how amendment flexibility affects how long constitutions last.",
+            "zh": "基于 1789 年以来所有国家宪法的数据，说明修宪灵活性如何影响宪法寿命。"
+          }
+        }
+      ],
+      "work_ids": [
+        "cornelius-cardew--scratch-orchestra"
+      ]
+    }
+  ]
+}

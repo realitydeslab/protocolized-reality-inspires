@@ -1,0 +1,3558 @@
+{
+  "sector": "love",
+  "domains": [
+    {
+      "id": "dating",
+      "sector": "love",
+      "name": {
+        "en": "Dating & courtship",
+        "zh": "约会与求偶"
+      },
+      "problem": {
+        "en": "How do two people who might want a life together find each other, test the fit, and signal intent without wasting years or getting hurt?",
+        "zh": "两个可能想共度一生的人，如何找到彼此、试探是否合适、表明心意，又不白白耗费多年或受到伤害？"
+      },
+      "summary": {
+        "en": "For most of history families and matchmakers ran the search and young people had little say. Over the twentieth century the protocol moved from the parlour to the car, the dance hall and the newspaper, then into databases, questionnaires and finally the swipe, which by the late 2010s had become the main way couples in the US met. Each step widened the pool and shifted control from families to individuals and then to platforms whose business model rewards engagement more than matches; the newest experiments (date-me docs, AI matchmakers, 相亲角 parks) try to bring back context, intent or a trusted go-between.",
+        "zh": "在历史的大部分时间里，择偶由家族和媒人主导，年轻人几乎没有发言权。二十世纪，这套协议从客厅搬到汽车、舞厅和报纸上，再进入数据库、问卷，最后变成“左滑右滑”；到 2010 年代末，网上相识已是美国伴侣最主要的相遇方式。每一步都扩大了候选池，把控制权从家族交给个人，又交给平台，而平台的商业模式奖励的是使用时长而不是配对成功。最新的尝试（约会文档、AI 红娘、公园相亲角）都想找回语境、诚意或一个可信的中间人。"
+      },
+      "featured": true,
+      "protocols": [
+        {
+          "id": "matchmaker-arranged",
+          "year": -1000,
+          "year_label": "1st millennium BCE",
+          "name": {
+            "en": "Arranged marriage through a matchmaker (媒妁之言)",
+            "zh": "父母之命，媒妁之言"
+          },
+          "where": {
+            "en": "Zhou-dynasty China onward (\"how does one take a wife? Not without a go-between\", Book of Songs); parallel systems include the Jewish shadchan, Japanese omiai and South Asian biodata.",
+            "zh": "自周代起的中国（《诗经》：“取妻如之何？匪媒不得”）；类似制度还有犹太媒人 shadchan、日本“见合”和南亚的 biodata 婚介。"
+          },
+          "how": {
+            "en": "Parents decide; a go-between carries the proposal, checks status and horoscopes (门当户对, 八字), and negotiates betrothal gifts. The couple may meet briefly or not at all before the wedding.",
+            "zh": "父母拍板，媒人上门提亲，核对门第与生辰八字，谈妥聘礼。新人在婚前可能只见一面，甚至一面不见。"
+          },
+          "pros": {
+            "en": [
+              "Families pool knowledge and vet candidates",
+              "Young people bear almost no search cost",
+              "Marriages come backed by two kin networks"
+            ],
+            "zh": [
+              "两家共享信息、替孩子把关",
+              "年轻人几乎不必自己去找",
+              "婚姻背后有两个家族撑腰"
+            ]
+          },
+          "cons": {
+            "en": [
+              "The couple, especially the bride, has little or no veto",
+              "Optimises family status over the couple's fit",
+              "Paid go-betweens have reason to oversell"
+            ],
+            "zh": [
+              "当事人，尤其是新娘，几乎没有否决权",
+              "优先考虑门第，而非两人是否合得来",
+              "收钱的媒人有夸大其词的动机"
+            ]
+          },
+          "source": {
+            "title": "Traditional Chinese marriage (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Traditional_Chinese_marriage"
+          }
+        },
+        {
+          "id": "personal-ads",
+          "year": 1695,
+          "name": {
+            "en": "Newspaper personal ads",
+            "zh": "报纸征婚广告"
+          },
+          "where": {
+            "en": "London: John Houghton's weekly \"A Collection for Improvement of Husbandry and Trade\" printed a man's ad for a wife on 19 July 1695; later lonely-hearts columns worldwide.",
+            "zh": "伦敦：1695 年 7 月 19 日，John Houghton 的周刊《A Collection for Improvement of Husbandry and Trade》刊登了一则男子征妻广告；此后各国报刊纷纷开设征婚栏。"
+          },
+          "how": {
+            "en": "Anyone pays to print a short anonymous description of themselves and what they seek; replies go through the publisher or a box number, and the parties decide whether to meet.",
+            "zh": "任何人付费刊登一段匿名的自我介绍和择偶要求，回信经报社或信箱转交，双方再决定是否见面。"
+          },
+          "pros": {
+            "en": [
+              "Reaches strangers far beyond one's parish or kin",
+              "Anonymous and self-initiated",
+              "Cheap compared with a matchmaker"
+            ],
+            "zh": [
+              "能接触到亲友圈和本地以外的陌生人",
+              "匿名，由自己主动发起",
+              "比请媒人便宜"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Easy cover for fortune hunters and fraud",
+              "Long carried a stigma of desperation",
+              "Pay-per-word rewards terse self-branding"
+            ],
+            "zh": [
+              "容易被骗财骗婚者利用",
+              "长期被视为走投无路的选择",
+              "按字收费，逼人把自己压缩成广告语"
+            ]
+          },
+          "source": {
+            "title": "John Houghton (apothecary) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/John_Houghton_(apothecary)"
+          }
+        },
+        {
+          "id": "calling",
+          "year": 1870,
+          "year_label": "c. 1870s–1910s",
+          "until": 1925,
+          "name": {
+            "en": "Calling (chaperoned courtship at home)",
+            "zh": "登门拜访式求爱"
+          },
+          "where": {
+            "en": "Middle- and upper-class homes in the United States and Victorian Britain.",
+            "zh": "美国和维多利亚时代英国的中上阶层家庭。"
+          },
+          "how": {
+            "en": "The young woman (or her mother) invites a man to call; he visits her parlour, is served refreshments under the family's eye, and can be turned away as \"not at home\". No money is spent and no one goes out.",
+            "zh": "由女方（或她母亲）邀请男子上门；他在客厅里喝茶聊天，全程在家人眼皮底下，女方也可以用“不在家”把他挡回去。不花钱，也不外出。"
+          },
+          "pros": {
+            "en": [
+              "Woman and family control who gets access",
+              "Costs nothing",
+              "Strong family vetting and safety"
+            ],
+            "zh": [
+              "由女方和家人决定谁能进门",
+              "不花一分钱",
+              "家庭把关，安全性高"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Needs a parlour and leisure, so excludes the working class",
+              "Almost no privacy for the couple",
+              "Slow, with few candidates sampled"
+            ],
+            "zh": [
+              "需要客厅和闲暇，把工人阶级排除在外",
+              "两人几乎没有私人空间",
+              "节奏慢，见到的人很少"
+            ]
+          },
+          "source": {
+            "title": "History of courtship in the United States (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/History_of_courtship_in_the_United_States"
+          }
+        },
+        {
+          "id": "dating",
+          "year": 1915,
+          "year_label": "1910s–1920s",
+          "name": {
+            "en": "\"Dating\": going out",
+            "zh": "“约会”：出门去"
+          },
+          "where": {
+            "en": "Working-class youth in American cities, spreading to the middle class and campuses by the 1920s with the car, dance halls and cinemas.",
+            "zh": "起源于美国城市工人阶级青年，到 1920 年代随汽车、舞厅和电影院普及到中产阶级和大学校园。"
+          },
+          "how": {
+            "en": "The man asks the woman out to a public, commercial place and pays; popularity is measured by how many and how desirable one's dates are (the \"rating and dating\" system).",
+            "zh": "男方约女方去公共的消费场所，由他买单；一个人受不受欢迎，看他或她约会的次数和对象的“档次”（所谓“评级约会”）。"
+          },
+          "pros": {
+            "en": [
+              "Privacy away from parents",
+              "Many more partners can be tried",
+              "Open to people without a parlour"
+            ],
+            "zh": [
+              "摆脱父母的监视",
+              "可以接触更多对象",
+              "没有客厅的人也能参与"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Initiative shifts to the man, who pays",
+              "Turns courtship into consumption",
+              "Paying creates expectations of a return"
+            ],
+            "zh": [
+              "主动权转到买单的男方手里",
+              "求爱变成了消费",
+              "请客的一方容易期待“回报”"
+            ]
+          },
+          "source": {
+            "title": "The Complex History of American Dating (JSTOR Daily)",
+            "url": "https://daily.jstor.org/the-complex-history-of-american-dating"
+          }
+        },
+        {
+          "id": "going-steady",
+          "year": 1945,
+          "year_label": "1940s–1950s",
+          "name": {
+            "en": "Going steady",
+            "zh": "“固定交往”"
+          },
+          "where": {
+            "en": "American high schools and colleges after the Second World War; by 1950 it was \"the in thing\".",
+            "zh": "二战后美国的中学和大学；到 1950 年已成为潮流。"
+          },
+          "how": {
+            "en": "A couple agrees to date only each other, often marked with a token such as a class ring or a letter jacket, until they break up or get engaged.",
+            "zh": "两人约定只和对方约会，常以班级戒指、校队夹克之类的信物为证，直到分手或订婚。"
+          },
+          "pros": {
+            "en": [
+              "Security and a guaranteed partner for events",
+              "Clear public signal of commitment",
+              "Less competitive than mass dating"
+            ],
+            "zh": [
+              "有安全感，活动时总有伴",
+              "对外清楚宣示关系",
+              "不必再卷入约会竞赛"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Locks in early with little exploration",
+              "Pushed toward very early marriage",
+              "Breakups were public and costly"
+            ],
+            "zh": [
+              "过早锁定，缺少探索",
+              "助长了极早婚",
+              "分手是公开事件，代价不小"
+            ]
+          },
+          "source": {
+            "title": "The Complex History of American Dating (JSTOR Daily)",
+            "url": "https://daily.jstor.org/the-complex-history-of-american-dating"
+          }
+        },
+        {
+          "id": "operation-match",
+          "year": 1965,
+          "name": {
+            "en": "Computer dating (Operation Match)",
+            "zh": "电脑配对（Operation Match）"
+          },
+          "where": {
+            "en": "Started by Harvard undergraduates Jeff Tarr and Vaughan Morrill in 1965; ran on a rented mainframe and spread across US campuses.",
+            "zh": "1965 年由哈佛本科生 Jeff Tarr 和 Vaughan Morrill 发起，租用大型机运行，随后风靡美国各大学。"
+          },
+          "how": {
+            "en": "You mail a $3 questionnaire about yourself and your ideal date; answers are punched onto cards, a computer pairs compatible people, and weeks later you receive a list of names and phone numbers.",
+            "zh": "寄出一份 3 美元的问卷，写下自己和理想对象的情况；答案被打到穿孔卡上，由计算机配出合适的人，几周后你会收到一份姓名和电话名单。"
+          },
+          "pros": {
+            "en": [
+              "Crosses campus and social boundaries at scale",
+              "Made \"matching by data\" respectable",
+              "Cheap and low-stakes to try"
+            ],
+            "zh": [
+              "大规模跨越校园和社交圈",
+              "让“用数据配对”变得体面",
+              "便宜，尝试门槛低"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Crude questions, self-reported answers",
+              "Weeks of latency per round",
+              "Mostly white college students"
+            ],
+            "zh": [
+              "问题粗糙，全靠自报",
+              "一轮要等好几周",
+              "用户主要是白人大学生"
+            ]
+          },
+          "source": {
+            "title": "Operation Match (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Operation_Match"
+          }
+        },
+        {
+          "id": "match-com",
+          "year": 1995,
+          "name": {
+            "en": "Online profile database (Match.com)",
+            "zh": "网上资料库（Match.com）"
+          },
+          "where": {
+            "en": "Match.com, launched in 1995 by Gary Kremen in San Francisco.",
+            "zh": "Match.com，1995 年由 Gary Kremen 在旧金山推出。"
+          },
+          "how": {
+            "en": "Members post a profile with photos and stated preferences; anyone can search and filter the database, and paying subscribers can message whom they like.",
+            "zh": "会员上传带照片和择偶条件的资料，所有人都能搜索、筛选，付费会员可以给看中的人发消息。"
+          },
+          "pros": {
+            "en": [
+              "Vast pool, searchable any time",
+              "Filters on stated wants",
+              "Private initiative, no go-between"
+            ],
+            "zh": [
+              "候选池巨大，随时可搜",
+              "能按条件筛选",
+              "自己主动，不需要中间人"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Checkbox filters (height, income) exclude people unseen",
+              "Paywall to talk",
+              "Popular profiles drown in messages"
+            ],
+            "zh": [
+              "身高、收入之类的勾选框把很多人直接筛掉",
+              "要付费才能聊天",
+              "受欢迎的人被消息淹没"
+            ]
+          },
+          "source": {
+            "title": "Match.com (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Match.com"
+          }
+        },
+        {
+          "id": "speed-dating",
+          "year": 1998,
+          "name": {
+            "en": "Speed dating",
+            "zh": "快速约会"
+          },
+          "where": {
+            "en": "Devised by Rabbi Yaacov Deyo for Jewish singles in Beverly Hills, 1998.",
+            "zh": "1998 年由拉比 Yaacov Deyo 为比佛利山庄的犹太单身人士设计。"
+          },
+          "how": {
+            "en": "Equal numbers of men and women rotate through short timed one-on-one conversations (originally seven of ten minutes); each privately ticks yes or no, and contact details are released only on mutual yes.",
+            "zh": "男女人数相等，轮流进行限时一对一交谈（最初是七轮、每轮十分钟）；每人私下勾选“是”或“否”，只有双方都选“是”才交换联系方式。"
+          },
+          "pros": {
+            "en": [
+              "Face-to-face chemistry, many people in one evening",
+              "Mutual opt-in spares rejection",
+              "Organisers can curate the pool"
+            ],
+            "zh": [
+              "当面感受化学反应，一晚见很多人",
+              "双向选择，免去当面被拒的尴尬",
+              "主办方可以筛选参加者"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Minutes reward snap judgements on looks and charm",
+              "Small, local pools",
+              "Shy people lose"
+            ],
+            "zh": [
+              "几分钟只够凭外貌和口才下判断",
+              "人数少、范围小",
+              "内向的人吃亏"
+            ]
+          },
+          "source": {
+            "title": "Speed dating (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Speed_dating"
+          }
+        },
+        {
+          "id": "compatibility-algorithms",
+          "year": 2000,
+          "name": {
+            "en": "Questionnaire matching algorithms (eHarmony, OkCupid)",
+            "zh": "问卷算法配对（eHarmony、OkCupid）"
+          },
+          "where": {
+            "en": "eHarmony (2000) used a long psychological questionnaire on \"29 dimensions\"; OkCupid (2004) let users write and weight thousands of questions.",
+            "zh": "eHarmony（2000）用一份涵盖“29 个维度”的长篇心理问卷；OkCupid（2004）让用户自己出题、给问题打权重，题库多达数千道。"
+          },
+          "how": {
+            "en": "Users answer questions, state which answers they accept from a partner and how much it matters; the site computes a match score and shows (eHarmony) or ranks (OkCupid) candidates.",
+            "zh": "用户回答问题，并说明能接受对方怎样回答、这道题有多重要；网站据此算出匹配度，直接推送（eHarmony）或排序展示（OkCupid）。"
+          },
+          "pros": {
+            "en": [
+              "Surfaces values and dealbreakers before the first date",
+              "Balances search with exploration",
+              "Match scores are legible"
+            ],
+            "zh": [
+              "初次见面前就能看到价值观和底线",
+              "在“搜索”和“探索”之间取得平衡",
+              "匹配度一目了然"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Little evidence the scores predict lasting love",
+              "Proprietary black box (eHarmony)",
+              "eHarmony long excluded same-sex users"
+            ],
+            "zh": [
+              "几乎没有证据表明分数能预测长久的感情",
+              "算法是黑箱（eHarmony）",
+              "eHarmony 长期不接受同性用户"
+            ]
+          },
+          "source": {
+            "title": "OkCupid (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/OkCupid"
+          }
+        },
+        {
+          "id": "marriage-market-park",
+          "year": 2004,
+          "year_label": "c. 2004",
+          "name": {
+            "en": "Parents' marriage market (相亲角)",
+            "zh": "公园相亲角"
+          },
+          "where": {
+            "en": "People's Park, Shanghai, every weekend since about 2004; similar corners in Beijing, Chongqing and other Chinese cities.",
+            "zh": "上海人民公园，约自 2004 年起每逢周末举行；北京、重庆等地也有类似的相亲角。"
+          },
+          "how": {
+            "en": "Parents, not the singles, hang paper sheets listing a child's age, zodiac, height, education, job, income and hukou on strings and umbrellas; other parents browse, negotiate, and arrange a 相亲 blind date for the children.",
+            "zh": "来的是父母而不是当事人：他们把写有子女年龄、属相、身高、学历、工作、收入和户口的纸贴在绳子或雨伞上，其他家长逐一浏览、攀谈，再安排孩子们“相亲”。"
+          },
+          "pros": {
+            "en": [
+              "Parents do the search for busy children",
+              "Hard facts upfront, few illusions",
+              "Free, public and face-to-face"
+            ],
+            "zh": [
+              "替忙碌的子女跑腿找人",
+              "硬条件摆在明面上，少些幻想",
+              "免费、公开、面对面"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Reduces people to a spec sheet",
+              "Hukou, income and age filters harden inequality",
+              "Children often never asked for it"
+            ],
+            "zh": [
+              "把人简化为一张参数表",
+              "户口、收入、年龄筛选加剧不平等",
+              "子女往往并不情愿"
+            ]
+          },
+          "source": {
+            "title": "Shanghai Marriage Market (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Shanghai_Marriage_Market"
+          }
+        },
+        {
+          "id": "tv-dating-show",
+          "year": 2010,
+          "name": {
+            "en": "Televised matchmaking (非诚勿扰)",
+            "zh": "电视相亲节目（《非诚勿扰》）"
+          },
+          "where": {
+            "en": "\"If You Are the One\" (非诚勿扰), Jiangsu Satellite TV, from January 2010; one of many formats in a genre that began with The Dating Game (1965).",
+            "zh": "江苏卫视《非诚勿扰》，2010 年 1 月开播；这类节目的源头可追溯到美国的《The Dating Game》（1965）。"
+          },
+          "how": {
+            "en": "A man faces 24 single women behind lit podiums; over rounds of video and questions women switch their light off to reject him, and if any lights stay on he may choose one, or leave with none.",
+            "zh": "一位男嘉宾面对 24 位亮着灯的女嘉宾；经过几轮短片和问答，女嘉宾可以灭灯表示拒绝；若最后还有灯亮着，他可以从中选一位，也可以谁都不牵手离开。"
+          },
+          "pros": {
+            "en": [
+              "Women hold a visible veto",
+              "Public debate about what people want in marriage",
+              "Entertaining, so it reaches millions"
+            ],
+            "zh": [
+              "女嘉宾握有看得见的否决权",
+              "引发全社会讨论婚恋观",
+              "好看，触达上亿观众"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Optimised for drama and ratings, not matches",
+              "Public humiliation for the rejected",
+              "Materialism controversies drew state regulation in 2010"
+            ],
+            "zh": [
+              "为收视率和冲突设计，不为配对",
+              "被拒者当众难堪",
+              "2010 年“拜金”争议引来广电总局整顿"
+            ]
+          },
+          "source": {
+            "title": "If You Are the One (game show) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/If_You_Are_the_One_(game_show)"
+          }
+        },
+        {
+          "id": "swipe",
+          "year": 2012,
+          "name": {
+            "en": "The swipe (Tinder)",
+            "zh": "左滑右滑（Tinder）"
+          },
+          "where": {
+            "en": "Tinder, launched in 2012 at Hatch Labs in Los Angeles; copied by most dating apps worldwide.",
+            "zh": "Tinder，2012 年在洛杉矶的 Hatch Labs 推出，随后被全球多数约会应用照搬。"
+          },
+          "how": {
+            "en": "You see one nearby profile at a time, mostly photos, and swipe right (like) or left (pass); only mutual right swipes open a chat. Ranking and paid boosts decide who sees whom.",
+            "zh": "一次只看一个附近的人，主要看照片，右滑表示喜欢、左滑跳过；只有双方都右滑才能聊天。谁被谁看到，由排序算法和付费加速决定。"
+          },
+          "pros": {
+            "en": [
+              "Mutual opt-in removes unwanted messages",
+              "Huge liquidity, zero effort per decision",
+              "Lowered the stigma of meeting online"
+            ],
+            "zh": [
+              "双向选择，免受骚扰消息",
+              "流动性极高，每次决定几乎零成本",
+              "让网上认识不再丢人"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Judging on photos amplifies looks bias",
+              "Endless choice breeds ghosting and burnout",
+              "App earns more from searching than from matching (Segan's \"protocol monopoly\")"
+            ],
+            "zh": [
+              "只看照片，放大颜值偏见",
+              "选择无穷，导致“玩消失”和倦怠",
+              "应用靠用户一直找而不是找到来赚钱（Segan 所说的“协议垄断”）"
+            ]
+          },
+          "source": {
+            "title": "Tinder (app) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Tinder_(app)"
+          }
+        },
+        {
+          "id": "women-first",
+          "year": 2014,
+          "name": {
+            "en": "Women message first (Bumble)",
+            "zh": "女性先开口（Bumble）"
+          },
+          "where": {
+            "en": "Bumble, founded in 2014 by Whitney Wolfe Herd in Austin, Texas.",
+            "zh": "Bumble，2014 年由 Whitney Wolfe Herd 在美国奥斯汀创立。"
+          },
+          "how": {
+            "en": "Swipe matching as on Tinder, but in a man-woman match only the woman can send the first message, and the match expires if no one acts within 24 hours.",
+            "zh": "像 Tinder 一样滑动配对，但在男女配对中只有女方能发第一条消息，24 小时内没人行动，配对就会失效。"
+          },
+          "pros": {
+            "en": [
+              "Cuts unsolicited and abusive openers to women",
+              "Deadline forces action over hoarding",
+              "Simple rule, easy to explain"
+            ],
+            "zh": [
+              "减少女性收到的骚扰开场白",
+              "设定期限，逼人行动而非囤积配对",
+              "规则简单，一句话说清"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Shifts the burden of starting every chat onto women",
+              "Assumes heterosexual roles",
+              "Still a swipe market underneath"
+            ],
+            "zh": [
+              "把每次开场的负担都压给女性",
+              "预设了异性恋角色",
+              "底层仍是滑动市场"
+            ]
+          },
+          "source": {
+            "title": "Bumble (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Bumble"
+          }
+        },
+        {
+          "id": "prompts",
+          "year": 2016,
+          "name": {
+            "en": "Prompts and targeted likes (Hinge)",
+            "zh": "问答卡片与定点点赞（Hinge）"
+          },
+          "where": {
+            "en": "Hinge, relaunched in 2016 without swiping and marketed as \"designed to be deleted\"; owned by Match Group since 2019.",
+            "zh": "Hinge，2016 年改版去掉滑动，主打“为被删除而设计”；2019 年起归 Match Group 所有。"
+          },
+          "how": {
+            "en": "Profiles combine photos with answers to set prompts; to show interest you like or comment on one specific photo or answer, which gives the other person a conversation opener.",
+            "zh": "资料由照片和若干固定问题的回答组成；想表达好感，就要对某一张照片或某个回答点赞或评论，让对方有话可接。"
+          },
+          "pros": {
+            "en": [
+              "Forces a specific reason to like someone",
+              "Better openers than \"hey\"",
+              "Signals intent toward relationships"
+            ],
+            "zh": [
+              "喜欢一个人得说出具体理由",
+              "开场白比一句“嗨”强",
+              "表明奔着认真恋爱去"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Prompts become a new genre of performance",
+              "Same owner as Tinder, same engagement incentives",
+              "Paid tiers ration visibility"
+            ],
+            "zh": [
+              "问答变成新的表演套路",
+              "和 Tinder 同属一家公司，激励机制相同",
+              "付费档位决定曝光多少"
+            ]
+          },
+          "source": {
+            "title": "Hinge (app) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Hinge_(app)"
+          }
+        },
+        {
+          "id": "date-me-docs",
+          "year": 2022,
+          "year_label": "2020s",
+          "name": {
+            "en": "Date-me docs",
+            "zh": "“约我”文档（date-me doc）"
+          },
+          "where": {
+            "en": "Tech and rationalist circles in the US, reported as a trend from 2022; collected in public directories. South Asian users compare them to marriage biodata.",
+            "zh": "美国科技圈和理性主义社群，2022 年起被媒体报道为潮流，并有公开目录收录；南亚用户觉得它很像传统的婚恋 biodata。"
+          },
+          "how": {
+            "en": "You publish a long, earnest document (often a Google Doc) about who you are and what you want, share it through your networks, and invite people to apply via a form or email.",
+            "zh": "写一份长而真诚的文档（常用 Google Docs），讲清自己是谁、想要什么，通过社交网络转发，再请感兴趣的人通过表单或邮件“投递”。"
+          },
+          "pros": {
+            "en": [
+              "Depth and intent upfront, no swipe",
+              "Spreads through friends, restoring social vouching",
+              "Owned by the author, not a platform"
+            ],
+            "zh": [
+              "一开始就有深度和诚意，不靠滑动",
+              "靠朋友转发，找回熟人背书",
+              "内容归作者所有，不归平台"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Works best for articulate, networked people",
+              "Reads like a job application",
+              "No safety tools or moderation"
+            ],
+            "zh": [
+              "适合会写、人脉广的人",
+              "读起来像求职简历",
+              "没有安全机制和审核"
+            ]
+          },
+          "source": {
+            "title": "Date me doc (Dictionary.com)",
+            "url": "https://www.dictionary.com/culture/pop-culture/date-me-doc"
+          }
+        },
+        {
+          "id": "ai-matchmaker",
+          "year": 2025,
+          "year_label": "2024–26",
+          "name": {
+            "en": "AI matchmakers and wingmen",
+            "zh": "AI 红娘与 AI 僚机"
+          },
+          "where": {
+            "en": "Tinder's \"Chemistry\" (tested from late 2025), Hinge's AI prompt feedback, Three Day Rule's \"Tai\", Sitch, Bumble's planned AI matchmaker and Indian start-up Knot.",
+            "zh": "Tinder 的“Chemistry”（2025 年底开始测试）、Hinge 的 AI 资料建议、Three Day Rule 的“Tai”、Sitch、Bumble 计划中的 AI 红娘，以及印度初创公司 Knot。"
+          },
+          "how": {
+            "en": "Instead of browsing, you talk to a chatbot (and may let it read your camera roll); the model proposes a few curated matches, coaches your profile or drafts messages.",
+            "zh": "不再自己刷，而是和聊天机器人对话（有时还要授权它读取相册）；模型推荐少量精选对象，替你改资料、拟消息。"
+          },
+          "pros": {
+            "en": [
+              "Fewer, better-explained matches, less swipe fatigue",
+              "Restores a go-between who asks questions",
+              "Helps people who struggle to write profiles"
+            ],
+            "zh": [
+              "推荐更少、理由更清楚，减轻刷卡疲劳",
+              "重新出现一个会提问的“媒人”",
+              "帮不擅长写资料的人一把"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Hands intimate data to the platform",
+              "Platform still controls the matching incentive",
+              "AI-written messages erode trust in who is talking"
+            ],
+            "zh": [
+              "把最私密的数据交给平台",
+              "配对激励仍由平台掌控",
+              "AI 代写消息，让人不知道对面是谁在说话"
+            ]
+          },
+          "source": {
+            "title": "Tinder to use AI to get to know users, tap into their Camera Roll photos (TechCrunch, 2025)",
+            "url": "https://techcrunch.com/2025/11/05/tinder-to-use-ai-to-get-to-know-users-tap-into-their-camera-roll-photos/"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Dangerous Dating Protocols",
+          "author": "Shreeda Segan",
+          "year": 2024,
+          "kind": "essay",
+          "url": "https://web.archive.org/web/20241006042951/https://summerofprotocols.com/wp-content/uploads/2024/04/Dangerous-Dating-Protocols-Shreeda-Segan.pdf",
+          "note": {
+            "en": "Treats dating as an exploration-exploitation problem and argues swipe apps form a dysfunctional \"protocol monopoly\" that wins on liquidity while failing users.",
+            "zh": "把约会看作“探索与利用”的权衡问题，认为滑动式应用形成了失灵的“协议垄断”：靠流动性取胜，却辜负了用户。"
+          }
+        },
+        {
+          "title": "Labor of Love: The Invention of Dating",
+          "author": "Moira Weigel",
+          "year": 2016,
+          "kind": "book",
+          "url": "https://archive.org/details/laborofloveinven0000weig",
+          "note": {
+            "en": "The best cultural history of dating as a market, from 1900s shopgirls to Tinder, showing how each protocol tracked changes in work and the economy.",
+            "zh": "关于约会如何成为一种市场的最佳文化史，从二十世纪初的女店员写到 Tinder，揭示每种协议如何随劳动与经济变化。"
+          }
+        },
+        {
+          "title": "From Front Porch to Back Seat: Courtship in Twentieth-Century America",
+          "author": "Beth L. Bailey",
+          "year": 1988,
+          "kind": "book",
+          "url": "https://archive.org/details/fromfrontporchto00bail",
+          "note": {
+            "en": "Classic account of the shift from calling to dating to going steady, and of how money and the car moved power in courtship.",
+            "zh": "经典著作，讲述从登门拜访到约会再到固定交往的转变，以及金钱和汽车如何改变了求爱中的权力关系。"
+          }
+        },
+        {
+          "title": "Disintermediating your friends: How online dating in the United States displaces other ways of meeting",
+          "author": "Michael J. Rosenfeld, Reuben J. Thomas, Sonia Hausen",
+          "year": 2019,
+          "kind": "paper",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6731751/",
+          "note": {
+            "en": "Survey data showing online meeting became the top way US heterosexual couples met (39% in 2017), displacing friends and family as go-betweens.",
+            "zh": "调查数据显示，网上相识已成为美国异性伴侣最主要的相遇方式（2017 年占 39%），取代了亲友这一传统中间人。"
+          }
+        },
+        {
+          "title": "How Couples Meet and Stay Together (HCMST) survey",
+          "author": "Michael J. Rosenfeld et al.",
+          "year": 2017,
+          "kind": "database",
+          "url": "https://data.stanford.edu/hcmst",
+          "note": {
+            "en": "The longitudinal dataset behind most claims about how couples meet, with waves from 2009 to 2022 open for analysis.",
+            "zh": "关于“伴侣如何相识”的大多数结论都基于这套追踪数据，2009 至 2022 年各轮数据公开可用。"
+          }
+        },
+        {
+          "title": "Modern Romance",
+          "author": "Aziz Ansari, Eric Klinenberg",
+          "year": 2015,
+          "kind": "book",
+          "url": "https://archive.org/details/modernromance0000ansa_v6y6",
+          "note": {
+            "en": "A sociologist and a comedian compare dating protocols across New York, Tokyo, Buenos Aires, Doha and Paris, from arranged marriage to texting.",
+            "zh": "社会学家与喜剧演员合著，比较纽约、东京、布宜诺斯艾利斯、多哈和巴黎的约会方式，从包办婚姻谈到发短信。"
+          }
+        }
+      ],
+      "work_ids": [
+        "shreeda-segan--dangerous-dating-protocols"
+      ]
+    },
+    {
+      "id": "marriage",
+      "sector": "love",
+      "name": {
+        "en": "Marriage",
+        "zh": "婚姻"
+      },
+      "problem": {
+        "en": "How does a community decide that two people are now a household, with rights over property, children and each other, and make that status recognised by everyone else?",
+        "zh": "一个社会如何认定两个人从此结为一家，对财产、子女和彼此享有权利，并让所有人都承认这一身份？"
+      },
+      "summary": {
+        "en": "Marriage began as a contract between families sealed by payments, then religions took over the ceremony and added public checks like banns and witnesses. From the 1790s states made marriage a civil registration, and in the twentieth century law shifted from family alliance to the free choice of two individuals, opening marriage to same-sex couples from 2001.",
+        "zh": "婚姻最初是两个家族之间的契约，以财礼为凭；后来宗教接管仪式，并加上公告、证人等公开核查。1790 年代起国家把婚姻变成民事登记，二十世纪的法律又把重心从家族联盟转向两个人的自由选择，2001 年起婚姻开始向同性伴侣开放。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "bride-wealth",
+          "year": -1754,
+          "year_label": "c. 1754 BCE",
+          "name": {
+            "en": "Bride price and dowry contract",
+            "zh": "聘财与嫁妆契约"
+          },
+          "where": {
+            "en": "Codified in Hammurabi's laws in Babylon; bride price and dowry remain common across Africa, Asia and the Middle East.",
+            "zh": "见于巴比伦的《汉谟拉比法典》；聘礼和嫁妆至今在非洲、亚洲和中东普遍存在。"
+          },
+          "how": {
+            "en": "The groom's family pays a bride price to the bride's family, which sends a dowry with her; the law specifies who keeps what if the marriage ends or a spouse dies.",
+            "zh": "男方家向女方家支付聘财，女方家则陪送嫁妆；法律规定婚姻破裂或一方死亡时各项财物如何归属。"
+          },
+          "pros": {
+            "en": [
+              "Makes commitment costly and public",
+              "Dowry gives the wife some property",
+              "Clear rules for unwinding"
+            ],
+            "zh": [
+              "让承诺有代价、有见证",
+              "嫁妆让妻子拥有一些财产",
+              "解除婚姻时规则清楚"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Treats the bride as a transfer between families",
+              "Price inflation delays or blocks poor men's marriages",
+              "Dowry disputes can turn violent"
+            ],
+            "zh": [
+              "把新娘当成两家之间的“交割”",
+              "彩礼水涨船高，穷人娶不起",
+              "嫁妆纠纷可能酿成暴力"
+            ]
+          },
+          "source": {
+            "title": "Bride price (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Bride_price"
+          }
+        },
+        {
+          "id": "six-rites",
+          "year": -300,
+          "year_label": "Zhou to Han dynasties",
+          "name": {
+            "en": "Three Letters and Six Rites (三书六礼)",
+            "zh": "三书六礼"
+          },
+          "where": {
+            "en": "China, set out in the ritual classics (Yili, Liji) and followed for two millennia.",
+            "zh": "中国，载于《仪礼》《礼记》等礼书，沿用两千年。"
+          },
+          "how": {
+            "en": "Six steps in order: proposal, exchange of names and birth dates, divination, betrothal gifts, setting the date, and fetching the bride, each backed by a written letter; skipping steps made the union improper.",
+            "zh": "依次完成纳采、问名、纳吉、纳征、请期、亲迎六道程序，并有聘书、礼书、迎亲书三书为凭；缺了步骤，婚姻就名不正言不顺。"
+          },
+          "pros": {
+            "en": [
+              "Paper trail and witnesses at every stage",
+              "Gives both families exit points before the wedding",
+              "Shared script everyone understood"
+            ],
+            "zh": [
+              "每一步都有文书和见证",
+              "婚前双方家族都有退出的节点",
+              "人人都懂的共同流程"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Expensive and slow",
+              "Decided by parents, not the couple",
+              "Divination could veto good matches"
+            ],
+            "zh": [
+              "耗钱又耗时",
+              "由父母而不是当事人决定",
+              "占卜结果可能否决一门好亲事"
+            ]
+          },
+          "source": {
+            "title": "Traditional Chinese marriage (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Traditional_Chinese_marriage"
+          }
+        },
+        {
+          "id": "nikah",
+          "year": 622,
+          "year_label": "7th c.",
+          "name": {
+            "en": "Nikah: marriage as a contract with mahr",
+            "zh": "尼卡哈：附带聘金（mahr）的婚约"
+          },
+          "where": {
+            "en": "Islamic law, from the time of the Prophet; practised by Muslims worldwide.",
+            "zh": "伊斯兰教法，始于先知时代，全世界穆斯林沿用至今。"
+          },
+          "how": {
+            "en": "An offer and acceptance before two witnesses, usually with the bride's guardian; the groom owes the bride a mahr that is legally hers, and the written contract may add conditions.",
+            "zh": "在两名证人面前一方提出、一方接受，通常需有新娘监护人参与；新郎须给新娘一笔 mahr，归她个人所有，书面婚约还可以附加条件。"
+          },
+          "pros": {
+            "en": [
+              "Mahr gives the wife her own asset",
+              "Custom terms can be negotiated into the contract",
+              "Simple, portable, no clergy required"
+            ],
+            "zh": [
+              "mahr 让妻子拥有自己的财产",
+              "可以把特别条款写进婚约",
+              "程序简单，不需要神职人员"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Guardian consent can override the bride in practice",
+              "Allows polygyny for men only",
+              "Unregistered nikahs leave women without state protection"
+            ],
+            "zh": [
+              "实践中监护人可能压过新娘本人的意愿",
+              "只允许男性多妻",
+              "不去官方登记的婚约让女性得不到国家保护"
+            ]
+          },
+          "source": {
+            "title": "Marriage in Islam (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Marriage_in_Islam"
+          }
+        },
+        {
+          "id": "banns",
+          "year": 1215,
+          "name": {
+            "en": "Church banns and witnessed wedding",
+            "zh": "教堂结婚公告与见证婚礼"
+          },
+          "where": {
+            "en": "Made mandatory by the Fourth Lateran Council (1215); the Council of Trent (1563) required a priest and two witnesses.",
+            "zh": "1215 年第四次拉特兰公会议定为强制；1563 年特伦托公会议又要求须有神父和两名证人在场。"
+          },
+          "how": {
+            "en": "The intended marriage is announced in church on several Sundays so anyone can object (prior marriage, close kinship); then the couple consent before a priest and witnesses.",
+            "zh": "婚事在教堂连续几个主日公告，任何人都可以提出异议（如已婚、近亲）；之后新人在神父和证人面前表示同意。"
+          },
+          "pros": {
+            "en": [
+              "Crowd-sourced check against bigamy and incest",
+              "Consent of the couple is central",
+              "Public record in parish registers"
+            ],
+            "zh": [
+              "借众人之眼防止重婚和近亲结婚",
+              "以新人本人的同意为核心",
+              "教区登记簿留下公开记录"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Church controls who may marry",
+              "Excluded other faiths and divorcees",
+              "Weeks of delay, little privacy"
+            ],
+            "zh": [
+              "教会决定谁能结婚",
+              "把异教徒和离过婚的人挡在外面",
+              "要等好几周，毫无隐私"
+            ]
+          },
+          "source": {
+            "title": "Banns of marriage (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Banns_of_marriage"
+          }
+        },
+        {
+          "id": "civil-marriage",
+          "year": 1792,
+          "name": {
+            "en": "Civil marriage registration",
+            "zh": "民事婚姻登记"
+          },
+          "where": {
+            "en": "Revolutionary France, 1792; later spread through the Napoleonic Code and most modern states.",
+            "zh": "1792 年的大革命时期法国，后经《拿破仑法典》推广到多数现代国家。"
+          },
+          "how": {
+            "en": "A state registrar, not a priest, checks eligibility, takes the couple's consent before witnesses and records the marriage; any religious ceremony is optional and has no legal effect.",
+            "zh": "由国家登记官而非神父审核资格，在证人面前确认双方意愿并登记；宗教仪式可有可无，没有法律效力。"
+          },
+          "pros": {
+            "en": [
+              "Open to all faiths and none",
+              "One uniform legal status",
+              "Reliable state records"
+            ],
+            "zh": [
+              "无论信什么教或不信教都能结婚",
+              "法律身份统一",
+              "国家记录可靠"
+            ]
+          },
+          "cons": {
+            "en": [
+              "State defines who may marry",
+              "Bureaucratic, impersonal",
+              "Religious and civil status can diverge"
+            ],
+            "zh": [
+              "由国家定义谁能结婚",
+              "程序官僚、缺少人情味",
+              "宗教身份和法律身份可能不一致"
+            ]
+          },
+          "source": {
+            "title": "Civil marriage (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Civil_marriage"
+          }
+        },
+        {
+          "id": "prc-marriage-law",
+          "year": 1950,
+          "name": {
+            "en": "Free-choice marriage and registration (1950 Marriage Law)",
+            "zh": "婚姻自由与登记（1950 年《婚姻法》）"
+          },
+          "where": {
+            "en": "People's Republic of China, the first major law of the new state (May 1950).",
+            "zh": "中华人民共和国，新政权颁布的第一部重要法律（1950 年 5 月）。"
+          },
+          "how": {
+            "en": "Abolished arranged and mercenary marriage, concubinage and child betrothal; both parties must consent freely and register in person at a government office to receive a marriage certificate.",
+            "zh": "废除包办、买卖婚姻、纳妾和童养媳；结婚须男女双方完全自愿，并亲自到政府机关登记，领取结婚证。"
+          },
+          "pros": {
+            "en": [
+              "Legal veto for young people, especially women",
+              "Ended concubinage in law",
+              "Simple universal procedure"
+            ],
+            "zh": [
+              "年轻人，尤其是女性，有了法律上的否决权",
+              "从法律上终结纳妾",
+              "程序简单、人人适用"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Work units and officials could still pressure choices",
+              "Campaign brought a wave of contested divorces",
+              "Bride price persisted in practice"
+            ],
+            "zh": [
+              "单位和干部仍可能干预",
+              "推行过程中引发大量有争议的离婚",
+              "彩礼在现实中依然存在"
+            ]
+          },
+          "source": {
+            "title": "New Marriage Law (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/New_Marriage_Law"
+          }
+        },
+        {
+          "id": "covenant-marriage",
+          "year": 1997,
+          "name": {
+            "en": "Covenant marriage (opt-in stricter contract)",
+            "zh": "契约婚姻（自愿选择的“加强版”婚约）"
+          },
+          "where": {
+            "en": "Louisiana, 1997; later Arizona and Arkansas.",
+            "zh": "美国路易斯安那州，1997 年；后来亚利桑那州和阿肯色州跟进。"
+          },
+          "how": {
+            "en": "Couples may choose a stricter form of marriage: premarital counselling is required, and divorce is allowed only for listed faults or after a long separation.",
+            "zh": "新人可选择一种更严格的婚姻：婚前必须接受辅导，离婚只限于法定过错或长期分居之后。"
+          },
+          "pros": {
+            "en": [
+              "Lets couples pre-commit credibly",
+              "Counselling surfaces problems early",
+              "Choice between two contracts"
+            ],
+            "zh": [
+              "让双方作出可信的事先承诺",
+              "婚前辅导能及早暴露问题",
+              "可以在两种契约中选择"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Very low uptake (around 1–2%)",
+              "Harder exit can trap abused spouses",
+              "Courts struggle when couples move states"
+            ],
+            "zh": [
+              "选择的人极少（约 1% 到 2%）",
+              "退出更难，可能困住受虐一方",
+              "夫妻搬到别州后法院难以处理"
+            ]
+          },
+          "source": {
+            "title": "Covenant marriage (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Covenant_marriage"
+          }
+        },
+        {
+          "id": "same-sex-marriage",
+          "year": 2001,
+          "name": {
+            "en": "Gender-neutral civil marriage",
+            "zh": "不分性别的民事婚姻"
+          },
+          "where": {
+            "en": "The Netherlands, 1 April 2001; now legal in about 40 countries, including Taiwan (2019) as the first in Asia.",
+            "zh": "荷兰，2001 年 4 月 1 日；目前约 40 个国家和地区合法，台湾（2019）是亚洲第一个。"
+          },
+          "how": {
+            "en": "The same civil marriage procedure and rights apply to any two adults regardless of sex.",
+            "zh": "任何两个成年人，不论性别，都适用同样的民事结婚程序和权利。"
+          },
+          "pros": {
+            "en": [
+              "Equal rights over property, children and inheritance",
+              "One status instead of second-tier partnerships",
+              "Recognised across borders by more states"
+            ],
+            "zh": [
+              "在财产、子女和继承上权利平等",
+              "一种身份，而不是“次一等”的伴侣关系",
+              "越来越多国家跨境承认"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Recognition still stops at many borders",
+              "Religious exemptions keep conflicts alive",
+              "Can be reversed where courts or votes shift"
+            ],
+            "zh": [
+              "在许多国家依然不被承认",
+              "宗教豁免条款让争议持续",
+              "法院或民意变化时可能被推翻"
+            ]
+          },
+          "source": {
+            "title": "Same-sex marriage in the Netherlands (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Same-sex_marriage_in_the_Netherlands"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Marriage, a History: How Love Conquered Marriage",
+          "author": "Stephanie Coontz",
+          "year": 2005,
+          "kind": "book",
+          "url": "https://archive.org/details/marriagehistoryf2005coon",
+          "note": {
+            "en": "Global history of marriage as political and economic alliance, and how the \"love match\" since the 1700s changed its rules.",
+            "zh": "一部全球婚姻史：婚姻曾是政治和经济联盟，十八世纪以来“因爱而婚”的观念如何改写了规则。"
+          }
+        },
+        {
+          "title": "The Development of the Family and Marriage in Europe",
+          "author": "Jack Goody",
+          "year": 1983,
+          "kind": "book",
+          "url": "https://archive.org/details/developmentoffam00good",
+          "note": {
+            "en": "Shows how church rules on kinship, consent and inheritance reshaped European marriage, contrasting it with Asian and African systems.",
+            "zh": "说明教会关于亲属、同意和继承的规定如何重塑欧洲婚姻，并与亚洲、非洲的制度对照。"
+          }
+        },
+        {
+          "title": "Public Vows: A History of Marriage and the Nation",
+          "author": "Nancy F. Cott",
+          "year": 2000,
+          "kind": "book",
+          "url": "https://archive.org/details/publicvows00nanc",
+          "note": {
+            "en": "How a state used marriage law to define citizenship, race and gender, a case study in marriage as public infrastructure.",
+            "zh": "以美国为例，说明国家如何用婚姻法界定公民身份、种族与性别：婚姻作为公共基础设施。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "divorce",
+      "sector": "love",
+      "name": {
+        "en": "Divorce",
+        "zh": "离婚"
+      },
+      "problem": {
+        "en": "How can a marriage be ended in a way that is final and recognised, fair to both spouses and to children, without making exit either too easy or impossible?",
+        "zh": "怎样结束一段婚姻，才能既有终局效力、得到承认，又对双方和子女公平，而且退出既不太容易也不至于无路可走？"
+      },
+      "summary": {
+        "en": "Early protocols gave the husband the power to end a marriage by a document or a declaration. Christian Europe made marriage nearly unbreakable, so divorce became a privilege of the rich via Parliament, then a court case proving fault. Since 1969 most countries allow no-fault divorce, and recent designs focus on the process: collaborative negotiation and mandatory cooling-off periods.",
+        "zh": "早期的协议把离婚权交给丈夫，一纸文书或一句宣告即可。基督教欧洲让婚姻几乎不可解除，于是离婚成了富人通过议会才能享有的特权，后来变成必须证明过错的诉讼。1969 年以后多数国家允许无过错离婚，最近的设计则关注过程本身：协作谈判和强制冷静期。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "get",
+          "year": -600,
+          "year_label": "Antiquity (Deuteronomy; Mishnah c. 200 CE)",
+          "name": {
+            "en": "The get (Jewish bill of divorce)",
+            "zh": "犹太离婚书（get）"
+          },
+          "where": {
+            "en": "Jewish law, from Deuteronomy 24, detailed in the Mishnah tractate Gittin; still required in Orthodox communities and Israel.",
+            "zh": "犹太律法，源自《申命记》第 24 章，《密释纳·离婚书卷》有详细规定；正统派社群和以色列至今仍要求。"
+          },
+          "how": {
+            "en": "The husband has a scribe write a get and freely hands it to the wife before witnesses, usually at a rabbinical court; without it she cannot remarry.",
+            "zh": "丈夫请文士写好离婚书，在证人面前（通常在拉比法庭）自愿交给妻子；没有这份文书，妻子不能再婚。"
+          },
+          "pros": {
+            "en": [
+              "Clear, documented end of the marriage",
+              "Rabbinical court checks the procedure",
+              "Low cost when both agree"
+            ],
+            "zh": [
+              "婚姻的结束清楚、有据可查",
+              "拉比法庭审核程序",
+              "双方同意时成本很低"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Husband holds a veto and can extort",
+              "Creates \"chained wives\" (agunot)",
+              "Fixes rely on prenups and social pressure"
+            ],
+            "zh": [
+              "丈夫握有否决权，可以借此要挟",
+              "造成“被锁住的妻子”（agunah）",
+              "只能靠婚前协议和社会压力补救"
+            ]
+          },
+          "source": {
+            "title": "Get (divorce document) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Get_(divorce_document)"
+          }
+        },
+        {
+          "id": "talaq",
+          "year": 630,
+          "year_label": "7th c.",
+          "name": {
+            "en": "Talaq and khul",
+            "zh": "塔拉克休妻与赫勒仪退婚"
+          },
+          "where": {
+            "en": "Islamic law, from the Quran (Surah al-Baqarah, al-Talaq); practised across the Muslim world with national variations.",
+            "zh": "伊斯兰教法，源自《古兰经》（黄牛章、离婚章），各国做法有所不同。"
+          },
+          "how": {
+            "en": "The husband pronounces talaq; a waiting period (iddah) follows during which he may take her back, and a third talaq is final. A wife may seek khul by returning her mahr, or ask a judge for divorce.",
+            "zh": "丈夫宣告休妻，之后有一段待婚期（iddah），期间可以复合，第三次休妻即为终局。妻子可以退还 mahr 换取“赫勒仪”离婚，或请求法官判离。"
+          },
+          "pros": {
+            "en": [
+              "Fast and private",
+              "Waiting period builds in reconsideration",
+              "Khul gives wives a route out"
+            ],
+            "zh": [
+              "快速、私密",
+              "待婚期留出反悔余地",
+              "赫勒仪给了妻子退出的途径"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Husband can act alone; wife must pay or sue",
+              "Instant triple talaq was abused (struck down in India in 2017)",
+              "Weak protection for the divorced wife's livelihood"
+            ],
+            "zh": [
+              "丈夫可以单方决定，妻子却要付钱或打官司",
+              "“一次三休”被滥用（2017 年印度最高法院宣布无效）",
+              "对离婚妻子的生计保护不足"
+            ]
+          },
+          "source": {
+            "title": "Talaq (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Talaq"
+          }
+        },
+        {
+          "id": "qichu-heli",
+          "year": 653,
+          "year_label": "Tang Code, 7th c.",
+          "name": {
+            "en": "Seven grounds, three exceptions, and divorce by consent (七出三不去, 和离)",
+            "zh": "七出三不去与和离"
+          },
+          "where": {
+            "en": "Imperial China, codified in the Tang Code and followed until the Qing.",
+            "zh": "中国古代，载入《唐律》，一直沿用到清代。"
+          },
+          "how": {
+            "en": "A husband could expel his wife on seven grounds (e.g. no son, disobeying in-laws, jealousy) unless one of three exceptions applied (she had mourned his parents, had nowhere to go, or they had risen from poverty together); couples could also part by mutual agreement (和离) with a written release.",
+            "zh": "丈夫可以凭“七出”（如无子、不事舅姑、妒忌等）休妻，但若有“三不去”之一（为公婆守过丧、无家可归、前贫贱后富贵）则不得休；夫妻也可以“和离”，写下放妻书各自离去。"
+          },
+          "pros": {
+            "en": [
+              "Exceptions protected some vulnerable wives",
+              "Mutual-consent route existed in law",
+              "Written release let both remarry"
+            ],
+            "zh": [
+              "“三不去”保护了部分弱势妻子",
+              "法律上存在协议离婚的途径",
+              "放妻书让双方都能再婚"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Grounds were set by and for the husband's family",
+              "Wives had almost no right to initiate",
+              "\"No son\" blamed women for infertility"
+            ],
+            "zh": [
+              "离婚理由由夫家设定、为夫家服务",
+              "妻子几乎没有主动提出的权利",
+              "“无子”把不育的责任推给女性"
+            ]
+          },
+          "source": {
+            "title": "七出三不去 (Chinese Wikipedia)",
+            "url": "https://zh.wikipedia.org/wiki/%E4%B8%83%E5%87%BA%E4%B8%89%E4%B8%8D%E5%8E%BB"
+          }
+        },
+        {
+          "id": "act-of-parliament",
+          "year": 1670,
+          "until": 1857,
+          "name": {
+            "en": "Divorce by private Act of Parliament",
+            "zh": "以议会私法案离婚"
+          },
+          "where": {
+            "en": "England, where church courts could only annul or separate; the first such Act freed Lord Roos in 1670.",
+            "zh": "英格兰：教会法庭只能宣告婚姻无效或判令分居；1670 年第一部此类法案让 Roos 勋爵得以离婚。"
+          },
+          "how": {
+            "en": "A husband first won a separation in a church court and damages from his wife's lover, then petitioned Parliament to pass a private Act dissolving his marriage, allowing remarriage.",
+            "zh": "丈夫先在教会法庭获得分居判决，再起诉妻子的情人索赔，最后请议会通过一部私法案解除婚姻，才能再婚。"
+          },
+          "pros": {
+            "en": [
+              "Possible at all in a no-divorce regime",
+              "High bar deterred casual exits",
+              "Public scrutiny of each case"
+            ],
+            "zh": [
+              "在不许离婚的体制下开了一道口子",
+              "门槛极高，杜绝草率离婚",
+              "每个案子都受公众审视"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Only the very rich could afford it (about 300 Acts in total)",
+              "Almost only husbands succeeded",
+              "Turned adultery into a public spectacle"
+            ],
+            "zh": [
+              "只有巨富负担得起（总共约 300 例）",
+              "几乎只有丈夫能成功",
+              "把通奸变成公共丑闻"
+            ]
+          },
+          "source": {
+            "title": "Matrimonial Causes Act 1857 (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Matrimonial_Causes_Act_1857"
+          }
+        },
+        {
+          "id": "fault-divorce-court",
+          "year": 1857,
+          "name": {
+            "en": "Fault-based divorce in civil court",
+            "zh": "过错离婚诉讼"
+          },
+          "where": {
+            "en": "England's Matrimonial Causes Act 1857 created a divorce court; similar fault systems ran in most Western countries until the 1970s.",
+            "zh": "英格兰 1857 年《婚姻诉讼法》设立离婚法庭；类似的过错制度在多数西方国家一直沿用到 1970 年代。"
+          },
+          "how": {
+            "en": "One spouse sues and must prove a legal fault (adultery, cruelty, desertion) by the other; in England a wife also had to prove an aggravating fault on top of adultery until 1923.",
+            "zh": "一方起诉，必须证明对方有法定过错（通奸、虐待、遗弃）；在英格兰，直到 1923 年妻子还得在通奸之外再证明另一项加重过错。"
+          },
+          "pros": {
+            "en": [
+              "Divorce available to the middle class",
+              "Courts assign blame and remedies",
+              "Protects the innocent spouse's claims"
+            ],
+            "zh": [
+              "中产阶级也能离婚了",
+              "由法院判定责任和补救",
+              "保护无过错一方的权益"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Adversarial and humiliating",
+              "Couples staged adultery or lied under oath",
+              "Long a double standard against wives"
+            ],
+            "zh": [
+              "对抗性强，令人难堪",
+              "夫妻常伪造通奸证据或作伪证",
+              "长期对妻子实行双重标准"
+            ]
+          },
+          "source": {
+            "title": "Matrimonial Causes Act 1857 (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Matrimonial_Causes_Act_1857"
+          }
+        },
+        {
+          "id": "no-fault",
+          "year": 1969,
+          "name": {
+            "en": "No-fault divorce",
+            "zh": "无过错离婚"
+          },
+          "where": {
+            "en": "California's Family Law Act 1969 (after Soviet Russia's 1918 precedent); now the norm in most countries.",
+            "zh": "美国加州 1969 年《家庭法》（此前有苏俄 1918 年的先例）；如今是多数国家的常态。"
+          },
+          "how": {
+            "en": "Either spouse can obtain a divorce by stating the marriage has irretrievably broken down (\"irreconcilable differences\"); courts then divide property and settle custody without assigning blame.",
+            "zh": "任何一方只要声明婚姻已无可挽回（“不可调和的分歧”）即可离婚；法院随后分割财产、安排抚养，不再追究谁对谁错。"
+          },
+          "pros": {
+            "en": [
+              "No staged evidence or perjury",
+              "Exit for spouses in abusive marriages",
+              "Less acrimony in court"
+            ],
+            "zh": [
+              "不必再伪造证据、作伪证",
+              "给受虐一方一条出路",
+              "法庭上少些仇恨"
+            ]
+          },
+          "cons": {
+            "en": [
+              "One spouse can leave unilaterally",
+              "Financially dependent spouses may lose bargaining power",
+              "Fights move to custody and money"
+            ],
+            "zh": [
+              "一方可以单方面离开",
+              "经济上依附的一方失去谈判筹码",
+              "争斗转移到抚养权和钱上"
+            ]
+          },
+          "source": {
+            "title": "No-fault divorce (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/No-fault_divorce"
+          }
+        },
+        {
+          "id": "collaborative-divorce",
+          "year": 1990,
+          "name": {
+            "en": "Collaborative divorce",
+            "zh": "协作式离婚"
+          },
+          "where": {
+            "en": "Devised by Minnesota family lawyer Stu Webb in 1990; spread across North America, Europe and Australia.",
+            "zh": "1990 年由美国明尼苏达州家事律师 Stu Webb 提出，推广到北美、欧洲和澳大利亚。"
+          },
+          "how": {
+            "en": "Each spouse hires a lawyer and all four sign an agreement to negotiate a settlement without going to court; if talks fail, both lawyers must withdraw.",
+            "zh": "双方各请一名律师，四人签约承诺不上法庭、协商解决；一旦谈崩，两名律师都必须退出。"
+          },
+          "pros": {
+            "en": [
+              "Lawyers' incentive flips toward settlement",
+              "Private and less hostile",
+              "Couples shape their own parenting plan"
+            ],
+            "zh": [
+              "律师的激励从“打赢”转向“谈成”",
+              "私密，敌意较少",
+              "夫妻自己制定育儿安排"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Costly to restart if it fails",
+              "Needs good faith on both sides",
+              "Power imbalances can persist"
+            ],
+            "zh": [
+              "失败了要重新请律师，代价大",
+              "需要双方都有诚意",
+              "强弱悬殊可能依旧"
+            ]
+          },
+          "source": {
+            "title": "Collaborative law (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Collaborative_law"
+          }
+        },
+        {
+          "id": "cooling-off",
+          "year": 2021,
+          "name": {
+            "en": "Mandatory cooling-off period (离婚冷静期)",
+            "zh": "离婚冷静期"
+          },
+          "where": {
+            "en": "China's Civil Code, Article 1077, in force from 1 January 2021.",
+            "zh": "中国《民法典》第 1077 条，2021 年 1 月 1 日起施行。"
+          },
+          "how": {
+            "en": "After a couple jointly applies to register a divorce, either may withdraw within 30 days; they must then both return within the next 30 days to collect the divorce certificate, or the application lapses. Contested cases go to court.",
+            "zh": "夫妻共同申请离婚登记后，30 天内任何一方都可以撤回；冷静期满后 30 天内双方须一起再去领取离婚证，否则视为撤回申请。有争议的离婚走诉讼程序。"
+          },
+          "pros": {
+            "en": [
+              "Curbs impulsive divorce",
+              "Time to negotiate property and children",
+              "Registrations fell sharply in 2021"
+            ],
+            "zh": [
+              "抑制冲动离婚",
+              "留出时间商量财产和子女安排",
+              "2021 年离婚登记数大幅下降"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Either spouse can stall the other",
+              "Risky for victims of domestic violence",
+              "Widely seen as the state discouraging exit"
+            ],
+            "zh": [
+              "任何一方都能拖住另一方",
+              "对家暴受害者有风险",
+              "被普遍视为国家在劝阻离婚"
+            ]
+          },
+          "source": {
+            "title": "Cool-Off Period Greatly Lowered Divorce Rate, China Says (Sixth Tone)",
+            "url": "https://www.sixthtone.com/news/1007480/cool-off-period-greatly-lowered-divorce-rate,-china-says"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Putting Asunder: A History of Divorce in Western Society",
+          "author": "Roderick Phillips",
+          "year": 1988,
+          "kind": "book",
+          "url": "https://archive.org/details/puttingasunderhi0000phil",
+          "note": {
+            "en": "The standard comparative history of Western divorce law and practice from antiquity to the no-fault era.",
+            "zh": "西方离婚法律与实践的标准比较史，从古代一直写到无过错离婚时代。"
+          }
+        },
+        {
+          "title": "Road to Divorce: England 1530–1987",
+          "author": "Lawrence Stone",
+          "year": 1990,
+          "kind": "book",
+          "url": "https://archive.org/details/roadtodivorceeng0000ston",
+          "note": {
+            "en": "Detailed account of how the English moved from annulment and private Acts to courts and no-fault, including informal exits like wife sales.",
+            "zh": "详述英国如何从宣告无效、议会私法案走到法院诉讼和无过错离婚，也写到“卖妻”这类民间退出方式。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "naming",
+      "sector": "love",
+      "name": {
+        "en": "Naming children",
+        "zh": "给孩子取名"
+      },
+      "problem": {
+        "en": "How should a new person get a name that identifies them, places them in a family and community, and can be used by the state, without clashing with others?",
+        "zh": "怎样给一个新生命取名，既能标识这个人、把他放进家族和社群，又方便国家管理，还不与他人冲突？"
+      },
+      "summary": {
+        "en": "Older protocols tie names to lineage, religion and astrology: the father's name, a generation character, a saint, a birth star. Imperial and church authorities added rules on which names were forbidden or required. Modern states turned naming into registration with approved lists and character sets, while parents increasingly pick from popularity charts and the open market of names.",
+        "zh": "较早的协议把名字绑在血统、宗教和星象上：父名、字辈、圣徒、生辰星宿。帝王和教会又加上哪些名字不许用、哪些必须用的规定。现代国家把取名变成登记，配上许可名单和字符表，而父母越来越多地参考流行排行，在名字的“市场”里挑选。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "namakarana",
+          "year": -500,
+          "year_label": "Vedic period (Grihya Sutras)",
+          "name": {
+            "en": "Namakarana naming ceremony",
+            "zh": "印度命名礼（Namakarana）"
+          },
+          "where": {
+            "en": "Hindu tradition, prescribed in the Grihya Sutras; still widely practised in India and Nepal.",
+            "zh": "印度教传统，见于《家庭经》，至今在印度和尼泊尔广泛举行。"
+          },
+          "how": {
+            "en": "Around the eleventh or twelfth day after birth, a ceremony names the child; the first syllable is often taken from the baby's birth nakshatra (lunar mansion) as read by an astrologer.",
+            "zh": "在出生后第十一或第十二天举行仪式为孩子命名；名字的首音节常按占星师推算的出生星宿（nakshatra）来定。"
+          },
+          "pros": {
+            "en": [
+              "Public, ritual announcement of the child",
+              "Astrology narrows an overwhelming choice",
+              "Links the child to cosmic and family order"
+            ],
+            "zh": [
+              "以仪式公开宣告新成员",
+              "星象缩小了令人头疼的选择范围",
+              "把孩子与宇宙和家族秩序相连"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Syllable rule constrains parents",
+              "Depends on a paid priest or astrologer",
+              "Caste-marked names can follow the child"
+            ],
+            "zh": [
+              "音节规定限制了父母",
+              "要依赖收费的祭司或占星师",
+              "带种姓色彩的名字可能伴随一生"
+            ]
+          },
+          "source": {
+            "title": "Nāmakaraṇa (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/N%C4%81makara%E1%B9%87a"
+          }
+        },
+        {
+          "id": "naming-taboo",
+          "year": -221,
+          "year_label": "Qin to Qing (221 BCE–1912)",
+          "until": 1912,
+          "name": {
+            "en": "Naming taboo (避讳)",
+            "zh": "避讳"
+          },
+          "where": {
+            "en": "Imperial China, also Korea, Japan and Vietnam.",
+            "zh": "中国古代，朝鲜、日本、越南也有类似做法。"
+          },
+          "how": {
+            "en": "No one may write or speak the personal name of the reigning emperor, and children avoid their parents' and ancestors' names; offending characters are replaced, left out or written with a missing stroke.",
+            "zh": "任何人不得书写或直呼当朝皇帝的名字，子孙也要避开父祖的名讳；遇到这些字就换字、空字或缺笔。"
+          },
+          "pros": {
+            "en": [
+              "Encodes respect and hierarchy in language",
+              "Prevents namesakes of the powerful",
+              "Helps date old texts for historians"
+            ],
+            "zh": [
+              "把尊卑秩序写进语言",
+              "避免与权贵同名",
+              "如今帮助史家判断古籍年代"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Places and officials forced to rename",
+              "Exam candidates failed for slips",
+              "Heavy, arbitrary clerical burden"
+            ],
+            "zh": [
+              "地名、官名被迫更改",
+              "考生因犯讳落榜",
+              "繁重而随意的文字负担"
+            ]
+          },
+          "source": {
+            "title": "Naming taboo (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Naming_taboo"
+          }
+        },
+        {
+          "id": "patronymic",
+          "year": 870,
+          "year_label": "Viking Age (Iceland settled c. 870)",
+          "name": {
+            "en": "Patronymic surnames",
+            "zh": "父名式姓氏"
+          },
+          "where": {
+            "en": "Norse world; kept in Iceland today (similar systems in Arabic, Russian and Mongolian naming).",
+            "zh": "北欧古代，冰岛沿用至今（阿拉伯、俄罗斯、蒙古也有类似做法）。"
+          },
+          "how": {
+            "en": "A child's last name is the father's (or, increasingly, mother's) given name plus \"-son\" or \"-dóttir\" (and \"-bur\" for non-binary people since 2019), so it changes every generation.",
+            "zh": "孩子的姓是父亲（如今也可以是母亲）的名字加上“-son”（儿子）或“-dóttir”（女儿）（2019 年起非二元性别者可用“-bur”），所以每一代都不同。"
+          },
+          "pros": {
+            "en": [
+              "Parentage readable from the name",
+              "No inherited family name to die out",
+              "Easy to switch to the mother's name"
+            ],
+            "zh": [
+              "从名字就能看出父母是谁",
+              "没有会断绝的家族姓氏",
+              "改用母名很方便"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Family members have different surnames",
+              "Confuses foreign bureaucracies",
+              "Historically privileged fathers"
+            ],
+            "zh": [
+              "一家人姓氏各不相同",
+              "让外国的行政系统摸不着头脑",
+              "历史上偏重父亲"
+            ]
+          },
+          "source": {
+            "title": "Icelandic name (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Icelandic_name"
+          }
+        },
+        {
+          "id": "generation-names",
+          "year": 1050,
+          "year_label": "Song dynasty onward",
+          "name": {
+            "en": "Generation poems (字辈)",
+            "zh": "字辈（行辈）"
+          },
+          "where": {
+            "en": "Chinese lineages, written into clan genealogies from the Song dynasty; also Korea (dollimja).",
+            "zh": "中国宗族，自宋代起写入族谱；朝鲜半岛也有类似的“行列字”。"
+          },
+          "how": {
+            "en": "A clan fixes a poem in its genealogy; every child of the same generation shares the next character of the poem in their given name, so seniority is visible at a glance.",
+            "zh": "宗族在族谱里定下一首字辈诗；同一代的孩子名字里都要用诗中的下一个字，辈分一看便知。"
+          },
+          "pros": {
+            "en": [
+              "Shows rank across a huge clan instantly",
+              "Ties each child to the genealogy",
+              "Saves parents half the choice"
+            ],
+            "zh": [
+              "在庞大宗族里一眼看出辈分",
+              "把每个孩子都写进族谱",
+              "替父母省去一半的选择"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Leaves one character of free choice",
+              "Usually applied to sons only",
+              "Breaks down as lineages scatter"
+            ],
+            "zh": [
+              "真正能自选的只剩一个字",
+              "通常只给儿子用",
+              "宗族离散后难以维持"
+            ]
+          },
+          "source": {
+            "title": "Generation name (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Generation_name"
+          }
+        },
+        {
+          "id": "saint-names",
+          "year": 1566,
+          "year_label": "16th c. (Council of Trent)",
+          "name": {
+            "en": "Saints' names at baptism",
+            "zh": "受洗时取圣徒名"
+          },
+          "where": {
+            "en": "Catholic Church after the Council of Trent; Orthodox churches have similar rules and celebrate name days.",
+            "zh": "特伦托公会议后的天主教会；东正教也有类似规定，并庆祝“命名日”。"
+          },
+          "how": {
+            "en": "The child receives a saint's name at baptism, giving them a heavenly patron and a feast day; priests could refuse names seen as pagan.",
+            "zh": "孩子在受洗时得到一个圣徒的名字，从此有了天上的主保和瞻礼日；神父可以拒绝被视为异教的名字。"
+          },
+          "pros": {
+            "en": [
+              "Patron saint and an annual name day",
+              "Shared, recognisable stock of names",
+              "Easy choice by calendar"
+            ],
+            "zh": [
+              "有主保圣人和每年的命名日",
+              "名字通用、好认",
+              "照日历挑选，省事"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Shrinks the pool: towns full of Marys and Johns",
+              "Clergy gatekeep identity",
+              "Erases local and Indigenous names"
+            ],
+            "zh": [
+              "名字池变小，满城都是玛丽和约翰",
+              "神职人员把关个人身份",
+              "抹去地方和原住民名字"
+            ]
+          },
+          "source": {
+            "title": "Christian name (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Christian_name"
+          }
+        },
+        {
+          "id": "jinmeiyo-kanji",
+          "year": 1951,
+          "name": {
+            "en": "State list of name characters (Jinmeiyō kanji)",
+            "zh": "人名用汉字表（日本）"
+          },
+          "where": {
+            "en": "Japan, since 1951; China's household registration similarly restricts names to standard characters.",
+            "zh": "日本，1951 年起；中国的户籍登记同样要求名字使用规范汉字。"
+          },
+          "how": {
+            "en": "A child's name may use only characters on the official common-use and name-use lists; registrars reject others. Since May 2025 the name's reading must also be registered and broadly recognised.",
+            "zh": "孩子的名字只能使用常用汉字表和人名用汉字表里的字，户籍窗口会拒收其他字。自 2025 年 5 月起，名字的读音也须登记，且须是一般认可的读法。"
+          },
+          "pros": {
+            "en": [
+              "Names stay readable and typeable",
+              "Clear rule for registrars",
+              "List grows through public requests and court cases"
+            ],
+            "zh": [
+              "名字好认、好输入",
+              "给户籍窗口明确的规则",
+              "名单会因民众申请和诉讼而扩充"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Bureaucracy vetoes family choices",
+              "Rare clan characters get lost",
+              "Who decides what is a normal reading?"
+            ],
+            "zh": [
+              "由官僚否决家庭的选择",
+              "家族惯用的生僻字因此失传",
+              "什么才算“一般读法”由谁说了算？"
+            ]
+          },
+          "source": {
+            "title": "Jinmeiyō kanji (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Jinmeiy%C5%8D_kanji"
+          }
+        },
+        {
+          "id": "naming-committee",
+          "year": 1991,
+          "name": {
+            "en": "Naming committee and approved-name register",
+            "zh": "命名委员会与许可名字名录"
+          },
+          "where": {
+            "en": "Iceland's Naming Committee (Mannanafnanefnd), 1991; Denmark, Germany, Sweden and others run similar approval rules.",
+            "zh": "冰岛命名委员会（Mannanafnanefnd），1991 年设立；丹麦、德国、瑞典等国也有类似审批规则。"
+          },
+          "how": {
+            "en": "Parents choose from an approved register or apply for a new name; a committee checks that it fits the language's grammar and alphabet and will not embarrass the child.",
+            "zh": "父母从许可名录中挑选，或申请一个新名字；委员会审核它是否符合本国语言的语法和字母，会不会让孩子难堪。"
+          },
+          "pros": {
+            "en": [
+              "Protects children from cruel or absurd names",
+              "Keeps names grammatical in the language",
+              "Transparent public register"
+            ],
+            "zh": [
+              "保护孩子免受荒唐或残忍的名字",
+              "让名字符合本国语法",
+              "名录公开透明"
+            ]
+          },
+          "cons": {
+            "en": [
+              "State taste overrides parents",
+              "Hard on immigrant and minority families",
+              "Slow appeals for new names"
+            ],
+            "zh": [
+              "国家的品味压过父母的意愿",
+              "对移民和少数族群家庭不友好",
+              "申请新名字要等很久"
+            ]
+          },
+          "source": {
+            "title": "Icelandic Naming Committee (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Icelandic_Naming_Committee"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "A Matter of Taste: How Names, Fashions, and Culture Change",
+          "author": "Stanley Lieberson",
+          "year": 2000,
+          "kind": "book",
+          "url": "https://archive.org/details/matteroftastehow0000lieb",
+          "note": {
+            "en": "Uses a century of naming data to show how names shifted from rules of kin and religion to fashion cycles.",
+            "zh": "用一个世纪的命名数据说明，名字如何从亲属和宗教规则转向时尚周期。"
+          }
+        },
+        {
+          "title": "Naming law",
+          "author": "Wikipedia contributors",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Naming_law",
+          "note": {
+            "en": "Country-by-country survey of how states restrict or approve children's names, a quick map of the modern protocol.",
+            "zh": "逐国梳理各国如何限制或审批孩子的名字，快速了解现代命名规则全貌。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "inheritance",
+      "sector": "love",
+      "name": {
+        "en": "Inheritance & wills",
+        "zh": "继承与遗嘱"
+      },
+      "problem": {
+        "en": "When someone dies, who gets their property, titles and duties, and how can that be settled without feuds?",
+        "zh": "一个人去世后，他的财产、身份和义务归谁，怎样分配才能不引起纷争？"
+      },
+      "summary": {
+        "en": "Societies have split between fixed rules (one heir, equal shares, Quranic fractions, the youngest daughter) and free testament. Over time states capped the testator's freedom with reserved shares and taxed large estates, and today's frontier is digital: who may access the accounts, files and keys a person leaves behind.",
+        "zh": "各个社会要么采用固定规则（长子继承、诸子均分、《古兰经》定额、幼女继承），要么允许自由立遗嘱。后来国家用“特留份”限制遗嘱自由，并对大额遗产征税。今天的新问题是数字遗产：谁能接管逝者留下的账号、文件和密钥。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "roman-testament",
+          "year": -450,
+          "year_label": "c. 450 BCE (Twelve Tables)",
+          "name": {
+            "en": "Roman written will",
+            "zh": "罗马遗嘱"
+          },
+          "where": {
+            "en": "Roman law from the Twelve Tables; the root of will-making in civil-law and common-law countries.",
+            "zh": "罗马法，始于《十二表法》；大陆法系和普通法系遗嘱制度的源头。"
+          },
+          "how": {
+            "en": "A citizen names an heir in a witnessed testament; the heir steps into the deceased's legal shoes, taking assets and debts. Close family who were unfairly left out could later challenge the will.",
+            "zh": "公民在证人见证下立遗嘱、指定继承人；继承人在法律上“接替”死者，承接财产与债务。被不公平排除的近亲日后可以起诉推翻遗嘱。"
+          },
+          "pros": {
+            "en": [
+              "Owner decides, tailored to the family",
+              "Continuity of household and debts",
+              "Witnessed document reduces disputes"
+            ],
+            "zh": [
+              "由财产主人决定，因家制宜",
+              "家业和债务得以延续",
+              "有见证的文书减少纠纷"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Invites forgery and undue influence",
+              "Can disinherit dependants",
+              "Requires literacy and lawyers"
+            ],
+            "zh": [
+              "容易出现伪造和操纵",
+              "可能剥夺受扶养者的继承",
+              "需要识字和法律服务"
+            ]
+          },
+          "source": {
+            "title": "Inheritance law in ancient Rome (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Inheritance_law_in_ancient_Rome"
+          }
+        },
+        {
+          "id": "faraid",
+          "year": 630,
+          "year_label": "7th c.",
+          "name": {
+            "en": "Fixed Quranic shares (farā'iḍ)",
+            "zh": "《古兰经》定额继承"
+          },
+          "where": {
+            "en": "Islamic law, from Quran 4:11–12 and 4:176; applied in most Muslim-majority countries.",
+            "zh": "伊斯兰教法，依据《古兰经》4:11–12 和 4:176；多数穆斯林国家沿用。"
+          },
+          "how": {
+            "en": "Spouses, parents, children and siblings receive fixed fractions (a son's share is twice a daughter's); a person may bequeath at most one third, and not to an heir who already has a share.",
+            "zh": "配偶、父母、子女和兄弟姐妹按固定比例继承（儿子的份额是女儿的两倍）；个人最多只能遗赠三分之一，且不能遗赠给已有法定份额的继承人。"
+          },
+          "pros": {
+            "en": [
+              "Women guaranteed a share in law",
+              "Formula leaves little to fight over",
+              "Spreads wealth across many relatives"
+            ],
+            "zh": [
+              "从法律上保证女性有份",
+              "按公式分配，少有争执余地",
+              "财富分散到众多亲属"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Daughters get half of sons",
+              "Fragments land and firms",
+              "Little room for personal wishes"
+            ],
+            "zh": [
+              "女儿只得儿子的一半",
+              "土地和企业被切碎",
+              "个人意愿发挥空间小"
+            ]
+          },
+          "source": {
+            "title": "Islamic inheritance jurisprudence (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Islamic_inheritance_jurisprudence"
+          }
+        },
+        {
+          "id": "equal-division-sons",
+          "year": 700,
+          "year_label": "Tang law (roots in Qin–Han)",
+          "name": {
+            "en": "Equal division among sons (诸子均分)",
+            "zh": "诸子均分"
+          },
+          "where": {
+            "en": "Imperial China, written into Tang statutes and followed to the twentieth century.",
+            "zh": "中国古代，写入唐代法令，一直沿用到二十世纪。"
+          },
+          "how": {
+            "en": "On the father's death (or at family division, 分家) the estate is split equally among all sons; daughters receive a dowry instead, and the lineage's ancestral hall stays undivided.",
+            "zh": "父亲去世或“分家”时，家产在所有儿子之间平均分配；女儿以嫁妆代替继承，宗族祠产则不分。"
+          },
+          "pros": {
+            "en": [
+              "Fair among brothers, fewer feuds over one heir",
+              "Every son gets a livelihood",
+              "Prevents vast hereditary estates"
+            ],
+            "zh": [
+              "兄弟之间公平，不必争一个继承人",
+              "每个儿子都有生计",
+              "防止巨额家产世代集中"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Farms shrink each generation",
+              "Daughters excluded from land",
+              "Family firms hard to keep whole"
+            ],
+            "zh": [
+              "田产一代比一代小",
+              "女儿分不到土地",
+              "家族产业难以完整传承"
+            ]
+          },
+          "source": {
+            "title": "Partible inheritance (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Partible_inheritance"
+          }
+        },
+        {
+          "id": "primogeniture",
+          "year": 1066,
+          "year_label": "11th c. (Norman England)",
+          "name": {
+            "en": "Primogeniture",
+            "zh": "长子继承制"
+          },
+          "where": {
+            "en": "Feudal Europe, especially Norman England; kept for many titles and thrones today.",
+            "zh": "封建欧洲，尤其是诺曼征服后的英格兰；至今许多爵位和王位仍沿用。"
+          },
+          "how": {
+            "en": "The eldest son inherits the land or title whole; younger sons and daughters get gifts, dowries or careers in church and army.",
+            "zh": "长子完整继承土地或爵位；其余儿子和女儿只得到馈赠、嫁妆，或去教会、军队谋出路。"
+          },
+          "pros": {
+            "en": [
+              "Keeps estates and power intact",
+              "Clear, undisputed heir",
+              "Simple succession for lords"
+            ],
+            "zh": [
+              "保持家产和权力完整",
+              "继承人明确，无可争议",
+              "领主更替简单"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Unequal among siblings",
+              "Excludes women",
+              "Concentrates land and wealth over centuries"
+            ],
+            "zh": [
+              "兄弟姐妹之间极不平等",
+              "把女性排除在外",
+              "几百年间土地和财富高度集中"
+            ]
+          },
+          "source": {
+            "title": "Primogeniture (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Primogeniture"
+          }
+        },
+        {
+          "id": "forced-heirship",
+          "year": 1804,
+          "name": {
+            "en": "Forced heirship (reserved shares)",
+            "zh": "特留份（强制继承）"
+          },
+          "where": {
+            "en": "France's Napoleonic Code (1804); spread to most civil-law countries.",
+            "zh": "法国《拿破仑法典》（1804），后推广到多数大陆法系国家。"
+          },
+          "how": {
+            "en": "Children are guaranteed a reserved portion of the estate, split equally regardless of sex or birth order; the owner may freely give away only the remaining \"disposable\" part.",
+            "zh": "子女依法享有一部分遗产的特留份，不分性别和长幼平均分配；遗产主人只能自由处分其余的“可处分部分”。"
+          },
+          "pros": {
+            "en": [
+              "Children cannot be disinherited",
+              "Equal between sons and daughters",
+              "Broke up aristocratic estates"
+            ],
+            "zh": [
+              "子女不会被剥夺继承",
+              "儿子女儿一样多",
+              "打散了贵族的大地产"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Limits the owner's freedom",
+              "Fragments family businesses",
+              "Cross-border estates clash with common-law wills"
+            ],
+            "zh": [
+              "限制财产主人的自由",
+              "家族企业被切分",
+              "跨国遗产与普通法遗嘱冲突"
+            ]
+          },
+          "source": {
+            "title": "Forced heirship (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Forced_heirship"
+          }
+        },
+        {
+          "id": "khasi-youngest-daughter",
+          "year": 1850,
+          "year_label": "Traditional (recorded 19th c.)",
+          "name": {
+            "en": "Matrilineal inheritance by the youngest daughter",
+            "zh": "幼女继承（母系）"
+          },
+          "where": {
+            "en": "The Khasi of Meghalaya, India.",
+            "zh": "印度梅加拉亚邦的卡西人。"
+          },
+          "how": {
+            "en": "Ancestral property passes down the female line to the youngest daughter (ka khadduh), who keeps the family house and must care for parents and unmarried kin.",
+            "zh": "祖产沿母系传给最小的女儿（ka khadduh）；她守住祖屋，也承担照顾父母和未婚亲属的责任。"
+          },
+          "pros": {
+            "en": [
+              "Ties inheritance to care duties",
+              "Women hold property and the home",
+              "Keeps the ancestral house in the family"
+            ],
+            "zh": [
+              "继承与养老责任挂钩",
+              "女性掌握财产和家宅",
+              "祖屋留在家族手中"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Other siblings, including sons, get little",
+              "Heavy burden on one daughter",
+              "Under pressure from reform movements and courts"
+            ],
+            "zh": [
+              "其他兄弟姐妹几乎分不到",
+              "重担压在一个女儿身上",
+              "面临改革运动和法院的冲击"
+            ]
+          },
+          "source": {
+            "title": "Khasi people (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Khasi_people"
+          }
+        },
+        {
+          "id": "estate-tax",
+          "year": 1894,
+          "name": {
+            "en": "Progressive estate duty",
+            "zh": "累进遗产税"
+          },
+          "where": {
+            "en": "Britain's estate duty of 1894; US federal estate tax from 1916; many countries followed, some (e.g. Sweden, 2004) later abolished it.",
+            "zh": "英国 1894 年开征遗产税；美国联邦遗产税始于 1916 年；许多国家跟进，也有国家（如瑞典 2004 年）后来废除。"
+          },
+          "how": {
+            "en": "Before heirs receive anything, the state takes a rising percentage of estates above a threshold; exemptions apply for spouses and some businesses or farms.",
+            "zh": "继承人拿到遗产前，国家先对超过起征点的部分按累进税率征税；配偶以及部分企业和农场可获减免。"
+          },
+          "pros": {
+            "en": [
+              "Checks dynastic wealth",
+              "Raises revenue from the richest",
+              "Most estates pay nothing"
+            ],
+            "zh": [
+              "遏制财富世袭",
+              "从最富有的人身上筹集税收",
+              "大多数遗产不用缴"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Avoided through trusts and gifts",
+              "Can force sale of farms or firms",
+              "Politically unpopular as a \"death tax\""
+            ],
+            "zh": [
+              "可以靠信托和生前赠与规避",
+              "可能迫使出售农场或企业",
+              "被称作“死亡税”，政治上不受欢迎"
+            ]
+          },
+          "source": {
+            "title": "Inheritance tax in the United Kingdom (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Inheritance_tax_in_the_United_Kingdom"
+          }
+        },
+        {
+          "id": "digital-legacy",
+          "year": 2015,
+          "name": {
+            "en": "Digital legacy contacts",
+            "zh": "数字遗产联系人"
+          },
+          "where": {
+            "en": "Facebook's legacy contact (2015), Google's Inactive Account Manager (2013), Apple's Legacy Contact (2021).",
+            "zh": "Facebook 的“纪念账号联系人”（2015）、Google 的“闲置账号管理器”（2013）、Apple 的“遗产联系人”（2021）。"
+          },
+          "how": {
+            "en": "While alive, a user names someone who, after death is verified, may manage or download the account's data; otherwise the platform's terms, not a will, decide what happens.",
+            "zh": "用户生前指定一个人，平台核实死亡后，此人可以管理或下载账号数据；没有指定的话，由平台条款而不是遗嘱决定如何处理。"
+          },
+          "pros": {
+            "en": [
+              "Simple, free, built into the product",
+              "Family can recover photos and memories",
+              "Avoids court for digital assets"
+            ],
+            "zh": [
+              "简单、免费、内置于产品中",
+              "家人能取回照片和回忆",
+              "处理数字资产不必上法庭"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Each platform runs its own rule",
+              "Few users set it up",
+              "Crypto keys and paid content often fall outside"
+            ],
+            "zh": [
+              "各平台各有规则",
+              "很少有人提前设置",
+              "加密货币私钥和付费内容常常不在其内"
+            ]
+          },
+          "source": {
+            "title": "Adding a Legacy Contact (Meta Newsroom, 2015)",
+            "url": "https://about.fb.com/news/2015/02/adding-a-legacy-contact/"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Family and Inheritance: Rural Society in Western Europe, 1200–1800",
+          "author": "Jack Goody, Joan Thirsk, E. P. Thompson (eds.)",
+          "year": 1976,
+          "kind": "book",
+          "url": "https://archive.org/details/familyinheritanc0000unse",
+          "note": {
+            "en": "Classic collection comparing impartible and partible inheritance systems and their effects on land, family and class.",
+            "zh": "经典论文集，比较“不可分”与“可分”继承制度及其对土地、家庭和阶层的影响。"
+          }
+        },
+        {
+          "title": "Inherited Wealth",
+          "author": "Jens Beckert",
+          "year": 2008,
+          "kind": "book",
+          "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781400829408/html",
+          "note": {
+            "en": "Compares two centuries of inheritance law in France, Germany and the US: testamentary freedom, family claims and estate tax.",
+            "zh": "比较法国、德国和美国两百年来的继承法：遗嘱自由、家庭权利与遗产税。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "funerals",
+      "sector": "love",
+      "name": {
+        "en": "Funerals & mourning",
+        "zh": "葬礼与哀悼"
+      },
+      "problem": {
+        "en": "When someone dies, how does a community dispose of the body, support the bereaved, and mark how long and how visibly to grieve?",
+        "zh": "有人去世后，一个社群如何处理遗体、支持亲属，并规定哀悼要持续多久、表现得多明显？"
+      },
+      "summary": {
+        "en": "Religious and ritual codes long fixed the timing of burial and the length and dress of mourning, scaled by kinship. Industrialisation handed the body to professionals and states pushed cremation for land and hygiene. Recently the protocols have moved online (memorialised accounts) and toward ecological disposal such as human composting.",
+        "zh": "长期以来，宗教和礼制规定了下葬时间，并按亲疏远近规定守丧的时长和服饰。工业化把遗体交给专业殡葬业，国家又出于用地和卫生考虑推行火葬。近年来，哀悼协议搬到了网上（纪念账号），遗体处理也转向生态方式，例如人体堆肥。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "wufu",
+          "year": -500,
+          "year_label": "Zhou ritual classics",
+          "name": {
+            "en": "Five grades of mourning (五服)",
+            "zh": "五服与守丧"
+          },
+          "where": {
+            "en": "China, set out in the Yili and enforced by imperial law; officials had to leave office to mourn parents (丁忧).",
+            "zh": "中国，载于《仪礼·丧服》，并由历代律法强制执行；官员遇父母之丧须离职守制（丁忧）。"
+          },
+          "how": {
+            "en": "Mourning dress and duration follow kinship distance in five grades, from coarse unhemmed sackcloth for three years (in practice 27 months) for a parent down to fine hemp for three months for distant kin.",
+            "zh": "按亲疏分为五等丧服：为父母服最重的斩衰三年（实为二十七个月），最远的亲属服缌麻三个月。"
+          },
+          "pros": {
+            "en": [
+              "Makes kinship visible and grief structured",
+              "Everyone knows their obligation",
+              "Time off for mourners"
+            ],
+            "zh": [
+              "让亲属关系一目了然，哀伤有章可循",
+              "人人知道自己该尽的义务",
+              "给守丧者留出时间"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Long withdrawal from work and office",
+              "Rigid patrilineal hierarchy",
+              "Performance of grief over feeling"
+            ],
+            "zh": [
+              "长期离开工作和官职",
+              "父系等级森严",
+              "哀悼变成表演"
+            ]
+          },
+          "source": {
+            "title": "五服 (Chinese Wikipedia)",
+            "url": "https://zh.wikipedia.org/wiki/%E4%BA%94%E6%9C%8D"
+          }
+        },
+        {
+          "id": "shiva",
+          "year": 200,
+          "year_label": "Talmudic era",
+          "name": {
+            "en": "Quick burial and shiva",
+            "zh": "速葬与“坐七”（shiva）"
+          },
+          "where": {
+            "en": "Jewish law and custom.",
+            "zh": "犹太律法与习俗。"
+          },
+          "how": {
+            "en": "Burial as soon as possible, ideally within a day; close relatives then \"sit shiva\" at home for seven days on low chairs while the community visits, brings food and forms a prayer quorum, followed by lighter stages at 30 days and a year.",
+            "zh": "尽快下葬，最好在一天之内；随后近亲在家“坐七”七天，坐矮凳，社区成员上门探望、送饭、凑足祈祷人数；之后还有三十天和一年的较轻守丧阶段。"
+          },
+          "pros": {
+            "en": [
+              "Community shows up and cooks",
+              "Staged return to normal life",
+              "Mourners need not organise anything"
+            ],
+            "zh": [
+              "社区出人出力，送饭陪伴",
+              "分阶段回归日常",
+              "丧家不用操心张罗"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Little time for distant family to arrive",
+              "Intense, public week",
+              "Depends on a dense community"
+            ],
+            "zh": [
+              "远方亲属来不及赶到",
+              "那一周高度公开、紧张",
+              "需要紧密的社区支撑"
+            ]
+          },
+          "source": {
+            "title": "Shiva (Judaism) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Shiva_(Judaism)"
+          }
+        },
+        {
+          "id": "janazah",
+          "year": 632,
+          "year_label": "7th c.",
+          "name": {
+            "en": "Islamic funeral (janazah)",
+            "zh": "伊斯兰葬礼（殡礼）"
+          },
+          "where": {
+            "en": "Muslim communities worldwide.",
+            "zh": "全世界的穆斯林社群。"
+          },
+          "how": {
+            "en": "The body is washed and wrapped in a simple shroud, the community performs the funeral prayer, and burial follows quickly, facing Mecca, usually without a coffin; mourning lasts three days (longer for a widow).",
+            "zh": "遗体经清洗后裹以简单的白布，众人举行殡礼，然后尽快下葬，面朝麦加，通常不用棺木；哀悼三天（遗孀守丧更久）。"
+          },
+          "pros": {
+            "en": [
+              "Simple and cheap, rich and poor alike",
+              "Fast, with communal duty to attend",
+              "Clear script reduces family decisions"
+            ],
+            "zh": [
+              "简朴便宜，贫富一样",
+              "快速办理，众人都有参加的义务",
+              "流程明确，家属少做决定"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Clashes with autopsy and registration delays abroad",
+              "Little room for personal ceremony",
+              "Needs land for burial, scarce in cities"
+            ],
+            "zh": [
+              "在海外与尸检、登记的拖延相冲突",
+              "几乎没有个性化仪式的空间",
+              "需要墓地，城市里很紧张"
+            ]
+          },
+          "source": {
+            "title": "Islamic funeral (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Islamic_funeral"
+          }
+        },
+        {
+          "id": "victorian-mourning",
+          "year": 1861,
+          "year_label": "1860s–1910s",
+          "until": 1918,
+          "name": {
+            "en": "Victorian mourning etiquette",
+            "zh": "维多利亚式服丧礼仪"
+          },
+          "where": {
+            "en": "Britain and its empire, intensified after Queen Victoria began four decades of mourning for Prince Albert in 1861.",
+            "zh": "英国及其殖民地；1861 年维多利亚女王开始为阿尔伯特亲王服丧四十年后愈演愈烈。"
+          },
+          "how": {
+            "en": "Etiquette manuals set periods and dress by relationship: a widow wore black crepe for about two years, then moved through half-mourning greys and lilacs; black-edged stationery and drawn curtains signalled the household's status.",
+            "zh": "礼仪手册按关系规定服丧期和服饰：寡妇约两年穿黑绉纱，然后逐步换成灰色、淡紫色的“半丧服”；黑边信纸和拉上的窗帘向外界表明家中正在服丧。"
+          },
+          "pros": {
+            "en": [
+              "Signals the mourner's state to strangers",
+              "Gives grief a known end date",
+              "Shared social script"
+            ],
+            "zh": [
+              "让陌生人也知道对方正在服丧",
+              "给哀伤设定明确的结束时间",
+              "大家共享的社交剧本"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Expensive clothing, a burden on the poor",
+              "Fell hardest on women",
+              "Collapsed under the mass deaths of the First World War"
+            ],
+            "zh": [
+              "丧服昂贵，穷人负担重",
+              "重担主要落在女性身上",
+              "一战的大规模死亡使其难以为继"
+            ]
+          },
+          "source": {
+            "title": "Mourning (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Mourning"
+          }
+        },
+        {
+          "id": "funeral-industry",
+          "year": 1861,
+          "year_label": "1860s",
+          "name": {
+            "en": "Embalming and the professional funeral home",
+            "zh": "防腐处理与职业殡仪馆"
+          },
+          "where": {
+            "en": "United States, from Civil War embalming and Lincoln's 1865 funeral train; regulated by the FTC Funeral Rule (1984).",
+            "zh": "美国，始于南北战争时期的遗体防腐和 1865 年林肯灵车巡游；1984 年起受联邦贸易委员会《殡葬规则》监管。"
+          },
+          "how": {
+            "en": "A licensed funeral director takes the body, embalms it for viewing, sells a casket and service package, and manages burial or cremation; since 1984 US homes must give itemised prices.",
+            "zh": "由持证殡葬师接走遗体，做防腐以便瞻仰，出售棺木和服务套餐，并安排土葬或火化；1984 年起美国殡仪馆必须提供分项报价。"
+          },
+          "pros": {
+            "en": [
+              "Families spared handling the body",
+              "Allows delayed, distant gatherings",
+              "Professional, regulated service"
+            ],
+            "zh": [
+              "家属不必亲手处理遗体",
+              "可以延后举行，便于远方亲友赶来",
+              "服务专业，受监管"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Costly upselling to grieving families (Mitford, 1963)",
+              "Embalming chemicals and caskets burden the environment",
+              "Distances people from death"
+            ],
+            "zh": [
+              "向悲痛的家属推销高价套餐（Mitford，1963）",
+              "防腐剂和棺木加重环境负担",
+              "让人远离死亡本身"
+            ]
+          },
+          "source": {
+            "title": "Embalming (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Embalming"
+          }
+        },
+        {
+          "id": "cremation-reform",
+          "year": 1956,
+          "name": {
+            "en": "State-led cremation reform (殡葬改革)",
+            "zh": "殡葬改革与推行火葬"
+          },
+          "where": {
+            "en": "People's Republic of China: in April 1956 Mao Zedong and other leaders signed a pledge to be cremated; later campaigns pushed cremation and banned new graves on farmland.",
+            "zh": "中华人民共和国：1956 年 4 月毛泽东等领导人签署死后火化的倡议书；此后历次运动推行火葬，禁止在耕地上新建坟墓。"
+          },
+          "how": {
+            "en": "Local governments designate cremation zones, run state funeral homes and set quotas; traditional burial and lavish rites are restricted, with ashes placed in columbaria or public cemeteries.",
+            "zh": "地方政府划定火葬区，经营国营殡仪馆并下达指标；限制土葬和大操大办，骨灰存放于骨灰堂或公墓。"
+          },
+          "pros": {
+            "en": [
+              "Saves farmland and cemetery space",
+              "Cuts ruinous funeral spending",
+              "Hygienic at scale"
+            ],
+            "zh": [
+              "节约耕地和墓地",
+              "减少倾家荡产的丧葬开支",
+              "大规模处理更卫生"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Overrides religious and family wishes",
+              "Coercive campaigns (e.g. coffins seized)",
+              "Rural uptake remains uneven"
+            ],
+            "zh": [
+              "违背宗教信仰和家属意愿",
+              "运动式推进过于强硬（如收缴棺材）",
+              "农村推行效果参差"
+            ]
+          },
+          "source": {
+            "title": "Go green in death as in life (Dialogue Earth)",
+            "url": "https://dialogue.earth/en/nature/3037-go-green-in-death-as-in-life/"
+          }
+        },
+        {
+          "id": "memorialised-accounts",
+          "year": 2009,
+          "name": {
+            "en": "Memorialised social media accounts",
+            "zh": "社交账号纪念化"
+          },
+          "where": {
+            "en": "Facebook, from October 2009; Instagram and others followed.",
+            "zh": "Facebook，2009 年 10 月起；Instagram 等平台随后跟进。"
+          },
+          "how": {
+            "en": "Family or friends submit proof of death; the profile is frozen with \"Remembering\" on it, no one can log in, and friends can keep posting tributes on the page.",
+            "zh": "家人或朋友提交死亡证明后，主页被冻结并标上“悼念”，任何人都不能登录，朋友们仍可以在页面上留言追思。"
+          },
+          "pros": {
+            "en": [
+              "A gathering place for scattered mourners",
+              "Preserves photos and messages",
+              "Ongoing, not one-day, grieving"
+            ],
+            "zh": [
+              "分散各地的亲友有了相聚之处",
+              "保存照片和留言",
+              "哀悼可以持续，不只是一天"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Platform owns the memorial and can change rules",
+              "Painful reminders through algorithms",
+              "Family may disagree on control"
+            ],
+            "zh": [
+              "纪念页归平台所有，规则随时可变",
+              "算法推送带来痛苦的提醒",
+              "家属之间可能为控制权起争执"
+            ]
+          },
+          "source": {
+            "title": "Facebook to 'memorialize' dead users' profiles (MPR News, 2009)",
+            "url": "https://www.mprnews.org/story/2009/10/27/facebook-dead-user-profiles"
+          }
+        },
+        {
+          "id": "human-composting",
+          "year": 2019,
+          "name": {
+            "en": "Human composting (natural organic reduction)",
+            "zh": "人体堆肥（自然有机还原）"
+          },
+          "where": {
+            "en": "Washington State legalised it in 2019 (first service, Recompose, opened 2020); now legal in a dozen-plus US states.",
+            "zh": "美国华盛顿州 2019 年将其合法化（首家服务机构 Recompose 于 2020 年开业）；如今已在十几个州合法。"
+          },
+          "how": {
+            "en": "The body is laid in a vessel with wood chips, alfalfa and straw; microbes turn it into about a cubic yard of soil in roughly six to eight weeks, which the family can take or donate to conservation land.",
+            "zh": "遗体放入装有木屑、苜蓿和稻草的容器中，微生物用大约六到八周把它变成约一立方码的土壤，家属可以带走，或捐给保育用地。"
+          },
+          "pros": {
+            "en": [
+              "Far lower carbon than cremation or embalming",
+              "Returns the body to the land",
+              "No cemetery space needed"
+            ],
+            "zh": [
+              "碳排放远低于火化或防腐土葬",
+              "让身体回归土地",
+              "不占墓地"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Religious objections in some faiths",
+              "Few facilities, still costly",
+              "Legal in only some jurisdictions"
+            ],
+            "zh": [
+              "部分宗教反对",
+              "设施少，费用仍高",
+              "只在部分地区合法"
+            ]
+          },
+          "source": {
+            "title": "Human composting (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Human_composting"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "The Work of the Dead: A Cultural History of Mortal Remains",
+          "author": "Thomas W. Laqueur",
+          "year": 2015,
+          "kind": "book",
+          "url": "https://archive.org/details/workofdeadcultur0000laqu",
+          "note": {
+            "en": "Sweeping history of what societies do with the dead, from churchyards to cemeteries and cremation, and why the body still matters.",
+            "zh": "宏大的历史研究：从教堂墓地到公墓再到火葬，人类如何处置死者，以及遗体为何依然重要。"
+          }
+        },
+        {
+          "title": "Death Ritual in Late Imperial and Modern China",
+          "author": "James L. Watson, Evelyn S. Rawski (eds.)",
+          "year": 1988,
+          "kind": "book",
+          "url": "https://archive.org/details/deathritualinlat0000unse",
+          "note": {
+            "en": "Shows how Chinese funerals unified a vast empire through a standard ritual sequence while beliefs varied widely.",
+            "zh": "说明中国丧礼如何靠一套标准的仪式程序统一广大的帝国，尽管各地信仰差异很大。"
+          }
+        },
+        {
+          "title": "The American Way of Death",
+          "author": "Jessica Mitford",
+          "year": 1963,
+          "kind": "book",
+          "url": "https://archive.org/details/americanwayofdea0000jess_m9h8",
+          "note": {
+            "en": "The exposé of the US funeral industry that led to the FTC Funeral Rule and the rise of simple cremation.",
+            "zh": "揭露美国殡葬业的经典之作，直接促成联邦贸易委员会《殡葬规则》，也带动了简朴火化的兴起。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "gift-exchange",
+      "sector": "love",
+      "name": {
+        "en": "Gift-giving",
+        "zh": "送礼"
+      },
+      "problem": {
+        "en": "How do people use gifts to build and maintain relationships, so that generosity is returned and no one is shamed, without turning ties into explicit trade?",
+        "zh": "人们怎样用礼物建立和维系关系，让慷慨得到回报、谁也不丢面子，又不把人情变成赤裸裸的交易？"
+      },
+      "summary": {
+        "en": "Gift protocols everywhere manage reciprocity: who gives, when, how much, and how the return is timed. Pre-colonial systems like kula and potlatch tied gifts to rank and alliance; Chinese and Japanese etiquette track gifts and returns precisely. Modern retail and apps then standardised the gift (registries, calendar holidays, digital red envelopes), making it easier to give and harder to keep the gesture personal.",
+        "zh": "世界各地的送礼协议都在处理“回礼”问题：谁送、何时送、送多少、何时还。库拉圈、夸富宴等前殖民时代的制度把礼物与地位和联盟绑在一起；中国和日本的礼俗则精确记录送礼与回礼。现代零售和应用又把礼物标准化（礼品清单、节日送礼、微信红包），送起来更方便，心意却更难显得独特。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "renqing-ledger",
+          "year": -100,
+          "year_label": "Ancient norm (礼尚往来, Book of Rites)",
+          "name": {
+            "en": "Reciprocal gift ledgers (礼尚往来, 随礼)",
+            "zh": "礼尚往来与礼簿"
+          },
+          "where": {
+            "en": "China, from the Book of Rites (\"courtesy values reciprocity\") to today's weddings and funerals.",
+            "zh": "中国，从《礼记》“礼尚往来”一直到今天的婚丧嫁娶。"
+          },
+          "how": {
+            "en": "At a wedding, funeral or birth, guests give cash or goods and the host writes each amount in a gift book; when the guest's family later holds an event, the host must return at least the same, so the ledger carries obligations across years.",
+            "zh": "婚礼、丧事、满月时，客人送钱或礼物，主家逐笔记入礼簿；日后客人家办事，主家要还上不少于当初的数额，礼簿因此把人情债延续多年。"
+          },
+          "pros": {
+            "en": [
+              "Spreads big expenses across the network, like mutual insurance",
+              "Keeps relationships active",
+              "Written record avoids disputes"
+            ],
+            "zh": [
+              "像互助保险一样把大额开支分摊到整个关系网",
+              "让关系保持往来",
+              "有账可查，避免纠纷"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Escalating amounts become a burden (人情债)",
+              "Excludes those who cannot reciprocate",
+              "Shades into bribery in official life"
+            ],
+            "zh": [
+              "份子钱越随越高，成了负担（人情债）",
+              "还不起礼的人被排除在外",
+              "在官场容易变成行贿"
+            ]
+          },
+          "source": {
+            "title": "The Flow of Gifts: Reciprocity and Social Networks in a Chinese Village (Yunxiang Yan)",
+            "url": "https://archive.org/details/flowofgiftsrecip0000yany"
+          }
+        },
+        {
+          "id": "potlatch",
+          "year": 1700,
+          "year_label": "Pre-colonial (banned in Canada 1884–1951)",
+          "name": {
+            "en": "Potlatch",
+            "zh": "夸富宴（Potlatch）"
+          },
+          "where": {
+            "en": "Indigenous peoples of the Pacific Northwest coast (Kwakwaka'wakw, Haida, Tlingit and others).",
+            "zh": "北美西北太平洋沿岸的原住民（夸夸嘉夸族、海达族、特林吉特族等）。"
+          },
+          "how": {
+            "en": "A host family holds a feast to mark a name, marriage, death or rank, and gives away or destroys large amounts of goods; guests witness the claim, and accepting gifts obliges them to recognise it and later reciprocate.",
+            "zh": "主家为命名、婚礼、丧事或继承地位举行盛宴，大量赠送甚至毁掉财物；宾客见证其身份主张，收下礼物就意味着承认，并在日后回请。"
+          },
+          "pros": {
+            "en": [
+              "Redistributes wealth across the community",
+              "Public witnessing of titles and rights",
+              "Converts wealth into status, not hoarding"
+            ],
+            "zh": [
+              "在社群中重新分配财富",
+              "身份和权利由众人公开见证",
+              "把财富变成声望而不是囤积"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Competitive giving can bankrupt hosts",
+              "Colonial ban criminalised it for 67 years",
+              "Rank pressure on families"
+            ],
+            "zh": [
+              "比拼送礼可能让主家倾家荡产",
+              "殖民政府将其禁止长达 67 年",
+              "给家族带来地位压力"
+            ]
+          },
+          "source": {
+            "title": "Potlatch (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Potlatch"
+          }
+        },
+        {
+          "id": "kula",
+          "year": 1700,
+          "year_label": "Pre-colonial (described 1922)",
+          "name": {
+            "en": "Kula ring",
+            "zh": "库拉圈"
+          },
+          "where": {
+            "en": "Trobriand and Massim islands, Papua New Guinea; described by Bronisław Malinowski in 1922.",
+            "zh": "巴布亚新几内亚的特罗布里恩群岛和马辛群岛；1922 年由马林诺夫斯基记录。"
+          },
+          "how": {
+            "en": "Shell necklaces travel clockwise and armbands counter-clockwise around a ring of islands; each partner holds a valuable for a while, then passes it on, so the gift circulates and builds lifelong partnerships.",
+            "zh": "贝壳项链沿岛链顺时针传递，臂镯逆时针传递；每个交换伙伴保管一段时间后再传下去，礼物不断流转，结成终身的伙伴关系。"
+          },
+          "pros": {
+            "en": [
+              "Creates peace and trade ties between islands",
+              "Prestige without accumulation",
+              "Long time horizon of trust"
+            ],
+            "zh": [
+              "在岛屿之间建立和平与贸易关系",
+              "有声望而不积累",
+              "信任以几十年计"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Mostly men of rank take part",
+              "Slow, ritual-heavy",
+              "Disrupted by cash economies"
+            ],
+            "zh": [
+              "参与者多为有地位的男性",
+              "节奏慢、仪式繁重",
+              "受到货币经济冲击"
+            ]
+          },
+          "source": {
+            "title": "Kula ring (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Kula_ring"
+          }
+        },
+        {
+          "id": "ochugen-oseibo",
+          "year": 1700,
+          "year_label": "Edo period",
+          "name": {
+            "en": "Seasonal obligation gifts and half-value returns (お中元・お歳暮・お返し)",
+            "zh": "日本中元、岁暮送礼与“半返”"
+          },
+          "where": {
+            "en": "Japan; rooted in Obon offerings, commercialised by department stores in the twentieth century.",
+            "zh": "日本，源自盂兰盆节供品，二十世纪由百货公司推向商业化。"
+          },
+          "how": {
+            "en": "Twice a year (summer ochūgen, year-end oseibo) people send gifts to bosses, clients and those they owe; for gifts at life events the recipient sends back a return gift worth about half (hangaeshi).",
+            "zh": "每年两次（夏天的“中元”、年末的“岁暮”）向上司、客户和有恩之人送礼；收到婚丧等场合的礼物时，要回赠约一半价值的“半返”。"
+          },
+          "pros": {
+            "en": [
+              "Clear calendar and price norms",
+              "Maintains hierarchical ties gracefully",
+              "Half-return closes the loop without escalation"
+            ],
+            "zh": [
+              "时间和价位都有清楚的惯例",
+              "体面地维系上下级关系",
+              "“半返”了结人情，又不会越送越多"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Obligation over affection",
+              "Cost burden, especially for juniors",
+              "Being forgotten is a social signal"
+            ],
+            "zh": [
+              "义务大于情意",
+              "开销不小，尤其对晚辈",
+              "被漏送本身就是一种信号"
+            ]
+          },
+          "source": {
+            "title": "The Social Custom of Gift-Giving (Nippon.com)",
+            "url": "https://www.nippon.com/en/features/jg00080/the-social-custom-of-gift-giving.html"
+          }
+        },
+        {
+          "id": "gift-registry",
+          "year": 1924,
+          "name": {
+            "en": "Wedding gift registry",
+            "zh": "婚礼礼品清单"
+          },
+          "where": {
+            "en": "Marshall Field's department store, Chicago, 1924 (commonly cited); now online at retailers and platforms.",
+            "zh": "芝加哥马歇尔·菲尔德百货公司，1924 年（通常认为最早）；如今已搬到各零售商和平台的网上。"
+          },
+          "how": {
+            "en": "The couple lists the items they want at a store; guests buy from the list and items are crossed off, so there are no duplicates.",
+            "zh": "新人在商店列出想要的物品清单；宾客照单购买，买过的就划掉，避免重复。"
+          },
+          "pros": {
+            "en": [
+              "No duplicate or unwanted gifts",
+              "Easy for distant guests",
+              "Couple gets what they need"
+            ],
+            "zh": [
+              "不会收到重复或用不上的礼物",
+              "远方宾客也方便",
+              "新人得到真正需要的东西"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Turns a gift into a purchase order",
+              "Exposes price levels among guests",
+              "Ties gifting to a retailer"
+            ],
+            "zh": [
+              "礼物变成了采购单",
+              "宾客之间价位高下一目了然",
+              "送礼被绑定在某个商家"
+            ]
+          },
+          "source": {
+            "title": "Wedding registry (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Wedding_registry"
+          }
+        },
+        {
+          "id": "white-day",
+          "year": 1978,
+          "name": {
+            "en": "Scheduled return gift (White Day)",
+            "zh": "定日回礼（白色情人节）"
+          },
+          "where": {
+            "en": "Japan, created by the national confectionery industry in 1978; spread to South Korea, Taiwan and mainland China.",
+            "zh": "日本，1978 年由全国糖果业协会推出；传到韩国、台湾和中国大陆。"
+          },
+          "how": {
+            "en": "On Valentine's Day women give chocolate to men, including obligation chocolate (giri-choco) to colleagues; on 14 March men return a gift, by custom worth more than what they received.",
+            "zh": "情人节由女性送男性巧克力，包括送给同事的“义理巧克力”；3 月 14 日男性回礼，按惯例价值要高于收到的。"
+          },
+          "pros": {
+            "en": [
+              "Makes reciprocity explicit and timed",
+              "Lets women initiate",
+              "Lowers the stakes of giving"
+            ],
+            "zh": [
+              "把回礼明确化、定好日子",
+              "让女性先表达",
+              "降低送礼的心理门槛"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Invented to sell sweets",
+              "Obligation gifts at work are a chore",
+              "Escalating \"return more\" rule"
+            ],
+            "zh": [
+              "本是为卖糖发明的",
+              "职场义理礼物沦为差事",
+              "“加倍奉还”让礼越来越重"
+            ]
+          },
+          "source": {
+            "title": "White Day (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/White_Day"
+          }
+        },
+        {
+          "id": "wechat-hongbao",
+          "year": 2014,
+          "name": {
+            "en": "Digital red envelopes (微信红包)",
+            "zh": "微信红包"
+          },
+          "where": {
+            "en": "WeChat, launched before Chinese New Year 2014; Alipay and others followed.",
+            "zh": "微信，2014 年春节前推出；支付宝等随后跟进。"
+          },
+          "how": {
+            "en": "A sender puts money into a digital red envelope, either to one person or into a group where members race to \"grab\" a share and the amounts are randomised; the app shows who got the most.",
+            "zh": "发送者把钱装进电子红包，可以发给一个人，也可以发到群里让大家“抢”，每人抢到的金额随机；应用还会显示谁是“手气最佳”。"
+          },
+          "pros": {
+            "en": [
+              "Instant, cross-distance giving",
+              "Games make small sums fun",
+              "Keeps the tradition alive among the young"
+            ],
+            "zh": [
+              "即时送达，不受距离限制",
+              "游戏化让小钱也有乐趣",
+              "让年轻人延续传统"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Platform captures payments data and users",
+              "Speed and luck replace thoughtfulness",
+              "Pressure to keep sending in groups"
+            ],
+            "zh": [
+              "平台借此获得支付数据和用户",
+              "拼手速和运气，取代了用心",
+              "在群里不发不好意思"
+            ]
+          },
+          "source": {
+            "title": "Red envelope (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Red_envelope"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "The Gift: The Form and Reason for Exchange in Archaic Societies",
+          "author": "Marcel Mauss",
+          "year": 1925,
+          "kind": "book",
+          "url": "https://archive.org/details/giftformsfunc00maus",
+          "note": {
+            "en": "The founding comparison of gift systems (potlatch, kula, Maori hau): the obligations to give, to receive and to return.",
+            "zh": "比较各种礼物制度（夸富宴、库拉圈、毛利人的 hau）的奠基之作：给予、接受与回报的三重义务。"
+          }
+        },
+        {
+          "title": "The Flow of Gifts: Reciprocity and Social Networks in a Chinese Village",
+          "author": "Yunxiang Yan",
+          "year": 1996,
+          "kind": "book",
+          "url": "https://archive.org/details/flowofgiftsrecip0000yany",
+          "note": {
+            "en": "Fieldwork on gift ledgers in a Heilongjiang village, decoding renqing and guanxi as a protocol.",
+            "zh": "基于黑龙江一个村庄礼簿的田野研究，把人情与关系解读为一套协议。"
+          }
+        },
+        {
+          "title": "The Gift: Imagination and the Erotic Life of Property",
+          "author": "Lewis Hyde",
+          "year": 1983,
+          "kind": "book",
+          "url": "https://archive.org/details/giftimaginatione0000hyde",
+          "note": {
+            "en": "Contrasts gift economies with market exchange and asks what each does to communities and to creative work.",
+            "zh": "对比礼物经济与市场交换，追问两者分别如何塑造社群和创作。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "adoption",
+      "sector": "love",
+      "name": {
+        "en": "Adoption",
+        "zh": "收养"
+      },
+      "problem": {
+        "en": "How can a child without parents who can raise them be placed in a new family, with legal status, while protecting the child, the birth family and the adoptive family?",
+        "zh": "如何把失去合适养育者的孩子安置到新家庭并赋予法律身份，同时保护孩子、原生家庭和收养家庭？"
+      },
+      "summary": {
+        "en": "Early adoption served the adopter: securing an heir or continuing a lineage. From 1851 law reframed it around the child's welfare, but secrecy and mass placements (orphan trains, sealed records, international adoption) created new harms. Since the 1980s the trend is toward openness, international safeguards and, recently, closing intercountry programmes altogether.",
+        "zh": "早期的收养服务于收养人：找继承人、延续香火。1851 年起法律开始以儿童福利为中心，但保密和大规模安置（孤儿列车、封存档案、跨国收养）又带来新的伤害。1980 年代以来的趋势是更加公开、加强国际保障，最近更有国家彻底关闭跨国收养。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "roman-adoption",
+          "year": -450,
+          "year_label": "Roman Republic",
+          "name": {
+            "en": "Roman adoption for heirs (adoptio, adrogatio)",
+            "zh": "罗马收养（为继承而收养）"
+          },
+          "where": {
+            "en": "Ancient Rome; even emperors (Augustus, Trajan, Hadrian) were adopted heirs.",
+            "zh": "古罗马；连奥古斯都、图拉真、哈德良等皇帝都是被收养的继承人。"
+          },
+          "how": {
+            "en": "A head of household takes another man's son, often an adult, into his family through a legal ritual (or a vote of the assembly for adrogatio); the adoptee takes his name, cult and inheritance and leaves his birth family.",
+            "zh": "家长通过法律仪式（若是“自权人收养”还需民众会议表决）把别人的儿子（常是成年人）收入自己家；被收养者改用其姓氏，承接其家祀与遗产，并脱离原生家庭。"
+          },
+          "pros": {
+            "en": [
+              "Secures heirs and political continuity",
+              "Can pick a proven adult",
+              "Clear legal transfer"
+            ],
+            "zh": [
+              "确保有继承人、政权延续",
+              "可以挑选已有成就的成年人",
+              "法律转移清楚"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Serves the adopter, not orphans",
+              "Mostly elite men",
+              "Birth ties cut completely"
+            ],
+            "zh": [
+              "服务于收养人，而非孤儿",
+              "主要是精英男性",
+              "与原生家庭彻底切断"
+            ]
+          },
+          "source": {
+            "title": "Adoption in ancient Rome (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Adoption_in_ancient_Rome"
+          }
+        },
+        {
+          "id": "kafala",
+          "year": 630,
+          "year_label": "7th c.",
+          "name": {
+            "en": "Kafala (guardianship without changing lineage)",
+            "zh": "卡法拉（不改血统的监护抚养）"
+          },
+          "where": {
+            "en": "Islamic law (Quran 33:4–5); recognised in the UN Convention on the Rights of the Child as an alternative to adoption.",
+            "zh": "伊斯兰教法（《古兰经》33:4–5）；《联合国儿童权利公约》承认其为收养之外的替代安排。"
+          },
+          "how": {
+            "en": "A family commits to raise, protect and support a child, but the child keeps their birth name and lineage and does not inherit automatically; a bequest of up to one third may be made.",
+            "zh": "一个家庭承诺抚养、保护和供养孩子，但孩子保留原有姓名和血统，不自动继承；养父母可以通过遗赠给予最多三分之一的遗产。"
+          },
+          "pros": {
+            "en": [
+              "Child keeps knowledge of origins",
+              "Care without erasing identity",
+              "Flexible, community-based"
+            ],
+            "zh": [
+              "孩子知道自己的来历",
+              "给予照顾而不抹去身份",
+              "灵活，依托社群"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Weaker legal security than full adoption",
+              "No automatic inheritance",
+              "Often not recognised by Western courts"
+            ],
+            "zh": [
+              "法律保障不如完全收养",
+              "不能自动继承",
+              "常不被西方法院承认"
+            ]
+          },
+          "source": {
+            "title": "Islamic adoptional jurisprudence (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Islamic_adoptional_jurisprudence"
+          }
+        },
+        {
+          "id": "guoji",
+          "year": 1397,
+          "year_label": "Ming–Qing law",
+          "name": {
+            "en": "Lineage adoption of an heir (过继, 嗣子)",
+            "zh": "过继立嗣"
+          },
+          "where": {
+            "en": "Imperial China, regulated in the Ming and Qing codes; still practised informally.",
+            "zh": "中国古代，《大明律》《大清律例》均有规定；至今民间仍有。"
+          },
+          "how": {
+            "en": "A man without sons adopts a nephew from the closest branch of the same surname and the right generation, who carries on the ancestral sacrifices and inherits; taking an heir of another surname was punished.",
+            "zh": "无子之人从同姓近支中挑选辈分相当的侄子过继为嗣，由他承接祭祀和家产；立异姓为嗣要受处罚。"
+          },
+          "pros": {
+            "en": [
+              "Keeps property and rites in the lineage",
+              "Clear rules on who is eligible",
+              "Child stays among kin"
+            ],
+            "zh": [
+              "家产和祭祀留在宗族内",
+              "谁有资格一清二楚",
+              "孩子仍在亲族之中"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Serves the lineage, not the child",
+              "Excludes daughters and outsiders",
+              "Fuels inheritance disputes among brothers"
+            ],
+            "zh": [
+              "为宗族服务，不为孩子",
+              "排斥女儿和外姓",
+              "引发兄弟之间争产"
+            ]
+          },
+          "source": {
+            "title": "过继 (Chinese Wikipedia)",
+            "url": "https://zh.wikipedia.org/wiki/%E8%BF%87%E7%BB%A7"
+          }
+        },
+        {
+          "id": "massachusetts-1851",
+          "year": 1851,
+          "name": {
+            "en": "Judicial adoption for the child's welfare",
+            "zh": "以儿童福利为中心的法院收养"
+          },
+          "where": {
+            "en": "Massachusetts Adoption of Children Act, 1851, the first modern adoption law; copied across the US and beyond.",
+            "zh": "美国马萨诸塞州 1851 年《儿童收养法》，第一部现代收养法；随后被美国各州和其他国家仿效。"
+          },
+          "how": {
+            "en": "A judge must find the adopters \"fit and proper\" and the adoption in the child's interest, with consent of birth parents where possible; the child then becomes legally theirs, with full inheritance rights.",
+            "zh": "法官须认定收养人“合适且适当”、收养符合孩子的利益，并尽可能取得生父母同意；此后孩子在法律上成为收养人的子女，享有完整的继承权。"
+          },
+          "pros": {
+            "en": [
+              "Child's welfare becomes the test",
+              "Court oversight replaces private deals",
+              "Full legal parenthood"
+            ],
+            "zh": [
+              "以孩子的福利为标准",
+              "由法院监督取代私下交易",
+              "获得完整的法律亲子关系"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Vague standards left wide discretion",
+              "Birth parents, often poor, had little voice",
+              "Little follow-up after placement"
+            ],
+            "zh": [
+              "标准模糊，自由裁量空间大",
+              "生父母多为穷人，几乎没有发言权",
+              "安置后缺少跟进"
+            ]
+          },
+          "source": {
+            "title": "Massachusetts Adoption of Children Act, 1851 (The Adoption History Project)",
+            "url": "https://pages.uoregon.edu/adoption/archive/MassACA.htm"
+          }
+        },
+        {
+          "id": "orphan-trains",
+          "year": 1854,
+          "until": 1929,
+          "name": {
+            "en": "Orphan trains (placing-out)",
+            "zh": "孤儿列车（外送安置）"
+          },
+          "where": {
+            "en": "Children's Aid Society of New York (Charles Loring Brace) and others; about 200,000 children sent to the US Midwest.",
+            "zh": "纽约儿童援助协会（Charles Loring Brace）等机构；约二十万名儿童被送往美国中西部。"
+          },
+          "how": {
+            "en": "Poor and orphaned city children were sent west by train and shown to farm families at station stops; families chose a child, often without formal adoption or checks.",
+            "zh": "城市里的贫困儿童和孤儿被火车送往西部，在沿途车站让农户挑选；农户选中就带走，往往没有正式收养手续，也不做审查。"
+          },
+          "pros": {
+            "en": [
+              "Moved children out of street life and asylums",
+              "Family homes instead of institutions",
+              "Scale no orphanage could match"
+            ],
+            "zh": [
+              "让孩子离开街头和收容所",
+              "以家庭取代机构",
+              "规模远超任何孤儿院"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Siblings split, children chosen like labour",
+              "Many used as unpaid farm hands",
+              "Little screening or follow-up"
+            ],
+            "zh": [
+              "兄弟姐妹被拆散，孩子像劳力一样被挑选",
+              "许多孩子沦为无偿农工",
+              "几乎没有审查和跟进"
+            ]
+          },
+          "source": {
+            "title": "Orphan Trains (The Adoption History Project)",
+            "url": "https://pages.uoregon.edu/adoption/topics/orphan.html"
+          }
+        },
+        {
+          "id": "open-adoption",
+          "year": 1980,
+          "year_label": "1980s",
+          "name": {
+            "en": "Open adoption",
+            "zh": "开放式收养"
+          },
+          "where": {
+            "en": "United States, reacting against sealed records (from 1917); now the norm in US domestic infant adoption and in New Zealand.",
+            "zh": "美国，作为对封存档案制度（始于 1917 年）的反拨；如今是美国国内婴儿收养和新西兰的主流做法。"
+          },
+          "how": {
+            "en": "Birth parents help choose the adoptive family and the families agree on ongoing contact (letters, photos or visits); the child grows up knowing their origins.",
+            "zh": "生父母参与挑选收养家庭，双方约定持续联系的方式（书信、照片或探访）；孩子从小知道自己的来历。"
+          },
+          "pros": {
+            "en": [
+              "Child knows identity and medical history",
+              "Birth parents keep a role",
+              "Less secrecy and shame"
+            ],
+            "zh": [
+              "孩子知道身份和病史",
+              "生父母保留一定角色",
+              "减少隐瞒与羞耻"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Contact agreements often unenforceable",
+              "Boundary conflicts between families",
+              "Can pressure birth mothers before birth"
+            ],
+            "zh": [
+              "联系约定往往没有强制力",
+              "两个家庭之间的界限容易起冲突",
+              "可能在产前给生母施压"
+            ]
+          },
+          "source": {
+            "title": "Open adoption (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Open_adoption"
+          }
+        },
+        {
+          "id": "china-intercountry",
+          "year": 1992,
+          "until": 2024,
+          "name": {
+            "en": "China's intercountry adoption programme",
+            "zh": "中国涉外收养"
+          },
+          "where": {
+            "en": "China's Adoption Law (1992) opened foreign adoption; over 160,000 children were adopted abroad until China ended it in August 2024.",
+            "zh": "1992 年《收养法》开放涉外收养；此后超过十六万名中国儿童被外国家庭收养，直到 2024 年 8 月停止。"
+          },
+          "how": {
+            "en": "Foreign families applied through accredited agencies to a central authority, which matched them with children (mostly girls) from state orphanages; families travelled to China to finalise.",
+            "zh": "外国家庭经认证机构向中央收养机关申请，由其从福利院儿童（多为女孩）中匹配，再由家庭赴华办理手续。"
+          },
+          "pros": {
+            "en": [
+              "Families for children in overcrowded orphanages",
+              "Centralised, standardised process",
+              "Fees funded orphanage care"
+            ],
+            "zh": [
+              "为拥挤的福利院儿童找到家庭",
+              "流程集中、标准化",
+              "收费用于福利院照料"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Fees created incentives for trafficking scandals",
+              "Adoptees cut off from language and roots",
+              "Tied to the one-child policy's abandonment of girls"
+            ],
+            "zh": [
+              "收费机制诱发拐卖丑闻",
+              "被收养者与母语和根脉断联",
+              "与独生子女政策下的弃女现象相连"
+            ]
+          },
+          "source": {
+            "title": "China stops foreign adoptions of its children after three decades (RNZ/Reuters, 2024)",
+            "url": "https://www.rnz.co.nz/news/world/527288/china-stops-foreign-adoptions-of-its-children-after-three-decades"
+          }
+        },
+        {
+          "id": "hague-convention",
+          "year": 1993,
+          "name": {
+            "en": "Hague Adoption Convention",
+            "zh": "《海牙跨国收养公约》"
+          },
+          "where": {
+            "en": "Hague Conference on Private International Law, 1993; over 100 contracting states.",
+            "zh": "海牙国际私法会议，1993 年通过；缔约国超过一百个。"
+          },
+          "how": {
+            "en": "Each country names a central authority; a child may be adopted abroad only if no suitable family is found at home (subsidiarity), consents are free and unpaid, and agencies are accredited.",
+            "zh": "每个缔约国设立中央机关；只有在国内找不到合适家庭时孩子才可被跨国收养（辅助性原则），各方同意须自愿且不得有金钱交易，中介须经认证。"
+          },
+          "pros": {
+            "en": [
+              "Shared safeguards against child trafficking",
+              "Recognition of adoptions across members",
+              "Prioritises family care at home"
+            ],
+            "zh": [
+              "共同防范儿童贩卖",
+              "缔约国之间互认收养",
+              "优先在本国为孩子找家庭"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Slower and costlier for families",
+              "Non-members fall outside",
+              "Abuses continued in some member states"
+            ],
+            "zh": [
+              "收养家庭等待更久、花费更多",
+              "非缔约国不受约束",
+              "部分缔约国仍有违规"
+            ]
+          },
+          "source": {
+            "title": "Hague Adoption Convention (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Hague_Adoption_Convention"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "The Adoption History Project",
+          "author": "Ellen Herman (University of Oregon)",
+          "year": 2012,
+          "kind": "database",
+          "url": "https://pages.uoregon.edu/adoption/",
+          "note": {
+            "en": "Annotated archive of documents, laws, people and topics in the history of modern adoption, from 1851 to the present.",
+            "zh": "带注释的档案库，收录现代收养史上的文件、法律、人物与专题，从 1851 年一直到今天。"
+          }
+        },
+        {
+          "title": "Kinship by Design: A History of Adoption in the Modern United States",
+          "author": "Ellen Herman",
+          "year": 2008,
+          "kind": "book",
+          "url": "https://archive.org/details/kinshipbydesignh0000herm",
+          "note": {
+            "en": "How social science tried to engineer families through matching, secrecy and later openness, a history of adoption as designed kinship.",
+            "zh": "讲述社会科学如何通过匹配、保密和后来的开放来“设计”家庭：一部把收养看作人为亲属关系的历史。"
+          }
+        }
+      ],
+      "work_ids": []
+    }
+  ]
+}

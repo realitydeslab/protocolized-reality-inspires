@@ -125,6 +125,8 @@ def llms_txt(data: dict) -> str:
         f"- [Chinese catalog]({SITE}/catalog.zh.md): 中文版完整目录",
         f"- [Full text in one file]({SITE}/llms-full.txt): the English catalog under the llms-full.txt name",
         f"- [Raw data (JSON)]({SITE}/data/entries.json): works, creators, taxonomy, resources and update log",
+        f"- [Protocol Watch]({SITE}/watch.md): the protocols of everyday and institutional life (dating, peer review, voting, triage…), domain by domain in time order, with pros, cons and the best reading",
+        f"- [协议观察 Protocol Watch, 中文]({SITE}/watch.zh.md): 按领域梳理日常与制度中的协议",
         "",
         "## Fields",
         "",

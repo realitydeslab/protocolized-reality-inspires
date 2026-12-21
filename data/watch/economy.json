@@ -1,0 +1,4432 @@
+{
+  "sector": "economy",
+  "domains": [
+    {
+      "id": "money-issuance",
+      "sector": "economy",
+      "name": {
+        "en": "Issuing money",
+        "zh": "货币发行"
+      },
+      "problem": {
+        "en": "Who may create the money everyone accepts, and what stops them from creating too much?",
+        "zh": "谁有权创造大家都接受的货币，又由什么来防止他们发得太多？"
+      },
+      "summary": {
+        "en": "Issuance moved from stamped metal, whose value was partly in the metal, to paper promises backed by metal, then to pure fiat money managed by central banks under rules such as currency boards and inflation targets. Each step traded the hard limit of a commodity for flexibility, and each crisis of trust (paper overissue, inflation, bank runs) produced a new rule. Since 2009 issuers include code (Bitcoin), private firms holding reserves (stablecoins) and central banks issuing digital cash (e-CNY).",
+        "zh": "货币发行从自带金属价值的铸币，走向以金属担保的纸币承诺，再走向由中央银行管理的纯信用货币，并配上货币局、通胀目标等规则。每一步都用商品的硬约束换取灵活性，而每一次信任危机（纸币滥发、通胀、挤兑）又催生新规则。2009 年以来，发行者还包括代码（比特币）、持有储备的私人公司（稳定币）和发行数字现金的央行（数字人民币）。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "lydian-coinage",
+          "year": -600,
+          "year_label": "c. 600 BCE",
+          "name": {
+            "en": "Stamped coinage",
+            "zh": "铸币"
+          },
+          "where": {
+            "en": "Lydia (western Anatolia), c. 600 BCE; independently in Zhou China (spade and knife money).",
+            "zh": "约公元前 600 年的吕底亚（安纳托利亚西部）；中国周代的布币、刀币也独立出现。"
+          },
+          "how": {
+            "en": "A ruler strikes metal pieces of standard weight with an official mark; the mark certifies weight and purity so people can count coins instead of weighing metal.",
+            "zh": "统治者把金属铸成标准重量的小块并打上官方印记，印记担保重量与成色，人们从此数枚数而不用称重。"
+          },
+          "pros": {
+            "en": [
+              "Fast trade without scales",
+              "Value partly backed by metal itself",
+              "Issuer earns seigniorage"
+            ],
+            "zh": [
+              "交易无需称量，速度快",
+              "价值部分由金属本身支撑",
+              "发行者可获铸币税"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Rulers debase coins to pay debts",
+              "Supply tied to mining luck",
+              "Heavy and easy to clip or forge"
+            ],
+            "zh": [
+              "统治者靠降低成色还债",
+              "货币量受制于矿产运气",
+              "笨重，易被剪边或伪造"
+            ]
+          },
+          "source": {
+            "title": "Lydia: coinage (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Lydia"
+          }
+        },
+        {
+          "id": "jiaozi",
+          "year": 1024,
+          "name": {
+            "en": "State paper money (jiaozi)",
+            "zh": "官交子"
+          },
+          "where": {
+            "en": "Sichuan, Northern Song China: merchant-issued jiaozi from the 990s, taken over by the state Jiaozi Office in 1023, first notes 1024.",
+            "zh": "北宋四川：10 世纪末商人发行交子，1023 年设益州交子务收归官办，1024 年发行首批官交子。"
+          },
+          "how": {
+            "en": "The state prints notes in fixed series with a term of validity and holds an iron-coin reserve; notes can be redeemed or swapped for new series when they expire.",
+            "zh": "官府按界发行纸币，每界有期限，并备有铁钱作本钱；到期可兑现或换领新界纸币。"
+          },
+          "pros": {
+            "en": [
+              "Light money for long-distance trade",
+              "Supply can grow with the economy",
+              "Reserve and term cap issuance at first"
+            ],
+            "zh": [
+              "长途贸易携带轻便",
+              "货币量可随经济增长",
+              "初期有本钱和界期约束"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Wartime overissue caused inflation",
+              "Holders bear the loss when notes depreciate",
+              "Trust depends on one issuer"
+            ],
+            "zh": [
+              "战时滥发导致通胀",
+              "纸币贬值的损失由持有人承担",
+              "信用全系于单一发行者"
+            ]
+          },
+          "source": {
+            "title": "Jiaozi (currency) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Jiaozi_(currency)"
+          }
+        },
+        {
+          "id": "central-bank-notes",
+          "year": 1694,
+          "name": {
+            "en": "Central bank notes",
+            "zh": "中央银行发钞"
+          },
+          "where": {
+            "en": "Bank of England, founded 1694 to lend to the Crown; Sweden's Riksbank (1668) is older.",
+            "zh": "1694 年为向王室放贷而成立的英格兰银行；瑞典国家银行（1668）更早。"
+          },
+          "how": {
+            "en": "A chartered bank lends to the state and issues notes payable to bearer on demand in coin; over time it gains a monopoly on notes and becomes lender of last resort.",
+            "zh": "特许银行向国家放贷，并发行见票即付硬币的银行券；后来逐步垄断发钞，并成为最后贷款人。"
+          },
+          "pros": {
+            "en": [
+              "Elastic money for trade and war finance",
+              "One trusted note across the country",
+              "Can stop bank panics by lending"
+            ],
+            "zh": [
+              "为贸易和战争融资提供弹性货币",
+              "全国通行一种可信纸币",
+              "可通过放贷平息银行恐慌"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Ties money to state borrowing needs",
+              "Bank owners profit from public credit",
+              "Convertibility suspended in crises"
+            ],
+            "zh": [
+              "货币与国家举债需要绑在一起",
+              "银行股东从公共信用中获利",
+              "危机时会暂停兑现"
+            ]
+          },
+          "source": {
+            "title": "Bank of England (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Bank_of_England"
+          }
+        },
+        {
+          "id": "gold-standard",
+          "year": 1821,
+          "until": 1971,
+          "name": {
+            "en": "Gold standard",
+            "zh": "金本位"
+          },
+          "where": {
+            "en": "Britain from 1821 (de facto from 1717); most trading nations by the 1870s; ended with the Nixon shock of 1971.",
+            "zh": "英国自 1821 年正式实行（1717 年起事实上实行）；1870 年代主要贸易国普遍采用；1971 年尼克松冲击后终结。"
+          },
+          "how": {
+            "en": "The issuer promises to convert notes into a fixed weight of gold, so the money supply is limited by gold reserves and exchange rates between gold-standard countries are fixed.",
+            "zh": "发行者承诺按固定重量把纸币兑换成黄金，因此货币量受黄金储备限制，各金本位国之间汇率固定。"
+          },
+          "pros": {
+            "en": [
+              "Hard limit on overissue",
+              "Stable long-run prices and exchange rates",
+              "Rule is simple to check"
+            ],
+            "zh": [
+              "对滥发有硬约束",
+              "长期物价和汇率稳定",
+              "规则简单，易于核查"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Deflation and slumps when gold is scarce",
+              "No room to fight depressions",
+              "Favours creditors and gold holders"
+            ],
+            "zh": [
+              "黄金短缺时通缩和萧条",
+              "无法逆周期应对大萧条",
+              "有利于债权人和黄金持有者"
+            ]
+          },
+          "source": {
+            "title": "Gold standard (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Gold_standard"
+          }
+        },
+        {
+          "id": "currency-board",
+          "year": 1983,
+          "name": {
+            "en": "Currency board (Hong Kong peg)",
+            "zh": "货币局制度（港元联系汇率）"
+          },
+          "where": {
+            "en": "Colonial currency boards from 1849; Hong Kong's Linked Exchange Rate System since October 1983.",
+            "zh": "殖民地货币局始于 1849 年；香港联系汇率制度自 1983 年 10 月实行。"
+          },
+          "how": {
+            "en": "Note-issuing banks may print local currency only when they deposit the anchor currency at a fixed rate (HK$7.80 per US dollar), so every note is fully backed.",
+            "zh": "发钞银行必须按固定汇率（7.80 港元兑 1 美元）存入锚定货币，才能发行等值本币，每张钞票都有十足储备。"
+          },
+          "pros": {
+            "en": [
+              "Rules out discretionary overissue",
+              "Imports the anchor's credibility",
+              "Easy for the public to verify"
+            ],
+            "zh": [
+              "杜绝随意增发",
+              "借用锚货币的信誉",
+              "公众容易核查"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Interest rates follow the anchor country",
+              "Little room to act as lender of last resort",
+              "Speculative attacks force painful rate spikes"
+            ],
+            "zh": [
+              "利率跟随锚定国",
+              "最后贷款人的空间很小",
+              "投机冲击时被迫大幅加息"
+            ]
+          },
+          "source": {
+            "title": "Linked exchange rate system (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Linked_exchange_rate_system_in_Hong_Kong"
+          }
+        },
+        {
+          "id": "inflation-targeting",
+          "year": 1990,
+          "name": {
+            "en": "Fiat money with inflation targeting",
+            "zh": "信用货币与通胀目标制"
+          },
+          "where": {
+            "en": "Reserve Bank of New Zealand Act 1989, first target in 1990; adopted by dozens of central banks since.",
+            "zh": "1989 年《新西兰储备银行法》，1990 年设定首个通胀目标；此后数十家央行采用。"
+          },
+          "how": {
+            "en": "An independent central bank creates money by setting interest rates and buying assets, and is publicly accountable for hitting a numeric inflation target (often 2%).",
+            "zh": "独立的中央银行通过设定利率和购买资产来创造货币，并就实现公开的数字通胀目标（常为 2%）承担问责。"
+          },
+          "pros": {
+            "en": [
+              "Flexible response to recessions",
+              "Clear, public yardstick",
+              "Removes money from day-to-day politics"
+            ],
+            "zh": [
+              "能灵活应对衰退",
+              "目标清晰公开",
+              "货币政策远离日常政治"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Trust rests on institutions, not a hard cap",
+              "Asset purchases inflate wealth of asset owners",
+              "Unelected officials hold great power"
+            ],
+            "zh": [
+              "信任依赖制度而非硬上限",
+              "资产购买推高资产所有者财富",
+              "非民选官员掌握巨大权力"
+            ]
+          },
+          "source": {
+            "title": "Inflation targeting (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Inflation_targeting"
+          }
+        },
+        {
+          "id": "bitcoin",
+          "year": 2009,
+          "name": {
+            "en": "Algorithmic issuance (Bitcoin)",
+            "zh": "算法发行（比特币）"
+          },
+          "where": {
+            "en": "Bitcoin network launched January 2009 by the pseudonymous Satoshi Nakamoto.",
+            "zh": "化名中本聪于 2009 年 1 月启动比特币网络。"
+          },
+          "how": {
+            "en": "New coins go to whoever mines each block through proof of work; the reward halves every 210,000 blocks so total supply never exceeds 21 million, and nodes reject blocks that break the rule.",
+            "zh": "新币奖励给通过工作量证明挖出区块的矿工；每 210,000 个区块奖励减半，总量不超过 2100 万枚，违反规则的区块会被节点拒绝。"
+          },
+          "pros": {
+            "en": [
+              "Supply rule set in public code",
+              "No central issuer to pressure",
+              "Anyone can verify the ledger"
+            ],
+            "zh": [
+              "供应规则写在公开代码中",
+              "没有可被施压的中央发行者",
+              "任何人都能验证账本"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Fixed supply makes prices volatile",
+              "Mining uses large amounts of energy",
+              "Early adopters captured most coins"
+            ],
+            "zh": [
+              "固定供应导致价格剧烈波动",
+              "挖矿耗能巨大",
+              "早期参与者获得大部分币"
+            ]
+          },
+          "source": {
+            "title": "Bitcoin (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Bitcoin"
+          }
+        },
+        {
+          "id": "stablecoins",
+          "year": 2014,
+          "name": {
+            "en": "Reserve-backed stablecoins",
+            "zh": "储备支持的稳定币"
+          },
+          "where": {
+            "en": "Tether (2014), USDC (2018); regulated by the EU's MiCA (2024) and the US GENIUS Act (2025); Hong Kong licensing from 2025.",
+            "zh": "Tether（2014）、USDC（2018）；受欧盟 MiCA（2024）、美国 GENIUS 法案（2025）监管，香港 2025 年起发牌。"
+          },
+          "how": {
+            "en": "A private issuer mints a token on a blockchain for each dollar deposited and burns it on redemption, holding cash and short-term government debt as reserves; recent laws require full reserves and audits.",
+            "zh": "私人发行者每收到一美元存款就在区块链上铸造一枚代币，赎回时销毁，以现金和短期国债为储备；新法律要求足额储备和审计。"
+          },
+          "pros": {
+            "en": [
+              "Dollar payments that settle 24/7 worldwide",
+              "Programmable in smart contracts",
+              "Access to dollars outside the US"
+            ],
+            "zh": [
+              "美元支付全球全天候结算",
+              "可在智能合约中编程",
+              "让美国以外的人也能持有美元"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Run risk if reserves are doubted",
+              "Issuer keeps the interest income",
+              "Can freeze addresses and erode monetary sovereignty abroad"
+            ],
+            "zh": [
+              "储备受质疑时有挤兑风险",
+              "储备利息归发行者",
+              "可冻结地址，并削弱他国货币主权"
+            ]
+          },
+          "source": {
+            "title": "Stablecoin (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Stablecoin"
+          }
+        },
+        {
+          "id": "e-cny",
+          "year": 2020,
+          "name": {
+            "en": "Central bank digital currency (e-CNY)",
+            "zh": "央行数字货币（数字人民币）"
+          },
+          "where": {
+            "en": "People's Bank of China pilots from 2020 (Shenzhen red-envelope lottery, October 2020); the Bahamas' Sand Dollar launched the same month.",
+            "zh": "中国人民银行 2020 年起试点（2020 年 10 月深圳数字人民币红包抽签）；巴哈马 Sand Dollar 同月上线。"
+          },
+          "how": {
+            "en": "The central bank issues digital cash to commercial banks, which distribute it to user wallets in a two-tier model; small wallets need little identification ('controllable anonymity').",
+            "zh": "央行把数字现金发给商业银行，再由商业银行分发到用户钱包，即双层运营；小额钱包只需少量身份信息（“可控匿名”）。"
+          },
+          "pros": {
+            "en": [
+              "Public digital cash with no bank risk",
+              "Offline and cheap payments",
+              "Lets the state target subsidies"
+            ],
+            "zh": [
+              "无银行风险的公共数字现金",
+              "支持离线、低成本支付",
+              "政府可精准发放补贴"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Enables state monitoring of spending",
+              "Could drain deposits from banks",
+              "Uptake slow against Alipay and WeChat Pay"
+            ],
+            "zh": [
+              "便于国家监控消费",
+              "可能分流银行存款",
+              "面对支付宝和微信支付推广缓慢"
+            ]
+          },
+          "source": {
+            "title": "Digital renminbi (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Digital_renminbi"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Debt: The First 5,000 Years",
+          "author": "David Graeber",
+          "year": 2011,
+          "kind": "book",
+          "url": "https://en.wikipedia.org/wiki/Debt:_The_First_5000_Years",
+          "note": {
+            "en": "Argues money began as credit and state accounting, not barter; a sweep across Mesopotamia, China, Islam and Europe.",
+            "zh": "认为货币起源于信用和国家记账而非以物易物，纵览美索不达米亚、中国、伊斯兰世界与欧洲。"
+          }
+        },
+        {
+          "title": "Shelling Out: The Origins of Money",
+          "author": "Nick Szabo",
+          "year": 2002,
+          "kind": "essay",
+          "url": "https://nakamotoinstitute.org/library/shelling-out/",
+          "note": {
+            "en": "The collectibles theory of money from shells and beads, a key text behind Bitcoin's design.",
+            "zh": "从贝壳、珠子讲起的“收藏品货币论”，是比特币设计背后的重要文本。"
+          }
+        },
+        {
+          "title": "CBDCs: an opportunity for the monetary system",
+          "author": "Bank for International Settlements",
+          "year": 2021,
+          "kind": "report",
+          "url": "https://www.bis.org/publ/arpdf/ar2021e3.htm",
+          "note": {
+            "en": "Central bankers compare cash, bank money, stablecoins and CBDC designs and their trade-offs.",
+            "zh": "央行界比较现金、银行存款货币、稳定币与各种央行数字货币设计的利弊。"
+          }
+        },
+        {
+          "title": "Art after Money, Money after Art",
+          "author": "Max Haiven",
+          "year": 2018,
+          "kind": "book",
+          "url": "https://www.plutobooks.com/product/art-after-money-money-after-art/",
+          "note": {
+            "en": "How artists mock, hack and redesign money, from counterfeit notes to crypto.",
+            "zh": "艺术家如何嘲讽、破解和重新设计货币，从仿制钞票到加密货币。"
+          }
+        }
+      ],
+      "work_ids": [
+        "sarah-meyohas--bitchcoin",
+        "jsg-boggs--boggs-notes",
+        "max-haiven--art-after-money",
+        "julieta-aranda--time-bank"
+      ]
+    },
+    {
+      "id": "payments",
+      "sector": "economy",
+      "name": {
+        "en": "Payments & settlement",
+        "zh": "支付与结算"
+      },
+      "problem": {
+        "en": "How can value move between distant strangers safely, without carrying cash, and how are the books settled afterwards?",
+        "zh": "如何让价值在相距遥远的陌生人之间安全流动，而不必携带现金，事后又如何清算账目？"
+      },
+      "summary": {
+        "en": "Early systems ran on trust networks of merchants and family firms (hawala, bills of exchange, 票号) that moved claims instead of coin. Banks then built clearing houses and card networks, and SWIFT standardised messages between them. Since 2007 phones have become the main rail in much of Asia and Africa: M-Pesa, Alipay and WeChat QR codes, and state-run instant systems like UPI and Pix.",
+        "zh": "早期支付依靠商人和家族商号的信任网络（哈瓦拉、汇票、票号），转移的是债权而不是铜钱。后来银行建起清算所和银行卡网络，SWIFT 统一了银行间报文。2007 年以来，手机在亚非许多地区成为主要支付通道：M-Pesa、支付宝和微信二维码，以及 UPI、Pix 这类国家运营的即时支付系统。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "hawala",
+          "year": 750,
+          "year_label": "c. 8th c.",
+          "name": {
+            "en": "Hawala",
+            "zh": "哈瓦拉（hawala）"
+          },
+          "where": {
+            "en": "Islamic world and South Asia from about the 8th century; still used by migrants today.",
+            "zh": "约 8 世纪起的伊斯兰世界和南亚，至今仍为移民所用。"
+          },
+          "how": {
+            "en": "A customer pays a hawaladar in one city, who tells a partner broker in another city to pay the recipient against a code; the brokers settle among themselves later through trade or offsetting debts.",
+            "zh": "客户把钱交给本地的哈瓦拉经纪人，经纪人通知另一城市的伙伴凭暗号向收款人付款；经纪人之间日后再通过贸易或债务抵消结算。"
+          },
+          "pros": {
+            "en": [
+              "Cheap and fast across borders",
+              "Works where banks do not",
+              "Rests on kin and community trust"
+            ],
+            "zh": [
+              "跨境快且便宜",
+              "在没有银行的地方也能用",
+              "建立在亲缘和社群信任上"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Little paper trail for disputes",
+              "Used for money laundering, so often banned",
+              "Outsiders cannot easily join"
+            ],
+            "zh": [
+              "纠纷时几乎无凭证",
+              "常被用于洗钱，因而多被禁止",
+              "外人难以加入"
+            ]
+          },
+          "source": {
+            "title": "Hawala (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Hawala"
+          }
+        },
+        {
+          "id": "bill-of-exchange",
+          "year": 1200,
+          "year_label": "12th-13th c.",
+          "name": {
+            "en": "Bill of exchange",
+            "zh": "汇票"
+          },
+          "where": {
+            "en": "Italian merchant banks and the Champagne fairs, 12th-13th centuries.",
+            "zh": "12 至 13 世纪的意大利商人银行与香槟集市。"
+          },
+          "how": {
+            "en": "A merchant buys a written order telling a correspondent in another city to pay a sum in local currency on a set date; bills can be endorsed to third parties and are netted at fairs.",
+            "zh": "商人买下一张书面指令，要求另一城市的代理人在约定日期以当地货币付款；汇票可背书转让，在集市上集中轧差。"
+          },
+          "pros": {
+            "en": [
+              "No need to ship coin across dangerous roads",
+              "Hid interest from usury bans",
+              "Became tradable credit"
+            ],
+            "zh": [
+              "不必冒险长途运送铜钱",
+              "借汇兑规避高利贷禁令",
+              "成为可流通的信用工具"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Only for merchants with correspondents",
+              "Chains of endorsers fail together",
+              "Exchange rates gave bankers an edge"
+            ],
+            "zh": [
+              "只有有代理网络的商人能用",
+              "背书链一断就连环违约",
+              "汇率差让银行家占便宜"
+            ]
+          },
+          "source": {
+            "title": "Bill of exchange (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Bill_of_exchange"
+          }
+        },
+        {
+          "id": "clearing-house",
+          "year": 1773,
+          "year_label": "c. 1773",
+          "name": {
+            "en": "Bankers' clearing house",
+            "zh": "银行票据清算所"
+          },
+          "where": {
+            "en": "London Bankers' Clearing House, Lombard Street, by the 1770s; New York Clearing House 1853.",
+            "zh": "1770 年代伦敦伦巴第街的银行家清算所；1853 年纽约清算所。"
+          },
+          "how": {
+            "en": "Clerks from each bank meet daily to exchange cheques drawn on one another; only the net balances are settled, later via accounts at the central bank.",
+            "zh": "各银行职员每天碰面，交换彼此付款的支票，只结算轧差后的净额，后来通过央行账户结算。"
+          },
+          "pros": {
+            "en": [
+              "Cheques replace cash for large payments",
+              "Netting saves most of the money moved",
+              "Members police each other"
+            ],
+            "zh": [
+              "大额支付用支票取代现金",
+              "轧差大幅减少实际资金划拨",
+              "成员互相监督"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Slow: days to clear",
+              "Members-only club excludes newcomers",
+              "One failure can stall the system"
+            ],
+            "zh": [
+              "慢，清算要好几天",
+              "会员制排斥新进入者",
+              "一家倒闭可能拖累全局"
+            ]
+          },
+          "source": {
+            "title": "Clearing house (finance) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Clearing_house_(finance)"
+          }
+        },
+        {
+          "id": "piaohao",
+          "year": 1823,
+          "name": {
+            "en": "Shanxi remittance banks (票号)",
+            "zh": "山西票号"
+          },
+          "where": {
+            "en": "Rishengchang (日升昌), Pingyao, Shanxi, 1823; a network of branches across Qing China, declining after 1911.",
+            "zh": "1823 年山西平遥日升昌；票号分号遍布清代中国，1911 年后衰落。"
+          },
+          "how": {
+            "en": "A merchant deposits silver at one branch and receives a draft with secret codes and watermarks; the branch in the destination city verifies the codes and pays out, and branches settle in their own books.",
+            "zh": "商人在一家分号存银，领取带有密押和水印的汇票；目的地分号核对密押后付银，分号之间在账簿上结算。"
+          },
+          "pros": {
+            "en": [
+              "Ended armed silver convoys",
+              "Codes made forgery hard",
+              "Served the Qing state's tax remittances"
+            ],
+            "zh": [
+              "取代了镖局押运白银",
+              "密押使伪造很难",
+              "也为清廷汇解税款"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Unlimited liability of family owners",
+              "Depended on Qing state business",
+              "Collapsed with the dynasty and modern banks"
+            ],
+            "zh": [
+              "东家承担无限责任",
+              "依赖清廷官款业务",
+              "随王朝覆灭和新式银行兴起而衰败"
+            ]
+          },
+          "source": {
+            "title": "Shanxi banks (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Shanxi_banks"
+          }
+        },
+        {
+          "id": "credit-card",
+          "year": 1958,
+          "name": {
+            "en": "Card networks",
+            "zh": "银行卡网络"
+          },
+          "where": {
+            "en": "Diners Club (1950); BankAmericard (1958, later Visa); Mastercard (1966); China UnionPay (2002).",
+            "zh": "Diners Club（1950）；BankAmericard（1958，后改名 Visa）；万事达（1966）；中国银联（2002）。"
+          },
+          "how": {
+            "en": "A bank issues a card with a credit line; merchants accept it through an acquiring bank, the network routes authorisation, and the merchant pays an interchange fee of a few percent.",
+            "zh": "发卡行给持卡人信用额度；商户通过收单行受理，卡组织转接授权，商户支付几个百分点的交换费。"
+          },
+          "pros": {
+            "en": [
+              "Pay anywhere the logo is shown",
+              "Consumer gets credit and fraud protection",
+              "Merchants get guaranteed payment"
+            ],
+            "zh": [
+              "见到标志就能刷",
+              "消费者获得信用和盗刷保护",
+              "商户收款有保障"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Merchant fees passed on to all shoppers",
+              "Encourages revolving debt",
+              "Two networks hold great market power"
+            ],
+            "zh": [
+              "商户手续费转嫁给所有顾客",
+              "助长循环债务",
+              "两大卡组织市场力量过强"
+            ]
+          },
+          "source": {
+            "title": "Credit card (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Credit_card"
+          }
+        },
+        {
+          "id": "swift",
+          "year": 1973,
+          "name": {
+            "en": "SWIFT messaging",
+            "zh": "SWIFT 报文"
+          },
+          "where": {
+            "en": "Society for Worldwide Interbank Financial Telecommunication, Brussels, founded 1973, live 1977.",
+            "zh": "环球银行金融电信协会，1973 年在布鲁塞尔成立，1977 年上线。"
+          },
+          "how": {
+            "en": "Member banks send standard payment instructions over a secure network; money itself moves through chains of correspondent bank accounts.",
+            "zh": "会员银行在安全网络上发送标准化的付款指令；资金本身经由代理行账户链条划转。"
+          },
+          "pros": {
+            "en": [
+              "One standard for 11,000+ institutions",
+              "Secure, auditable messages",
+              "Replaced error-prone telex"
+            ],
+            "zh": [
+              "一万多家机构共用一套标准",
+              "报文安全可审计",
+              "取代易出错的电传"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Cross-border transfers stay slow and costly",
+              "Exclusion used as sanctions weapon",
+              "Correspondent chains are opaque"
+            ],
+            "zh": [
+              "跨境汇款仍慢且贵",
+              "被用作制裁工具",
+              "代理行链条不透明"
+            ]
+          },
+          "source": {
+            "title": "SWIFT (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/SWIFT"
+          }
+        },
+        {
+          "id": "m-pesa",
+          "year": 2007,
+          "name": {
+            "en": "Mobile money (M-Pesa)",
+            "zh": "手机货币（M-Pesa）"
+          },
+          "where": {
+            "en": "Safaricom and Vodafone, Kenya, March 2007; spread across East Africa.",
+            "zh": "2007 年 3 月肯尼亚 Safaricom 与 Vodafone 推出，后推广至东非。"
+          },
+          "how": {
+            "en": "Users turn cash into e-money at local agents and send it by SMS to any phone number; the operator holds the float in trust accounts at banks.",
+            "zh": "用户在本地代理点把现金换成电子货币，用短信发给任何手机号；运营商把对应资金存在银行的信托账户。"
+          },
+          "pros": {
+            "en": [
+              "Works on basic phones without a bank",
+              "Cheap remittances to rural families",
+              "Agents bring cash points to villages"
+            ],
+            "zh": [
+              "不需银行账户，功能机即可用",
+              "向农村家人汇款便宜",
+              "代理点把现金服务带进村"
+            ]
+          },
+          "cons": {
+            "en": [
+              "One telecom dominates the rail",
+              "Fees heavy on small transfers",
+              "Digital loans drew users into debt"
+            ],
+            "zh": [
+              "单一电信公司垄断通道",
+              "小额转账费用偏高",
+              "数字贷款让用户陷入债务"
+            ]
+          },
+          "source": {
+            "title": "M-Pesa (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/M-Pesa"
+          }
+        },
+        {
+          "id": "alipay-qr",
+          "year": 2011,
+          "name": {
+            "en": "QR-code wallets (Alipay, WeChat Pay)",
+            "zh": "二维码钱包（支付宝、微信支付）"
+          },
+          "where": {
+            "en": "Alipay (2004, escrow for Taobao) launched QR payments in 2011; WeChat Pay 2013; red envelopes 2014.",
+            "zh": "支付宝（2004 年为淘宝提供担保交易）2011 年推出二维码支付；微信支付 2013 年；2014 年微信红包。"
+          },
+          "how": {
+            "en": "Shops display a printed QR code or scan the customer's; payment moves between wallet balances inside the platform, and since 2018 interbank legs clear through NetsUnion.",
+            "zh": "商户贴出收款码或扫描顾客付款码，资金在平台钱包余额间划转；2018 年起跨行部分须经网联清算。"
+          },
+          "pros": {
+            "en": [
+              "Almost free for small merchants",
+              "No card terminal needed",
+              "Payments, credit and services in one app"
+            ],
+            "zh": [
+              "对小商户几乎零成本",
+              "无需刷卡机具",
+              "支付、信贷与生活服务一站式"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Two platforms see nearly all spending data",
+              "Foreign visitors long shut out",
+              "Elderly cash users left behind"
+            ],
+            "zh": [
+              "两家平台掌握几乎全部消费数据",
+              "外国游客长期难以使用",
+              "习惯现金的老人被边缘化"
+            ]
+          },
+          "source": {
+            "title": "Alipay (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Alipay"
+          }
+        },
+        {
+          "id": "upi",
+          "year": 2016,
+          "name": {
+            "en": "Public instant payment rails (UPI, Pix)",
+            "zh": "公共即时支付（UPI、Pix）"
+          },
+          "where": {
+            "en": "India's Unified Payments Interface by NPCI, 2016; Brazil's Pix by the central bank, 2020.",
+            "zh": "印度国家支付公司（NPCI）2016 年推出 UPI；巴西央行 2020 年推出 Pix。"
+          },
+          "how": {
+            "en": "A public switch links all bank accounts through a virtual address or QR code; any licensed app can send instant transfers, with zero fees for consumers.",
+            "zh": "由公共交换中心通过虚拟地址或二维码连通所有银行账户；任何持牌应用都能发起即时转账，个人用户免费。"
+          },
+          "pros": {
+            "en": [
+              "Interoperable, no walled gardens",
+              "Free, instant, 24/7",
+              "Brought millions into digital payments"
+            ],
+            "zh": [
+              "互联互通，没有围墙花园",
+              "免费、即时、全天候",
+              "让数以亿计的人进入数字支付"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Free rails leave little revenue to run them",
+              "Fast fraud and scam losses",
+              "Two apps still dominate UPI volume"
+            ],
+            "zh": [
+              "免费通道缺乏运营收入",
+              "诈骗损失来得也快",
+              "UPI 交易量仍集中于两家应用"
+            ]
+          },
+          "source": {
+            "title": "Unified Payments Interface (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Unified_Payments_Interface"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "New Money: How Payment Became Social Media",
+          "author": "Lana Swartz",
+          "year": 2020,
+          "kind": "book",
+          "url": "https://yalebooks.yale.edu/book/9780300233223/new-money/",
+          "note": {
+            "en": "Treats payment systems as communication media, from cards to Venmo, M-Pesa and Bitcoin.",
+            "zh": "把支付系统看作传播媒介，从银行卡讲到 Venmo、M-Pesa 和比特币。"
+          }
+        },
+        {
+          "title": "Fast payments: Enhancing the speed and availability of retail payments",
+          "author": "BIS Committee on Payments and Market Infrastructures",
+          "year": 2016,
+          "kind": "report",
+          "url": "https://www.bis.org/cpmi/publ/d154.htm",
+          "note": {
+            "en": "Compares instant payment systems around the world and their design choices.",
+            "zh": "比较各国即时支付系统及其设计选择。"
+          }
+        },
+        {
+          "title": "MoneyLab Reader: An Intervention in Digital Economy",
+          "author": "Geert Lovink, Nathaniel Tkacz, Patricia de Vries (eds.)",
+          "year": 2015,
+          "kind": "book",
+          "url": "https://networkcultures.org/blog/publication/moneylab-reader-an-intervention-in-digital-economy/",
+          "note": {
+            "en": "Essays on payment technologies, alternative currencies and crowdfunding from a critical, artistic angle.",
+            "zh": "从批判与艺术角度讨论支付技术、另类货币和众筹的文集。"
+          }
+        }
+      ],
+      "work_ids": [
+        "geert-lovink--moneylab-reader",
+        "rhea-myers--pay-previous-path"
+      ]
+    },
+    {
+      "id": "auctions",
+      "sector": "economy",
+      "name": {
+        "en": "Auctions",
+        "zh": "拍卖"
+      },
+      "problem": {
+        "en": "Who gets a scarce item, and at what price, when the seller does not know what buyers will pay?",
+        "zh": "当卖方不知道买家愿出多少钱时，稀缺物品该归谁、以什么价格成交？"
+      },
+      "summary": {
+        "en": "Auction rules shape who wins and how much bidders reveal. Open ascending and descending auctions came first; sealed bids then reduced collusion, and auction theory (Vickrey 1961) showed how a second-price rule makes honest bidding optimal. Since the 1990s, economists design auctions directly: FCC spectrum auctions, Shanghai's plate quota, eBay's proxy bids, ad auctions run billions of times a day, and on-chain batch auctions that defeat front-running.",
+        "zh": "拍卖规则决定谁中标、竞买人暴露多少信息。最早是公开的增价和减价拍卖；密封投标减少串通，拍卖理论（维克里 1961）证明第二价格规则能让如实出价成为最优。1990 年代以来经济学家直接设计拍卖：美国 FCC 频谱拍卖、上海车牌额度、eBay 代理出价、每天运行数十亿次的广告拍卖，以及防抢跑的链上批量拍卖。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "english-auction",
+          "year": 1674,
+          "name": {
+            "en": "Open ascending (English) auction",
+            "zh": "公开增价拍卖（英式拍卖）"
+          },
+          "where": {
+            "en": "Roman sales sub hasta; Stockholms Auktionsverk 1674; Sotheby's 1744, Christie's 1766.",
+            "zh": "古罗马的“插矛拍卖”；1674 年斯德哥尔摩拍卖行；1744 年苏富比，1766 年佳士得。"
+          },
+          "how": {
+            "en": "An auctioneer calls rising prices and bidders signal openly; the last bidder standing wins and pays their final bid, often above a secret reserve.",
+            "zh": "拍卖师报出递增价格，竞买人公开举牌；最后留下的人中标，按其最后报价付款，通常须高于保密底价。"
+          },
+          "pros": {
+            "en": [
+              "Transparent and easy to follow",
+              "Bidders learn from each other's bids",
+              "Theatre draws high prices"
+            ],
+            "zh": [
+              "透明，容易看懂",
+              "竞买人能从他人出价中学习",
+              "现场气氛推高价格"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Rings of dealers collude to keep prices low",
+              "Shill bids by the house",
+              "Bidders must be present or represented"
+            ],
+            "zh": [
+              "行家结成“拍卖圈”串通压价",
+              "拍卖行可能安排托儿",
+              "必须到场或委托代理"
+            ]
+          },
+          "source": {
+            "title": "English auction (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/English_auction"
+          }
+        },
+        {
+          "id": "dutch-clock",
+          "year": 1912,
+          "name": {
+            "en": "Descending clock (Dutch) auction",
+            "zh": "降价钟表拍卖（荷式拍卖）"
+          },
+          "where": {
+            "en": "Aalsmeer flower auction, Netherlands, 1912; also fish markets in Japan and Europe.",
+            "zh": "1912 年荷兰阿尔斯梅尔花卉拍卖；日本和欧洲鱼市也采用。"
+          },
+          "how": {
+            "en": "A clock hand starts at a high price and falls; the first bidder to press the button buys the lot at that price, and the clock resets for the next lot.",
+            "zh": "钟表指针从高价开始下降，第一个按键的竞买人以当时价格买下该批货，随后钟表重置进入下一批。"
+          },
+          "pros": {
+            "en": [
+              "Very fast: a lot every few seconds",
+              "Suits perishable goods",
+              "Little information leaks to rivals"
+            ],
+            "zh": [
+              "极快，几秒一批",
+              "适合易腐商品",
+              "向对手泄露的信息少"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Bidders must guess when to stop",
+              "Rewards speed and nerve",
+              "Strategically like a sealed first-price bid"
+            ],
+            "zh": [
+              "竞买人要猜何时出手",
+              "奖励手快胆大",
+              "策略上等同于密封一价拍卖"
+            ]
+          },
+          "source": {
+            "title": "Dutch auction (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Dutch_auction"
+          }
+        },
+        {
+          "id": "vickrey",
+          "year": 1961,
+          "name": {
+            "en": "Sealed-bid second-price (Vickrey) auction",
+            "zh": "密封第二价格拍卖（维克里拍卖）"
+          },
+          "where": {
+            "en": "Described by William Vickrey in 1961; earlier used by stamp collectors' mail auctions in the 1890s.",
+            "zh": "1961 年由威廉·维克里提出；1890 年代集邮通信拍卖已有使用。"
+          },
+          "how": {
+            "en": "Each bidder submits one secret bid; the highest bidder wins but pays the second-highest bid, so bidding one's true value is the best strategy.",
+            "zh": "每人提交一个密封报价；最高价者中标，但按第二高价付款，因此如实报出心理价位是最优策略。"
+          },
+          "pros": {
+            "en": [
+              "Honest bidding is optimal",
+              "No need to watch rivals",
+              "Efficient allocation in theory"
+            ],
+            "zh": [
+              "如实出价是最优策略",
+              "无需揣测对手",
+              "理论上配置有效率"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Bidders fear the seller will cheat with fake bids",
+              "Reveals true values to the seller",
+              "Rare in practice outside ads"
+            ],
+            "zh": [
+              "竞买人担心卖方虚构次高价",
+              "向卖方暴露真实估值",
+              "除广告外实际很少使用"
+            ]
+          },
+          "source": {
+            "title": "Vickrey auction (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Vickrey_auction"
+          }
+        },
+        {
+          "id": "spectrum-auction",
+          "year": 1994,
+          "name": {
+            "en": "Simultaneous multiple-round spectrum auction",
+            "zh": "同步多轮频谱拍卖"
+          },
+          "where": {
+            "en": "US Federal Communications Commission, July 1994, designed by Paul Milgrom and Robert Wilson (Nobel 2020); later the UK 3G auction (2000) and combinatorial clock auctions.",
+            "zh": "美国联邦通信委员会 1994 年 7 月首次采用，由米尔格罗姆和威尔逊设计（2020 年诺贝尔奖）；后有英国 3G 拍卖（2000）和组合时钟拍卖。"
+          },
+          "how": {
+            "en": "Many licences are auctioned at once in rounds; bidders may raise bids on any licence, activity rules force them to keep bidding, and all close together when no new bids arrive.",
+            "zh": "大量牌照在多轮中同时拍卖；竞买人可对任一牌照加价，活跃度规则迫使其持续出价，没有新报价时全部同时结束。"
+          },
+          "pros": {
+            "en": [
+              "Licences go to those who value them most",
+              "Bidders can assemble complementary regions",
+              "Raised hundreds of billions for governments"
+            ],
+            "zh": [
+              "牌照流向最看重它的人",
+              "竞买人可拼凑互补区域",
+              "为政府筹得数千亿美元"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Complex, favours well-advised incumbents",
+              "Bidders can signal to collude",
+              "Huge prices can burden operators"
+            ],
+            "zh": [
+              "复杂，有利于顾问充足的在位者",
+              "可借出价暗中示意串通",
+              "天价可能拖累运营商"
+            ]
+          },
+          "source": {
+            "title": "Spectrum auction (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Spectrum_auction"
+          }
+        },
+        {
+          "id": "shanghai-plates",
+          "year": 1994,
+          "name": {
+            "en": "Quota auction for car plates",
+            "zh": "车牌额度拍卖"
+          },
+          "where": {
+            "en": "Shanghai, private-car plate quota auctions from 1994; Beijing chose a lottery instead.",
+            "zh": "上海自 1994 年起拍卖私车牌照额度；北京则采用摇号。"
+          },
+          "how": {
+            "en": "A fixed monthly number of plates is sold in a one-hour online auction: bids start at a government warning price and may be raised twice, so most bidders act in the final minute; the highest bids win and fewer than one in ten bidders gets a plate.",
+            "zh": "每月固定数量的牌照额度在一小时的网上拍卖中出售：从政府警示价起拍，只能再加价两次，因此多数人在最后一分钟出手；出价最高者中标，中标率不到一成。"
+          },
+          "pros": {
+            "en": [
+              "Caps car growth predictably",
+              "Revenue funds public transport",
+              "Plates go to those who value them most"
+            ],
+            "zh": [
+              "可预期地控制汽车增量",
+              "收入用于公共交通",
+              "牌照给最需要的人"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Plate can cost more than a cheap car",
+              "Favours the wealthy",
+              "Last-second bidding is a lottery of timing"
+            ],
+            "zh": [
+              "牌照价可能比便宜车还贵",
+              "有利于富人",
+              "最后几秒出价近乎拼手速"
+            ]
+          },
+          "source": {
+            "title": "The Obscure Traffic Rules Helping Tesla Conquer Shanghai (Sixth Tone)",
+            "url": "https://www.sixthtone.com/news/1009377"
+          }
+        },
+        {
+          "id": "ebay-proxy",
+          "year": 1995,
+          "name": {
+            "en": "Online proxy bidding (eBay)",
+            "zh": "在线代理出价（eBay）"
+          },
+          "where": {
+            "en": "eBay (AuctionWeb), San Jose, 1995; Taobao and Yahoo! Auctions in Asia.",
+            "zh": "1995 年加州圣何塞的 eBay（AuctionWeb）；亚洲有淘宝、雅虎拍卖。"
+          },
+          "how": {
+            "en": "Bidders enter a maximum and the system raises their bid by one increment at a time against rivals; the auction ends at a fixed time and buyer and seller rate each other.",
+            "zh": "竞买人设定最高价，系统按最小加价幅度自动替其应价；拍卖在固定时间结束，买卖双方互评。"
+          },
+          "pros": {
+            "en": [
+              "Strangers trade nationwide",
+              "Proxy bids approximate a second-price auction",
+              "Reputation scores build trust"
+            ],
+            "zh": [
+              "陌生人可全国交易",
+              "代理出价近似第二价格拍卖",
+              "信用评价建立信任"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Hard close invites last-second sniping",
+              "Shill bidding by sellers",
+              "Fixed-price 'Buy It Now' largely replaced it"
+            ],
+            "zh": [
+              "固定截止时间引发最后一秒“狙击”",
+              "卖家自抬价格",
+              "后来多被“一口价”取代"
+            ]
+          },
+          "source": {
+            "title": "eBay (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/EBay"
+          }
+        },
+        {
+          "id": "ad-auction",
+          "year": 2002,
+          "name": {
+            "en": "Generalized second-price ad auction",
+            "zh": "广义第二价格广告拍卖"
+          },
+          "where": {
+            "en": "Google AdWords pay-per-click auction, 2002 (after Overture's first-price auction, 1998); Baidu Phoenix Nest 2009.",
+            "zh": "2002 年谷歌 AdWords 按点击付费拍卖（此前 Overture 1998 年用第一价格）；百度凤巢 2009 年。"
+          },
+          "how": {
+            "en": "Every search triggers an instant auction: ads are ranked by bid times predicted click rate, and each winner pays just enough to beat the next ad below.",
+            "zh": "每次搜索都触发一次即时拍卖：广告按出价乘以预估点击率排序，每个胜者只需支付刚好超过下一名的价格。"
+          },
+          "pros": {
+            "en": [
+              "Runs billions of times a day automatically",
+              "Small advertisers can buy precise audiences",
+              "Prices track demand in real time"
+            ],
+            "zh": [
+              "每天自动运行数十亿次",
+              "小广告主也能精准投放",
+              "价格实时反映需求"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Opaque quality scores favour the platform",
+              "Truthful bidding is not optimal",
+              "Platform sets reserves and captures surplus"
+            ],
+            "zh": [
+              "不透明的质量分偏向平台",
+              "如实出价并非最优",
+              "平台设定底价、攫取剩余"
+            ]
+          },
+          "source": {
+            "title": "Generalized second-price auction (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Generalized_second-price_auction"
+          }
+        },
+        {
+          "id": "batch-auction",
+          "year": 2021,
+          "name": {
+            "en": "On-chain batch auctions (CoW Protocol)",
+            "zh": "链上批量拍卖（CoW Protocol）"
+          },
+          "where": {
+            "en": "Gnosis Protocol and Gnosis Auction (2020-2021), spun out as CoW Protocol in 2021 on Ethereum.",
+            "zh": "以太坊上的 Gnosis Protocol 与 Gnosis Auction（2020-2021），2021 年独立为 CoW Protocol。"
+          },
+          "how": {
+            "en": "Signed orders are collected over a short period and settled together at one uniform clearing price per token; competing 'solvers' bid to find the best settlement, so ordering within the batch cannot be exploited.",
+            "zh": "在短时间内收集签名订单，同一批次每种代币按统一清算价成交；“求解者”竞争提出最优结算方案，批次内的先后顺序无法被利用。"
+          },
+          "pros": {
+            "en": [
+              "Blocks front-running and sandwich attacks",
+              "Matches traders directly, saving fees",
+              "One fair price per batch"
+            ],
+            "zh": [
+              "阻止抢跑和三明治攻击",
+              "交易者可直接撮合，省手续费",
+              "同批次统一公平价格"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Slower than continuous trading",
+              "Relies on a small set of solvers",
+              "Complex for ordinary users to audit"
+            ],
+            "zh": [
+              "比连续交易慢",
+              "依赖少数求解者",
+              "普通用户难以审计"
+            ]
+          },
+          "source": {
+            "title": "CoW Protocol docs: batch auctions",
+            "url": "https://docs.cow.fi/cow-protocol/concepts/introduction/batch-auctions"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Improvements to auction theory and inventions of new auction formats (Nobel popular information)",
+          "author": "Royal Swedish Academy of Sciences",
+          "year": 2020,
+          "kind": "article",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/popular-information/",
+          "note": {
+            "en": "Clear illustrated explainer of how auction formats differ and how spectrum auctions were designed.",
+            "zh": "图文并茂地解释各种拍卖形式的差别，以及频谱拍卖如何设计。"
+          }
+        },
+        {
+          "title": "The High-Frequency Trading Arms Race: Frequent Batch Auctions as a Market Design Response",
+          "author": "Eric Budish, Peter Cramton, John Shim",
+          "year": 2015,
+          "kind": "paper",
+          "url": "https://econpapers.repec.org/RePEc:oup:qjecon:v:130:y:2015:i:4:p:1547-1621",
+          "note": {
+            "en": "Argues continuous trading should be replaced by batch auctions every fraction of a second.",
+            "zh": "主张以每隔几分之一秒一次的批量拍卖取代连续交易。"
+          }
+        }
+      ],
+      "work_ids": [
+        "simon-de-la-rouviere--is-this-prediction-market-art"
+      ]
+    },
+    {
+      "id": "stock-exchange",
+      "sector": "economy",
+      "name": {
+        "en": "Stock exchange trading",
+        "zh": "证券交易"
+      },
+      "problem": {
+        "en": "How do buyers and sellers of shares find each other and agree a fair price quickly, without being cheated?",
+        "zh": "股票的买方和卖方如何迅速找到彼此、商定公道价格，又不被欺骗？"
+      },
+      "summary": {
+        "en": "Share trading began informally on bridges, in coffee houses and at rice brokers' halls, then exchanges became members' clubs with fixed rules and commissions. Open outcry pits gave way to electronic order books from the late 1970s, and speed became a source of profit, which regulators and new exchanges (IEX) tried to tame. On blockchains, automated market makers replace the order book with a pricing formula.",
+        "zh": "股票交易最早在桥上、咖啡馆和米商会所里非正式进行，后来交易所成为有固定规则和佣金的会员俱乐部。1970 年代末起，公开喊价逐步让位于电子订单簿，速度本身成了利润来源，监管者和新交易所（IEX）设法加以约束。在区块链上，自动做市商用一个定价公式取代了订单簿。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "amsterdam-1602",
+          "year": 1602,
+          "name": {
+            "en": "Continuous trading in transferable shares",
+            "zh": "可转让股份的连续交易"
+          },
+          "where": {
+            "en": "Amsterdam, shares of the Dutch East India Company (VOC), 1602; Beurs building 1611.",
+            "zh": "1602 年阿姆斯特丹，荷兰东印度公司（VOC）股份；1611 年建成交易所大楼。"
+          },
+          "how": {
+            "en": "Shareholders sell their stakes to anyone by registering the transfer in the company's books; brokers trade daily on the bridge and in the Beurs, including forwards and options.",
+            "zh": "股东可把股份卖给任何人，在公司账簿登记过户；经纪人每天在桥上和交易所里交易，还做远期和期权。"
+          },
+          "pros": {
+            "en": [
+              "Investors can exit without the firm repaying",
+              "Permanent capital for long voyages",
+              "Daily public price"
+            ],
+            "zh": [
+              "投资者无需公司还本即可退出",
+              "为远洋贸易提供永久资本",
+              "每天有公开价格"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Short-selling and rumour campaigns",
+              "Few rights for shareholders",
+              "Bubbles with no circuit breaker"
+            ],
+            "zh": [
+              "卖空和散布谣言",
+              "股东权利很少",
+              "泡沫缺乏熔断"
+            ]
+          },
+          "source": {
+            "title": "Amsterdam Stock Exchange (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Amsterdam_Stock_Exchange"
+          }
+        },
+        {
+          "id": "dojima",
+          "year": 1730,
+          "name": {
+            "en": "Dojima rice futures exchange",
+            "zh": "堂岛米会所"
+          },
+          "where": {
+            "en": "Osaka, Japan, licensed by the Tokugawa shogunate in 1730; often cited as the first organised futures exchange.",
+            "zh": "日本大阪，1730 年获德川幕府许可；常被视为第一个有组织的期货交易所。"
+          },
+          "how": {
+            "en": "Brokers trade standardised rice contracts for future delivery in fixed trading hours; positions settle in cash and clearing houses guarantee trades.",
+            "zh": "经纪人在固定时段交易标准化的远期大米合约；按现金结算，由清算机构担保成交。"
+          },
+          "pros": {
+            "en": [
+              "Samurai can hedge rice stipends",
+              "Price discovery for the whole country",
+              "Clearing reduced default risk"
+            ],
+            "zh": [
+              "武士可对冲俸米价格",
+              "为全国提供价格发现",
+              "清算降低违约风险"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Speculation blamed for rice price swings",
+              "Shogunate repeatedly intervened",
+              "Members-only access"
+            ],
+            "zh": [
+              "米价波动被归咎于投机",
+              "幕府屡次干预",
+              "仅限会员参与"
+            ]
+          },
+          "source": {
+            "title": "Dōjima Rice Exchange (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/D%C5%8Djima_Rice_Exchange"
+          }
+        },
+        {
+          "id": "buttonwood",
+          "year": 1792,
+          "name": {
+            "en": "Members' exchange with fixed commissions",
+            "zh": "固定佣金的会员制交易所"
+          },
+          "where": {
+            "en": "Buttonwood Agreement, New York, May 1792 (24 brokers), the origin of the NYSE; London Stock Exchange 1801.",
+            "zh": "1792 年 5 月纽约梧桐树协议（24 名经纪人），即纽交所前身；伦敦证券交易所 1801 年。"
+          },
+          "how": {
+            "en": "Signing brokers agree to trade only with each other and charge a minimum commission; later, specialists keep order books for each stock and outsiders must route through members.",
+            "zh": "签约经纪人只彼此交易并收取最低佣金；后来由专营商为每只股票维护订单簿，外人须通过会员下单。"
+          },
+          "pros": {
+            "en": [
+              "Members vouch for each other's trades",
+              "Rules against fraud and default",
+              "Concentrated liquidity in one place"
+            ],
+            "zh": [
+              "会员互相担保成交",
+              "有防欺诈、防违约的规则",
+              "流动性集中于一处"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Cartel commissions until 1975",
+              "Insiders and specialists see order flow first",
+              "Closed to outsiders"
+            ],
+            "zh": [
+              "固定佣金卡特尔延续到 1975 年",
+              "内部人和专营商先看到订单",
+              "对外人封闭"
+            ]
+          },
+          "source": {
+            "title": "Buttonwood Agreement (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Buttonwood_Agreement"
+          }
+        },
+        {
+          "id": "open-outcry",
+          "year": 1848,
+          "name": {
+            "en": "Open outcry trading pits",
+            "zh": "公开喊价交易池"
+          },
+          "where": {
+            "en": "Chicago Board of Trade, 1848, and stock and futures floors worldwide until the 2000s-2010s.",
+            "zh": "1848 年芝加哥期货交易所，及全球证券、期货交易大厅，延续到 2000-2010 年代。"
+          },
+          "how": {
+            "en": "Traders stand in a pit and shout bids and offers with hand signals; any trader may accept, and the trade is recorded on cards and reported to the tape.",
+            "zh": "交易员站在交易池里喊出买卖报价并配合手势；任何人都可接受，成交记在卡片上并报送行情带。"
+          },
+          "pros": {
+            "en": [
+              "Rich information from faces and voices",
+              "Fast for complex orders",
+              "Liquidity from local traders"
+            ],
+            "zh": [
+              "表情和声音传递丰富信息",
+              "复杂订单处理快",
+              "场内交易员提供流动性"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Physical access limited to floor members",
+              "Errors and disputes over who traded",
+              "Costly; replaced by screens"
+            ],
+            "zh": [
+              "只有场内会员能参与",
+              "谁成交了常有差错和争执",
+              "成本高，被屏幕取代"
+            ]
+          },
+          "source": {
+            "title": "Open outcry (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Open_outcry"
+          }
+        },
+        {
+          "id": "electronic-order-book",
+          "year": 1977,
+          "name": {
+            "en": "Electronic limit order book",
+            "zh": "电子限价订单簿"
+          },
+          "where": {
+            "en": "Toronto Stock Exchange's CATS, 1977; Paris and Tokyo in the 1980s-90s; Shanghai and Shenzhen electronic from their opening in 1990-91.",
+            "zh": "1977 年多伦多证交所 CATS；1980-90 年代巴黎和东京；沪深交易所 1990-91 年开业即采用电子撮合。"
+          },
+          "how": {
+            "en": "Orders with a price limit wait in a computer queue; an incoming order matches the best price first, and at the same price the earliest order first (price-time priority).",
+            "zh": "带限价的订单在电脑中排队；新订单先与最优价格撮合，同价位按时间先后成交（价格优先、时间优先）。"
+          },
+          "pros": {
+            "en": [
+              "Cheap, anonymous and fair queue",
+              "Anyone with a broker can join",
+              "Full audit trail"
+            ],
+            "zh": [
+              "便宜、匿名，排队公平",
+              "通过券商人人可参与",
+              "完整的审计记录"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Rewards being first in the queue",
+              "Thin books can crash fast",
+              "Displayed orders leak intentions"
+            ],
+            "zh": [
+              "奖励排在最前面的人",
+              "盘口薄时可能闪崩",
+              "挂单暴露交易意图"
+            ]
+          },
+          "source": {
+            "title": "CATS (trading system) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/CATS_(trading_system)"
+          }
+        },
+        {
+          "id": "price-limits-t1",
+          "year": 1996,
+          "name": {
+            "en": "Daily price limits and T+1 (China A-shares)",
+            "zh": "涨跌停与 T+1（A 股）"
+          },
+          "where": {
+            "en": "Shanghai and Shenzhen stock exchanges, T+1 since 1995 and a 10% daily limit since December 1996; 20% on STAR Market (2019) and ChiNext (2020).",
+            "zh": "沪深交易所 1995 年起实行 T+1，1996 年 12 月起实行 10% 涨跌停；科创板（2019）和创业板（2020）为 20%。"
+          },
+          "how": {
+            "en": "A stock may not trade more than a set percentage above or below yesterday's close, and shares bought today cannot be sold until the next trading day.",
+            "zh": "股价不得超出前一日收盘价一定幅度，当天买入的股票要到下一交易日才能卖出。"
+          },
+          "pros": {
+            "en": [
+              "Slows panics and manias",
+              "Limits intraday speculation by retail traders",
+              "Simple rule everyone understands"
+            ],
+            "zh": [
+              "减缓恐慌和狂热",
+              "限制散户日内投机",
+              "规则简单，人人都懂"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Price discovery delayed over several days",
+              "Queues at the limit favour fast orders",
+              "Traps sellers in falling stocks"
+            ],
+            "zh": [
+              "价格发现被拖延到好几天",
+              "涨跌停板排队有利于快单",
+              "下跌时卖方被困"
+            ]
+          },
+          "source": {
+            "title": "Shanghai Stock Exchange (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Shanghai_Stock_Exchange"
+          }
+        },
+        {
+          "id": "iex-speed-bump",
+          "year": 2016,
+          "name": {
+            "en": "Speed bump exchange (IEX)",
+            "zh": "设“减速带”的交易所（IEX）"
+          },
+          "where": {
+            "en": "IEX, New York, approved as a national exchange in June 2016, in response to high-frequency trading under Reg NMS.",
+            "zh": "纽约 IEX，2016 年 6 月获批为全国性交易所，针对 Reg NMS 下的高频交易而设。"
+          },
+          "how": {
+            "en": "Every order passes through 38 miles of coiled fibre, a 350-microsecond delay, so the exchange can update its own prices before fast traders can act on stale quotes.",
+            "zh": "所有订单都要经过 38 英里盘绕光纤，延迟 350 微秒，使交易所能在快速交易者利用过时报价前更新价格。"
+          },
+          "pros": {
+            "en": [
+              "Protects slower investors from latency arbitrage",
+              "Speed race no longer pays",
+              "Simple physical fix"
+            ],
+            "zh": [
+              "保护较慢的投资者免受延迟套利",
+              "拼速度不再划算",
+              "简单的物理方案"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Small market share",
+              "Critics say it fragments markets further",
+              "Does not end the arms race elsewhere"
+            ],
+            "zh": [
+              "市场份额小",
+              "批评者认为加剧市场碎片化",
+              "其他场所的速度竞赛照旧"
+            ]
+          },
+          "source": {
+            "title": "IEX (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/IEX"
+          }
+        },
+        {
+          "id": "amm",
+          "year": 2018,
+          "name": {
+            "en": "Automated market maker (Uniswap)",
+            "zh": "自动做市商（Uniswap）"
+          },
+          "where": {
+            "en": "Uniswap on Ethereum, November 2018, after Bancor (2017); copied across blockchains.",
+            "zh": "以太坊上的 Uniswap，2018 年 11 月，前有 Bancor（2017）；后被各链复制。"
+          },
+          "how": {
+            "en": "Liquidity providers deposit two tokens into a pool; anyone trades against the pool at a price set by a formula (x × y = k), paying a fee to providers. There is no order book and no listing approval.",
+            "zh": "流动性提供者把两种代币存入资金池；任何人都可按公式（x × y = k）定出的价格与资金池交易，手续费归提供者。没有订单簿，也无需上市审批。"
+          },
+          "pros": {
+            "en": [
+              "Anyone can list a token or provide liquidity",
+              "Always-on trading without intermediaries",
+              "Fully transparent code"
+            ],
+            "zh": [
+              "任何人都能上币或做市",
+              "全天候交易，无需中介",
+              "代码完全透明"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Providers suffer impermanent loss",
+              "Front-running and sandwich attacks",
+              "Scam tokens list freely"
+            ],
+            "zh": [
+              "做市者承受无常损失",
+              "存在抢跑和三明治攻击",
+              "骗局代币也能随意上架"
+            ]
+          },
+          "source": {
+            "title": "Uniswap (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Uniswap"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "The World's First Stock Exchange",
+          "author": "Lodewijk Petram",
+          "year": 2014,
+          "kind": "book",
+          "url": "https://cup.columbia.edu/book/the-worlds-first-stock-exchange/9780231163781",
+          "note": {
+            "en": "Narrative history of how trading in VOC shares invented forwards, options and short selling in Amsterdam.",
+            "zh": "讲述 VOC 股份交易如何在阿姆斯特丹发明远期、期权和卖空的历史。"
+          }
+        },
+        {
+          "title": "The High-Frequency Trading Arms Race",
+          "author": "Eric Budish, Peter Cramton, John Shim",
+          "year": 2015,
+          "kind": "paper",
+          "url": "https://econpapers.repec.org/RePEc:oup:qjecon:v:130:y:2015:i:4:p:1547-1621",
+          "note": {
+            "en": "Shows how continuous order books create a speed race and proposes frequent batch auctions.",
+            "zh": "说明连续订单簿如何引发速度竞赛，并提出高频批量拍卖。"
+          }
+        },
+        {
+          "title": "Uniswap v2 Core (whitepaper)",
+          "author": "Hayden Adams, Noah Zinsmeister, Dan Robinson",
+          "year": 2020,
+          "kind": "paper",
+          "url": "https://uniswap.org/whitepaper.pdf",
+          "note": {
+            "en": "The design of the constant-product market maker, with price oracles and flash swaps.",
+            "zh": "恒定乘积做市商的设计说明，含价格预言机和闪电兑换。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "credit-scoring",
+      "sector": "economy",
+      "name": {
+        "en": "Lending & credit scoring",
+        "zh": "借贷与信用评分"
+      },
+      "problem": {
+        "en": "How does a lender decide whom to trust with money, and on what terms, when borrowers know more about themselves than the lender does?",
+        "zh": "借款人比放贷人更了解自己，放贷人如何决定把钱借给谁、按什么条件借？"
+      },
+      "summary": {
+        "en": "Lending first relied on collateral (the pawnshop) or on the social pressure of small groups (rotating savings circles). As trade grew beyond face-to-face networks, credit bureaus wrote down reputations, and statistics turned them into scores (FICO). Group liability brought credit to the poor, Islamic banks replaced interest with shared profit or markups, platforms scored people from their digital lives, and DeFi went back to pure collateral, enforced by code.",
+        "zh": "放贷最初依靠抵押品（当铺）或小团体的社会压力（轮会）。贸易超出熟人网络后，征信机构把声誉写成档案，统计方法又把档案变成分数（FICO）。连带责任把贷款带给穷人，伊斯兰银行用分红或加价取代利息，平台用数字生活给人打分，而 DeFi 又回到纯抵押，由代码强制执行。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "pawnshop",
+          "year": 500,
+          "year_label": "c. 5th c.",
+          "name": {
+            "en": "Pawnshop lending",
+            "zh": "典当"
+          },
+          "where": {
+            "en": "Buddhist monasteries in southern China from about the 5th century (长生库); Lombard pawnbrokers and Franciscan monti di pietà (1462) in Europe.",
+            "zh": "约 5 世纪起中国南朝佛寺的“长生库”；欧洲有伦巴第当铺和方济各会的慈善当铺（1462）。"
+          },
+          "how": {
+            "en": "The borrower leaves an object worth more than the loan; if the loan and interest are not repaid by the deadline, the lender keeps and sells the object.",
+            "zh": "借款人押下价值高于借款的物品；到期未还本付息，当铺收下物品变卖。"
+          },
+          "pros": {
+            "en": [
+              "No need to know or trust the borrower",
+              "Fast cash for anyone with goods",
+              "Lender's risk is low"
+            ],
+            "zh": [
+              "无需了解或信任借款人",
+              "有东西就能快速借到钱",
+              "放贷风险低"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Only those with valuables can borrow",
+              "High interest and low appraisals",
+              "The poor lose heirlooms"
+            ],
+            "zh": [
+              "只有有值钱物件的人能借",
+              "利息高，估价低",
+              "穷人失去传家之物"
+            ]
+          },
+          "source": {
+            "title": "Pawnbroker (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Pawnbroker"
+          }
+        },
+        {
+          "id": "rosca",
+          "year": 1275,
+          "year_label": "13th c.",
+          "name": {
+            "en": "Rotating savings and credit associations (标会, tanomoshi-kō, susu)",
+            "zh": "轮会（标会、赖母子讲、susu）"
+          },
+          "where": {
+            "en": "Japan's tanomoshi-kō since at least the mid-Kamakura period (13th c.); Chinese hui (合会, 标会) in Fujian, Zhejiang and the diaspora; esusu in West Africa; tandas in Mexico.",
+            "zh": "日本赖母子讲至迟始于镰仓中期（13 世纪）；中国福建、浙江及海外华人的合会、标会；西非的 esusu；墨西哥的 tanda。"
+          },
+          "how": {
+            "en": "Members pay a fixed sum into a pot at each meeting and one member takes the whole pot, chosen by rotation, lot or bidding (标会: the highest discount wins); it ends when everyone has received once.",
+            "zh": "成员每次聚会向会中缴纳固定金额，由一人拿走全部会款，按轮流、抽签或竞标决定（标会：愿让利最多者得标）；人人都得过一次后散会。"
+          },
+          "pros": {
+            "en": [
+              "Credit without banks or collateral",
+              "Social ties enforce repayment",
+              "Forces regular saving"
+            ],
+            "zh": [
+              "无需银行和抵押就能借贷",
+              "人情关系保证还款",
+              "强制定期储蓄"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Collapses if early takers default",
+              "Large hui chains turned into Ponzi schemes (倒会)",
+              "Limited to people who know each other"
+            ],
+            "zh": [
+              "先得会者违约就会崩盘",
+              "大型标会链曾演变成庞氏骗局（倒会）",
+              "只限熟人之间"
+            ]
+          },
+          "source": {
+            "title": "Tanomoshiko (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Tanomoshiko"
+          }
+        },
+        {
+          "id": "mercantile-agency",
+          "year": 1841,
+          "name": {
+            "en": "Credit reporting agency",
+            "zh": "商业征信机构"
+          },
+          "where": {
+            "en": "Lewis Tappan's Mercantile Agency, New York, 1841 (later Dun & Bradstreet); consumer bureaus from the 1890s.",
+            "zh": "1841 年纽约路易斯·塔潘创办的商业征信所（后来的邓白氏）；1890 年代起出现个人征信机构。"
+          },
+          "how": {
+            "en": "Local correspondents report on merchants' character, capital and habits; subscribers pay to consult the ledgers and later printed rating books before extending credit.",
+            "zh": "各地通讯员报告商人的品行、资本和习惯；订户付费查阅档案，后来查阅印刷的评级手册，再决定是否赊销。"
+          },
+          "pros": {
+            "en": [
+              "Strangers can trade on credit across a continent",
+              "Reputation becomes portable",
+              "Cuts losses from fraud"
+            ],
+            "zh": [
+              "陌生人可跨越大陆赊账交易",
+              "声誉可以随身携带",
+              "减少欺诈损失"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Gossip, bias and racism in the files",
+              "Subjects could not see or correct reports",
+              "Surveillance by private firms"
+            ],
+            "zh": [
+              "档案中充斥流言、偏见和种族歧视",
+              "当事人看不到也无法更正",
+              "私营公司监控个人"
+            ]
+          },
+          "source": {
+            "title": "Dun & Bradstreet (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Dun_%26_Bradstreet"
+          }
+        },
+        {
+          "id": "islamic-finance",
+          "year": 1963,
+          "name": {
+            "en": "Interest-free Islamic banking",
+            "zh": "伊斯兰无息银行"
+          },
+          "where": {
+            "en": "Mit Ghamr savings bank, Egypt, 1963; Dubai Islamic Bank, 1975; now in Malaysia, Gulf states, Pakistan and London.",
+            "zh": "1963 年埃及米特加姆尔储蓄银行；1975 年迪拜伊斯兰银行；今遍及马来西亚、海湾国家、巴基斯坦和伦敦。"
+          },
+          "how": {
+            "en": "Because riba (interest) is forbidden, the bank shares profit and loss with the borrower (mudarabah, musharakah) or buys the asset and resells it at a disclosed markup (murabaha), overseen by a Sharia board.",
+            "zh": "由于禁止利息（riba），银行与借款人共担盈亏（穆达拉巴、穆沙拉卡），或先买下资产再按公开加价转售（穆拉巴哈），由沙里亚委员会监督。"
+          },
+          "pros": {
+            "en": [
+              "Finance for believers who avoid interest",
+              "Ties lending to real assets",
+              "Shares risk between bank and client"
+            ],
+            "zh": [
+              "为不愿涉息的信徒提供金融服务",
+              "借贷与实物资产挂钩",
+              "银行与客户分担风险"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Markups often mirror interest rates",
+              "Extra legal and scholar costs",
+              "Rulings differ between schools"
+            ],
+            "zh": [
+              "加价往往与利率无异",
+              "法律和学者审查成本高",
+              "各教法学派裁定不一"
+            ]
+          },
+          "source": {
+            "title": "Islamic banking and finance (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Islamic_banking_and_finance"
+          }
+        },
+        {
+          "id": "group-lending",
+          "year": 1983,
+          "name": {
+            "en": "Group-liability microcredit",
+            "zh": "连带责任小额信贷"
+          },
+          "where": {
+            "en": "Grameen Bank, Bangladesh, project from 1976, chartered 1983 (Muhammad Yunus, Nobel Peace Prize 2006).",
+            "zh": "孟加拉格莱珉银行，1976 年试点，1983 年正式成立（尤努斯，2006 年诺贝尔和平奖）。"
+          },
+          "how": {
+            "en": "Borrowers, mostly women, form groups of five who meet weekly in public; if one defaults, the others lose access to new loans, so peers screen and pressure each other.",
+            "zh": "借款人（多为女性）五人一组，每周公开聚会还款；一人违约，其他人就借不到新贷款，因此组员互相筛选、互相督促。"
+          },
+          "pros": {
+            "en": [
+              "Credit for the poor without collateral",
+              "Peers do the screening",
+              "High repayment rates"
+            ],
+            "zh": [
+              "穷人无需抵押也能借款",
+              "由同伴完成审查",
+              "还款率高"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Heavy social pressure, even shaming",
+              "High effective interest rates",
+              "Evidence of poverty reduction is modest"
+            ],
+            "zh": [
+              "社会压力大，甚至公开羞辱",
+              "实际利率高",
+              "减贫效果证据有限"
+            ]
+          },
+          "source": {
+            "title": "Grameen Bank (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Grameen_Bank"
+          }
+        },
+        {
+          "id": "fico",
+          "year": 1989,
+          "name": {
+            "en": "Statistical credit score (FICO)",
+            "zh": "统计信用分（FICO）"
+          },
+          "where": {
+            "en": "Fair, Isaac and Company, general-purpose FICO score 1989, built on credit bureau files; China's PBOC Credit Reference Center from 2006.",
+            "zh": "费埃哲公司 1989 年推出通用 FICO 分，基于征信局档案；中国人民银行征信中心 2006 年起运行。"
+          },
+          "how": {
+            "en": "An algorithm turns a person's repayment history, debt levels and account age into a number (300-850); lenders set cut-offs and prices by score, and people can dispute errors.",
+            "zh": "算法把个人的还款记录、负债水平和账龄转换成一个分数（300-850）；放贷人按分数划线定价，个人可对错误提出异议。"
+          },
+          "pros": {
+            "en": [
+              "Fast, consistent decisions",
+              "Removes some loan officer prejudice",
+              "Opens credit to strangers nationwide"
+            ],
+            "zh": [
+              "决策快且一致",
+              "减少部分信贷员偏见",
+              "全国陌生人都能获得信贷"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No history means no score",
+              "Errors are hard to fix",
+              "Old inequalities baked into the data"
+            ],
+            "zh": [
+              "没有记录就没有分数",
+              "错误难以纠正",
+              "历史不平等被写进数据"
+            ]
+          },
+          "source": {
+            "title": "Credit score in the United States (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Credit_score_in_the_United_States"
+          }
+        },
+        {
+          "id": "sesame-credit",
+          "year": 2015,
+          "name": {
+            "en": "Platform behavioural scoring (Sesame Credit)",
+            "zh": "平台行为信用分（芝麻信用）"
+          },
+          "where": {
+            "en": "Ant Financial's Sesame Credit (芝麻信用), January 2015; similar scores at Tencent and in Indian and Kenyan lending apps.",
+            "zh": "蚂蚁金服 2015 年 1 月推出芝麻信用；腾讯以及印度、肯尼亚的借贷应用也有类似评分。"
+          },
+          "how": {
+            "en": "A platform scores users (350-950) from payments, shopping, identity and social data; high scores unlock deposit-free rentals, faster visas and small loans.",
+            "zh": "平台根据支付、购物、身份和社交数据给用户打分（350-950）；高分可免押金租借、加快签证办理、获得小额贷款。"
+          },
+          "pros": {
+            "en": [
+              "Credit for people with no bank history",
+              "Instant decisions inside apps",
+              "Rewards reliable behaviour"
+            ],
+            "zh": [
+              "没有银行记录的人也能获得信用",
+              "应用内即时决策",
+              "奖励守信行为"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Opaque inputs and weighting",
+              "Gamifies consumption and surveillance",
+              "Regulators curbed it as a private credit bureau"
+            ],
+            "zh": [
+              "输入和权重不透明",
+              "把消费和监控游戏化",
+              "监管限制其充当私人征信机构"
+            ]
+          },
+          "source": {
+            "title": "Zhima Credit (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Zhima_Credit"
+          }
+        },
+        {
+          "id": "defi-lending",
+          "year": 2018,
+          "name": {
+            "en": "Over-collateralised DeFi lending",
+            "zh": "超额抵押的 DeFi 借贷"
+          },
+          "where": {
+            "en": "Compound (2018) and Aave (2020) on Ethereum, after MakerDAO's collateralised stablecoin (2017).",
+            "zh": "以太坊上的 Compound（2018）和 Aave（2020），前有 MakerDAO 的抵押稳定币（2017）。"
+          },
+          "how": {
+            "en": "Anyone deposits crypto collateral worth more than the loan; interest rates are set by a formula from pool utilisation, and if collateral value falls below a threshold, bots liquidate it automatically.",
+            "zh": "任何人存入价值高于借款的加密资产作抵押；利率由资金池使用率公式决定，抵押物价值跌破阈值时由机器人自动清算。"
+          },
+          "pros": {
+            "en": [
+              "No identity or credit history needed",
+              "Transparent, always-on rules",
+              "Instant global access"
+            ],
+            "zh": [
+              "无需身份和信用记录",
+              "规则透明，全天运行",
+              "全球即时可用"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Only the already-rich can borrow",
+              "Cascading liquidations in crashes",
+              "Smart contract hacks"
+            ],
+            "zh": [
+              "只有已有资产的人能借",
+              "暴跌时连环清算",
+              "智能合约遭黑客攻击"
+            ]
+          },
+          "source": {
+            "title": "Decentralized finance (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Decentralized_finance"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Creditworthy: A History of Consumer Surveillance and Financial Identity in America",
+          "author": "Josh Lauer",
+          "year": 2017,
+          "kind": "book",
+          "url": "https://cup.columbia.edu/book/creditworthy/9780231168083",
+          "note": {
+            "en": "From 19th-century credit ledgers to FICO: how credit reporting became mass surveillance.",
+            "zh": "从 19 世纪征信账簿到 FICO：信用报告如何变成大规模监控。"
+          }
+        },
+        {
+          "title": "The Economics of Rotating Savings and Credit Associations",
+          "author": "Timothy Besley, Stephen Coate, Glenn Loury",
+          "year": 1993,
+          "kind": "paper",
+          "url": "https://www.jstor.org/stable/2117574",
+          "note": {
+            "en": "Compares random and bidding ROSCAs (like 标会) with banks and explains why they persist.",
+            "zh": "比较抽签式和竞标式轮会（如标会）与银行的差别，解释轮会为何长盛不衰。"
+          }
+        },
+        {
+          "title": "China's Social Credit System in 2021: From fragmentation towards integration",
+          "author": "Vincent Brussee, Kai von Carnap (MERICS)",
+          "year": 2021,
+          "kind": "report",
+          "url": "https://merics.org/en/report/chinas-social-credit-system-2021-fragmentation-towards-integration",
+          "note": {
+            "en": "Separates commercial scores like Sesame Credit from the state's corporate and blacklist systems.",
+            "zh": "区分芝麻信用等商业评分与国家的企业信用和黑名单体系。"
+          }
+        }
+      ],
+      "work_ids": [
+        "julieta-aranda--time-bank"
+      ]
+    },
+    {
+      "id": "insurance",
+      "sector": "economy",
+      "name": {
+        "en": "Insurance",
+        "zh": "保险"
+      },
+      "problem": {
+        "en": "How can a group share the cost of rare disasters so that no single member is ruined?",
+        "zh": "一群人如何分担罕见灾祸的代价，使任何一个成员都不至于破产？"
+      },
+      "summary": {
+        "en": "The oldest forms split losses after the fact among those in the same venture (general average) or the same guild. Paid premiums, priced by underwriters and later by mortality tables, turned risk into a market. States then made insurance compulsory for workers, while Islamic takaful and Chinese online mutual aid revived the idea of members sharing losses among themselves.",
+        "zh": "最古老的形式是在事后由同一航程或同一行会的人分摊损失（共同海损）。预付保费出现后，由承保人、后来由死亡率表定价，风险变成了市场。随后国家为工人强制设立社会保险，而伊斯兰 takaful 和中国的网络互助又让成员间互相分摊损失的做法重新兴起。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "general-average",
+          "year": -800,
+          "year_label": "c. 800 BCE",
+          "name": {
+            "en": "General average",
+            "zh": "共同海损"
+          },
+          "where": {
+            "en": "Rhodian sea law (Lex Rhodia), c. 800 BCE, preserved in Roman law; still in the York-Antwerp Rules.",
+            "zh": "约公元前 800 年罗得岛海商法（Lex Rhodia），经罗马法保留；至今仍见于《约克-安特卫普规则》。"
+          },
+          "how": {
+            "en": "If cargo is thrown overboard to save a ship, the loss is shared by the shipowner and all cargo owners in proportion to the value saved.",
+            "zh": "为保全船舶而抛弃货物时，损失由船东和所有货主按获救价值比例分摊。"
+          },
+          "pros": {
+            "en": [
+              "Captain can sacrifice cargo without fear of blame",
+              "Fair, simple sharing rule",
+              "No premiums or insurer needed"
+            ],
+            "zh": [
+              "船长可放心抛货救船",
+              "分摊规则公平简单",
+              "无需保费和保险人"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Only covers one voyage's partners",
+              "Slow adjustment and disputes after the fact",
+              "Does not cover total loss of ship"
+            ],
+            "zh": [
+              "只覆盖同一航程的参与者",
+              "事后理算慢、易争执",
+              "不保整船沉没"
+            ]
+          },
+          "source": {
+            "title": "General average (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/General_average"
+          }
+        },
+        {
+          "id": "lloyds",
+          "year": 1688,
+          "name": {
+            "en": "Premium marine underwriting (Lloyd's)",
+            "zh": "按保费承保的海上保险（劳合社）"
+          },
+          "where": {
+            "en": "Premium contracts in Genoa from 1347; Edward Lloyd's coffee house, London, 1688.",
+            "zh": "热那亚 1347 年起出现保费合同；1688 年伦敦爱德华·劳埃德咖啡馆。"
+          },
+          "how": {
+            "en": "A merchant posts a slip describing the voyage; individual underwriters write their names under it, each taking a share of the risk for a premium, and pay out if the ship is lost.",
+            "zh": "商人贴出描述航程的投保单；个人承保人在下面签名（underwrite），各承担一部分风险并收取保费，船只灭失时赔付。"
+          },
+          "pros": {
+            "en": [
+              "Risk spread over many wealthy backers",
+              "Price set by expert competition",
+              "Can cover unusual risks"
+            ],
+            "zh": [
+              "风险由众多富有出资人分担",
+              "由行家竞争定价",
+              "可承保罕见风险"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Unlimited personal liability ruined 'Names' in the 1990s",
+              "Club of insiders",
+              "Information gaps invite fraud"
+            ],
+            "zh": [
+              "无限责任使 1990 年代许多“Names”破产",
+              "内行人的俱乐部",
+              "信息不对称易生欺诈"
+            ]
+          },
+          "source": {
+            "title": "Lloyd's of London (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Lloyd%27s_of_London"
+          }
+        },
+        {
+          "id": "equitable-life",
+          "year": 1762,
+          "name": {
+            "en": "Actuarial life insurance",
+            "zh": "精算寿险"
+          },
+          "where": {
+            "en": "Society for Equitable Assurances on Lives and Survivorships, London, 1762.",
+            "zh": "1762 年伦敦公平人寿保险协会。"
+          },
+          "how": {
+            "en": "Premiums are set by the insured person's age using a mortality table and stay level for life; the society keeps reserves calculated by an actuary.",
+            "zh": "按投保人年龄依据死亡率表确定保费，终身不变；协会按精算师计算提存准备金。"
+          },
+          "pros": {
+            "en": [
+              "Fair price for each age",
+              "Long-term promises become reliable",
+              "Protects widows and children"
+            ],
+            "zh": [
+              "各年龄定价公道",
+              "长期承诺变得可靠",
+              "保障遗孀和子女"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Healthy buyers subsidise hidden risks less as pricing sharpens",
+              "Long-term guarantees can bankrupt insurers",
+              "Excludes the uninsurable"
+            ],
+            "zh": [
+              "定价越精细，带病者越难投保",
+              "长期保证可能拖垮保险公司",
+              "把不可保的人排除在外"
+            ]
+          },
+          "source": {
+            "title": "Equitable Life Assurance Society (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Equitable_Life_Assurance_Society"
+          }
+        },
+        {
+          "id": "social-insurance",
+          "year": 1883,
+          "name": {
+            "en": "Compulsory social insurance",
+            "zh": "强制社会保险"
+          },
+          "where": {
+            "en": "Germany under Bismarck: sickness insurance 1883, accident 1884, old age 1889; Japan 1922, China's labour insurance 1951.",
+            "zh": "俾斯麦时期的德国：1883 年疾病保险、1884 年工伤、1889 年养老；日本 1922 年，中国 1951 年劳动保险。"
+          },
+          "how": {
+            "en": "Workers and employers must pay contributions as a share of wages into public or regulated funds, which pay benefits on sickness, injury or old age regardless of individual risk.",
+            "zh": "工人和雇主必须按工资比例向公共或受监管基金缴费，基金在疾病、工伤或年老时支付待遇，不看个人风险高低。"
+          },
+          "pros": {
+            "en": [
+              "Covers people private insurers refuse",
+              "Mandatory pooling stops adverse selection",
+              "Stabilises society"
+            ],
+            "zh": [
+              "覆盖商业保险拒保的人",
+              "强制统筹防止逆向选择",
+              "稳定社会"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Informal workers often left out",
+              "Ageing populations strain funds",
+              "Little choice for members"
+            ],
+            "zh": [
+              "非正规就业者常被排除",
+              "人口老龄化使基金吃紧",
+              "参保人几乎没有选择"
+            ]
+          },
+          "source": {
+            "title": "Health Insurance Bill of 1883 (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Health_Insurance_Bill_of_1883"
+          }
+        },
+        {
+          "id": "takaful",
+          "year": 1979,
+          "name": {
+            "en": "Takaful (Islamic mutual insurance)",
+            "zh": "Takaful（伊斯兰互助保险）"
+          },
+          "where": {
+            "en": "Islamic Insurance Company of Sudan, 1979; now in Malaysia, the Gulf and Indonesia.",
+            "zh": "1979 年苏丹伊斯兰保险公司；今见于马来西亚、海湾国家和印度尼西亚。"
+          },
+          "how": {
+            "en": "Members donate contributions (tabarru') to a common fund that pays members' claims; an operator manages it for a fee, and any surplus is returned or shared, avoiding interest and gambling.",
+            "zh": "成员把捐助（tabarru'）投入共同基金，用于赔付成员损失；运营方收费管理，盈余返还或分享，从而避开利息和赌博成分。"
+          },
+          "pros": {
+            "en": [
+              "Acceptable to Muslims who avoid conventional insurance",
+              "Surplus returns to members",
+              "Mutual spirit"
+            ],
+            "zh": [
+              "适合避讳传统保险的穆斯林",
+              "盈余返还成员",
+              "互助精神"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Small pools, costly reinsurance",
+              "Operator incentives can mirror commercial firms",
+              "Rules vary by scholar board"
+            ],
+            "zh": [
+              "资金池小，再保险贵",
+              "运营方动机可能与商业公司无异",
+              "各教法委员会规则不一"
+            ]
+          },
+          "source": {
+            "title": "Takaful (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Takaful"
+          }
+        },
+        {
+          "id": "online-mutual-aid",
+          "year": 2018,
+          "until": 2022,
+          "name": {
+            "en": "Online mutual aid (Xiang Hu Bao)",
+            "zh": "网络互助（相互宝）"
+          },
+          "where": {
+            "en": "Ant Group's Xiang Hu Bao (相互宝), launched October 2018, over 100 million members; closed 28 January 2022 under regulatory pressure.",
+            "zh": "蚂蚁集团相互宝，2018 年 10 月上线，成员超过一亿；2022 年 1 月 28 日在监管压力下关停。"
+          },
+          "how": {
+            "en": "Members join for free; when a member is diagnosed with a covered serious illness and the claim passes public review, the payout plus a fee is split equally among all members in the next period.",
+            "zh": "成员免费加入；有人确诊所保大病且理赔经公示审核后，赔款加管理费由全体成员在下一期平摊。"
+          },
+          "pros": {
+            "en": [
+              "Very low cost, no upfront premium",
+              "Reached rural and low-income people",
+              "Transparent per-period sharing"
+            ],
+            "zh": [
+              "成本极低，无需预交保费",
+              "覆盖农村和低收入人群",
+              "每期分摊公开透明"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No reserves or guaranteed payout",
+              "Healthy members leave as costs rise",
+              "Shut down by regulators"
+            ],
+            "zh": [
+              "没有准备金，赔付无保证",
+              "分摊额上升后健康成员退出",
+              "被监管叫停"
+            ]
+          },
+          "source": {
+            "title": "How China's health care mutual aid industry folded in just three years (Caixin)",
+            "url": "https://www.caixinglobal.com/2022-01-15/in-depth-how-chinas-health-care-mutual-aid-industry-folded-in-just-three-years-101830427.html"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Against the Gods: The Remarkable Story of Risk",
+          "author": "Peter L. Bernstein",
+          "year": 1996,
+          "kind": "book",
+          "url": "https://www.wiley.com/en-us/Against+the+Gods%3A+The+Remarkable+Story+of+Risk-p-9780471295631",
+          "note": {
+            "en": "How probability, mortality tables and Lloyd's turned fate into priced risk.",
+            "zh": "讲述概率论、死亡率表和劳合社如何把命运变成可定价的风险。"
+          }
+        },
+        {
+          "title": "How China's health care mutual aid industry folded in just three years",
+          "author": "Caixin Global",
+          "year": 2022,
+          "kind": "article",
+          "url": "https://www.caixinglobal.com/2022-01-15/in-depth-how-chinas-health-care-mutual-aid-industry-folded-in-just-three-years-101830427.html",
+          "note": {
+            "en": "The rise and fall of Xiang Hu Bao, Waterdrop and other online mutual aid schemes.",
+            "zh": "相互宝、水滴互助等网络互助平台的兴衰。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "bankruptcy",
+      "sector": "economy",
+      "name": {
+        "en": "Bankruptcy",
+        "zh": "破产"
+      },
+      "problem": {
+        "en": "When a debtor cannot pay everyone, how are the remaining assets divided, and can the debtor ever start again?",
+        "zh": "债务人无力偿还所有人时，剩余财产如何分配？债务人还能否重新开始？"
+      },
+      "summary": {
+        "en": "Ancient law let creditors seize the debtor's body or family, so reformers cancelled debts outright (Solon) or allowed debtors to surrender their goods instead (cessio bonorum). Early modern bankruptcy was a creditors' remedy against fraud; the discharge of remaining debts and the end of debtors' prisons made it a fresh start. Modern regimes add reorganisation of firms (Chapter 11), sovereign workouts (Paris Club) and, in China since 2021, personal bankruptcy in Shenzhen.",
+        "zh": "古代法律允许债权人扣押债务人的身体或家人，于是改革者或直接免除债务（梭伦），或允许债务人以交出财产代替（财产让与）。近代早期的破产是债权人对付欺诈的手段；免除剩余债务和废除债务人监狱，才使其成为重新开始的机会。现代制度又加入企业重整（第 11 章）、主权债务协商（巴黎俱乐部），以及 2021 年起深圳的个人破产。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "seisachtheia",
+          "year": -594,
+          "name": {
+            "en": "Debt cancellation (Solon's seisachtheia)",
+            "zh": "债务解除（梭伦的“解负令”）"
+          },
+          "where": {
+            "en": "Athens, reforms of Solon, 594 BCE; Mesopotamian kings had earlier proclaimed debt amnesties (misharum).",
+            "zh": "公元前 594 年雅典梭伦改革；更早的美索不达米亚君王曾颁布债务赦免令（misharum）。"
+          },
+          "how": {
+            "en": "All debts secured on land or persons are cancelled, Athenians enslaved for debt are freed, and lending on the security of a person's body is banned.",
+            "zh": "以土地或人身担保的债务一律取消，因债为奴的雅典人获释，并禁止以人身作抵押放贷。"
+          },
+          "pros": {
+            "en": [
+              "Ends debt slavery",
+              "Restores small farmers",
+              "Defuses social revolt"
+            ],
+            "zh": [
+              "终结债务奴役",
+              "恢复小农地位",
+              "化解社会动荡"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Creditors lose without compensation",
+              "One-off: depends on a reformer",
+              "May make lenders wary"
+            ],
+            "zh": [
+              "债权人损失得不到补偿",
+              "一次性的，依赖改革者",
+              "放贷人可能因此惜贷"
+            ]
+          },
+          "source": {
+            "title": "Seisachtheia (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Seisachtheia"
+          }
+        },
+        {
+          "id": "cessio-bonorum",
+          "year": -46,
+          "year_label": "1st c. BCE",
+          "name": {
+            "en": "Surrender of goods (cessio bonorum)",
+            "zh": "财产让与（cessio bonorum）"
+          },
+          "where": {
+            "en": "Roman law, Lex Julia under Julius Caesar or Augustus, 1st century BCE.",
+            "zh": "罗马法，尤利乌斯·恺撒或奥古斯都时期的《尤利亚法》，公元前 1 世纪。"
+          },
+          "how": {
+            "en": "An insolvent but honest debtor hands over all property to creditors and in return avoids prison and infamy; later-acquired property can still be claimed beyond what the debtor needs to live.",
+            "zh": "无力偿债但诚实的债务人把全部财产交给债权人，以此免于监禁和不名誉；以后取得的财产在维持生活所需之外仍可被追索。"
+          },
+          "pros": {
+            "en": [
+              "Debtor keeps freedom and status",
+              "Creditors get assets quickly",
+              "Rewards honesty"
+            ],
+            "zh": [
+              "债务人保有人身自由和名誉",
+              "债权人迅速取得财产",
+              "奖励诚实"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No full discharge of debts",
+              "Only for the 'honest' as judged by courts",
+              "Debtor left with nothing"
+            ],
+            "zh": [
+              "债务不能完全免除",
+              "须由法院认定“诚实”",
+              "债务人一无所有"
+            ]
+          },
+          "source": {
+            "title": "Cessio bonorum (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Cessio_bonorum"
+          }
+        },
+        {
+          "id": "discharge",
+          "year": 1705,
+          "name": {
+            "en": "Bankruptcy with discharge",
+            "zh": "附免责的破产"
+          },
+          "where": {
+            "en": "England: Statute of Bankrupts 1542 as a creditors' remedy; discharge for cooperative traders added by the Statute of Anne, 1705.",
+            "zh": "英格兰：1542 年《破产法》仅是债权人的救济；1705 年安妮女王法令为配合清算的商人加入免责。"
+          },
+          "how": {
+            "en": "Commissioners seize a trader's estate and divide it among creditors pro rata; a bankrupt who fully discloses assets and wins creditor consent is released from remaining debts, while fraud is punished harshly.",
+            "zh": "专员接管商人的财产并按比例分给债权人；如实申报财产并得到债权人同意的破产者可免除剩余债务，欺诈者则受重罚。"
+          },
+          "pros": {
+            "en": [
+              "Fresh start encourages risk-taking",
+              "Equal sharing among creditors",
+              "Rewards cooperation with disclosure"
+            ],
+            "zh": [
+              "重新开始鼓励冒险经营",
+              "债权人平等受偿",
+              "以免责换取如实申报"
+            ]
+          },
+          "cons": {
+            "en": [
+              "At first only for traders",
+              "Creditors hold veto over discharge",
+              "Moral hazard for reckless borrowers"
+            ],
+            "zh": [
+              "起初仅适用于商人",
+              "免责须经债权人同意",
+              "可能纵容鲁莽借贷"
+            ]
+          },
+          "source": {
+            "title": "Bankruptcy: history (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Bankruptcy"
+          }
+        },
+        {
+          "id": "debtors-prison-abolished",
+          "year": 1869,
+          "name": {
+            "en": "Abolition of debtors' prisons",
+            "zh": "废除债务人监狱"
+          },
+          "where": {
+            "en": "Debtors Act 1869, England (after Dickens's Marshalsea years); US federal abolition 1833.",
+            "zh": "英格兰 1869 年《债务人法》（狄更斯笔下的马夏尔西监狱之后）；美国联邦 1833 年废除。"
+          },
+          "how": {
+            "en": "Creditors can no longer have a debtor jailed simply for owing money; imprisonment remains only for fraud or wilful refusal to pay when able.",
+            "zh": "债权人不能再仅因欠债就让债务人入狱；只有欺诈或有能力却故意不还才可监禁。"
+          },
+          "pros": {
+            "en": [
+              "Debtor can keep working to repay",
+              "Ends family ruin from jailing",
+              "Separates poverty from crime"
+            ],
+            "zh": [
+              "债务人能继续工作还钱",
+              "不再因入狱拖垮全家",
+              "把贫穷与犯罪分开"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Creditors lose a strong lever",
+              "Jail for unpaid fines persists in practice",
+              "Shifts risk to lenders"
+            ],
+            "zh": [
+              "债权人失去有力手段",
+              "实践中仍有因未缴罚款入狱",
+              "风险转向放贷人"
+            ]
+          },
+          "source": {
+            "title": "Debtors Act 1869 (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Debtors_Act_1869"
+          }
+        },
+        {
+          "id": "paris-club",
+          "year": 1956,
+          "name": {
+            "en": "Sovereign debt workouts (Paris Club)",
+            "zh": "主权债务重组（巴黎俱乐部）"
+          },
+          "where": {
+            "en": "Paris Club of creditor governments, first meeting on Argentina's debts, 1956; G20 Common Framework 2020.",
+            "zh": "1956 年债权国政府为阿根廷债务首次会商，形成巴黎俱乐部；2020 年 G20 共同框架。"
+          },
+          "how": {
+            "en": "Since states cannot go bankrupt in court, creditor governments meet a debtor country together, require an IMF programme, and reschedule or cut debts on comparable terms for all.",
+            "zh": "国家无法上法庭破产，债权国政府集体与债务国谈判，要求其接受 IMF 计划，并以可比条件展期或削减债务。"
+          },
+          "pros": {
+            "en": [
+              "Coordinates many creditors at once",
+              "Avoids disorderly default",
+              "Conditionality restores lending"
+            ],
+            "zh": [
+              "一次协调众多债权人",
+              "避免无序违约",
+              "附条件安排可恢复融资"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Bondholders and China not bound",
+              "IMF austerity falls on citizens",
+              "Slow, debtor has little voice"
+            ],
+            "zh": [
+              "债券持有人和中国不受约束",
+              "IMF 紧缩由民众承担",
+              "过程缓慢，债务国话语权小"
+            ]
+          },
+          "source": {
+            "title": "Paris Club (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Paris_Club"
+          }
+        },
+        {
+          "id": "chapter-11",
+          "year": 1978,
+          "name": {
+            "en": "Reorganisation (Chapter 11)",
+            "zh": "破产重整（第 11 章）"
+          },
+          "where": {
+            "en": "US Bankruptcy Reform Act 1978; similar procedures in China's Enterprise Bankruptcy Law 2006 (重整) and the UK.",
+            "zh": "美国 1978 年《破产改革法》；中国 2006 年《企业破产法》的重整程序和英国也有类似制度。"
+          },
+          "how": {
+            "en": "Filing triggers an automatic stay on all collection; management usually stays in control while creditors vote by class on a plan, and a court can impose it on dissenting classes (cram-down).",
+            "zh": "申请即自动冻结一切追债；管理层通常继续经营，债权人分组表决重整计划，法院可强制批准反对组（强裁）。"
+          },
+          "pros": {
+            "en": [
+              "Saves viable firms and jobs",
+              "Breathing space from creditor races",
+              "Majority binds holdouts"
+            ],
+            "zh": [
+              "挽救有价值的企业和就业",
+              "避免债权人争相抢夺",
+              "多数可约束少数钉子户"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Expensive lawyers' fees",
+              "Used to shed pensions and lawsuits",
+              "Managers who failed keep control"
+            ],
+            "zh": [
+              "律师费高昂",
+              "被用来甩掉养老金和诉讼",
+              "经营失败的管理层仍掌权"
+            ]
+          },
+          "source": {
+            "title": "Chapter 11, Title 11, United States Code (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Chapter_11,_Title_11,_United_States_Code"
+          }
+        },
+        {
+          "id": "shenzhen-personal",
+          "year": 2021,
+          "name": {
+            "en": "Personal bankruptcy in China (Shenzhen)",
+            "zh": "中国个人破产（深圳）"
+          },
+          "where": {
+            "en": "Shenzhen Special Economic Zone Personal Bankruptcy Regulations, in force 1 March 2021, the first in mainland China.",
+            "zh": "《深圳经济特区个人破产条例》，2021 年 3 月 1 日施行，为中国内地首部。"
+          },
+          "how": {
+            "en": "Residents with three years of Shenzhen social insurance may apply for liquidation, reorganisation or settlement; after a three-year observation period with spending limits and public registration, remaining debts can be discharged.",
+            "zh": "连续缴纳深圳社保满三年的居民可申请清算、重整或和解；经过三年考察期（限制消费并公开登记）后，剩余债务可获免除。"
+          },
+          "pros": {
+            "en": [
+              "Honest but unlucky debtors get a fresh start",
+              "Ends endless creditor pursuit",
+              "Pilots a national law"
+            ],
+            "zh": [
+              "诚实而不幸的债务人可以重新开始",
+              "终结无休止的追债",
+              "为全国立法试点"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Narrow eligibility",
+              "Fear of debt dodging limits discharges",
+              "Public listing carries stigma"
+            ],
+            "zh": [
+              "适用范围窄",
+              "担心逃债而审慎免责",
+              "公开登记带来污名"
+            ]
+          },
+          "source": {
+            "title": "Exploring the Regulations on Personal Bankruptcy in the Shenzhen Special Economic Zone (SMU)",
+            "url": "https://ccla.smu.edu.sg/sgri/blog/2021/08/27/exploring-regulations-personal-bankruptcy-shenzhen-special-economic-zone"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Debt: The First 5,000 Years",
+          "author": "David Graeber",
+          "year": 2011,
+          "kind": "book",
+          "url": "https://en.wikipedia.org/wiki/Debt:_The_First_5000_Years",
+          "note": {
+            "en": "Debt jubilees, debt slavery and cancellation from Mesopotamia to today.",
+            "zh": "从美索不达米亚到当代的债务赦免、债务奴役与债务取消。"
+          }
+        },
+        {
+          "title": "This Time is Different: A Panoramic View of Eight Centuries of Financial Crises",
+          "author": "Carmen M. Reinhart, Kenneth S. Rogoff",
+          "year": 2008,
+          "kind": "paper",
+          "url": "https://www.nber.org/papers/w13882",
+          "note": {
+            "en": "Database-driven history of sovereign defaults and how they were resolved.",
+            "zh": "基于数据的主权违约史及其解决方式。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "taxation",
+      "sector": "economy",
+      "name": {
+        "en": "Tax collection",
+        "zh": "税收征管"
+      },
+      "problem": {
+        "en": "How does a state find out what people owe and collect it without too much cheating, cost or revolt?",
+        "zh": "国家如何查明人们应缴多少税，并以较少的逃税、成本和反抗把税收上来？"
+      },
+      "summary": {
+        "en": "Early states taxed what they could see: harvests measured against the Nile flood, land and households. Collection was often sold to tax farmers. China's reforms (two-tax 780, single whip 1581) moved from labour and grain to money assessed on property. Modern states shifted the work of measurement onto employers (withholding) and businesses (VAT invoices), and now onto digital systems that match every invoice in real time.",
+        "zh": "早期国家只能对看得见的东西征税：按尼罗河水位估算收成，按土地和户口征收。征收常被包给包税人。中国的两税法（780）和一条鞭法（1581）把劳役和实物折成按财产评定的货币。现代国家把核算工作转给雇主（源泉扣缴）和企业（增值税发票），如今又交给实时比对每张发票的数字系统。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "nilometer",
+          "year": -2500,
+          "year_label": "3rd millennium BCE",
+          "name": {
+            "en": "Harvest tax set by the Nile flood",
+            "zh": "按尼罗河水位定税"
+          },
+          "where": {
+            "en": "Pharaonic Egypt, recorded from the Old Kingdom; nilometers used into the Islamic period (Roda, 861).",
+            "zh": "法老时代的埃及，古王国时期已有记录；尼罗尺沿用至伊斯兰时期（罗达岛，861 年）。"
+          },
+          "how": {
+            "en": "Officials read the flood height on a nilometer each year and set the expected harvest tax for every district before planting.",
+            "zh": "官员每年在尼罗尺上读取洪水高度，在播种前为各地估定应缴的收成税。"
+          },
+          "pros": {
+            "en": [
+              "Tax matches the year's likely harvest",
+              "Public, physical measurement",
+              "Planned in advance"
+            ],
+            "zh": [
+              "税额与当年预期收成相符",
+              "公开的实物测量",
+              "可提前规划"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Ignores local failures after the flood",
+              "Priests and officials control the reading",
+              "Peasants bear the full burden"
+            ],
+            "zh": [
+              "不顾洪水之后的局部歉收",
+              "读数由祭司和官员掌握",
+              "负担全落在农民身上"
+            ]
+          },
+          "source": {
+            "title": "Nilometer (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Nilometer"
+          }
+        },
+        {
+          "id": "tax-farming",
+          "year": -200,
+          "year_label": "2nd c. BCE",
+          "name": {
+            "en": "Tax farming",
+            "zh": "包税制"
+          },
+          "where": {
+            "en": "Roman publicani in the provinces (2nd c. BCE); Ottoman iltizam; French Ferme générale until 1789.",
+            "zh": "罗马行省的包税人（公元前 2 世纪）；奥斯曼的 iltizam；法国总包税所，至 1789 年。"
+          },
+          "how": {
+            "en": "The state auctions the right to collect a tax for a period; the winner pays a fixed sum up front and keeps whatever more they can extract.",
+            "zh": "国家拍卖一定时期内的征税权；中标者预先缴纳固定金额，多收的归自己。"
+          },
+          "pros": {
+            "en": [
+              "State gets revenue upfront",
+              "No need for its own bureaucracy",
+              "Auction reveals expected yield"
+            ],
+            "zh": [
+              "国家提前拿到收入",
+              "不需自建官僚机构",
+              "拍卖揭示预期税收"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Collectors squeeze taxpayers",
+              "Profits flow to financiers",
+              "Widely hated, fuelled revolts"
+            ],
+            "zh": [
+              "包税人横征暴敛",
+              "利润流向金融家",
+              "民怨沸腾，引发反抗"
+            ]
+          },
+          "source": {
+            "title": "Tax farming (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Tax_farming"
+          }
+        },
+        {
+          "id": "zakat",
+          "year": 630,
+          "year_label": "7th c.",
+          "name": {
+            "en": "Zakat",
+            "zh": "天课（zakat）"
+          },
+          "where": {
+            "en": "Islam, from the 7th century; state-collected in Saudi Arabia, Malaysia, Pakistan and Sudan, voluntary elsewhere.",
+            "zh": "伊斯兰教，7 世纪起；沙特、马来西亚、巴基斯坦、苏丹由国家征收，其他地方自愿缴纳。"
+          },
+          "how": {
+            "en": "Muslims whose wealth exceeds a threshold (nisab) for a lunar year give 2.5% of it, to eight named categories of recipients including the poor and debtors.",
+            "zh": "财富超过起征线（nisab）满一个阴历年的穆斯林，捐出其中 2.5%，给予包括穷人和负债者在内的八类受益人。"
+          },
+          "pros": {
+            "en": [
+              "Religious duty raises compliance",
+              "Recipients fixed by scripture",
+              "Simple flat rate on savings"
+            ],
+            "zh": [
+              "宗教义务提高遵从度",
+              "受益人由经典规定",
+              "储蓄统一税率，简单"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Self-assessed, hard to verify",
+              "Rules for modern assets disputed",
+              "Overlaps with state taxes"
+            ],
+            "zh": [
+              "自行申报，难以核实",
+              "现代资产如何计征有争议",
+              "与国家税收重叠"
+            ]
+          },
+          "source": {
+            "title": "Zakat (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Zakat"
+          }
+        },
+        {
+          "id": "two-tax",
+          "year": 780,
+          "name": {
+            "en": "Two-tax system (两税法)",
+            "zh": "两税法"
+          },
+          "where": {
+            "en": "Tang China, proposed by chancellor Yang Yan, 780.",
+            "zh": "唐朝，宰相杨炎于 780 年推行。"
+          },
+          "how": {
+            "en": "Households are taxed according to their land and wealth where they actually live, in two instalments (summer and autumn), replacing per-head grain, cloth and labour levies.",
+            "zh": "按户在实际居住地依田亩和资产纳税，分夏秋两次征收，取代按人丁征收的租庸调。"
+          },
+          "pros": {
+            "en": [
+              "Tax follows ability to pay",
+              "Counts migrants where they live",
+              "Simpler schedule"
+            ],
+            "zh": [
+              "按负担能力征税",
+              "流动人口在居住地纳税",
+              "征收时间简单"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Money valuations hurt farmers when prices fell",
+              "Surcharges crept back",
+              "Depends on accurate registers"
+            ],
+            "zh": [
+              "物价下跌时折钱加重农民负担",
+              "附加税逐渐回潮",
+              "依赖准确的户籍资产登记"
+            ]
+          },
+          "source": {
+            "title": "Two-tax system (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Two-tax_system"
+          }
+        },
+        {
+          "id": "single-whip",
+          "year": 1581,
+          "name": {
+            "en": "Single whip reform (一条鞭法)",
+            "zh": "一条鞭法"
+          },
+          "where": {
+            "en": "Ming China, extended nationwide by Grand Secretary Zhang Juzheng in 1581.",
+            "zh": "明朝，1581 年由首辅张居正推行全国。"
+          },
+          "how": {
+            "en": "Land tax, labour service and miscellaneous levies are merged into one payment in silver, assessed mainly on land and collected by officials directly.",
+            "zh": "把田赋、徭役和各种杂派合并为一项，主要按田亩折银征收，由官府直接征收。"
+          },
+          "pros": {
+            "en": [
+              "One clear bill instead of many",
+              "Ends unpaid labour duties",
+              "Easier to audit"
+            ],
+            "zh": [
+              "一张清楚的税单取代多项摊派",
+              "废除无偿劳役",
+              "便于稽核"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Farmers must sell grain for silver",
+              "Ties revenue to foreign silver supply",
+              "Extra levies returned later"
+            ],
+            "zh": [
+              "农民须卖粮换银",
+              "财政受海外白银供应牵制",
+              "后来杂派又卷土重来"
+            ]
+          },
+          "source": {
+            "title": "Single whip reform (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Single_whip_reform"
+          }
+        },
+        {
+          "id": "withholding",
+          "year": 1943,
+          "name": {
+            "en": "Income tax withholding (PAYE)",
+            "zh": "个人所得税源泉扣缴"
+          },
+          "where": {
+            "en": "US Current Tax Payment Act 1943; UK Pay As You Earn 1944; China's individual income tax withholding from 1980.",
+            "zh": "美国 1943 年《当期税款缴纳法》；英国 1944 年“即赚即缴”（PAYE）；中国 1980 年起个税代扣代缴。"
+          },
+          "how": {
+            "en": "Employers deduct estimated income tax from every paycheck and remit it to the state; employees reconcile with an annual return.",
+            "zh": "雇主每次发薪时预扣估算的所得税并上缴国家；雇员通过年度汇算清缴多退少补。"
+          },
+          "pros": {
+            "en": [
+              "Steady revenue all year",
+              "Hard for wage earners to evade",
+              "Feels less painful to taxpayers"
+            ],
+            "zh": [
+              "全年收入稳定",
+              "工薪族难以逃税",
+              "纳税人痛感较低"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Self-employed and capital income escape more easily",
+              "Hides the true tax burden",
+              "Employers do unpaid admin"
+            ],
+            "zh": [
+              "个体户和资本收入更易逃税",
+              "掩盖真实税负",
+              "雇主承担无偿行政工作"
+            ]
+          },
+          "source": {
+            "title": "Pay-as-you-earn tax (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Pay-as-you-earn_tax"
+          }
+        },
+        {
+          "id": "vat",
+          "year": 1954,
+          "name": {
+            "en": "Value-added tax",
+            "zh": "增值税"
+          },
+          "where": {
+            "en": "France, designed by Maurice Lauré, 1954; EU-wide from 1970s; China from 1994; now in over 170 countries.",
+            "zh": "法国，莫里斯·洛雷设计，1954 年；1970 年代推广到欧共体；中国 1994 年起；今已超过 170 国。"
+          },
+          "how": {
+            "en": "Each business charges tax on its sales and deducts the tax shown on invoices for its purchases, paying only on the value it added; the invoice chain lets buyers check sellers.",
+            "zh": "每家企业对销售额计税，并抵扣采购发票上已缴的税，只为自身增值部分纳税；发票链条使买方可以核查卖方。"
+          },
+          "pros": {
+            "en": [
+              "Self-enforcing invoice chain",
+              "Hard to evade at every stage",
+              "Raises large revenue efficiently"
+            ],
+            "zh": [
+              "发票链条自我约束",
+              "每个环节都难逃税",
+              "高效筹集大量收入"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Regressive: falls on consumption",
+              "Carousel and fake-invoice fraud",
+              "Compliance cost for small firms"
+            ],
+            "zh": [
+              "累退：落在消费上",
+              "循环欺诈和虚开发票",
+              "小企业合规成本高"
+            ]
+          },
+          "source": {
+            "title": "Value-added tax (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Value-added_tax"
+          }
+        },
+        {
+          "id": "golden-tax",
+          "year": 1994,
+          "name": {
+            "en": "Digital invoice control (Golden Tax Project)",
+            "zh": "数字化发票管控（金税工程）"
+          },
+          "where": {
+            "en": "China's Golden Tax Project from 1994, with fully digital e-invoices (数电票) piloted from 2021; also Brazil's Nota Fiscal Eletrônica (2006) and India's GST e-invoicing.",
+            "zh": "中国金税工程自 1994 年起，2021 年起试点全面数字化电子发票（数电票）；另有巴西电子发票（2006）和印度 GST 电子发票。"
+          },
+          "how": {
+            "en": "VAT invoices are issued through state-controlled systems, so the tax authority sees every invoice in real time and automatically matches sellers' output tax against buyers' input claims.",
+            "zh": "增值税发票须经国家管控的系统开具，税务机关实时看到每张发票，并自动比对卖方销项与买方进项。"
+          },
+          "pros": {
+            "en": [
+              "Cuts fake invoices sharply",
+              "Pre-filled returns for firms",
+              "Real-time economic data"
+            ],
+            "zh": [
+              "大幅减少虚开发票",
+              "企业可获预填申报",
+              "提供实时经济数据"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Total visibility of business transactions",
+              "Costly for small firms to adopt",
+              "Errors freeze a firm's invoicing"
+            ],
+            "zh": [
+              "企业交易对国家完全透明",
+              "小企业接入成本高",
+              "系统出错会冻结开票"
+            ]
+          },
+          "source": {
+            "title": "China's Golden Tax System Phase IV: An Explainer (China Briefing)",
+            "url": "https://www.china-briefing.com/news/chinas-golden-tax-system-phase-iv-an-explainer/"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Rebellion, Rascals, and Revenue: Tax Follies and Wisdom through the Ages",
+          "author": "Michael Keen, Joel Slemrod",
+          "year": 2021,
+          "kind": "book",
+          "url": "https://muse.jhu.edu/book/82426",
+          "note": {
+            "en": "Lively world history of tax design: window taxes, tax farmers, withholding and VAT.",
+            "zh": "生动的世界税制设计史：窗户税、包税人、源泉扣缴和增值税。"
+          }
+        },
+        {
+          "title": "Taxation and Governmental Finance in Sixteenth-Century Ming China",
+          "author": "Ray Huang",
+          "year": 1974,
+          "kind": "book",
+          "url": "https://www.cambridge.org/core/books/taxation-and-governmental-finance-in-sixteenthcentury-ming-china/DA19199DB9C4A141C4185C67647D69D8",
+          "note": {
+            "en": "The classic study of the Ming fiscal system and the single whip reform.",
+            "zh": "研究明代财政与一条鞭法的经典之作。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "pricing",
+      "sector": "economy",
+      "name": {
+        "en": "Setting prices (haggling to dynamic pricing)",
+        "zh": "定价（从讨价还价到动态定价）"
+      },
+      "problem": {
+        "en": "How do buyer and seller settle on a price for each sale, and who gets to set it?",
+        "zh": "每一笔买卖的价格如何确定，又由谁来定？"
+      },
+      "summary": {
+        "en": "For most of history each price was haggled face to face, while rulers capped the prices of staples. Large shops in Edo, Paris and Philadelphia invented the fixed posted price so that clerks need not haggle and customers could trust them. Governments planned prices in socialist economies and China phased them out through a dual-track system. Since the 1980s computers have brought back a machine version of haggling: prices that change by time, demand and, more and more, by who you are, which regulators now try to limit.",
+        "zh": "在大部分历史中，价格都是当面讨价还价的结果，统治者则为基本生活品设定限价。江户、巴黎和费城的大商店发明了明码标价，店员不必砍价，顾客也能放心。社会主义经济由国家计划定价，中国则通过价格双轨制逐步放开。1980 年代以来，电脑带回了机器版的讨价还价：价格随时间、需求，乃至越来越多地随“你是谁”而变，监管者正设法加以限制。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "haggling",
+          "year": -3000,
+          "year_label": "ancient",
+          "name": {
+            "en": "Haggling in the bazaar",
+            "zh": "集市讨价还价"
+          },
+          "where": {
+            "en": "Markets and bazaars from ancient Mesopotamia and Persia to today's souks and street markets.",
+            "zh": "从古代美索不达米亚和波斯的集市，到今天的阿拉伯市集和街头市场。"
+          },
+          "how": {
+            "en": "Seller names a high price, buyer counters low, and they trade offers until they meet or walk away; each sale has its own price.",
+            "zh": "卖方开高价，买方还低价，双方来回出价，直到成交或走开；每一笔交易都有自己的价格。"
+          },
+          "pros": {
+            "en": [
+              "Price fits each buyer's willingness to pay",
+              "Rich information exchanged",
+              "Social ritual builds relationships"
+            ],
+            "zh": [
+              "价格贴合每位买家的意愿",
+              "交换大量信息",
+              "社交仪式拉近关系"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Slow and tiring",
+              "Outsiders and the shy pay more",
+              "Clerks must be trusted to bargain"
+            ],
+            "zh": [
+              "慢且累人",
+              "外地人和不善砍价者多付钱",
+              "必须信任店员去砍价"
+            ]
+          },
+          "source": {
+            "title": "Bazaar (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Bazaar"
+          }
+        },
+        {
+          "id": "diocletian-edict",
+          "year": 301,
+          "name": {
+            "en": "Maximum price edict",
+            "zh": "最高限价令"
+          },
+          "where": {
+            "en": "Roman Empire, Edict on Maximum Prices of Diocletian, 301 CE.",
+            "zh": "罗马帝国，戴克里先《最高价格敕令》，公元 301 年。"
+          },
+          "how": {
+            "en": "The emperor publishes a list of maximum prices and wages for over a thousand goods and services across the empire, with death as the penalty for exceeding them.",
+            "zh": "皇帝公布全国一千多种商品和劳务的最高价格与工资，超价出售者处以死刑。"
+          },
+          "pros": {
+            "en": [
+              "Protects buyers from inflation in the short run",
+              "One public list for all",
+              "Shows state concern for the poor"
+            ],
+            "zh": [
+              "短期内保护买方免受通胀之苦",
+              "统一公开的价目表",
+              "显示国家关心穷人"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Goods vanished from markets",
+              "Black markets and violence",
+              "Ignored the real cause: debased coinage"
+            ],
+            "zh": [
+              "商品从市场上消失",
+              "黑市与暴力",
+              "忽视了真正原因：货币贬值"
+            ]
+          },
+          "source": {
+            "title": "Edict on Maximum Prices (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Edict_on_Maximum_Prices"
+          }
+        },
+        {
+          "id": "assize-of-bread",
+          "year": 1266,
+          "until": 1863,
+          "name": {
+            "en": "Assize of bread and ale",
+            "zh": "面包与麦酒法定价"
+          },
+          "where": {
+            "en": "England, statute of 1266 (to 1863); similar bread price rules in many European towns.",
+            "zh": "英格兰 1266 年法令（沿用至 1863 年）；欧洲许多城镇有类似面包定价规则。"
+          },
+          "how": {
+            "en": "Local officials fix the weight of a penny loaf according to the current price of wheat, so the price is set by a public formula and bakers who cheat are punished.",
+            "zh": "地方官员根据当时小麦价格规定一便士面包的重量，价格由公开公式决定，缺斤短两的面包师受罚。"
+          },
+          "pros": {
+            "en": [
+              "Staple price tracks costs transparently",
+              "Protects the poor from gouging",
+              "Simple to inspect"
+            ],
+            "zh": [
+              "主食价格公开随成本变动",
+              "保护穷人免遭哄抬",
+              "便于检查"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Fixed margins discourage better baking",
+              "Enforcement uneven and corrupt",
+              "Shortages when costs outrun the formula"
+            ],
+            "zh": [
+              "固定利润抑制改进",
+              "执法不均且有腐败",
+              "成本超出公式时就会短缺"
+            ]
+          },
+          "source": {
+            "title": "Assize of Bread and Ale (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Assize_of_Bread_and_Ale"
+          }
+        },
+        {
+          "id": "fixed-price",
+          "year": 1683,
+          "name": {
+            "en": "Fixed posted price (one price for all)",
+            "zh": "明码实价（一口价）"
+          },
+          "where": {
+            "en": "Mitsui's Echigoya (越后屋), Edo, 1683: 'cash, no markup' (現金掛け値なし); later Le Bon Marché in Paris (1852) and Wanamaker's in Philadelphia (1870s), which spread the price tag.",
+            "zh": "1683 年江户三井越后屋：“现金交易，不二价”（現金掛け値なし）；后有巴黎乐蓬马歇（1852）和费城沃纳梅克百货（1870 年代），推广了价签。"
+          },
+          "how": {
+            "en": "The shop marks one price on each item for every customer, takes cash on the spot and does not bargain.",
+            "zh": "商店为每件商品标出对所有顾客都一样的价格，当场收现金，不讲价。"
+          },
+          "pros": {
+            "en": [
+              "Fast sales by untrained clerks",
+              "Same price for rich and poor",
+              "Customers can compare and trust"
+            ],
+            "zh": [
+              "没经验的店员也能快速成交",
+              "贫富同价",
+              "顾客可以比价、放心购买"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Ignores differences in willingness to pay",
+              "Sticky prices react slowly",
+              "Hidden markups replace haggling"
+            ],
+            "zh": [
+              "不顾不同的支付意愿",
+              "价格黏性，反应慢",
+              "以隐蔽加价取代砍价"
+            ]
+          },
+          "source": {
+            "title": "Mitsui & Co.: Mitsui Takatoshi and Echigoya",
+            "url": "https://www.mitsui.com/jp/en/roots/1209869_7253.html"
+          }
+        },
+        {
+          "id": "dual-track",
+          "year": 1985,
+          "name": {
+            "en": "Dual-track pricing (价格双轨制)",
+            "zh": "价格双轨制"
+          },
+          "where": {
+            "en": "China, formalised 1985, largely merged into market prices by the early 1990s.",
+            "zh": "中国，1985 年正式实行，1990 年代初大多并入市场价。"
+          },
+          "how": {
+            "en": "State firms deliver a planned quota at fixed state prices and may sell any output above the quota at market prices, so the plan shrinks gradually while markets grow at the margin.",
+            "zh": "国有企业按计划价格交付定额产品，超出部分可按市场价出售，计划逐步缩小，市场在边际上成长。"
+          },
+          "pros": {
+            "en": [
+              "Avoided a price-liberalisation shock",
+              "Gave firms incentives at the margin",
+              "Kept supply for planned needs"
+            ],
+            "zh": [
+              "避免一次性放开价格的冲击",
+              "在边际上激励企业",
+              "保障计划所需供应"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Officials profited from the gap (官倒)",
+              "Contributed to 1988 inflation and anger",
+              "Two prices invited arbitrage"
+            ],
+            "zh": [
+              "官员利用差价牟利（官倒）",
+              "助长 1988 年通胀和民怨",
+              "两种价格诱发倒卖"
+            ]
+          },
+          "source": {
+            "title": "Lau, Qian and Roland, 'Reform without Losers: An Interpretation of China's Dual-Track Approach to Transition', Journal of Political Economy 108 (2000)",
+            "url": "https://www.jstor.org/stable/10.1086/262113"
+          }
+        },
+        {
+          "id": "yield-management",
+          "year": 1985,
+          "name": {
+            "en": "Airline yield management",
+            "zh": "航空收益管理"
+          },
+          "where": {
+            "en": "American Airlines 'Ultimate Super Saver' fares and the DINAMO system, 1985, after US airline deregulation (1978).",
+            "zh": "1985 年美国航空“超级省钱票”与 DINAMO 系统，前提是 1978 年美国航空业放松管制。"
+          },
+          "how": {
+            "en": "Seats on the same flight are split into fare classes with rules (advance purchase, Saturday stay); software forecasts demand and opens or closes each class as the flight fills.",
+            "zh": "同一航班的座位分成带不同条件（提前购买、周六留宿等）的舱位等级；软件预测需求，随着售票进度开放或关闭各等级。"
+          },
+          "pros": {
+            "en": [
+              "Fills seats that would fly empty",
+              "Cheap fares for flexible travellers",
+              "Higher revenue funds service"
+            ],
+            "zh": [
+              "填满本会空着的座位",
+              "灵活出行者能买到便宜票",
+              "收入增加支撑服务"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Same seat, very different prices",
+              "Last-minute and business travellers pay most",
+              "Opaque to customers"
+            ],
+            "zh": [
+              "同一座位价格悬殊",
+              "临时出行和商务旅客付得最多",
+              "对顾客不透明"
+            ]
+          },
+          "source": {
+            "title": "Revenue management (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Revenue_management"
+          }
+        },
+        {
+          "id": "surge-pricing",
+          "year": 2012,
+          "name": {
+            "en": "Algorithmic surge pricing",
+            "zh": "算法动态加价"
+          },
+          "where": {
+            "en": "Uber's surge pricing, 2012; now common in ride-hailing (Didi), food delivery, event tickets and electricity tariffs.",
+            "zh": "2012 年 Uber 的高峰加价；现普遍用于网约车（滴滴）、外卖、演出票务和电价。"
+          },
+          "how": {
+            "en": "An algorithm multiplies the base price in real time when requests outnumber available drivers in an area, to draw more drivers in and ration rides.",
+            "zh": "当某区域的叫车需求超过可用司机时，算法实时把基础价格乘以倍数，吸引更多司机并配给车辆。"
+          },
+          "pros": {
+            "en": [
+              "Matches supply to demand quickly",
+              "Drivers earn more at peak times",
+              "Rides stay available for those who pay"
+            ],
+            "zh": [
+              "迅速匹配供需",
+              "司机高峰时段收入更高",
+              "愿意付钱的人总能叫到车"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Price spikes during emergencies",
+              "Poorer riders priced out",
+              "Algorithm is a black box"
+            ],
+            "zh": [
+              "紧急事件中价格飙升",
+              "低收入乘客被挤出",
+              "算法是黑箱"
+            ]
+          },
+          "source": {
+            "title": "Dynamic pricing (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Dynamic_pricing"
+          }
+        },
+        {
+          "id": "personalised-price-ban",
+          "year": 2022,
+          "name": {
+            "en": "Limits on personalised algorithmic pricing (大数据杀熟)",
+            "zh": "限制“大数据杀熟”"
+          },
+          "where": {
+            "en": "China's Algorithmic Recommendation Provisions, in force 1 March 2022, with further pricing rules in 2025-26; the EU's Digital Services Act and US FTC inquiries (2024) also probe 'surveillance pricing'.",
+            "zh": "中国《互联网信息服务算法推荐管理规定》2022 年 3 月 1 日施行，2025-26 年又出台定价新规；欧盟《数字服务法》和美国 FTC（2024）也在调查“监控定价”。"
+          },
+          "how": {
+            "en": "Platforms may not use users' personal characteristics, habits or loyalty to charge them different prices for the same goods on the same terms, and must let users switch off personalised recommendation.",
+            "zh": "平台不得利用用户的个人特征、习惯或忠诚度，对同等交易条件下的同一商品实行差别价格，并须允许用户关闭个性化推荐。"
+          },
+          "pros": {
+            "en": [
+              "Restores one price for the same deal",
+              "Protects loyal and less savvy users",
+              "Forces some transparency on algorithms"
+            ],
+            "zh": [
+              "同等交易恢复同一价格",
+              "保护老顾客和不精明的用户",
+              "迫使算法一定程度透明"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Hard to prove discrimination",
+              "Coupons and tiers offer loopholes",
+              "Enforcement depends on regulators' capacity"
+            ],
+            "zh": [
+              "歧视性定价难以举证",
+              "优惠券和会员分层留有漏洞",
+              "执行取决于监管能力"
+            ]
+          },
+          "source": {
+            "title": "China's Sweeping Recommendation Algorithm Regulations in Effect from March 1 (China Briefing)",
+            "url": "https://www.china-briefing.com/news/china-passes-sweeping-recommendation-algorithm-regulations-effect-march-1-2022/"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Episode 633: The Birth And Death Of The Price Tag",
+          "author": "Planet Money (NPR)",
+          "year": 2015,
+          "kind": "podcast",
+          "url": "https://radio.wpsu.org/2015-06-17/episode-633-the-birth-and-death-of-the-price-tag",
+          "note": {
+            "en": "How 19th-century department stores invented the price tag and airlines began to undo it.",
+            "zh": "19 世纪百货公司如何发明价签，航空公司又如何开始瓦解它。"
+          }
+        },
+        {
+          "title": "The Theory and Practice of Revenue Management",
+          "author": "Kalyan T. Talluri, Garrett J. van Ryzin",
+          "year": 2004,
+          "kind": "book",
+          "url": "https://link.springer.com/book/10.1007/b139000",
+          "note": {
+            "en": "Standard reference on yield management, from airline fare classes to dynamic pricing.",
+            "zh": "收益管理的标准参考书，从航空舱位等级讲到动态定价。"
+          }
+        },
+        {
+          "title": "China targets the algorithms that made loyal shoppers pay more",
+          "author": "Sixth Tone",
+          "year": 2026,
+          "kind": "article",
+          "url": "https://www.sixthtone.com/news/1018072/china-targets-the-algorithms-that-made-loyal-shoppers-pay-more",
+          "note": {
+            "en": "Recent rules and court cases against big-data price discrimination on Chinese platforms.",
+            "zh": "中国针对平台“大数据杀熟”的新规与判例。"
+          }
+        }
+      ],
+      "work_ids": [
+        "kyle-mcdonald--who-pays-artists",
+        "kevin-abosch--priceless"
+      ]
+    },
+    {
+      "id": "accounting",
+      "sector": "economy",
+      "name": {
+        "en": "Bookkeeping & auditing",
+        "zh": "记账与审计"
+      },
+      "problem": {
+        "en": "How can owners, partners and the public know what an organisation has, owes and earns, and trust that the books are true?",
+        "zh": "所有者、合伙人和公众如何知道一个组织拥有什么、欠什么、赚多少，又如何相信账目属实？"
+      },
+      "summary": {
+        "en": "Records began with counting devices (tally sticks, khipu) and single-entry balances such as China's four-pillar method. Double entry made every transaction leave two matching traces and spread from Italy worldwide. When ownership separated from management, laws required independent audits and common standards, and after each scandal (Enron, FTX) new rules followed, most recently cryptographic proof of reserves.",
+        "zh": "记账始于计数工具（符木、结绳）和中国四柱结算法这类单式平衡。复式记账让每笔交易留下两条相互印证的记录，从意大利传遍世界。所有权与经营权分离后，法律要求独立审计和统一准则；每次丑闻（安然、FTX）之后都会出现新规则，最近的是用密码学证明储备。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "four-pillar",
+          "year": 920,
+          "year_label": "920s",
+          "name": {
+            "en": "Four-pillar balance (四柱结算法)",
+            "zh": "四柱结算法"
+          },
+          "where": {
+            "en": "China, emerging in the late Tang and Five Dynasties (920s), standard in Song to Qing government accounts.",
+            "zh": "中国，晚唐五代（920 年代）出现，宋至清为官府会计的标准方法。"
+          },
+          "how": {
+            "en": "Each account is reported in four columns: opening balance (旧管) plus receipts (新收) minus expenditures (开除) equals closing balance (实在), and the equation must hold.",
+            "zh": "每份账目分四栏：旧管加新收减开除等于实在，等式必须成立。"
+          },
+          "pros": {
+            "en": [
+              "Simple check that balances reconcile",
+              "Suits state granaries and treasuries",
+              "Easy for officials to audit"
+            ],
+            "zh": [
+              "简单核对期初期末是否相符",
+              "适合官仓和府库",
+              "便于官员稽核"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Single entry: no cross-check per transaction",
+              "Does not show profit or capital",
+              "Merchants later moved to Dragon Gate double entry"
+            ],
+            "zh": [
+              "单式记账，逐笔无交叉核对",
+              "不显示利润和资本",
+              "商人后来改用龙门账等复式记账"
+            ]
+          },
+          "source": {
+            "title": "Four-pillar accounting system (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Four-pillar_accounting_system"
+          }
+        },
+        {
+          "id": "tally-sticks",
+          "year": 1100,
+          "year_label": "c. 1100",
+          "until": 1826,
+          "name": {
+            "en": "Split tally sticks",
+            "zh": "分割符木"
+          },
+          "where": {
+            "en": "English Exchequer, c. 1100 to 1826; also in China (符契) and across medieval Europe.",
+            "zh": "英格兰财政部，约 1100 年至 1826 年；中国的符契和中世纪欧洲各地也有。"
+          },
+          "how": {
+            "en": "Notches for a sum are cut across a stick, which is split lengthwise; debtor and creditor each keep a half, and the halves must match to prove the debt.",
+            "zh": "在木棍上刻出代表金额的刻痕，再纵向劈开；债务人和债权人各执一半，两半吻合才能证明债务。"
+          },
+          "pros": {
+            "en": [
+              "Forgery-proof: halves must fit",
+              "Readable by the illiterate",
+              "Halves could circulate as credit"
+            ],
+            "zh": [
+              "难以伪造，两半必须吻合",
+              "不识字的人也能看懂",
+              "符木半边可作信用流通"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Records one debt, not a whole business",
+              "Bulky to store",
+              "Burning old tallies set fire to Parliament in 1834"
+            ],
+            "zh": [
+              "只记一笔债，无法记整个生意",
+              "储存笨重",
+              "1834 年焚烧旧符木引发议会大火"
+            ]
+          },
+          "source": {
+            "title": "Tally stick (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Tally_stick"
+          }
+        },
+        {
+          "id": "khipu",
+          "year": 1400,
+          "year_label": "15th c.",
+          "name": {
+            "en": "Khipu (knotted-cord records)",
+            "zh": "奇普（结绳记录）"
+          },
+          "where": {
+            "en": "Inca Empire, 15th-16th centuries, kept by khipukamayuq record-keepers; earlier Andean cords exist.",
+            "zh": "印加帝国，15 至 16 世纪，由专职的“结绳官”保管；更早的安第斯结绳亦有发现。"
+          },
+          "how": {
+            "en": "Knots on hanging cords encode numbers in base ten by position and type; cords are colour-coded by category and summed into higher-level cords for census and tribute.",
+            "zh": "垂挂绳上的结按位置和类型表示十进制数，绳子按颜色区分类别，并逐级汇总到上级绳上，用于人口普查和贡赋。"
+          },
+          "pros": {
+            "en": [
+              "Works without writing",
+              "Hierarchical sums allow checking",
+              "Portable for relay runners"
+            ],
+            "zh": [
+              "无需文字也能记账",
+              "层级汇总便于核对",
+              "便于驿使携带"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Needs trained specialists to read",
+              "Knowledge lost after the conquest",
+              "Easy to alter by retying"
+            ],
+            "zh": [
+              "必须由专人解读",
+              "被征服后知识失传",
+              "重新打结即可篡改"
+            ]
+          },
+          "source": {
+            "title": "Quipu (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Quipu"
+          }
+        },
+        {
+          "id": "double-entry",
+          "year": 1494,
+          "name": {
+            "en": "Double-entry bookkeeping",
+            "zh": "复式记账"
+          },
+          "where": {
+            "en": "Genoese and Florentine merchants by the 1300s; codified by Luca Pacioli, Venice, 1494; Chinese merchants developed Dragon Gate (龙门账) and four-leg books independently.",
+            "zh": "1300 年代热那亚和佛罗伦萨商人已在使用；1494 年帕乔利在威尼斯成书；中国商人独立发展出龙门账和四脚账。"
+          },
+          "how": {
+            "en": "Every transaction is entered twice, as a debit in one account and an equal credit in another, so total debits must equal total credits and the books reveal profit and capital.",
+            "zh": "每笔交易记两次，一个账户记借方，另一个账户记等额贷方，借贷总额必须相等，账簿由此显示利润和资本。"
+          },
+          "pros": {
+            "en": [
+              "Errors show up when books do not balance",
+              "Shows profit and owners' equity",
+              "Lets partners and lenders check a firm"
+            ],
+            "zh": [
+              "账不平就能发现错误",
+              "显示利润和所有者权益",
+              "合伙人和债权人可核查企业"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Balanced books can still be fraudulent",
+              "Requires trained clerks",
+              "Hides judgement calls behind exact numbers"
+            ],
+            "zh": [
+              "账平了也可能造假",
+              "需要训练有素的会计",
+              "精确数字掩盖了主观判断"
+            ]
+          },
+          "source": {
+            "title": "Double-entry bookkeeping (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Double-entry_bookkeeping"
+          }
+        },
+        {
+          "id": "statutory-audit",
+          "year": 1844,
+          "name": {
+            "en": "Mandatory independent audit",
+            "zh": "法定独立审计"
+          },
+          "where": {
+            "en": "UK Joint Stock Companies Act 1844; US Securities Exchange Act 1934 required audited reports for listed firms.",
+            "zh": "英国 1844 年《股份公司法》；美国 1934 年《证券交易法》要求上市公司提交经审计的报告。"
+          },
+          "how": {
+            "en": "Companies must keep books, publish a balance sheet and have it examined by auditors who report to shareholders whether the accounts are fair.",
+            "zh": "公司须记账、公布资产负债表，并由审计师审查，向股东报告账目是否公允。"
+          },
+          "pros": {
+            "en": [
+              "Outsiders can trust strangers' accounts",
+              "Enables mass shareholding",
+              "Deters routine fraud"
+            ],
+            "zh": [
+              "外部人可以信任陌生公司的账目",
+              "使大众持股成为可能",
+              "震慑一般性舞弊"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Auditors are paid by those they audit",
+              "Big Four concentration",
+              "Missed major frauds repeatedly"
+            ],
+            "zh": [
+              "审计师由被审计者付费",
+              "四大事务所高度集中",
+              "屡次漏掉重大舞弊"
+            ]
+          },
+          "source": {
+            "title": "Joint Stock Companies Act 1844 (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Joint_Stock_Companies_Act_1844"
+          }
+        },
+        {
+          "id": "sox",
+          "year": 2002,
+          "name": {
+            "en": "Audit oversight and internal controls (Sarbanes-Oxley)",
+            "zh": "审计监管与内部控制（萨班斯-奥克斯利法案）"
+          },
+          "where": {
+            "en": "US Sarbanes-Oxley Act 2002 after Enron and WorldCom; China's Basic Standard for Enterprise Internal Control (2008) followed.",
+            "zh": "安然、世通丑闻后美国 2002 年《萨班斯-奥克斯利法案》；中国 2008 年《企业内部控制基本规范》随后出台。"
+          },
+          "how": {
+            "en": "CEOs and CFOs must personally certify accounts, auditors must test internal controls and are inspected by an independent board (PCAOB), and auditors may not sell most consulting to audit clients.",
+            "zh": "CEO 和 CFO 须亲自签字保证财报，审计师须测试内部控制并接受独立委员会（PCAOB）检查，且不得向审计客户提供大部分咨询服务。"
+          },
+          "pros": {
+            "en": [
+              "Personal liability focuses executives",
+              "Watchdog for the auditors",
+              "Restored investor confidence"
+            ],
+            "zh": [
+              "个人责任让高管更上心",
+              "审计师也有了监管者",
+              "恢复投资者信心"
+            ]
+          },
+          "cons": {
+            "en": [
+              "High compliance costs for small firms",
+              "Pushed some listings abroad",
+              "Box-ticking can replace judgement"
+            ],
+            "zh": [
+              "小公司合规成本高",
+              "迫使部分公司到海外上市",
+              "流于形式的打勾取代判断"
+            ]
+          },
+          "source": {
+            "title": "Sarbanes-Oxley Act (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Sarbanes%E2%80%93Oxley_Act"
+          }
+        },
+        {
+          "id": "ifrs",
+          "year": 2005,
+          "name": {
+            "en": "Global accounting standards (IFRS)",
+            "zh": "国际财务报告准则（IFRS）"
+          },
+          "where": {
+            "en": "International Accounting Standards Board (2001); mandatory for EU listed firms from 2005, now in over 140 jurisdictions; China's standards converged in 2006.",
+            "zh": "国际会计准则理事会（2001）；2005 年起欧盟上市公司强制采用，现有 140 多个法域使用；中国准则 2006 年实现趋同。"
+          },
+          "how": {
+            "en": "A private standard-setter writes common rules for recognising and measuring assets, liabilities and income, which countries adopt into law so investors can compare firms across borders.",
+            "zh": "由民间准则制定机构编写资产、负债和收益确认与计量的通用规则，各国纳入法律，使投资者能跨国比较企业。"
+          },
+          "pros": {
+            "en": [
+              "One language for global investors",
+              "Lower cost of cross-border capital",
+              "Fair-value shows current worth"
+            ],
+            "zh": [
+              "全球投资者的共同语言",
+              "降低跨境融资成本",
+              "公允价值反映当前价值"
+            ]
+          },
+          "cons": {
+            "en": [
+              "US still uses its own GAAP",
+              "Fair value amplifies booms and busts",
+              "Rules set by a private, unelected body"
+            ],
+            "zh": [
+              "美国仍用自己的 GAAP",
+              "公允价值放大繁荣与萧条",
+              "规则由非民选的民间机构制定"
+            ]
+          },
+          "source": {
+            "title": "International Financial Reporting Standards (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/International_Financial_Reporting_Standards"
+          }
+        },
+        {
+          "id": "proof-of-reserves",
+          "year": 2022,
+          "name": {
+            "en": "Cryptographic proof of reserves",
+            "zh": "密码学储备证明"
+          },
+          "where": {
+            "en": "Crypto exchanges after the FTX collapse, November 2022 (Binance, Kraken, OKX), building on Merkle-tree proofs proposed in the 2010s.",
+            "zh": "2022 年 11 月 FTX 崩溃后的加密交易所（币安、Kraken、OKX），基于 2010 年代提出的默克尔树证明。"
+          },
+          "how": {
+            "en": "The exchange publishes a Merkle tree of all customer balances so each user can verify their own inclusion, and proves control of on-chain wallets holding at least that total.",
+            "zh": "交易所公布全部客户余额的默克尔树，每位用户可验证自己被计入，并证明其控制的链上钱包持有不少于该总额的资产。"
+          },
+          "pros": {
+            "en": [
+              "Users can check for themselves",
+              "Near real-time, not yearly",
+              "Makes hidden shortfalls harder"
+            ],
+            "zh": [
+              "用户可以自行核验",
+              "接近实时，而非一年一次",
+              "更难隐藏资金缺口"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Shows assets but not hidden liabilities",
+              "Snapshot can be gamed with borrowed funds",
+              "Not a full audit"
+            ],
+            "zh": [
+              "证明资产，却不证明隐藏负债",
+              "可借钱粉饰某一时点",
+              "并非完整审计"
+            ]
+          },
+          "source": {
+            "title": "Having a safe CEX: proof of solvency and beyond (Vitalik Buterin)",
+            "url": "https://vitalik.eth.limo/general/2022/11/19/proof_of_solvency.html"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "The Reckoning: Financial Accountability and the Rise and Fall of Nations",
+          "author": "Jacob Soll",
+          "year": 2014,
+          "kind": "book",
+          "url": "https://www.hachettebookgroup.com/titles/jacob-soll/the-reckoning/9780465031528/",
+          "note": {
+            "en": "History of accounting and political accountability from Florence to Enron.",
+            "zh": "从佛罗伦萨到安然，讲述会计与政治问责的历史。"
+          }
+        },
+        {
+          "title": "Triple Entry Accounting",
+          "author": "Ian Grigg",
+          "year": 2005,
+          "kind": "essay",
+          "url": "https://iang.org/papers/triple_entry.html",
+          "note": {
+            "en": "Proposes cryptographically signed receipts shared by both parties, a forerunner of blockchain ledgers.",
+            "zh": "提出由交易双方共享的密码学签名收据，是区块链账本的先声。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "crowdfunding",
+      "sector": "economy",
+      "name": {
+        "en": "Crowdfunding",
+        "zh": "众筹"
+      },
+      "problem": {
+        "en": "How can many people each give a little to fund something none of them could fund alone, and trust it will be delivered?",
+        "zh": "如何让许多人各出一点钱，去资助单靠任何一人都无力资助的事情，并相信它会兑现？"
+      },
+      "summary": {
+        "en": "Before platforms, books were published by subscription and monuments funded by newspaper appeals. The internet made it possible for fans to pre-fund artists, and Kickstarter's all-or-nothing rule turned pledges into an assurance contract. Later variants added recurring patronage, equity, medical appeals, token sales and quadratic matching for public goods.",
+        "zh": "在平台出现之前，书籍靠预订出版，纪念碑靠报纸募捐。互联网让粉丝可以预先资助艺术家，Kickstarter 的“不达标全额退款”规则把认捐变成保证合约。后来又出现了按月赞助、股权众筹、医疗筹款、代币发售，以及为公共物品设计的二次方配捐。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "subscription-publishing",
+          "year": 1715,
+          "name": {
+            "en": "Publishing by subscription",
+            "zh": "预订出版"
+          },
+          "where": {
+            "en": "Alexander Pope's translation of the Iliad (1715-1720), funded by 575 subscribers; common in 17th-19th century Europe.",
+            "zh": "亚历山大·蒲柏翻译的《伊利亚特》（1715-1720），由 575 位预订者资助；17 至 19 世纪的欧洲很常见。"
+          },
+          "how": {
+            "en": "An author circulates a proposal; subscribers pay part in advance, the book is printed once enough sign up, and their names are listed in it.",
+            "zh": "作者散发出版计划；预订者预付部分款项，人数足够即付印，书中刊印他们的名字。"
+          },
+          "pros": {
+            "en": [
+              "Author paid before writing",
+              "Demand proven before printing",
+              "Patrons get public credit"
+            ],
+            "zh": [
+              "作者动笔前即获报酬",
+              "付印前已证明有需求",
+              "赞助人获得公开致谢"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Depends on elite networks",
+              "Projects could be abandoned",
+              "Only for established names"
+            ],
+            "zh": [
+              "依赖精英人脉",
+              "项目可能半途而废",
+              "只适合已成名者"
+            ]
+          },
+          "source": {
+            "title": "Crowdfunding: history (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Crowdfunding"
+          }
+        },
+        {
+          "id": "pulitzer-pedestal",
+          "year": 1885,
+          "name": {
+            "en": "Newspaper public appeal",
+            "zh": "报纸公众募捐"
+          },
+          "where": {
+            "en": "Joseph Pulitzer's New York World campaign for the Statue of Liberty pedestal, 1885: over 120,000 donors, most giving under a dollar.",
+            "zh": "1885 年约瑟夫·普利策的《纽约世界报》为自由女神像基座募捐：超过 12 万人捐款，大多不足一美元。"
+          },
+          "how": {
+            "en": "A newspaper sets a goal, prints every donor's name regardless of amount, and reports progress daily until the goal is reached.",
+            "zh": "报纸设定目标，不论金额刊登每位捐款人的名字，并每天报道进度，直至达标。"
+          },
+          "pros": {
+            "en": [
+              "Small gifts add up",
+              "Public recognition for ordinary people",
+              "Media keeps momentum"
+            ],
+            "zh": [
+              "积少成多",
+              "普通人也获公开表彰",
+              "媒体保持热度"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Needs a powerful publisher",
+              "Works for spectacle more than need",
+              "No refund if the goal fails"
+            ],
+            "zh": [
+              "需要有影响力的报业",
+              "更适合轰动项目而非真正需要",
+              "未达标也不退款"
+            ]
+          },
+          "source": {
+            "title": "Statue of Liberty (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty"
+          }
+        },
+        {
+          "id": "kickstarter",
+          "year": 2009,
+          "name": {
+            "en": "All-or-nothing reward crowdfunding (Kickstarter)",
+            "zh": "全有或全无的回报众筹（Kickstarter）"
+          },
+          "where": {
+            "en": "Kickstarter, New York, April 2009, after ArtistShare (2003) and fan-funded tours like Marillion's (1997); China's Demohour and Modian (摩点) followed.",
+            "zh": "2009 年 4 月纽约 Kickstarter，前有 ArtistShare（2003）和 Marillion 乐队的粉丝资助巡演（1997）；中国随后有点名时间、摩点等。"
+          },
+          "how": {
+            "en": "Creators set a goal and deadline and offer rewards; backers pledge, and cards are charged only if the goal is reached, otherwise no one pays.",
+            "zh": "创作者设定目标金额、截止日期和回报；支持者认捐，只有达标才扣款，否则谁都不付钱。"
+          },
+          "pros": {
+            "en": [
+              "No one pays for a project that cannot happen",
+              "Tests demand before production",
+              "Creators keep ownership"
+            ],
+            "zh": [
+              "不会为无法实现的项目买单",
+              "生产前先检验需求",
+              "创作者保留所有权"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Many projects ship late or never",
+              "Backers have no legal recourse",
+              "Rewards favour gadgets over art"
+            ],
+            "zh": [
+              "许多项目延期或从未交付",
+              "支持者难以追责",
+              "回报机制偏向硬件而非艺术"
+            ]
+          },
+          "source": {
+            "title": "Kickstarter (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Kickstarter"
+          }
+        },
+        {
+          "id": "patreon",
+          "year": 2013,
+          "name": {
+            "en": "Recurring patronage (Patreon)",
+            "zh": "按月赞助（Patreon）"
+          },
+          "where": {
+            "en": "Patreon, San Francisco, 2013; similar Afdian (爱发电) in China and Fanbox in Japan.",
+            "zh": "2013 年旧金山 Patreon；中国有爱发电，日本有 Fanbox。"
+          },
+          "how": {
+            "en": "Fans pledge a monthly or per-work amount to a creator in exchange for tiered perks such as early access or exclusive posts.",
+            "zh": "粉丝按月或按作品向创作者认捐，换取分级福利，如抢先看或专属内容。"
+          },
+          "pros": {
+            "en": [
+              "Steady income for ongoing work",
+              "Direct link with supporters",
+              "No need for one big launch"
+            ],
+            "zh": [
+              "持续创作有稳定收入",
+              "与支持者直接联系",
+              "无需一次性大型发布"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Few creators earn a living wage",
+              "Constant pressure to deliver perks",
+              "Platform policy changes can cut income"
+            ],
+            "zh": [
+              "能靠此维生的创作者很少",
+              "持续交付福利压力大",
+              "平台政策一变收入就受影响"
+            ]
+          },
+          "source": {
+            "title": "Patreon (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Patreon"
+          }
+        },
+        {
+          "id": "medical-crowdfunding",
+          "year": 2016,
+          "name": {
+            "en": "Medical crowdfunding (水滴筹, GoFundMe)",
+            "zh": "医疗众筹（水滴筹、GoFundMe）"
+          },
+          "where": {
+            "en": "GoFundMe (2010) in the US; Waterdrop (水滴筹) and Qingsong Chou (轻松筹) in China from 2016, spread through WeChat.",
+            "zh": "美国 GoFundMe（2010）；中国 2016 年起的水滴筹和轻松筹，通过微信传播。"
+          },
+          "how": {
+            "en": "Patients or families post their story with medical documents; friends share the link, strangers donate, and the platform verifies and pays out, often taking a service fee.",
+            "zh": "患者或家属发布病情和医疗证明；亲友转发，陌生人捐款，平台审核后拨款，常收取服务费。"
+          },
+          "pros": {
+            "en": [
+              "Fast help when insurance falls short",
+              "Mobilises social networks",
+              "Very low barrier to start"
+            ],
+            "zh": [
+              "保险不足时快速获得帮助",
+              "动员社交网络",
+              "发起门槛极低"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Rewards good storytellers and large networks",
+              "Fraud and exaggerated cases",
+              "Masks gaps in public health cover"
+            ],
+            "zh": [
+              "奖励会讲故事、人脉广的人",
+              "存在欺诈和夸大病情",
+              "掩盖公共医保的缺口"
+            ]
+          },
+          "source": {
+            "title": "Waterdrop: Fortune China innovator of the year (Fortune)",
+            "url": "https://fortune.com/2019/11/08/waterdrop-fortune-china-innovator-of-year/"
+          }
+        },
+        {
+          "id": "equity-crowdfunding",
+          "year": 2016,
+          "name": {
+            "en": "Equity crowdfunding (Reg CF)",
+            "zh": "股权众筹"
+          },
+          "where": {
+            "en": "UK platforms Crowdcube (2011) and Seedrs; US JOBS Act 2012 Title III, Regulation Crowdfunding in force May 2016.",
+            "zh": "英国 Crowdcube（2011）和 Seedrs；美国 2012 年《JOBS 法案》第三章，监管众筹规则 2016 年 5 月生效。"
+          },
+          "how": {
+            "en": "Startups sell shares to the public through a registered portal, with capped raise sizes, per-investor limits based on income, and basic disclosure.",
+            "zh": "初创企业通过注册门户向公众出售股份，有融资上限、按收入设定的个人投资限额和基本信息披露。"
+          },
+          "pros": {
+            "en": [
+              "Ordinary people can invest early",
+              "Founders reach their own customers as investors",
+              "Lighter than an IPO"
+            ],
+            "zh": [
+              "普通人也能早期投资",
+              "创始人可把用户变成股东",
+              "比上市轻便"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Most startups fail and shares are illiquid",
+              "Adverse selection of weaker firms",
+              "Little say for small holders"
+            ],
+            "zh": [
+              "多数初创企业失败，股份难以变现",
+              "可能吸引质量较差的企业",
+              "小股东几乎无话语权"
+            ]
+          },
+          "source": {
+            "title": "Equity crowdfunding (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Equity_crowdfunding"
+          }
+        },
+        {
+          "id": "ico",
+          "year": 2017,
+          "name": {
+            "en": "Token sales (ICOs)",
+            "zh": "代币发售（ICO）"
+          },
+          "where": {
+            "en": "Mastercoin (2013) and the Ethereum presale (2014); the 2017 ICO boom; banned in China in September 2017.",
+            "zh": "Mastercoin（2013）和以太坊预售（2014）；2017 年 ICO 热潮；中国于 2017 年 9 月禁止。"
+          },
+          "how": {
+            "en": "A project publishes a whitepaper and a smart contract that sells newly created tokens for crypto to anyone in the world, often with no legal entity or investor protection.",
+            "zh": "项目发布白皮书和智能合约，向全世界任何人出售新发行的代币以换取加密货币，往往没有法律实体或投资者保护。"
+          },
+          "pros": {
+            "en": [
+              "Global, permissionless fundraising",
+              "Backers hold liquid, tradable tokens",
+              "Funded open-source networks like Ethereum"
+            ],
+            "zh": [
+              "全球无需许可的融资",
+              "支持者持有可流通的代币",
+              "资助了以太坊等开源网络"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Widespread scams and failed projects",
+              "Securities law violations",
+              "Retail buyers bore the losses"
+            ],
+            "zh": [
+              "骗局和失败项目泛滥",
+              "违反证券法",
+              "散户承担损失"
+            ]
+          },
+          "source": {
+            "title": "Initial coin offering (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Initial_coin_offering"
+          }
+        },
+        {
+          "id": "quadratic-funding",
+          "year": 2019,
+          "name": {
+            "en": "Quadratic funding (Gitcoin Grants)",
+            "zh": "二次方配捐（Gitcoin Grants）"
+          },
+          "where": {
+            "en": "Proposed by Buterin, Hitzig and Weyl (2018); run by Gitcoin Grants on Ethereum from 2019, later Optimism's retroactive funding.",
+            "zh": "由 Buterin、Hitzig 和 Weyl 于 2018 年提出；2019 年起 Gitcoin Grants 在以太坊上运行，后有 Optimism 的追溯式资助。"
+          },
+          "how": {
+            "en": "A sponsor's matching pool is split so that each project receives roughly the square of the sum of the square roots of its contributions, rewarding many small donors over a few large ones.",
+            "zh": "资助方的配捐池按“各笔捐款平方根之和的平方”分配，使得众多小额捐款者比少数大额捐款者更有分量。"
+          },
+          "pros": {
+            "en": [
+              "Funds public goods by breadth of support",
+              "Small donors count more",
+              "Open-source projects get steady funding"
+            ],
+            "zh": [
+              "按支持面的广度资助公共物品",
+              "小额捐款者更有分量",
+              "开源项目获得稳定资金"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Vulnerable to fake accounts (Sybil attacks)",
+              "Needs identity checks and a wealthy sponsor",
+              "Collusion can game the match"
+            ],
+            "zh": [
+              "易受假账户（女巫攻击）操纵",
+              "需要身份验证和富有的资助方",
+              "串通可以套取配捐"
+            ]
+          },
+          "source": {
+            "title": "Quadratic funding (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Quadratic_funding"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "The dynamics of crowdfunding: An exploratory study",
+          "author": "Ethan Mollick",
+          "year": 2014,
+          "kind": "paper",
+          "url": "https://doi.org/10.1016/j.jbusvent.2013.06.005",
+          "note": {
+            "en": "Data from 48,500 Kickstarter projects: what predicts success and how often backers get what they paid for.",
+            "zh": "基于 48,500 个 Kickstarter 项目：什么决定成败，支持者多常拿到回报。"
+          }
+        },
+        {
+          "title": "A Flexible Design for Funding Public Goods",
+          "author": "Vitalik Buterin, Zoë Hitzig, E. Glen Weyl",
+          "year": 2018,
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/1809.06421",
+          "note": {
+            "en": "The paper behind quadratic funding, with a comparison to earlier matching and voting schemes.",
+            "zh": "二次方配捐的原始论文，并与此前的配捐和投票机制比较。"
+          }
+        },
+        {
+          "title": "MoneyLab Reader: An Intervention in Digital Economy",
+          "author": "Geert Lovink, Nathaniel Tkacz, Patricia de Vries (eds.)",
+          "year": 2015,
+          "kind": "book",
+          "url": "https://networkcultures.org/blog/publication/moneylab-reader-an-intervention-in-digital-economy/",
+          "note": {
+            "en": "Critical essays on crowdfunding platforms and alternative finance for artists.",
+            "zh": "对众筹平台和艺术家另类融资的批判性文集。"
+          }
+        }
+      ],
+      "work_ids": [
+        "geert-lovink--moneylab-reader",
+        "sarah-meyohas--bitchcoin",
+        "kyle-mcdonald--who-pays-artists"
+      ]
+    }
+  ]
+}

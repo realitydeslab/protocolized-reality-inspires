@@ -1,0 +1,1077 @@
+{
+ "sectors": [
+  {
+   "id": "love",
+   "name": {
+    "en": "Love, family & life events",
+    "zh": "爱情、家庭与人生大事"
+   },
+   "domains": [
+    {
+     "id": "dating",
+     "name": {
+      "en": "Dating & courtship",
+      "zh": "约会与求偶"
+     }
+    },
+    {
+     "id": "marriage",
+     "name": {
+      "en": "Marriage",
+      "zh": "婚姻"
+     }
+    },
+    {
+     "id": "divorce",
+     "name": {
+      "en": "Divorce",
+      "zh": "离婚"
+     }
+    },
+    {
+     "id": "naming",
+     "name": {
+      "en": "Naming children",
+      "zh": "给孩子取名"
+     }
+    },
+    {
+     "id": "inheritance",
+     "name": {
+      "en": "Inheritance & wills",
+      "zh": "继承与遗嘱"
+     }
+    },
+    {
+     "id": "funerals",
+     "name": {
+      "en": "Funerals & mourning",
+      "zh": "葬礼与哀悼"
+     }
+    },
+    {
+     "id": "gift-exchange",
+     "name": {
+      "en": "Gift-giving",
+      "zh": "送礼"
+     }
+    },
+    {
+     "id": "adoption",
+     "name": {
+      "en": "Adoption",
+      "zh": "收养"
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "name": {
+    "en": "Science & academia",
+    "zh": "科学与学术"
+   },
+   "domains": [
+    {
+     "id": "peer-review",
+     "name": {
+      "en": "Academic peer review",
+      "zh": "学术同行评审"
+     }
+    },
+    {
+     "id": "authorship",
+     "name": {
+      "en": "Authorship & credit",
+      "zh": "作者署名与贡献认定"
+     }
+    },
+    {
+     "id": "grant-funding",
+     "name": {
+      "en": "Research funding allocation",
+      "zh": "科研经费分配"
+     }
+    },
+    {
+     "id": "thesis-defense",
+     "name": {
+      "en": "Doctoral examination",
+      "zh": "博士论文答辩"
+     }
+    },
+    {
+     "id": "tenure",
+     "name": {
+      "en": "Academic hiring & tenure",
+      "zh": "学术招聘与终身教职"
+     }
+    },
+    {
+     "id": "preregistration",
+     "name": {
+      "en": "Replication & preregistration",
+      "zh": "重复验证与预注册"
+     }
+    },
+    {
+     "id": "ethics-review",
+     "name": {
+      "en": "Research ethics review",
+      "zh": "科研伦理审查"
+     }
+    },
+    {
+     "id": "data-sharing",
+     "name": {
+      "en": "Research data sharing",
+      "zh": "科研数据共享"
+     }
+    },
+    {
+     "id": "scientific-conferences",
+     "name": {
+      "en": "Scientific conferences",
+      "zh": "学术会议"
+     }
+    },
+    {
+     "id": "priority-disputes",
+     "name": {
+      "en": "Scientific priority & discovery claims",
+      "zh": "科学优先权与发现认定"
+     }
+    }
+   ]
+  },
+  {
+   "id": "governance",
+   "name": {
+    "en": "Politics & public decisions",
+    "zh": "政治与公共决策"
+   },
+   "domains": [
+    {
+     "id": "voting-rules",
+     "name": {
+      "en": "Voting rules",
+      "zh": "投票计票规则"
+     }
+    },
+    {
+     "id": "secret-ballot",
+     "name": {
+      "en": "Ballots & casting votes",
+      "zh": "选票与投票方式"
+     }
+    },
+    {
+     "id": "parliamentary-procedure",
+     "name": {
+      "en": "Parliamentary procedure",
+      "zh": "议事规则"
+     }
+    },
+    {
+     "id": "sortition",
+     "name": {
+      "en": "Sortition & citizens' assemblies",
+      "zh": "抽签与公民大会"
+     }
+    },
+    {
+     "id": "participatory-budgeting",
+     "name": {
+      "en": "Participatory budgeting",
+      "zh": "参与式预算"
+     }
+    },
+    {
+     "id": "referendums",
+     "name": {
+      "en": "Referendums & initiatives",
+      "zh": "公投与公民倡议"
+     }
+    },
+    {
+     "id": "petitions",
+     "name": {
+      "en": "Petitions",
+      "zh": "请愿"
+     }
+    },
+    {
+     "id": "treaty-making",
+     "name": {
+      "en": "Diplomacy & treaty-making",
+      "zh": "外交与缔约"
+     }
+    },
+    {
+     "id": "succession",
+     "name": {
+      "en": "Succession of power",
+      "zh": "权力交接"
+     }
+    },
+    {
+     "id": "constitutional-amendment",
+     "name": {
+      "en": "Constitutional amendment",
+      "zh": "修宪"
+     }
+    }
+   ]
+  },
+  {
+   "id": "law",
+   "name": {
+    "en": "Law & justice",
+    "zh": "法律与司法"
+   },
+   "domains": [
+    {
+     "id": "trial",
+     "name": {
+      "en": "Trials & adjudication",
+      "zh": "审判方式"
+     }
+    },
+    {
+     "id": "jury",
+     "name": {
+      "en": "Juries",
+      "zh": "陪审制度"
+     }
+    },
+    {
+     "id": "burden-of-proof",
+     "name": {
+      "en": "Evidence & standards of proof",
+      "zh": "证据与证明标准"
+     }
+    },
+    {
+     "id": "contracts",
+     "name": {
+      "en": "Making contracts",
+      "zh": "订立合同"
+     }
+    },
+    {
+     "id": "arbitration",
+     "name": {
+      "en": "Arbitration & dispute resolution",
+      "zh": "仲裁与纠纷解决"
+     }
+    },
+    {
+     "id": "arrest-rights",
+     "name": {
+      "en": "Arrest & suspects' rights",
+      "zh": "逮捕与嫌疑人权利"
+     }
+    },
+    {
+     "id": "sentencing",
+     "name": {
+      "en": "Punishment & sentencing",
+      "zh": "刑罚与量刑"
+     }
+    },
+    {
+     "id": "signatures",
+     "name": {
+      "en": "Signatures, seals & notarization",
+      "zh": "签名、印章与公证"
+     }
+    },
+    {
+     "id": "land-registry",
+     "name": {
+      "en": "Land & property titles",
+      "zh": "土地与产权登记"
+     }
+    },
+    {
+     "id": "patents-copyright",
+     "name": {
+      "en": "Patents & copyright",
+      "zh": "专利与版权"
+     }
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "name": {
+    "en": "Money, markets & finance",
+    "zh": "货币、市场与金融"
+   },
+   "domains": [
+    {
+     "id": "money-issuance",
+     "name": {
+      "en": "Issuing money",
+      "zh": "货币发行"
+     }
+    },
+    {
+     "id": "payments",
+     "name": {
+      "en": "Payments & settlement",
+      "zh": "支付与结算"
+     }
+    },
+    {
+     "id": "auctions",
+     "name": {
+      "en": "Auctions",
+      "zh": "拍卖"
+     }
+    },
+    {
+     "id": "stock-exchange",
+     "name": {
+      "en": "Stock exchange trading",
+      "zh": "证券交易"
+     }
+    },
+    {
+     "id": "credit-scoring",
+     "name": {
+      "en": "Lending & credit scoring",
+      "zh": "借贷与信用评分"
+     }
+    },
+    {
+     "id": "insurance",
+     "name": {
+      "en": "Insurance",
+      "zh": "保险"
+     }
+    },
+    {
+     "id": "bankruptcy",
+     "name": {
+      "en": "Bankruptcy",
+      "zh": "破产"
+     }
+    },
+    {
+     "id": "taxation",
+     "name": {
+      "en": "Tax collection",
+      "zh": "税收征管"
+     }
+    },
+    {
+     "id": "pricing",
+     "name": {
+      "en": "Setting prices (haggling to dynamic pricing)",
+      "zh": "定价（从讨价还价到动态定价）"
+     }
+    },
+    {
+     "id": "accounting",
+     "name": {
+      "en": "Bookkeeping & auditing",
+      "zh": "记账与审计"
+     }
+    },
+    {
+     "id": "crowdfunding",
+     "name": {
+      "en": "Crowdfunding",
+      "zh": "众筹"
+     }
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "name": {
+    "en": "Work & organizations",
+    "zh": "工作与组织"
+   },
+   "domains": [
+    {
+     "id": "hiring",
+     "name": {
+      "en": "Hiring & job interviews",
+      "zh": "招聘与面试"
+     }
+    },
+    {
+     "id": "meetings",
+     "name": {
+      "en": "Running meetings",
+      "zh": "开会"
+     }
+    },
+    {
+     "id": "org-decisions",
+     "name": {
+      "en": "Decision-making in organizations",
+      "zh": "组织决策"
+     }
+    },
+    {
+     "id": "performance-review",
+     "name": {
+      "en": "Performance review",
+      "zh": "绩效考核"
+     }
+    },
+    {
+     "id": "collective-bargaining",
+     "name": {
+      "en": "Collective bargaining & strikes",
+      "zh": "集体谈判与罢工"
+     }
+    },
+    {
+     "id": "project-management",
+     "name": {
+      "en": "Project management",
+      "zh": "项目管理"
+     }
+    },
+    {
+     "id": "code-review",
+     "name": {
+      "en": "Code contribution & review",
+      "zh": "代码贡献与评审"
+     }
+    },
+    {
+     "id": "shift-handover",
+     "name": {
+      "en": "Shift handover",
+      "zh": "交接班"
+     }
+    },
+    {
+     "id": "whistleblowing",
+     "name": {
+      "en": "Whistleblowing",
+      "zh": "吹哨举报"
+     }
+    },
+    {
+     "id": "startup-funding",
+     "name": {
+      "en": "Startup fundraising",
+      "zh": "创业融资"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": {
+    "en": "Internet & computing",
+    "zh": "互联网与计算"
+   },
+   "domains": [
+    {
+     "id": "networking",
+     "name": {
+      "en": "Network protocols",
+      "zh": "网络协议"
+     }
+    },
+    {
+     "id": "email",
+     "name": {
+      "en": "Email & spam",
+      "zh": "电子邮件与垃圾邮件"
+     }
+    },
+    {
+     "id": "authentication",
+     "name": {
+      "en": "Passwords & login",
+      "zh": "密码与登录认证"
+     }
+    },
+    {
+     "id": "content-moderation",
+     "name": {
+      "en": "Content moderation",
+      "zh": "内容审核"
+     }
+    },
+    {
+     "id": "domain-names",
+     "name": {
+      "en": "Domain names",
+      "zh": "域名"
+     }
+    },
+    {
+     "id": "software-releases",
+     "name": {
+      "en": "Software versioning & releases",
+      "zh": "软件版本与发布"
+     }
+    },
+    {
+     "id": "vulnerability-disclosure",
+     "name": {
+      "en": "Vulnerability disclosure",
+      "zh": "漏洞披露"
+     }
+    },
+    {
+     "id": "key-exchange",
+     "name": {
+      "en": "Encryption & key exchange",
+      "zh": "加密与密钥交换"
+     }
+    },
+    {
+     "id": "distributed-consensus",
+     "name": {
+      "en": "Distributed consensus",
+      "zh": "分布式共识"
+     }
+    },
+    {
+     "id": "standards-making",
+     "name": {
+      "en": "Internet standards-making",
+      "zh": "互联网标准制定"
+     }
+    },
+    {
+     "id": "open-source-licensing",
+     "name": {
+      "en": "Open-source licensing",
+      "zh": "开源许可"
+     }
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "name": {
+    "en": "Health & medicine",
+    "zh": "健康与医疗"
+   },
+   "domains": [
+    {
+     "id": "clinical-trials",
+     "name": {
+      "en": "Clinical trials",
+      "zh": "临床试验"
+     }
+    },
+    {
+     "id": "triage",
+     "name": {
+      "en": "Triage",
+      "zh": "分诊"
+     }
+    },
+    {
+     "id": "informed-consent",
+     "name": {
+      "en": "Informed consent",
+      "zh": "知情同意"
+     }
+    },
+    {
+     "id": "organ-allocation",
+     "name": {
+      "en": "Organ allocation",
+      "zh": "器官分配"
+     }
+    },
+    {
+     "id": "surgical-checklists",
+     "name": {
+      "en": "Surgical safety checklists",
+      "zh": "手术安全核查"
+     }
+    },
+    {
+     "id": "clinical-handoff",
+     "name": {
+      "en": "Clinical handoff",
+      "zh": "临床交接"
+     }
+    },
+    {
+     "id": "vaccination",
+     "name": {
+      "en": "Vaccination campaigns",
+      "zh": "疫苗接种"
+     }
+    },
+    {
+     "id": "quarantine",
+     "name": {
+      "en": "Quarantine & contact tracing",
+      "zh": "隔离与接触者追踪"
+     }
+    },
+    {
+     "id": "drug-approval",
+     "name": {
+      "en": "Drug approval",
+      "zh": "药物审批"
+     }
+    },
+    {
+     "id": "blood-donation",
+     "name": {
+      "en": "Blood donation",
+      "zh": "献血"
+     }
+    },
+    {
+     "id": "death-determination",
+     "name": {
+      "en": "Determining death",
+      "zh": "死亡判定"
+     }
+    }
+   ]
+  },
+  {
+   "id": "safety",
+   "name": {
+    "en": "Transport, safety & emergency",
+    "zh": "交通、安全与应急"
+   },
+   "domains": [
+    {
+     "id": "road-rules",
+     "name": {
+      "en": "Road rules & traffic signals",
+      "zh": "道路规则与交通信号"
+     }
+    },
+    {
+     "id": "aviation-crm",
+     "name": {
+      "en": "Cockpit communication",
+      "zh": "驾驶舱沟通"
+     }
+    },
+    {
+     "id": "maritime-rules",
+     "name": {
+      "en": "Rules of the road at sea",
+      "zh": "海上避碰规则"
+     }
+    },
+    {
+     "id": "emergency-calls",
+     "name": {
+      "en": "Emergency calls",
+      "zh": "紧急呼叫"
+     }
+    },
+    {
+     "id": "incident-command",
+     "name": {
+      "en": "Disaster & incident command",
+      "zh": "灾害与事故指挥"
+     }
+    },
+    {
+     "id": "rail-signalling",
+     "name": {
+      "en": "Railway signalling",
+      "zh": "铁路信号"
+     }
+    },
+    {
+     "id": "time-standards",
+     "name": {
+      "en": "Time standards & time zones",
+      "zh": "时间标准与时区"
+     }
+    },
+    {
+     "id": "air-traffic-control",
+     "name": {
+      "en": "Air traffic control",
+      "zh": "空中交通管制"
+     }
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "name": {
+    "en": "Culture, media & knowledge",
+    "zh": "文化、媒体与知识"
+   },
+   "domains": [
+    {
+     "id": "journalism-verification",
+     "name": {
+      "en": "Journalistic verification & corrections",
+      "zh": "新闻核实与更正"
+     }
+    },
+    {
+     "id": "encyclopedia-editing",
+     "name": {
+      "en": "Encyclopedia editing",
+      "zh": "百科编纂"
+     }
+    },
+    {
+     "id": "restitution",
+     "name": {
+      "en": "Museum acquisition & restitution",
+      "zh": "博物馆收藏与文物归还"
+     }
+    },
+    {
+     "id": "award-juries",
+     "name": {
+      "en": "Prizes & award juries",
+      "zh": "奖项评选"
+     }
+    },
+    {
+     "id": "art-authentication",
+     "name": {
+      "en": "Art authentication",
+      "zh": "艺术品鉴定"
+     }
+    },
+    {
+     "id": "licensing",
+     "name": {
+      "en": "Copyright licensing",
+      "zh": "版权授权"
+     }
+    },
+    {
+     "id": "library-classification",
+     "name": {
+      "en": "Library classification",
+      "zh": "图书分类"
+     }
+    },
+    {
+     "id": "manuscript-submission",
+     "name": {
+      "en": "Book & manuscript submission",
+      "zh": "书稿投稿与出版"
+     }
+    },
+    {
+     "id": "music-charts",
+     "name": {
+      "en": "Music charts",
+      "zh": "音乐排行榜"
+     }
+    },
+    {
+     "id": "film-ratings",
+     "name": {
+      "en": "Film & game ratings",
+      "zh": "影视与游戏分级"
+     }
+    }
+   ]
+  },
+  {
+   "id": "everyday",
+   "name": {
+    "en": "Everyday social life",
+    "zh": "日常社交"
+   },
+   "domains": [
+    {
+     "id": "queueing",
+     "name": {
+      "en": "Queueing",
+      "zh": "排队"
+     }
+    },
+    {
+     "id": "greetings",
+     "name": {
+      "en": "Greetings",
+      "zh": "问候与见面礼"
+     }
+    },
+    {
+     "id": "tipping",
+     "name": {
+      "en": "Tipping",
+      "zh": "小费"
+     }
+    },
+    {
+     "id": "bill-splitting",
+     "name": {
+      "en": "Paying the bill",
+      "zh": "买单与分账"
+     }
+    },
+    {
+     "id": "conversation-turns",
+     "name": {
+      "en": "Conversational turn-taking",
+      "zh": "对话轮替"
+     }
+    },
+    {
+     "id": "apologies",
+     "name": {
+      "en": "Apologies",
+      "zh": "道歉"
+     }
+    },
+    {
+     "id": "hospitality",
+     "name": {
+      "en": "Hospitality & hosting strangers",
+      "zh": "款待与接待陌生人"
+     }
+    },
+    {
+     "id": "invitations",
+     "name": {
+      "en": "Invitations & RSVPs",
+      "zh": "邀请与回复"
+     }
+    },
+    {
+     "id": "lost-and-found",
+     "name": {
+      "en": "Lost and found",
+      "zh": "失物招领"
+     }
+    },
+    {
+     "id": "reviews-ratings",
+     "name": {
+      "en": "Customer reviews & ratings",
+      "zh": "用户评价与打分"
+     }
+    }
+   ]
+  },
+  {
+   "id": "play",
+   "name": {
+    "en": "Games, sport & competition",
+    "zh": "游戏、体育与竞赛"
+   },
+   "domains": [
+    {
+     "id": "officiating",
+     "name": {
+      "en": "Sports officiating",
+      "zh": "体育裁判"
+     }
+    },
+    {
+     "id": "tournament-formats",
+     "name": {
+      "en": "Tournament formats",
+      "zh": "赛制"
+     }
+    },
+    {
+     "id": "rating-systems",
+     "name": {
+      "en": "Rating & ranking players",
+      "zh": "选手评级与排名"
+     }
+    },
+    {
+     "id": "anti-doping",
+     "name": {
+      "en": "Anti-doping",
+      "zh": "反兴奋剂"
+     }
+    },
+    {
+     "id": "player-draft",
+     "name": {
+      "en": "Player drafts & transfers",
+      "zh": "选秀与转会"
+     }
+    },
+    {
+     "id": "lotteries",
+     "name": {
+      "en": "Lotteries & betting",
+      "zh": "彩票与博彩"
+     }
+    },
+    {
+     "id": "host-selection",
+     "name": {
+      "en": "Choosing host cities",
+      "zh": "主办城市遴选"
+     }
+    },
+    {
+     "id": "speedrunning",
+     "name": {
+      "en": "Records & verification in games",
+      "zh": "游戏纪录与验证"
+     }
+    }
+   ]
+  },
+  {
+   "id": "education",
+   "name": {
+    "en": "Education",
+    "zh": "教育"
+   },
+   "domains": [
+    {
+     "id": "admissions",
+     "name": {
+      "en": "University admissions",
+      "zh": "大学招生"
+     }
+    },
+    {
+     "id": "exams",
+     "name": {
+      "en": "Examinations",
+      "zh": "考试"
+     }
+    },
+    {
+     "id": "grading",
+     "name": {
+      "en": "Grading",
+      "zh": "评分"
+     }
+    },
+    {
+     "id": "academic-integrity",
+     "name": {
+      "en": "Academic integrity & plagiarism",
+      "zh": "学术诚信与抄袭"
+     }
+    },
+    {
+     "id": "credentials",
+     "name": {
+      "en": "Diplomas & credentials",
+      "zh": "文凭与资历认证"
+     }
+    },
+    {
+     "id": "teacher-evaluation",
+     "name": {
+      "en": "Evaluating teachers",
+      "zh": "教师评价"
+     }
+    }
+   ]
+  },
+  {
+   "id": "commons",
+   "name": {
+    "en": "Commons & environment",
+    "zh": "公地与环境"
+   },
+   "domains": [
+    {
+     "id": "commons-management",
+     "name": {
+      "en": "Managing common pool resources",
+      "zh": "公共池塘资源治理"
+     }
+    },
+    {
+     "id": "water-rights",
+     "name": {
+      "en": "Water rights",
+      "zh": "水权"
+     }
+    },
+    {
+     "id": "fishing-quotas",
+     "name": {
+      "en": "Fishing quotas",
+      "zh": "捕捞配额"
+     }
+    },
+    {
+     "id": "carbon-markets",
+     "name": {
+      "en": "Carbon pricing & trading",
+      "zh": "碳定价与碳交易"
+     }
+    },
+    {
+     "id": "environmental-assessment",
+     "name": {
+      "en": "Environmental impact assessment",
+      "zh": "环境影响评价"
+     }
+    },
+    {
+     "id": "seed-sharing",
+     "name": {
+      "en": "Seed saving & sharing",
+      "zh": "种子保存与分享"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ritual",
+   "name": {
+    "en": "Religion & ritual",
+    "zh": "宗教与仪式"
+   },
+   "domains": [
+    {
+     "id": "papal-conclave",
+     "name": {
+      "en": "Electing religious leaders",
+      "zh": "宗教领袖的选举"
+     }
+    },
+    {
+     "id": "calendars",
+     "name": {
+      "en": "Calendars & festival dating",
+      "zh": "历法与节日定期"
+     }
+    },
+    {
+     "id": "confession",
+     "name": {
+      "en": "Confession & penance",
+      "zh": "告解与赎罪"
+     }
+    },
+    {
+     "id": "pilgrimage",
+     "name": {
+      "en": "Pilgrimage",
+      "zh": "朝圣"
+     }
+    },
+    {
+     "id": "rites-of-passage",
+     "name": {
+      "en": "Coming-of-age rites",
+      "zh": "成年礼"
+     }
+    }
+   ]
+  }
+ ]
+}

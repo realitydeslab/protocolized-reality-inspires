@@ -1,0 +1,2194 @@
+{
+  "sector": "education",
+  "domains": [
+    {
+      "id": "admissions",
+      "sector": "education",
+      "name": {
+        "en": "University admissions",
+        "zh": "大学招生"
+      },
+      "problem": {
+        "en": "Deciding which of many applicants get the scarce places at a university, in a way the losers will accept.",
+        "zh": "在众多申请者中决定谁能得到稀缺的大学席位，并且让落选者也能接受结果。"
+      },
+      "summary": {
+        "en": "Early colleges examined each candidate in person. As schooling spread, universities first trusted inspected high schools, then one national test, then a committee's holistic judgement of 'character', a move first used to cap Jewish enrolment. China built admission on a single national exam score, India on constitutional seat reservations, and the Netherlands openly admitted that measurement is noisy and used a weighted lottery. The latest swings are test-optional policies and the 2023 US ban on race-conscious admissions.",
+        "zh": "早期学院逐个当面考查考生。随着中学教育普及，大学先是信任经过视察认证的中学，再改用全国统一考试，之后又由招生委员会对“品格”做整体评判，而这种做法最初正是为了限制犹太学生人数。中国把录取建立在一次全国考试的分数上，印度依靠宪法规定的席位保留，荷兰则坦率承认测量有噪声，改用加权抽签。最新的摆动是“考试可选”政策，以及美国 2023 年禁止在录取中考虑种族。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "oral-entrance-exam",
+          "year": 1642,
+          "name": {
+            "en": "Oral entrance examination",
+            "zh": "口试入学"
+          },
+          "where": {
+            "en": "Harvard College's 1642 'Laws, Liberties and Orders'; typical of colonial and European colleges.",
+            "zh": "哈佛学院 1642 年的《法规、自由与规章》；殖民地时期及欧洲学院的通行做法。"
+          },
+          "how": {
+            "en": "The president and tutors examine each candidate in person: he must read Cicero extempore, speak and write Latin, and decline Greek nouns and verbs. Passing the examiners is admission.",
+            "zh": "校长和导师当面考查每位考生：要能即席读西塞罗，会说写拉丁文，会变格希腊语名词和动词。通过考官即被录取。"
+          },
+          "pros": {
+            "en": [
+              "Tests exactly the skill the Latin curriculum needs",
+              "Cheap; faculty meet every entrant"
+            ],
+            "zh": [
+              "直接检验拉丁课程所需的能力",
+              "成本低，教师认识每个新生"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Only sons of Latin-schooled families could prepare",
+              "No common standard; examiners' discretion rules"
+            ],
+            "zh": [
+              "只有受过拉丁文教育家庭的男孩才能准备",
+              "没有统一标准，全凭考官裁量"
+            ]
+          },
+          "source": {
+            "title": "The Harvard Crimson (1914), When Greek and Latin ruled",
+            "url": "https://www.thecrimson.com/article/1914/9/29/when-greek-and-latin-ruled-pthe/"
+          }
+        },
+        {
+          "id": "certificate-admission",
+          "year": 1870,
+          "name": {
+            "en": "Admission by school certificate",
+            "zh": "凭中学证书入学"
+          },
+          "where": {
+            "en": "University of Michigan, adopted 1870 (first five schools approved 1871); spread across the US Midwest and into regional accreditation.",
+            "zh": "密歇根大学，1870 年采纳（1871 年首批认可五所中学）；后推广到美国中西部并演变为地区认证。"
+          },
+          "how": {
+            "en": "A faculty committee visits and approves high schools. Graduates of approved schools enter on their principal's certificate without an entrance exam; others still sit the exam.",
+            "zh": "大学教师委员会视察并认可中学。获认可中学的毕业生凭校长证书直接入学，无需入学考试；其他人仍须应考。"
+          },
+          "pros": {
+            "en": [
+              "Rewards years of schoolwork, not one exam day",
+              "Pulls high school curricula toward college standards"
+            ],
+            "zh": [
+              "看重多年学业，而非一天的考试",
+              "推动中学课程向大学标准靠拢"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Students of unvisited, rural or distant schools are left out",
+              "Inspection is costly and uneven"
+            ],
+            "zh": [
+              "未被视察的乡村或远方中学学生被排除在外",
+              "视察成本高，标准参差"
+            ]
+          },
+          "source": {
+            "title": "Wilfred Shaw, The University of Michigan (1920), on admission by certificate",
+            "url": "https://gutenberg.org/files/21532/21532-h/21532-h.htm"
+          }
+        },
+        {
+          "id": "holistic-character",
+          "year": 1922,
+          "year_label": "1920s",
+          "name": {
+            "en": "Holistic 'character' review",
+            "zh": "以“品格”为名的综合评审"
+          },
+          "where": {
+            "en": "Harvard, Yale and Princeton in the 1920s; became the norm at selective US colleges.",
+            "zh": "1920 年代的哈佛、耶鲁和普林斯顿；后成为美国精英大学的常规做法。"
+          },
+          "how": {
+            "en": "A committee weighs grades and tests alongside interviews, photographs, essays, legacy, geography and activities, with no published formula. The college decides what 'merit' means each year.",
+            "zh": "招生委员会在成绩和考试之外，还综合考量面试、照片、文书、校友子女身份、地域和课外活动，没有公开公式。每年由学校自己定义何为“优秀”。"
+          },
+          "pros": {
+            "en": [
+              "Can see context, adversity and talents a test misses",
+              "Lets a college shape a whole class"
+            ],
+            "zh": [
+              "能看到考试看不到的背景、逆境与特长",
+              "学校可以整体塑造一届学生"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Invented partly to cap Jewish enrolment",
+              "Opaque; favours legacies and coached applicants"
+            ],
+            "zh": [
+              "最初部分是为了限制犹太学生",
+              "不透明，偏向校友子女和受过包装辅导的申请者"
+            ]
+          },
+          "source": {
+            "title": "Malcolm Gladwell, Getting In (The New Yorker, 2005), on Karabel's history of Ivy admissions",
+            "url": "https://www.newyorker.com/magazine/2005/10/10/getting-in"
+          }
+        },
+        {
+          "id": "sat",
+          "year": 1926,
+          "name": {
+            "en": "National standardized admission test (SAT)",
+            "zh": "全国标准化入学考试（SAT）"
+          },
+          "where": {
+            "en": "College Board, United States (common essay exams from 1901, multiple-choice SAT from 1926); later ACT (1959).",
+            "zh": "美国大学理事会（1901 年起有统一笔试，1926 年推出选择题式 SAT）；后有 ACT（1959）。"
+          },
+          "how": {
+            "en": "Every applicant sits the same timed test on set dates; scores are scaled nationally and sent to colleges, which set their own cut-offs or weigh them with other evidence.",
+            "zh": "所有申请者在固定日期参加同一份限时考试；分数全国统一标定后寄给各校，由学校自定分数线或与其他材料一起权衡。"
+          },
+          "pros": {
+            "en": [
+              "Compares students across thousands of unequal schools",
+              "Can surface talent outside elite feeder schools"
+            ],
+            "zh": [
+              "能在成千上万所水平不一的中学之间比较学生",
+              "能发现精英生源校之外的人才"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Scores track family income and paid prep",
+              "Roots in army IQ testing and eugenics"
+            ],
+            "zh": [
+              "分数与家庭收入和付费辅导高度相关",
+              "源于军队智力测验和优生学思想"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: SAT",
+            "url": "https://en.wikipedia.org/wiki/SAT"
+          }
+        },
+        {
+          "id": "reservations",
+          "year": 1950,
+          "name": {
+            "en": "Constitutional seat reservations",
+            "zh": "宪法保障的席位保留制"
+          },
+          "where": {
+            "en": "India, under the 1950 Constitution; extended to Other Backward Classes in central institutions (2006) and to the economically weaker (2019).",
+            "zh": "印度，依据 1950 年宪法；2006 年扩展到中央院校的“其他落后阶层”，2019 年扩展到经济弱势群体。"
+          },
+          "how": {
+            "en": "A fixed share of seats is set aside for Scheduled Castes, Scheduled Tribes and other listed groups; within each category, places go by exam rank.",
+            "zh": "按固定比例为表列种姓、表列部落等法定群体保留席位；每个类别内部仍按考试排名录取。"
+          },
+          "pros": {
+            "en": [
+              "Guaranteed access for historically excluded groups",
+              "Rules are public and countable"
+            ],
+            "zh": [
+              "为历史上被排斥的群体保证入学机会",
+              "规则公开，可以计数核查"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Benefits can concentrate in better-off families within groups",
+              "Fights over who counts as backward"
+            ],
+            "zh": [
+              "好处可能集中到群体内较富裕的家庭",
+              "引发谁算“落后”的长期争夺"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Reservation in India",
+            "url": "https://en.wikipedia.org/wiki/Reservation_in_India"
+          }
+        },
+        {
+          "id": "gaokao",
+          "year": 1952,
+          "name": {
+            "en": "National college entrance exam (gaokao)",
+            "zh": "全国统一高考"
+          },
+          "where": {
+            "en": "People's Republic of China from 1952; suspended 1966-1976, restored 1977.",
+            "zh": "中华人民共和国，1952 年起；1966 至 1976 年中断，1977 年恢复。"
+          },
+          "how": {
+            "en": "Students sit one national (or provincial) exam over two to three days; universities admit by score against provincial quotas, filling places from students' ranked lists of choices.",
+            "zh": "学生在两三天内参加一次全国（或分省）统一考试；高校按各省招生名额和分数录取，并依据考生填报的志愿顺序投档。"
+          },
+          "pros": {
+            "en": [
+              "Transparent and hard to bribe",
+              "A real ladder for rural and poor students"
+            ],
+            "zh": [
+              "透明，难以行贿",
+              "为农村和贫困学生提供真实的上升通道"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Provincial quotas favour Beijing and Shanghai residents",
+              "One exam drives years of test drilling"
+            ],
+            "zh": [
+              "分省名额偏向北京、上海户籍考生",
+              "一次考试主导多年的应试训练"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Gaokao",
+            "url": "https://en.wikipedia.org/wiki/Gaokao"
+          }
+        },
+        {
+          "id": "test-optional",
+          "year": 1969,
+          "name": {
+            "en": "Test-optional admission",
+            "zh": "考试成绩可选的录取"
+          },
+          "where": {
+            "en": "Bowdoin and Bates colleges (Maine) first; most US colleges during COVID-19 in 2020; several, like MIT and Dartmouth, reinstated tests from 2022.",
+            "zh": "缅因州的鲍登学院和贝茨学院率先实行；2020 年新冠疫情期间多数美国高校跟进；麻省理工、达特茅斯等从 2022 年起又恢复要求考试。"
+          },
+          "how": {
+            "en": "Applicants choose whether to submit SAT/ACT scores; the college reads applications without penalising those who don't.",
+            "zh": "申请者自行决定是否提交 SAT/ACT 成绩；学校审阅时不因未提交而扣分。"
+          },
+          "pros": {
+            "en": [
+              "Lowers a barrier for poorer and first-generation students",
+              "Signals trust in school records"
+            ],
+            "zh": [
+              "降低贫困生和第一代大学生的门槛",
+              "表明更信任中学学业记录"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Applicants guess whether a score helps",
+              "Some studies find tests predict success, so talent is missed"
+            ],
+            "zh": [
+              "申请者只能猜分数提交是否有利",
+              "部分研究认为考试有预测力，因而可能漏掉人才"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Liberal arts colleges in the US, SAT optional movement",
+            "url": "https://en.wikipedia.org/wiki/Liberal_arts_colleges_in_the_United_States"
+          }
+        },
+        {
+          "id": "weighted-lottery",
+          "year": 1975,
+          "year_label": "1970s",
+          "name": {
+            "en": "Weighted admission lottery",
+            "zh": "加权抽签录取"
+          },
+          "where": {
+            "en": "Dutch medical schools (numerus fixus), 1970s to 2017; lotteries allowed again from 2023, Groningen and Radboud returned to them in 2025.",
+            "zh": "荷兰医学院（名额限制专业），1970 年代至 2017 年；2023 年起法律重新允许抽签，格罗宁根和奈梅亨拉德堡德大学 2025 年恢复抽签。"
+          },
+          "how": {
+            "en": "Applicants with a school-leaving average of 8/10 or more get in directly; everyone else gets lottery tickets weighted by grade band (3 to 9 tickets), and a draw fills the rest.",
+            "zh": "中学毕业平均分 8 分（满分 10）及以上者直接录取；其余人按分数段获得 3 到 9 张不等的抽签券，由抽签决定剩余名额。"
+          },
+          "pros": {
+            "en": [
+              "Everyone above the bar has a real chance",
+              "Honest about noise in grades; no arms race for decimals"
+            ],
+            "zh": [
+              "过线者都有真实机会",
+              "承认成绩有噪声，避免为小数点内卷"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Strong, motivated candidates can lose repeatedly",
+              "Losing to chance feels unjust to many"
+            ],
+            "zh": [
+              "优秀且有动力的考生可能屡次落选",
+              "许多人觉得输给运气不公平"
+            ]
+          },
+          "source": {
+            "title": "Wouters (2018), Effects of medical school selection on student motivation, Perspectives on Medical Education",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5807264/"
+          }
+        },
+        {
+          "id": "race-conscious",
+          "year": 1978,
+          "until": 2023,
+          "name": {
+            "en": "Race as a 'plus factor'",
+            "zh": "把种族作为“加分因素”"
+          },
+          "where": {
+            "en": "US selective colleges under Regents v. Bakke (1978), which banned quotas but allowed race as one factor; ended by SFFA v. Harvard (2023).",
+            "zh": "美国精英高校，依据 1978 年巴基案：禁止配额，但允许把种族作为因素之一；2023 年 SFFA 诉哈佛案终结此做法。"
+          },
+          "how": {
+            "en": "Within holistic review, readers may count an applicant's race as one positive factor among many; no fixed seats or points.",
+            "zh": "在综合评审中，审阅者可将申请者的种族作为众多正面因素之一；不设固定名额或分值。"
+          },
+          "pros": {
+            "en": [
+              "Diversified campuses and professions",
+              "Partly offsets unequal schooling"
+            ],
+            "zh": [
+              "使校园和职业群体更加多元",
+              "部分弥补了中学教育的不平等"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Hard to audit how much race counted",
+              "Asian American applicants argued they paid the cost"
+            ],
+            "zh": [
+              "难以核查种族到底占多大权重",
+              "亚裔申请者认为代价落在他们身上"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Students for Fair Admissions v. Harvard",
+            "url": "https://en.wikipedia.org/wiki/Students_for_Fair_Admissions_v._Harvard"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Getting In",
+          "author": "Malcolm Gladwell",
+          "year": 2005,
+          "kind": "essay",
+          "url": "https://www.newyorker.com/magazine/2005/10/10/getting-in",
+          "note": {
+            "en": "Retells Jerome Karabel's history of how Ivy League 'character' admissions were built, and what they were for.",
+            "zh": "转述卡拉贝尔对常春藤“品格”录取制度如何形成、为何而设的历史研究。"
+          }
+        },
+        {
+          "title": "College admissions in the United States",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/College_admissions_in_the_United_States",
+          "note": {
+            "en": "Overview of the moving parts: tests, essays, legacy, early decision and test-optional policies.",
+            "zh": "梳理美国录取的各个环节：考试、文书、校友子女、提前录取与考试可选政策。"
+          }
+        },
+        {
+          "title": "Effects of medical school selection on student motivation",
+          "author": "Anouk Wouters",
+          "year": 2018,
+          "kind": "paper",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5807264/",
+          "note": {
+            "en": "Explains the Dutch weighted lottery and compares it with selection by interview and tests.",
+            "zh": "介绍荷兰加权抽签制度，并与面试和测试选拔做比较。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "exams",
+      "sector": "education",
+      "name": {
+        "en": "Examinations",
+        "zh": "考试"
+      },
+      "problem": {
+        "en": "Certifying, on a common footing, who knows enough to graduate, be appointed or move up.",
+        "zh": "在统一标准下认定谁的学识足以毕业、任职或晋升。"
+      },
+      "summary": {
+        "en": "China's imperial examination ran written, anonymous, tiered tests for thirteen centuries while European universities still examined by public oral debate. Cambridge moved to written papers in the 18th century, and Britain copied the Chinese idea of open competitive exams for its civil service. The 20th century made exams machine-scorable (multiple choice), then adaptive (computer chooses the next question), and in 2020 moved them into students' bedrooms under webcam proctoring.",
+        "zh": "中国科举以笔试、糊名、分级的方式运行了一千三百年，同期欧洲大学仍以公开口头论辩来考核。剑桥在 18 世纪改为笔试，英国又借鉴中国的公开竞争考试来选拔文官。20 世纪让考试可由机器评分（选择题），再变成自适应（由电脑挑选下一题），2020 年更借助摄像头监考搬进了学生的卧室。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "keju",
+          "year": 605,
+          "until": 1905,
+          "name": {
+            "en": "Imperial examination (keju)",
+            "zh": "科举"
+          },
+          "where": {
+            "en": "China from the Sui dynasty (605) to 1905; copied in Korea and Vietnam.",
+            "zh": "中国，自隋朝（605 年）至 1905 年；朝鲜和越南亦曾仿行。"
+          },
+          "how": {
+            "en": "Candidates climb tiers from county to provincial, metropolitan and palace exams, writing essays on the Confucian classics (the 'eight-legged essay' from the Ming). Scripts were anonymised and recopied; rank in the final list decides office.",
+            "zh": "考生从县试、乡试、会试一路考到殿试，就儒家经典作文（明代起为八股文）。试卷糊名誊录；最终榜单名次决定授官。"
+          },
+          "pros": {
+            "en": [
+              "Open to most men regardless of birth",
+              "Built a shared elite culture across a vast empire"
+            ],
+            "zh": [
+              "多数男子无论出身皆可应考",
+              "在广大帝国内塑造共同的士人文化"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Tiny pass rates; lifetimes spent retaking",
+              "Rewarded rote form over practical knowledge"
+            ],
+            "zh": [
+              "录取率极低，许多人终身应试",
+              "奖励刻板文体而非实际学问"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Imperial examination",
+            "url": "https://en.wikipedia.org/wiki/Imperial_examination"
+          }
+        },
+        {
+          "id": "disputation",
+          "year": 1200,
+          "year_label": "c. 1200",
+          "name": {
+            "en": "Public oral disputation",
+            "zh": "公开口头论辩"
+          },
+          "where": {
+            "en": "Medieval European universities (Paris, Oxford, Bologna); survives in the doctoral defence.",
+            "zh": "中世纪欧洲大学（巴黎、牛津、博洛尼亚）；延续为今天的博士论文答辩。"
+          },
+          "how": {
+            "en": "The candidate states theses and defends them in Latin against opponents' objections before the masters, who judge whether he may proceed to the degree.",
+            "zh": "考生提出论题，在导师们面前用拉丁语回应反方的诘难，由导师们判断其能否获得学位。"
+          },
+          "pros": {
+            "en": [
+              "Tests reasoning in real time, hard to fake",
+              "Public, so the community sees the standard"
+            ],
+            "zh": [
+              "实时检验推理能力，难以作假",
+              "公开进行，学术共同体可见其标准"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Rewards rhetorical confidence",
+              "Judgement is personal and unrecorded"
+            ],
+            "zh": [
+              "偏向口才和自信",
+              "评判全凭个人，没有书面记录"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Disputation",
+            "url": "https://en.wikipedia.org/wiki/Disputation"
+          }
+        },
+        {
+          "id": "written-papers",
+          "year": 1750,
+          "year_label": "mid-18th c.",
+          "name": {
+            "en": "Written examination papers",
+            "zh": "书面考卷"
+          },
+          "where": {
+            "en": "Cambridge's Senate House Examination (the Mathematical Tripos), mid-18th century.",
+            "zh": "剑桥大学的评议会考试（数学荣誉学位考试），18 世纪中叶。"
+          },
+          "how": {
+            "en": "All candidates answer the same printed or dictated questions in writing within a set time; examiners mark the scripts and publish a ranked list.",
+            "zh": "所有考生在规定时间内书面回答同一套题目；考官批阅答卷后公布排名。"
+          },
+          "pros": {
+            "en": [
+              "Same questions for all; comparable answers",
+              "Leaves a record that can be re-checked"
+            ],
+            "zh": [
+              "人人同题，答案可比较",
+              "留下可复查的书面记录"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Rewards speed and drilling",
+              "Pushed out debate and oral reasoning"
+            ],
+            "zh": [
+              "奖励速度和题海训练",
+              "挤掉了论辩与口头推理"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Mathematical Tripos",
+            "url": "https://en.wikipedia.org/wiki/Mathematical_Tripos"
+          }
+        },
+        {
+          "id": "civil-service-exam",
+          "year": 1854,
+          "name": {
+            "en": "Open competitive civil service exam",
+            "zh": "公开竞争的文官考试"
+          },
+          "where": {
+            "en": "Britain's Northcote-Trevelyan Report (1854), inspired partly by China's keju; open competition generalised in 1870; later the US Pendleton Act (1883).",
+            "zh": "英国《诺斯科特－特里维廉报告》（1854），部分受中国科举启发；1870 年普遍实行公开竞争；后有美国《彭德尔顿法》（1883）。"
+          },
+          "how": {
+            "en": "Government posts are filled by written exams open to all qualified applicants, set by an independent commission, instead of by patronage.",
+            "zh": "政府职位通过独立委员会主持、向所有合格者开放的笔试来填补，取代恩庇任命。"
+          },
+          "pros": {
+            "en": [
+              "Breaks patronage and nepotism",
+              "Creates a permanent, neutral bureaucracy"
+            ],
+            "zh": [
+              "打破恩庇与裙带",
+              "造就常任、中立的官僚体系"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Exam content favoured Oxbridge classics graduates",
+              "Tests knowledge, not judgement on the job"
+            ],
+            "zh": [
+              "考试内容偏向牛津剑桥古典学毕业生",
+              "考的是知识，不是工作中的判断力"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Northcote-Trevelyan Report",
+            "url": "https://en.wikipedia.org/wiki/Northcote%E2%80%93Trevelyan_Report"
+          }
+        },
+        {
+          "id": "multiple-choice",
+          "year": 1914,
+          "name": {
+            "en": "Multiple-choice testing",
+            "zh": "选择题测试"
+          },
+          "where": {
+            "en": "Frederick J. Kelly's Kansas Silent Reading Test (1914); US Army Alpha tests for 1.7 million recruits (1917); machine scoring with the IBM 805 (1938).",
+            "zh": "弗雷德里克·凯利的堪萨斯默读测验（1914）；美军 Alpha 测验施测 170 万新兵（1917）；IBM 805 实现机器阅卷（1938）。"
+          },
+          "how": {
+            "en": "Each question offers fixed options with one keyed answer; scoring is a stencil or machine count, so any clerk or scanner gets the same result.",
+            "zh": "每题给出固定选项，只有一个标准答案；用模板或机器计分，任何人或扫描仪得出的结果都一样。"
+          },
+          "pros": {
+            "en": [
+              "Cheap, fast and perfectly consistent to score",
+              "Covers many topics in one sitting"
+            ],
+            "zh": [
+              "评分便宜、快速且完全一致",
+              "一次考试可覆盖大量知识点"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Tests recognition, not writing or reasoning",
+              "Invites guessing and test-taking tricks"
+            ],
+            "zh": [
+              "考的是识别，不是写作或推理",
+              "鼓励猜题和应试技巧"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Multiple choice",
+            "url": "https://en.wikipedia.org/wiki/Multiple_choice"
+          }
+        },
+        {
+          "id": "computer-adaptive",
+          "year": 1990,
+          "year_label": "1990s",
+          "name": {
+            "en": "Computerized adaptive testing",
+            "zh": "计算机自适应测试"
+          },
+          "where": {
+            "en": "Large-scale use from the 1990s (GRE, GMAT, the US military's ASVAB); digital adaptive SAT from 2023-24.",
+            "zh": "1990 年代起大规模使用（GRE、GMAT、美军 ASVAB）；2023-24 年起 SAT 改为数字化自适应。"
+          },
+          "how": {
+            "en": "An algorithm based on item response theory picks each next question according to how the candidate answered so far, stopping when the ability estimate is precise enough.",
+            "zh": "基于项目反应理论的算法根据考生已作答情况挑选下一题，能力估计足够精确时即结束。"
+          },
+          "pros": {
+            "en": [
+              "Shorter tests with similar precision",
+              "Each candidate sees different items, harder to leak"
+            ],
+            "zh": [
+              "题量更少而精度相近",
+              "人人题目不同，较难泄题"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Needs huge calibrated item banks",
+              "Opaque to students; cannot go back and revise"
+            ],
+            "zh": [
+              "需要庞大且经过校准的题库",
+              "对学生不透明，不能回头修改"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Computerized adaptive testing",
+            "url": "https://en.wikipedia.org/wiki/Computerized_adaptive_testing"
+          }
+        },
+        {
+          "id": "remote-proctoring",
+          "year": 2013,
+          "year_label": "2010s; mass use 2020",
+          "name": {
+            "en": "Online remote proctoring",
+            "zh": "在线远程监考"
+          },
+          "where": {
+            "en": "Software such as Proctorio (founded 2013), used at mass scale when COVID-19 closed exam halls in 2020.",
+            "zh": "Proctorio（2013 年创立）等软件；2020 年新冠疫情关闭考场后被大规模使用。"
+          },
+          "how": {
+            "en": "Students take the exam at home with webcam, microphone and screen recorded; software locks the browser and flags 'suspicious' movements for human review.",
+            "zh": "学生在家考试，摄像头、麦克风和屏幕全程录制；软件锁定浏览器，并把“可疑”动作标记给人工复核。"
+          },
+          "pros": {
+            "en": [
+              "Exams continue without a hall",
+              "Scales to any number of remote students"
+            ],
+            "zh": [
+              "没有考场也能考试",
+              "可覆盖任意数量的远程考生"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Invasive room scans and biometric data",
+              "Face detection fails darker-skinned students more"
+            ],
+            "zh": [
+              "房间扫描和生物数据侵犯隐私",
+              "人脸识别对深肤色学生更易出错"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Proctorio",
+            "url": "https://en.wikipedia.org/wiki/Proctorio"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Imperial examination",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Imperial_examination",
+          "note": {
+            "en": "Thorough account of keju rules, anti-cheating measures and its influence on Western civil service exams.",
+            "zh": "详述科举规则、防弊措施及其对西方文官考试的影响。"
+          }
+        },
+        {
+          "title": "China's Examination Hell",
+          "author": "Ichisada Miyazaki",
+          "year": 1976,
+          "kind": "book",
+          "url": "https://archive.org/details/chinasexaminatio0000miya",
+          "note": {
+            "en": "Classic, vivid walk through every stage of the keju from a candidate's point of view.",
+            "zh": "从考生视角生动描写科举每一关的经典之作。"
+          }
+        },
+        {
+          "title": "Standardized test",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Standardized_test",
+          "note": {
+            "en": "History of standardized testing from China to the SAT and its main criticisms.",
+            "zh": "从中国到 SAT 的标准化考试史及主要批评。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "grading",
+      "sector": "education",
+      "name": {
+        "en": "Grading",
+        "zh": "评分"
+      },
+      "problem": {
+        "en": "Turning a teacher's judgement of student work into marks that others can compare and trust.",
+        "zh": "把教师对学生作业的判断转化为他人可以比较和信任的分数。"
+      },
+      "summary": {
+        "en": "Grading began as ranking (Cambridge's order of merit) and verbal categories (Yale 1785), then condensed into letters and numbers, and later into curves that fix how many may get each grade. Each step made grades easier to compare and easier to inflate or game. Counter-moves include anonymity (from China's Song dynasty to UK blind marking), narrative evaluations without grades, caps on A grades, and machine scoring of essays.",
+        "zh": "评分最早是排名（剑桥的名次榜）和文字等级（耶鲁 1785 年），之后浓缩为字母和数字，又出现规定每档人数的“曲线”。每一步都让分数更易比较，也更易膨胀和被钻空子。反向措施包括匿名评阅（从宋代糊名到英国的盲评）、不打分的叙述性评语、限制 A 的比例，以及机器评阅作文。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "huming-tenglu",
+          "year": 992,
+          "name": {
+            "en": "Sealed names and recopied scripts",
+            "zh": "糊名与誊录"
+          },
+          "where": {
+            "en": "Song dynasty keju: names sealed from 992, scripts recopied by clerks from 1015.",
+            "zh": "宋代科举：992 年起糊名，1015 年起由书吏誊录试卷。"
+          },
+          "how": {
+            "en": "The candidate's name is pasted over and a clerk recopies the answer, so graders see neither the name nor the handwriting; marks are matched to candidates only after grading.",
+            "zh": "考生姓名被糊住，答卷由书吏重新誊抄，考官既看不到姓名也认不出笔迹；评完后才对号拆封。"
+          },
+          "pros": {
+            "en": [
+              "Blocks favouritism and recognised handwriting",
+              "Makes rank depend on the text alone"
+            ],
+            "zh": [
+              "杜绝徇私和认笔迹",
+              "名次只取决于文章本身"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Costly armies of copyists",
+              "Copying errors could change a script"
+            ],
+            "zh": [
+              "需要大批誊录人员，成本高",
+              "誊抄错误可能改变答卷"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Imperial examination",
+            "url": "https://en.wikipedia.org/wiki/Imperial_examination"
+          }
+        },
+        {
+          "id": "order-of-merit",
+          "year": 1748,
+          "until": 1909,
+          "name": {
+            "en": "Public order of merit",
+            "zh": "公开名次排名"
+          },
+          "where": {
+            "en": "Cambridge Mathematical Tripos, ranked lists published 1748-1909 (Senior Wrangler to 'wooden spoon').",
+            "zh": "剑桥数学荣誉学位考试，1748 至 1909 年公布排名（从“首席优胜者”到“木勺”）。"
+          },
+          "how": {
+            "en": "Examiners add up marks and publish every candidate in a single rank order; from 1910 only the class of degree is published.",
+            "zh": "考官累计分数，把所有考生排成单一名次公布；1910 年起只公布学位等级。"
+          },
+          "pros": {
+            "en": [
+              "Unambiguous and intensely motivating",
+              "Employers read it at a glance"
+            ],
+            "zh": [
+              "清楚明确，激励极强",
+              "雇主一眼就能读懂"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Tiny mark gaps become life-defining",
+              "Rewards speed over understanding"
+            ],
+            "zh": [
+              "微小分差决定一生",
+              "奖励速度胜于理解"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Wrangler (University of Cambridge)",
+            "url": "https://en.wikipedia.org/wiki/Wrangler_(University_of_Cambridge)"
+          }
+        },
+        {
+          "id": "verbal-categories",
+          "year": 1785,
+          "name": {
+            "en": "Verbal grade categories",
+            "zh": "文字等级评定"
+          },
+          "where": {
+            "en": "Yale, 1785: President Ezra Stiles sorted 58 seniors into Optimi, second Optimi, Inferiores and Pejores.",
+            "zh": "耶鲁，1785 年：校长埃兹拉·斯泰尔斯把 58 名毕业生分为“最优”“次优”“较差”“更差”四等。"
+          },
+          "how": {
+            "en": "After examining students, the examiner places each into one of a few named bands rather than a full ranking.",
+            "zh": "考官考查后，把每个学生归入几个有名称的等级之一，而不是完整排名。"
+          },
+          "pros": {
+            "en": [
+              "Less cut-throat than a full rank",
+              "Easy to explain"
+            ],
+            "zh": [
+              "比完整排名竞争缓和",
+              "容易解释"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Coarse; hides differences within a band",
+              "Meaning varies by examiner"
+            ],
+            "zh": [
+              "粗糙，掩盖同档内差异",
+              "含义因考官而异"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Grading in education",
+            "url": "https://en.wikipedia.org/wiki/Grading_in_education"
+          }
+        },
+        {
+          "id": "letter-grades",
+          "year": 1897,
+          "name": {
+            "en": "Letter grades tied to percentages",
+            "zh": "与百分比挂钩的字母等级"
+          },
+          "where": {
+            "en": "Mount Holyoke College, 1897 (A-E with percentage bands); standard across US schools by the 1940s.",
+            "zh": "曼荷莲学院，1897 年（A 到 E 对应百分比区间）；1940 年代成为美国各级学校标准。"
+          },
+          "how": {
+            "en": "Each piece of work gets a percentage, which maps to a letter (e.g. A = 95-100); letters convert to grade points that average into a GPA.",
+            "zh": "每份作业得一个百分数，再对应到字母（如 A = 95-100 分）；字母换算为绩点并平均成 GPA。"
+          },
+          "pros": {
+            "en": [
+              "Portable across schools and transcripts",
+              "Allows averaging into one number"
+            ],
+            "zh": [
+              "可在学校和成绩单之间通用",
+              "可平均成一个数字"
+            ]
+          },
+          "cons": {
+            "en": [
+              "False precision",
+              "Drifts upward over time (grade inflation)"
+            ],
+            "zh": [
+              "精确是假象",
+              "长期向上漂移（分数膨胀）"
+            ]
+          },
+          "source": {
+            "title": "Schinske & Tanner (2014), Teaching More by Grading Less (or Differently), CBE Life Sciences Education",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4041495/"
+          }
+        },
+        {
+          "id": "curve",
+          "year": 1908,
+          "name": {
+            "en": "Grading on a curve",
+            "zh": "按曲线（正态分布）评分"
+          },
+          "where": {
+            "en": "Proposed by psychologist Max Meyer (Science, 1908); common in US law and science courses and in forced distributions elsewhere.",
+            "zh": "心理学家马克斯·迈耶在《科学》杂志（1908）提出；常见于美国法学和理科课程，以及其他场合的强制分布。"
+          },
+          "how": {
+            "en": "Grades are set by rank within the class so that fixed shares get each grade (e.g. top 10% A), regardless of absolute performance.",
+            "zh": "按班内排名给分，使每档人数固定（如前 10% 得 A），不看绝对表现。"
+          },
+          "pros": {
+            "en": [
+              "Stops grade inflation by design",
+              "Corrects for an overly hard or easy exam"
+            ],
+            "zh": [
+              "从设计上阻止分数膨胀",
+              "可校正题目过难或过易"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Makes classmates competitors",
+              "A strong class still has 'failures'"
+            ],
+            "zh": [
+              "同学变成竞争对手",
+              "即使整班优秀也必须有人“不及格”"
+            ]
+          },
+          "source": {
+            "title": "Schinske & Tanner (2014), Teaching More by Grading Less (or Differently)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4041495/"
+          }
+        },
+        {
+          "id": "automated-essay-scoring",
+          "year": 1966,
+          "name": {
+            "en": "Automated essay scoring",
+            "zh": "作文自动评分"
+          },
+          "where": {
+            "en": "Ellis Page's Project Essay Grade (1966); ETS e-rater on the GMAT (1999); LLM graders in the 2020s.",
+            "zh": "埃利斯·佩奇的 Project Essay Grade（1966）；ETS 的 e-rater 用于 GMAT（1999）；2020 年代的大语言模型评分。"
+          },
+          "how": {
+            "en": "A model trained on human-scored essays predicts a score from text features; in high-stakes tests a human usually rates too and a second human resolves large gaps.",
+            "zh": "以人工评分的作文训练模型，根据文本特征预测分数；高利害考试中通常还有一名人工评分，分差大时由第二名人工裁定。"
+          },
+          "pros": {
+            "en": [
+              "Instant, consistent, cheap at scale",
+              "Frees teachers for feedback"
+            ],
+            "zh": [
+              "即时、一致，大规模时成本低",
+              "让教师腾出时间写反馈"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Can be gamed with length and vocabulary",
+              "Can't judge truth or originality"
+            ],
+            "zh": [
+              "可用篇幅和生僻词钻空子",
+              "无法判断真伪与原创性"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Automated essay scoring",
+            "url": "https://en.wikipedia.org/wiki/Automated_essay_scoring"
+          }
+        },
+        {
+          "id": "narrative-evaluation",
+          "year": 1970,
+          "name": {
+            "en": "Narrative evaluations instead of grades",
+            "zh": "以文字评语代替分数"
+          },
+          "where": {
+            "en": "Hampshire College (opened 1970) and other experimental colleges; echoed in today's 'ungrading' movement.",
+            "zh": "罕布什尔学院（1970 年开办）等实验性学院；今天的“去分数化”运动与之呼应。"
+          },
+          "how": {
+            "en": "Instead of a letter, the teacher writes a paragraph on what the student did well and should work on; the transcript is a file of these texts.",
+            "zh": "教师不打字母分，而写一段文字说明学生做得好的地方和需要改进之处；成绩单就是这些评语的汇编。"
+          },
+          "pros": {
+            "en": [
+              "Feedback students can act on",
+              "Lowers fear and grade-chasing"
+            ],
+            "zh": [
+              "学生可据以改进的反馈",
+              "减轻焦虑和唯分数取向"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Heavy work for teachers",
+              "Hard for graduate schools and employers to compare"
+            ],
+            "zh": [
+              "教师工作量大",
+              "研究生院和雇主难以比较"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Hampshire College",
+            "url": "https://en.wikipedia.org/wiki/Hampshire_College"
+          }
+        },
+        {
+          "id": "anonymous-marking",
+          "year": 1994,
+          "name": {
+            "en": "Anonymous (blind) marking",
+            "zh": "匿名评阅（盲评）"
+          },
+          "where": {
+            "en": "UK universities from the 1990s (Durham 1994), pushed by the National Union of Students; now standard for UK exams.",
+            "zh": "英国大学自 1990 年代起实行（杜伦大学 1994 年），由全国学生联合会推动；现为英国考试的常规做法。"
+          },
+          "how": {
+            "en": "Students submit under a candidate number; markers do not see names until marks are fixed.",
+            "zh": "学生以考号提交；分数确定前评阅人看不到姓名。"
+          },
+          "pros": {
+            "en": [
+              "Guards against gender, ethnic and personal bias",
+              "Builds student trust in marks"
+            ],
+            "zh": [
+              "防止性别、族裔和个人偏见",
+              "增强学生对分数的信任"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Hard to give personal feedback on coursework",
+              "Evidence of bias it removes is mixed"
+            ],
+            "zh": [
+              "课程作业难以给个性化反馈",
+              "其所消除偏见的证据并不一致"
+            ]
+          },
+          "source": {
+            "title": "Durham e-Theses: A case study of a policy decision, anonymous marking at Durham in 1994",
+            "url": "https://etheses.durham.ac.uk/id/eprint/5116/"
+          }
+        },
+        {
+          "id": "grade-cap",
+          "year": 2004,
+          "until": 2014,
+          "name": {
+            "en": "Cap on top grades",
+            "zh": "限制高分比例"
+          },
+          "where": {
+            "en": "Princeton University's 'grade deflation' policy, 2004-2014.",
+            "zh": "普林斯顿大学“分数紧缩”政策，2004 至 2014 年。"
+          },
+          "how": {
+            "en": "Each department was told to award A-range grades to no more than 35% of course grades; abandoned after ten years.",
+            "zh": "要求每个系在课程成绩中给 A 档的比例不超过 35%；十年后废止。"
+          },
+          "pros": {
+            "en": [
+              "Restores meaning to an A",
+              "Same rule for every department"
+            ],
+            "zh": [
+              "让 A 重新有含义",
+              "各系规则一致"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Students felt penalised against peers elsewhere",
+              "Pushed applicants away; dropped in 2014"
+            ],
+            "zh": [
+              "学生觉得与他校相比吃亏",
+              "吓退申请者，2014 年取消"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Grade inflation",
+            "url": "https://en.wikipedia.org/wiki/Grade_inflation"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Teaching More by Grading Less (or Differently)",
+          "author": "Jeffrey Schinske, Kimberly Tanner",
+          "year": 2014,
+          "kind": "paper",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4041495/",
+          "note": {
+            "en": "Short history of grading (Yale 1785, Mount Holyoke, the curve) and what research says about each form.",
+            "zh": "简明的评分史（耶鲁 1785、曼荷莲、曲线评分），并总结研究对各种形式的结论。"
+          }
+        },
+        {
+          "title": "Grading in education",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Grading_in_education",
+          "note": {
+            "en": "Compares grading scales across countries and covers the disputed history of the numerical mark.",
+            "zh": "比较各国评分体系，并梳理数字分数起源的争议。"
+          }
+        },
+        {
+          "title": "Grade inflation",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Grade_inflation",
+          "note": {
+            "en": "Data and policy responses to grade inflation worldwide, including Princeton's cap.",
+            "zh": "全球分数膨胀的数据与政策应对，包括普林斯顿的限额。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "academic-integrity",
+      "sector": "education",
+      "name": {
+        "en": "Academic integrity & plagiarism",
+        "zh": "学术诚信与抄袭"
+      },
+      "problem": {
+        "en": "Stopping students from cheating or passing off others' work, and catching those who do, without treating everyone as a suspect.",
+        "zh": "防止学生作弊或冒用他人成果，并查出违规者，同时不把每个人都当成嫌疑人。"
+      },
+      "summary": {
+        "en": "Two families of protocol alternate: surveillance (the keju's searched, locked exam cells; plagiarism databases; AI detectors) and trust (honor codes with unproctored exams). Each new technology of cheating, from hidden crib sheets to essay mills to ChatGPT, has prompted a new detection tool and then a debate about false accusations. Since 2023 the trend is to stop trying to detect AI and redesign assessment instead.",
+        "zh": "两类协议交替出现：监控（科举的搜身和锁闭号舍、抄袭比对数据库、AI 检测器）与信任（荣誉准则和无人监考）。从夹带小抄、代写作坊到 ChatGPT，每种新作弊技术都催生新的检测工具，继而引发误判之争。2023 年以来的趋势是放弃检测 AI，转而重新设计考核方式。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "exam-compound",
+          "year": 960,
+          "year_label": "Song dynasty onward",
+          "name": {
+            "en": "Searched, sealed exam compound",
+            "zh": "搜检与锁闭的贡院"
+          },
+          "where": {
+            "en": "Chinese imperial examinations, elaborated from the Song (960-1279) to the Qing.",
+            "zh": "中国科举，从宋代（960-1279）到清代不断完善。"
+          },
+          "how": {
+            "en": "Candidates are body-searched at the gate, locked alone in numbered cells for days, and watched by guards; examiners are themselves sealed in the compound to prevent leaks.",
+            "zh": "考生入场搜身，独自被锁在编号的号舍中数日，由兵丁巡视；考官本身也被锁闭在院内以防泄题。"
+          },
+          "pros": {
+            "en": [
+              "Physical isolation leaves little room to cheat",
+              "Visible fairness legitimised the whole system"
+            ],
+            "zh": [
+              "物理隔离，作弊空间极小",
+              "看得见的公平为整个制度赋予正当性"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Harsh conditions; candidates fell ill or died",
+              "Cheating moved to bribery and hidden crib garments"
+            ],
+            "zh": [
+              "条件严酷，有考生病倒甚至死亡",
+              "作弊转向贿赂和夹带小抄衣"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Imperial examination",
+            "url": "https://en.wikipedia.org/wiki/Imperial_examination"
+          }
+        },
+        {
+          "id": "honor-code",
+          "year": 1842,
+          "name": {
+            "en": "Student honor code",
+            "zh": "学生荣誉准则"
+          },
+          "where": {
+            "en": "University of Virginia, 1842, after a professor was shot; Princeton's unproctored exams from 1893; many US colleges since.",
+            "zh": "弗吉尼亚大学，1842 年一位教授遭枪杀后设立；普林斯顿 1893 年起实行无人监考；此后许多美国高校效仿。"
+          },
+          "how": {
+            "en": "Students sign a pledge that they neither gave nor received aid; exams may be unproctored; a student-run panel tries cases, and at UVA the single sanction is expulsion.",
+            "zh": "学生签署誓言，保证未给予也未接受帮助；考试可无人监考；由学生组成的委员会审理案件，在弗吉尼亚大学唯一的处罚是开除。"
+          },
+          "pros": {
+            "en": [
+              "Treats students as trustworthy adults",
+              "Peer norms deter more than guards"
+            ],
+            "zh": [
+              "把学生当作值得信任的成年人",
+              "同伴规范比监考更有威慑力"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Relies on students reporting friends",
+              "Single sanction is so harsh juries hesitate"
+            ],
+            "zh": [
+              "依赖学生举报朋友",
+              "唯一处罚过于严厉，审理者往往不忍裁决"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Honor system at the University of Virginia",
+            "url": "https://en.wikipedia.org/wiki/Honor_system_at_the_University_of_Virginia"
+          }
+        },
+        {
+          "id": "similarity-checking",
+          "year": 1998,
+          "name": {
+            "en": "Plagiarism similarity checking",
+            "zh": "抄袭相似度检测"
+          },
+          "where": {
+            "en": "Turnitin (iParadigms, California, 1998); in China, CNKI's thesis checking became compulsory at many universities.",
+            "zh": "Turnitin（加州 iParadigms 公司，1998）；在中国，知网查重成为许多高校论文的必经环节。"
+          },
+          "how": {
+            "en": "Every submission is compared with web pages, journals and a database of past student papers; a similarity percentage and matched passages go to the teacher, who decides.",
+            "zh": "每份提交都与网页、期刊和历届学生论文库比对；系统把相似度百分比和匹配段落交给教师，由教师裁定。"
+          },
+          "pros": {
+            "en": [
+              "Catches copy-paste at scale",
+              "Deters casual plagiarism"
+            ],
+            "zh": [
+              "可大规模发现复制粘贴",
+              "震慑随手抄袭"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Keeps students' work in a private database",
+              "Percent score is misread as guilt; paraphrase tools evade it"
+            ],
+            "zh": [
+              "学生作品被存入私人数据库",
+              "百分比常被误读为定罪；改写工具可轻易绕过"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Turnitin",
+            "url": "https://en.wikipedia.org/wiki/Turnitin"
+          }
+        },
+        {
+          "id": "criminal-penalties",
+          "year": 2015,
+          "name": {
+            "en": "Criminal law against exam cheating",
+            "zh": "以刑法惩治考试作弊"
+          },
+          "where": {
+            "en": "China's Criminal Law Amendment IX (in force 1 November 2015) for national exams; similar laws against essay mills in Australia (2020) and England (2022).",
+            "zh": "中国《刑法修正案（九）》（2015 年 11 月 1 日施行）针对国家考试；澳大利亚（2020）和英格兰（2022）也立法打击代写作坊。"
+          },
+          "how": {
+            "en": "Organising cheating, selling questions or sitting an exam for someone else in a national exam becomes a crime, punishable by up to seven years in serious cases.",
+            "zh": "在国家考试中组织作弊、出售试题答案或替考构成犯罪，情节严重的最高可判七年。"
+          },
+          "pros": {
+            "en": [
+              "Targets organised cheating rings, not just students",
+              "Strong deterrent for high-stakes exams"
+            ],
+            "zh": [
+              "打击有组织的作弊团伙，而不只是考生",
+              "对高利害考试有强大震慑"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Criminal records for young people",
+              "Offshore essay mills are hard to prosecute"
+            ],
+            "zh": [
+              "年轻人可能留下刑事记录",
+              "境外代写机构难以追诉"
+            ]
+          },
+          "source": {
+            "title": "NBC News (2015), College entry exam cheaters face 7 years behind bars in China",
+            "url": "https://www.nbcnews.com/news/amp/ncna588751"
+          }
+        },
+        {
+          "id": "ai-detection",
+          "year": 2023,
+          "name": {
+            "en": "AI-writing detectors",
+            "zh": "AI 写作检测器"
+          },
+          "where": {
+            "en": "GPTZero (January 2023), Turnitin's AI indicator (April 2023); OpenAI withdrew its own classifier in July 2023 for low accuracy.",
+            "zh": "GPTZero（2023 年 1 月）、Turnitin 的 AI 指标（2023 年 4 月）；OpenAI 因准确率低于 2023 年 7 月撤下自家检测器。"
+          },
+          "how": {
+            "en": "A model scores how 'machine-like' a text is (e.g. low perplexity) and reports a percentage; teachers decide whether to accuse.",
+            "zh": "模型评估文本有多“像机器写的”（如困惑度低），给出百分比；由教师决定是否指控。"
+          },
+          "pros": {
+            "en": [
+              "Quick first screen for unchanged chatbot output",
+              "Signals that undisclosed AI use matters"
+            ],
+            "zh": [
+              "可快速初筛未经修改的聊天机器人输出",
+              "表明未申报使用 AI 是个问题"
+            ]
+          },
+          "cons": {
+            "en": [
+              "False positives, biased against non-native English writers",
+              "Easily evaded by paraphrasing",
+              "Accusations without proof"
+            ],
+            "zh": [
+              "误报多，对非英语母语写作者有偏见",
+              "稍作改写即可绕过",
+              "无法证实却据以指控"
+            ]
+          },
+          "source": {
+            "title": "Liang et al. (2023), GPT detectors are biased against non-native English writers, Patterns",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10382961/"
+          }
+        },
+        {
+          "id": "two-lane-assessment",
+          "year": 2024,
+          "year_label": "2024-25",
+          "name": {
+            "en": "Two-lane assessment",
+            "zh": "“双车道”考核"
+          },
+          "where": {
+            "en": "University of Sydney's assessment framework, rolled out 2024-25; similar models at Auckland and elsewhere.",
+            "zh": "悉尼大学的考核框架，2024-25 年推行；奥克兰大学等也采用类似模式。"
+          },
+          "how": {
+            "en": "Lane 1: secure, supervised in-person assessments (exams, vivas) certify learning at key points. Lane 2: open assessments where AI use cannot be banned and is guided instead; no detection is relied on.",
+            "zh": "第一车道：在关键节点以有监督的现场考核（笔试、口试）认证学习成果。第二车道：开放式作业，不禁止 AI，而是指导如何使用；不依赖检测工具。"
+          },
+          "pros": {
+            "en": [
+              "Stops the detector arms race",
+              "Honest about what can be verified"
+            ],
+            "zh": [
+              "终止与检测器的军备竞赛",
+              "坦承哪些能被验证、哪些不能"
+            ]
+          },
+          "cons": {
+            "en": [
+              "More in-person exams and vivas to run",
+              "Open-lane grades certify little on their own"
+            ],
+            "zh": [
+              "需组织更多现场考试和口试",
+              "开放车道的成绩本身证明力有限"
+            ]
+          },
+          "source": {
+            "title": "University of Sydney, Frequently asked questions about the two-lane approach to assessment in the age of AI",
+            "url": "https://educational-innovation.sydney.edu.au/teaching@sydney/?p=21264"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "GPT detectors are biased against non-native English writers",
+          "author": "Weixin Liang et al.",
+          "year": 2023,
+          "kind": "paper",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10382961/",
+          "note": {
+            "en": "Shows seven AI detectors flag most TOEFL essays by non-native writers as AI-written.",
+            "zh": "显示七款 AI 检测器把大部分非母语者的托福作文误判为 AI 写作。"
+          }
+        },
+        {
+          "title": "Testing of detection tools for AI-generated text",
+          "author": "Debora Weber-Wulff et al.",
+          "year": 2023,
+          "kind": "paper",
+          "url": "https://doi.org/10.1007/s40979-023-00146-z",
+          "note": {
+            "en": "Compares 14 detection tools and finds none accurate or reliable enough to prove misconduct.",
+            "zh": "比较 14 款检测工具，结论是没有一款准确可靠到足以证明违规。"
+          }
+        },
+        {
+          "title": "Academic dishonesty",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Academic_dishonesty",
+          "note": {
+            "en": "Survey of forms of cheating, their history and institutional responses.",
+            "zh": "概览各种作弊形式、其历史与制度应对。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "credentials",
+      "sector": "education",
+      "name": {
+        "en": "Diplomas & credentials",
+        "zh": "文凭与资历认证"
+      },
+      "problem": {
+        "en": "Letting a stranger, often in another city or country, trust that someone really earned a qualification.",
+        "zh": "让陌生人，常常是在另一座城市或国家的人，相信某人确实获得了某项资历。"
+      },
+      "summary": {
+        "en": "Trust in a credential has moved from the person who signs it (a church chancellor's licence), to the institution (accreditation), to standard units (credit hours, ECTS), to international treaties (apostille, Bologna), and now to cryptography: digital badges and verifiable credentials that anyone can check without calling the school. Each layer made credentials more portable and also more easily inflated or forged.",
+        "zh": "对资历的信任，从签发人（教会主事颁发的执教许可）转移到机构（认证），再到标准单位（学时、欧洲学分），再到国际条约（海牙认证、博洛尼亚进程），如今又转向密码学：任何人无需致电学校即可核验的数字徽章与可验证凭证。每一层都让资历更易流通，也更易膨胀或伪造。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "licentia-docendi",
+          "year": 1179,
+          "year_label": "12th c.",
+          "name": {
+            "en": "Licence to teach",
+            "zh": "执教许可证"
+          },
+          "where": {
+            "en": "Cathedral schools and early universities in Paris and Bologna; the Third Lateran Council (1179) required it be granted free; the 'licence to teach anywhere' followed in the 13th century.",
+            "zh": "巴黎、博洛尼亚的主教座堂学校与早期大学；第三次拉特兰公会议（1179）规定须免费授予；13 世纪出现“通行各地的执教许可”。"
+          },
+          "how": {
+            "en": "After masters examine the candidate, the chancellor grants a licence to teach; the degree is literally permission to join the guild of masters.",
+            "zh": "导师们考核候选人后，由主事授予执教许可；学位本义就是加入教师行会的许可。"
+          },
+          "pros": {
+            "en": [
+              "Clear authority vouches for the holder",
+              "Grew into portable degrees across Europe"
+            ],
+            "zh": [
+              "有明确的权威为持有者担保",
+              "发展为在欧洲通行的学位"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Trust depends on one office's honesty",
+              "Open to fees and favours"
+            ],
+            "zh": [
+              "信任取决于一个职位的操守",
+              "容易滋生收费和人情"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Licentia docendi",
+            "url": "https://en.wikipedia.org/wiki/Licentia_docendi"
+          }
+        },
+        {
+          "id": "accreditation",
+          "year": 1885,
+          "name": {
+            "en": "Institutional accreditation",
+            "zh": "院校认证"
+          },
+          "where": {
+            "en": "US regional associations, starting with New England (1885); copied by quality agencies worldwide.",
+            "zh": "美国地区性认证协会，始于新英格兰（1885）；被世界各地的质量保障机构效仿。"
+          },
+          "how": {
+            "en": "Peer reviewers from other colleges inspect an institution against standards; accredited schools' degrees are trusted by employers, other colleges and federal aid.",
+            "zh": "来自其他高校的同行依标准评审一所院校；获认证院校的学位被雇主、其他高校和联邦资助所认可。"
+          },
+          "pros": {
+            "en": [
+              "One check covers every graduate",
+              "Peer review spreads good practice"
+            ],
+            "zh": [
+              "一次评审覆盖全部毕业生",
+              "同行评审传播良好做法"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Says little about any individual graduate",
+              "Slow; incumbents set the bar for newcomers"
+            ],
+            "zh": [
+              "对个别毕业生说明不了什么",
+              "进程缓慢，由在位者为新来者设门槛"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Higher education accreditation in the United States",
+            "url": "https://en.wikipedia.org/wiki/Higher_education_accreditation_in_the_United_States"
+          }
+        },
+        {
+          "id": "credit-hour",
+          "year": 1906,
+          "name": {
+            "en": "Credit hour and transcript",
+            "zh": "学分学时与成绩单"
+          },
+          "where": {
+            "en": "Carnegie Foundation's Carnegie Unit (1906), adopted by US schools and colleges.",
+            "zh": "卡内基基金会的“卡内基单位”（1906），被美国中学和大学采用。"
+          },
+          "how": {
+            "en": "Learning is counted in standard units of seat time (120 hours of class = one unit); a transcript sums units and grades, and a degree is a set number of credits.",
+            "zh": "用标准化的上课时长计量学习（上课 120 小时 = 1 个单位）；成绩单累计学分和成绩，学位即一定数量的学分。"
+          },
+          "pros": {
+            "en": [
+              "Lets credits transfer between schools",
+              "Simple, auditable accounting"
+            ],
+            "zh": [
+              "学分可在学校之间转换",
+              "核算简单，可审计"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Measures time spent, not learning",
+              "Locks in the semester and lecture format"
+            ],
+            "zh": [
+              "计的是时间，不是所学",
+              "把学期制和讲授模式固定下来"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Carnegie Unit and Student Hour",
+            "url": "https://en.wikipedia.org/wiki/Carnegie_Unit_and_Student_Hour"
+          }
+        },
+        {
+          "id": "apostille",
+          "year": 1961,
+          "name": {
+            "en": "Apostille certification",
+            "zh": "海牙认证（附加证明书）"
+          },
+          "where": {
+            "en": "Hague Apostille Convention (1961); over 120 states; China joined in November 2023.",
+            "zh": "1961 年《海牙取消外国公文认证要求的公约》；逾 120 个国家加入；中国于 2023 年 11 月加入。"
+          },
+          "how": {
+            "en": "A designated national authority attaches one standard certificate to a public document such as a diploma; all member states accept it without embassy legalisation.",
+            "zh": "由指定的国家机关在文凭等公文上附加一份标准证明书；所有缔约国无需使领馆认证即予承认。"
+          },
+          "pros": {
+            "en": [
+              "Replaces chains of embassy stamps",
+              "One format, recognised widely"
+            ],
+            "zh": [
+              "取代层层使领馆盖章",
+              "格式统一，广泛承认"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Certifies the signature, not the content",
+              "Still paper, fees and queues"
+            ],
+            "zh": [
+              "只证明签章真实，不证明内容",
+              "仍是纸质，要收费排队"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Apostille Convention",
+            "url": "https://en.wikipedia.org/wiki/Apostille_Convention"
+          }
+        },
+        {
+          "id": "bologna-ects",
+          "year": 1999,
+          "name": {
+            "en": "Bologna Process and ECTS",
+            "zh": "博洛尼亚进程与欧洲学分"
+          },
+          "where": {
+            "en": "Bologna Declaration (1999), building on the ECTS credit system (1989); 49 countries in the European Higher Education Area.",
+            "zh": "1999 年《博洛尼亚宣言》，基于 1989 年的欧洲学分转换系统；欧洲高等教育区共 49 国。"
+          },
+          "how": {
+            "en": "Degrees follow a common three-cycle structure; courses are counted in ECTS credits (60 per year); each graduate gets a Diploma Supplement in a standard format.",
+            "zh": "学位采用共同的三级结构；课程以欧洲学分计（每年 60 学分）；每名毕业生获得格式统一的文凭补充说明。"
+          },
+          "pros": {
+            "en": [
+              "Students and graduates move across borders",
+              "Readable, comparable degrees"
+            ],
+            "zh": [
+              "学生和毕业生可跨国流动",
+              "学位可读、可比"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Forced reforms of long national degrees",
+              "Comparability on paper more than in practice"
+            ],
+            "zh": [
+              "迫使各国改革传统长学制",
+              "可比性多停留在纸面"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Bologna Process",
+            "url": "https://en.wikipedia.org/wiki/Bologna_Process"
+          }
+        },
+        {
+          "id": "open-badges",
+          "year": 2011,
+          "name": {
+            "en": "Open Badges",
+            "zh": "开放徽章"
+          },
+          "where": {
+            "en": "Mozilla Foundation with the MacArthur Foundation (2011); now maintained by 1EdTech, version 3.0 aligned with verifiable credentials.",
+            "zh": "Mozilla 基金会与麦克阿瑟基金会（2011）；现由 1EdTech 维护，3.0 版与可验证凭证对齐。"
+          },
+          "how": {
+            "en": "Any issuer, from a university to a coding club, issues an image file with embedded metadata: who earned it, for what criteria, with evidence links; anyone can verify it with the issuer's hosted data.",
+            "zh": "从大学到编程社团的任何发证方，都可签发一个内嵌元数据的图像文件：谁获得、依据何种标准、附证据链接；任何人都可根据发证方托管的数据核验。"
+          },
+          "pros": {
+            "en": [
+              "Recognises small and informal learning",
+              "Portable; owned by the learner"
+            ],
+            "zh": [
+              "承认零散的、非正式的学习",
+              "可携带，归学习者所有"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Badge inflation; many mean little",
+              "Employers rarely know how to read them"
+            ],
+            "zh": [
+              "徽章泛滥，许多意义不大",
+              "雇主很少知道如何解读"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Mozilla Open Badges",
+            "url": "https://en.wikipedia.org/wiki/Mozilla_Open_Badges"
+          }
+        },
+        {
+          "id": "blockchain-diploma",
+          "year": 2017,
+          "name": {
+            "en": "Blockchain-anchored diploma",
+            "zh": "区块链锚定的文凭"
+          },
+          "where": {
+            "en": "MIT's digital diplomas using the open Blockcerts standard (2017); also Malta and other universities.",
+            "zh": "麻省理工学院采用开源 Blockcerts 标准的数字文凭（2017）；马耳他及其他大学也有采用。"
+          },
+          "how": {
+            "en": "The university signs the diploma and records its hash on a public blockchain; the graduate holds the file and anyone can check it against the chain without contacting the university.",
+            "zh": "大学签名文凭并把其哈希值记入公共区块链；毕业生持有文件，任何人无需联系学校即可对照链上记录核验。"
+          },
+          "pros": {
+            "en": [
+              "Verifiable even if the school closes",
+              "Instant, free checks; hard to forge"
+            ],
+            "zh": [
+              "即使学校关闭也能核验",
+              "核验即时免费，难以伪造"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Key management and revocation are hard",
+              "Few employers use it; paper still rules"
+            ],
+            "zh": [
+              "密钥管理和撤销很难",
+              "雇主很少使用，纸质仍占主导"
+            ]
+          },
+          "source": {
+            "title": "MIT News (2017), Digital diploma debuts at MIT",
+            "url": "https://news.mit.edu/2017/mit-debuts-secure-digital-diploma-using-bitcoin-blockchain-technology-1017"
+          }
+        },
+        {
+          "id": "verifiable-credentials",
+          "year": 2019,
+          "name": {
+            "en": "W3C Verifiable Credentials",
+            "zh": "W3C 可验证凭证"
+          },
+          "where": {
+            "en": "W3C standard (1.0 in 2019, 2.0 in 2025); used by Europass Digital Credentials and the EU Digital Identity Wallet.",
+            "zh": "W3C 标准（2019 年 1.0 版，2025 年 2.0 版）；用于欧洲通行证数字凭证和欧盟数字身份钱包。"
+          },
+          "how": {
+            "en": "Issuer signs a credential; the holder keeps it in a wallet and presents all or part of it; the verifier checks the signature cryptographically, with no call to the issuer.",
+            "zh": "发证方签名凭证；持有人将其存在钱包中，可全部或部分出示；验证方以密码学方式核验签名，无需联系发证方。"
+          },
+          "pros": {
+            "en": [
+              "Holder controls what is shared",
+              "Works across countries and sectors"
+            ],
+            "zh": [
+              "持有人决定分享哪些信息",
+              "可跨国、跨行业使用"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Trust still rests on who may issue",
+              "Complex stack; adoption is slow"
+            ],
+            "zh": [
+              "信任仍取决于谁有权签发",
+              "技术栈复杂，推广缓慢"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Verifiable credentials",
+            "url": "https://en.wikipedia.org/wiki/Verifiable_credentials"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Credentialism and educational inflation",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Credentialism_and_educational_inflation",
+          "note": {
+            "en": "Introduces Randall Collins's argument that credentials ration jobs more than they certify skill.",
+            "zh": "介绍兰德尔·柯林斯的观点：文凭更多是在分配工作，而非证明能力。"
+          }
+        },
+        {
+          "title": "Verifiable credentials",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Verifiable_credentials",
+          "note": {
+            "en": "Explains the issuer, holder and verifier model and its W3C standards history (1.0 in 2019, 2.0 in 2025).",
+            "zh": "解释发证方、持有人、验证方模型及其 W3C 标准沿革（2019 年 1.0 版，2025 年 2.0 版）。"
+          }
+        },
+        {
+          "title": "Bologna Process",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Bologna_Process",
+          "note": {
+            "en": "How 49 countries built a shared degree structure and recognition rules.",
+            "zh": "49 国如何建立共同的学位结构和互认规则。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "teacher-evaluation",
+      "sector": "education",
+      "name": {
+        "en": "Evaluating teachers",
+        "zh": "教师评价"
+      },
+      "problem": {
+        "en": "Judging whether teachers teach well, in order to pay, improve, promote or remove them.",
+        "zh": "判断教师教得好不好，以便据此支付报酬、帮助改进、晋升或解聘。"
+      },
+      "summary": {
+        "en": "Teacher evaluation has swung between outside inspectors, test-score formulas and the judgement of students and peers. Victorian England tied school grants to pupils' test results; the US revived the idea with statistical value-added models; both drew charges of teaching to the test. Japan's lesson study and anonymous student ratings offer other routes, each with its own biases, and England's inspectorate dropped single-word judgements in 2024 after a head teacher's suicide.",
+        "zh": "教师评价在外部督学、考试分数公式以及学生和同行的判断之间来回摇摆。维多利亚时代的英国把学校拨款与学生考试成绩挂钩；美国以统计“增值模型”复活了这一思路，两者都被批评为“为考而教”。日本的授业研究和匿名学生评教提供了别的路径，各有偏差；英国督学机构在一位校长自杀后，于 2024 年取消了单一词语的评级。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "school-inspection",
+          "year": 1839,
+          "name": {
+            "en": "State school inspectors",
+            "zh": "国家学校督学"
+          },
+          "where": {
+            "en": "England, Her Majesty's Inspectors from 1839 for grant-aided schools; widespread in Europe and elsewhere.",
+            "zh": "英格兰，1839 年起由皇家督学视察受资助学校；在欧洲等地普遍推行。"
+          },
+          "how": {
+            "en": "Government-appointed inspectors visit schools, observe lessons and report; public grants depend on accepting inspection.",
+            "zh": "政府任命的督学到校听课并撰写报告；接受视察是获得公共拨款的条件。"
+          },
+          "pros": {
+            "en": [
+              "Expert eyes in the classroom",
+              "Common standard across many schools"
+            ],
+            "zh": [
+              "专家亲临课堂",
+              "众多学校共用一个标准"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Snapshot visits; schools stage a show",
+              "Power without much appeal"
+            ],
+            "zh": [
+              "只看一时，学校会“表演”",
+              "权力大而申诉渠道少"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Elementary school (England and Wales), 1839 Education Committee",
+            "url": "https://en.wikipedia.org/wiki/Elementary_school_(England_and_Wales)"
+          }
+        },
+        {
+          "id": "payment-by-results",
+          "year": 1862,
+          "until": 1897,
+          "name": {
+            "en": "Payment by results",
+            "zh": "按成绩拨款"
+          },
+          "where": {
+            "en": "England's Revised Code of 1862, devised by Robert Lowe; phased out in the 1890s.",
+            "zh": "英格兰 1862 年《修订法典》，由罗伯特·洛设计；1890 年代逐步废除。"
+          },
+          "how": {
+            "en": "Each year an inspector tests every pupil in reading, writing and arithmetic; the school's grant is paid per pupil according to attendance and passes.",
+            "zh": "督学每年测试每个学生的读、写、算；学校拨款按学生人数，根据出勤率和及格情况计发。"
+          },
+          "pros": {
+            "en": [
+              "Clear link between money and basic skills",
+              "Cheap to administer"
+            ],
+            "zh": [
+              "经费与基础能力直接挂钩",
+              "管理成本低"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Narrowed teaching to drilled 3Rs",
+              "Teachers coached and fudged results"
+            ],
+            "zh": [
+              "教学被压缩为机械训练读写算",
+              "教师应试辅导甚至造假"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Elementary school (England and Wales), 1862 Revised Code",
+            "url": "https://en.wikipedia.org/wiki/Elementary_school_(England_and_Wales)"
+          }
+        },
+        {
+          "id": "lesson-study",
+          "year": 1872,
+          "year_label": "Meiji era (from 1870s)",
+          "name": {
+            "en": "Lesson study (jugyō kenkyū)",
+            "zh": "授业研究（课例研究）"
+          },
+          "where": {
+            "en": "Japanese elementary schools from the Meiji era; spread to China (as 听课评课 and 教研组), Singapore, the US and UK.",
+            "zh": "日本明治时代的小学；传到中国（听课评课、教研组）、新加坡、美国和英国。"
+          },
+          "how": {
+            "en": "A group of teachers plans a lesson together, one teaches it while colleagues observe the students, and the group discusses and revises; the lesson, not the teacher, is under study.",
+            "zh": "一组教师共同备课，由一人授课、同事观察学生，然后集体讨论修改；研究对象是课，而不是教师本人。"
+          },
+          "pros": {
+            "en": [
+              "Improves teaching without blame",
+              "Spreads craft knowledge among peers"
+            ],
+            "zh": [
+              "改进教学而不归咎个人",
+              "在同行间传播教学经验"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Time-intensive",
+              "Not designed to sort or dismiss weak teachers"
+            ],
+            "zh": [
+              "耗时",
+              "并非用来筛选或淘汰不合格教师"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Lesson study",
+            "url": "https://en.wikipedia.org/wiki/Lesson_study"
+          }
+        },
+        {
+          "id": "student-evaluations",
+          "year": 1927,
+          "year_label": "1920s; widespread 1970s",
+          "name": {
+            "en": "Student evaluations of teaching",
+            "zh": "学生评教"
+          },
+          "where": {
+            "en": "Purdue Rating Scale for Instructors (H. H. Remmers, 1920s); standard in universities since the 1970s, online since the 2000s.",
+            "zh": "普渡大学教师评价量表（H. H. 雷默斯，1920 年代）；1970 年代起成为大学标准做法，2000 年代转为在线。"
+          },
+          "how": {
+            "en": "At the end of a course students anonymously rate the teacher on a scale; averages feed into promotion, tenure and contract renewal.",
+            "zh": "课程结束时学生匿名为教师打分；平均分被用于晋升、终身教职和续聘。"
+          },
+          "pros": {
+            "en": [
+              "Gives students a voice",
+              "Cheap and collected for every course"
+            ],
+            "zh": [
+              "让学生有发言权",
+              "成本低，每门课都能收集"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Biased by gender, race and grades given",
+              "Low response rates; weak link to learning"
+            ],
+            "zh": [
+              "受性别、种族和给分高低影响",
+              "回收率低，与学习成效关联弱"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Course evaluation",
+            "url": "https://en.wikipedia.org/wiki/Course_evaluation"
+          }
+        },
+        {
+          "id": "value-added",
+          "year": 1992,
+          "name": {
+            "en": "Value-added models",
+            "zh": "增值评价模型"
+          },
+          "where": {
+            "en": "Tennessee's TVAAS (William Sanders, 1992); pushed nationally by Race to the Top (2009); LA Times published named ratings (2010).",
+            "zh": "田纳西州 TVAAS（威廉·桑德斯，1992）；2009 年“力争上游”计划在全美推广；《洛杉矶时报》2010 年公布具名评分。"
+          },
+          "how": {
+            "en": "A statistical model predicts each pupil's test score from past scores; the teacher's rating is the average gap between actual and predicted scores of their class.",
+            "zh": "统计模型根据学生以往成绩预测其考试分数；教师评分是其班级实际分数与预测分数的平均差值。"
+          },
+          "pros": {
+            "en": [
+              "Accounts for students' starting points",
+              "Objective-looking and scalable"
+            ],
+            "zh": [
+              "考虑了学生的起点",
+              "看似客观，易于推广"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Ratings jump around year to year",
+              "Opaque; contested in court (Houston, 2017)"
+            ],
+            "zh": [
+              "评分逐年大幅波动",
+              "不透明，曾在法庭上受到挑战（休斯敦，2017）"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Value-added modeling",
+            "url": "https://en.wikipedia.org/wiki/Value-added_modeling"
+          }
+        },
+        {
+          "id": "ofsted-grades",
+          "year": 1992,
+          "until": 2024,
+          "name": {
+            "en": "Single-word inspection grades",
+            "zh": "单一词语的督导评级"
+          },
+          "where": {
+            "en": "Ofsted, England, created 1992; single-word overall judgements dropped in September 2024 after head teacher Ruth Perry's death.",
+            "zh": "英格兰教育标准局（Ofsted），1992 年成立；校长露丝·佩里去世后，2024 年 9 月取消单一词语的总体评级。"
+          },
+          "how": {
+            "en": "Inspectors visit for a day or two and give a public verdict of Outstanding, Good, Requires Improvement or Inadequate, which drives parents' choices and leadership changes.",
+            "zh": "督学到校一两天，公开给出“杰出”“良好”“需改进”或“不合格”的结论，直接影响家长择校和学校领导层的去留。"
+          },
+          "pros": {
+            "en": [
+              "Simple, public signal to parents",
+              "Holds schools to account"
+            ],
+            "zh": [
+              "给家长简单公开的信号",
+              "对学校形成问责"
+            ]
+          },
+          "cons": {
+            "en": [
+              "One word compresses complex schools",
+              "High stakes cause staff stress and harm"
+            ],
+            "zh": [
+              "一个词压缩了复杂的学校情况",
+              "高利害带来教职工巨大压力和伤害"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Ofsted",
+            "url": "https://en.wikipedia.org/wiki/Ofsted"
+          }
+        },
+        {
+          "id": "public-ratings-site",
+          "year": 1999,
+          "name": {
+            "en": "Public rating websites",
+            "zh": "公开评分网站"
+          },
+          "where": {
+            "en": "RateMyProfessors (US, 1999); similar sites and apps worldwide.",
+            "zh": "RateMyProfessors（美国，1999）；世界各地有类似网站和应用。"
+          },
+          "how": {
+            "en": "Anyone can anonymously rate a named teacher on quality and difficulty and leave comments, visible to all future students.",
+            "zh": "任何人都可匿名为具名教师的教学质量和难度打分并留言，所有后来的学生都能看到。"
+          },
+          "pros": {
+            "en": [
+              "Students share information before choosing courses",
+              "Outside institutional control"
+            ],
+            "zh": [
+              "学生选课前可以互通信息",
+              "不受校方控制"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Self-selected, unverified raters",
+              "Rewarded easiness; had a 'hotness' rating until 2018"
+            ],
+            "zh": [
+              "评分者自选，身份未验证",
+              "偏好给分宽松者；“颜值”评分直到 2018 年才取消"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: RateMyProfessors",
+            "url": "https://en.wikipedia.org/wiki/RateMyProfessors.com"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Student evaluations of teaching are not only unreliable, they are significantly biased against female instructors",
+          "author": "Anne Boring, Kellie Ottoboni, Philip B. Stark",
+          "year": 2016,
+          "kind": "essay",
+          "url": "https://blogs.lse.ac.uk/impactofsocialsciences/2016/02/04/student-evaluations-of-teaching-gender-bias/",
+          "note": {
+            "en": "Summary of a randomised study showing student ratings track instructor gender more than learning.",
+            "zh": "概述一项随机研究：学生评分与教师性别的关系大于与学习成效的关系。"
+          }
+        },
+        {
+          "title": "ASA Statement on Using Value-Added Models for Educational Assessment",
+          "author": "American Statistical Association",
+          "year": 2014,
+          "kind": "report",
+          "url": "https://www.amstat.org/asa/files/pdfs/POL-ASAVAM-Statement.pdf",
+          "note": {
+            "en": "Short, authoritative warning on what value-added models can and cannot tell about teachers.",
+            "zh": "简短而权威地说明增值模型能、不能告诉我们关于教师的什么。"
+          }
+        },
+        {
+          "title": "Lesson study",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Lesson_study",
+          "note": {
+            "en": "How the Japanese peer-observation cycle works and how it spread abroad.",
+            "zh": "日本同行观课循环如何运作、如何传播到海外。"
+          }
+        }
+      ],
+      "work_ids": []
+    }
+  ]
+}

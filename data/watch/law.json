@@ -1,0 +1,3742 @@
+{
+  "sector": "law",
+  "domains": [
+    {
+      "id": "trial",
+      "sector": "law",
+      "name": {
+        "en": "Trials & adjudication",
+        "zh": "审判方式"
+      },
+      "problem": {
+        "en": "How a community decides, in a way losers will accept, who is in the right when facts are disputed.",
+        "zh": "当事实有争议时，社会如何作出一个连败诉方也愿意接受的裁判。"
+      },
+      "summary": {
+        "en": "Early trials handed the decision to God or to oaths; later ones gave it to an official who investigates (Roman, Chinese, Islamic and continental judges) or to a contest between two sides before a neutral judge (common law). The twentieth and twenty-first centuries added community courts for mass atrocity and fully online courts for high-volume small claims, each trading formality for reach.",
+        "zh": "最早的审判把裁决交给神明或誓言；后来交给负责调查的官员（罗马、中国、伊斯兰和欧陆的法官），或交给中立法官面前的两造对抗（普通法）。二十世纪以来又出现了处理大规模暴行的社区法庭和处理海量小额纠纷的在线法院，都是以牺牲部分程序严谨换取覆盖面。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "ordeal",
+          "year": -1754,
+          "year_label": "c. 1754 BCE",
+          "name": {
+            "en": "Trial by ordeal",
+            "zh": "神判（神明裁判）"
+          },
+          "where": {
+            "en": "Mesopotamia (river ordeal in the Code of Hammurabi), then widespread in medieval Europe, Africa and Asia.",
+            "zh": "美索不达米亚（《汉谟拉比法典》中的河水神判），后来广见于中世纪欧洲、非洲和亚洲。"
+          },
+          "how": {
+            "en": "The accused undergoes a dangerous test (carrying hot iron, being thrown in water); the outcome is read as a divine verdict. In Europe, priests had to bless the ordeal, so the Fourth Lateran Council's 1215 ban on clerical participation ended it.",
+            "zh": "被告接受危险的考验（手持烧红的铁、被投入水中），结果被视为神的判决。在欧洲，神判需要神父祝圣，因此1215年第四次拉特兰公会议禁止神职人员参与后，神判随之终结。"
+          },
+          "pros": {
+            "en": [
+              "Gives a final answer when no witnesses exist",
+              "Believers who feared it may have self-selected out by confessing"
+            ],
+            "zh": [
+              "没有证人时也能给出终局答案",
+              "心虚的信徒可能因畏惧而认罪，起到筛选作用"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Outcomes depend on bodies and priests' handling, not facts",
+              "Painful and deadly for the innocent who fail"
+            ],
+            "zh": [
+              "结果取决于体质和主持者的操作，而非事实",
+              "失败的无辜者要承受痛苦甚至死亡"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Trial by ordeal",
+            "url": "https://en.wikipedia.org/wiki/Trial_by_ordeal"
+          }
+        },
+        {
+          "id": "yamen-magistrate",
+          "year": -221,
+          "year_label": "221 BCE",
+          "until": 1911,
+          "name": {
+            "en": "County magistrate trial (衙门)",
+            "zh": "衙门知县审案"
+          },
+          "where": {
+            "en": "Imperial China from the Qin to the Qing (221 BCE to 1911), codified in the Tang Code (653) and the Qing Code.",
+            "zh": "中国帝制时代，自秦至清（公元前221年至1911年），以《唐律疏议》（653年）和《大清律例》为代表。"
+          },
+          "how": {
+            "en": "One appointed magistrate investigates, questions parties and witnesses in open court, and decides. Conviction normally requires the accused's confession, and limited judicial beating to obtain it was lawful. Heavier sentences went up the bureaucracy for automatic review, and death sentences to the emperor.",
+            "zh": "由朝廷任命的知县一人兼任调查者和裁判者，在公堂上讯问当事人和证人后作出判决。定罪通常需要被告的口供，法律允许有限度的刑讯取供。较重的判决须逐级上报复核，死刑须经皇帝核准。"
+          },
+          "pros": {
+            "en": [
+              "Cheap, fast and local",
+              "Automatic review of serious cases by higher officials"
+            ],
+            "zh": [
+              "成本低、速度快、就近解决",
+              "重案自动由上级官员复核"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Confession requirement invited torture and false confessions",
+              "One official plays police, prosecutor and judge"
+            ],
+            "zh": [
+              "口供主义导致刑讯和冤假错案",
+              "一人身兼警察、检察官和法官"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Traditional Chinese law",
+            "url": "https://en.wikipedia.org/wiki/Traditional_Chinese_law"
+          }
+        },
+        {
+          "id": "roman-formulary",
+          "year": -130,
+          "year_label": "2nd c. BCE",
+          "until": 342,
+          "name": {
+            "en": "Roman formulary procedure",
+            "zh": "罗马程式诉讼"
+          },
+          "where": {
+            "en": "Roman Republic, formalised by the lex Aebutia (2nd century BCE).",
+            "zh": "罗马共和国，由《埃布提亚法》（公元前2世纪）确立。"
+          },
+          "how": {
+            "en": "A two-stage trial: before the praetor (an elected magistrate) the parties agree on a written formula stating the legal question; a private lay judge (iudex) then hears the evidence and must condemn or acquit exactly as the formula says.",
+            "zh": "审判分两段：先在裁判官（民选官员）面前，双方商定一份写明法律问题的书面程式；再由一位私人担任的审判员听取证据，并严格依程式判定胜负。"
+          },
+          "pros": {
+            "en": [
+              "Separates the legal question from fact-finding",
+              "Flexible: praetors could invent new formulas for new disputes"
+            ],
+            "zh": [
+              "把法律问题和事实认定分开",
+              "灵活：裁判官可为新型纠纷创设新程式"
+            ]
+          },
+          "cons": {
+            "en": [
+              "A wrongly drafted formula could lose a good case",
+              "Mostly available to citizens with standing and means"
+            ],
+            "zh": [
+              "程式写错可能输掉本该赢的官司",
+              "主要惠及有身份、有财力的公民"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Formulary system",
+            "url": "https://en.wikipedia.org/wiki/Formulary_system"
+          }
+        },
+        {
+          "id": "qadi-court",
+          "year": 700,
+          "year_label": "c. 700",
+          "name": {
+            "en": "Qadi court",
+            "zh": "卡迪（伊斯兰法官）法庭"
+          },
+          "where": {
+            "en": "Islamic world from the Umayyad period onward; still used for family and personal-status cases in many states.",
+            "zh": "自倭马亚王朝起遍及伊斯兰世界；今天许多国家仍用于婚姻家庭和身份案件。"
+          },
+          "how": {
+            "en": "A single judge (qadi), often with scholars' legal opinions (fatwa) from a mufti, applies Islamic law. The claimant must bring proof, usually trustworthy witnesses; if there is none, the defendant may clear himself by oath. Judgments are traditionally final.",
+            "zh": "由一名法官（卡迪）适用伊斯兰法，常参考穆夫提出具的法律意见（法特瓦）。原告须举证，通常是可信的证人；若无证据，被告可以发誓自证清白。判决传统上即为终局。"
+          },
+          "pros": {
+            "en": [
+              "Accessible, quick and close to the community",
+              "Clear allocation of who must prove what"
+            ],
+            "zh": [
+              "便于接近、审理迅速、贴近社区",
+              "谁负举证责任规定明确"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Quality depends heavily on one judge",
+              "Witness rules weigh testimony unequally by gender and faith"
+            ],
+            "zh": [
+              "质量高度依赖单个法官",
+              "证人规则按性别和信仰给予证言不同分量"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Qadi",
+            "url": "https://en.wikipedia.org/wiki/Qadi"
+          }
+        },
+        {
+          "id": "inquisitorial",
+          "year": 1215,
+          "year_label": "13th c.",
+          "name": {
+            "en": "Inquisitorial (Romano-canonical) procedure",
+            "zh": "纠问式（罗马-教会法）程序"
+          },
+          "where": {
+            "en": "Church courts after the Fourth Lateran Council (1215), then continental Europe; modern form in Napoleon's Code of Criminal Instruction (1808).",
+            "zh": "1215年第四次拉特兰公会议后的教会法庭，随后推广到欧洲大陆；现代形态见于拿破仑的《刑事诉讼法典》（1808年）。"
+          },
+          "how": {
+            "en": "A professional judge leads the investigation and builds a written file (dossier); the trial reviews that file and the judge questions witnesses directly. Parties' lawyers play a smaller role than the court itself.",
+            "zh": "由职业法官主导调查并形成书面卷宗；庭审围绕卷宗展开，由法官直接询问证人。双方律师的作用小于法院本身。"
+          },
+          "pros": {
+            "en": [
+              "Truth-seeking does not depend on who can afford the better lawyer",
+              "Written file makes appeals and review easier"
+            ],
+            "zh": [
+              "查明真相不取决于谁请得起更好的律师",
+              "书面卷宗便于上诉和复查"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Judge may become committed to an early theory",
+              "Historically paired with secret procedure and torture"
+            ],
+            "zh": [
+              "法官可能先入为主",
+              "历史上常与秘密审理和刑讯相伴"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Inquisitorial system",
+            "url": "https://en.wikipedia.org/wiki/Inquisitorial_system"
+          }
+        },
+        {
+          "id": "adversarial",
+          "year": 1730,
+          "year_label": "1730s",
+          "name": {
+            "en": "Adversarial trial",
+            "zh": "对抗式审判"
+          },
+          "where": {
+            "en": "England, as defence lawyers entered felony trials from the 1730s; spread across the common-law world.",
+            "zh": "英格兰，自18世纪30年代辩护律师进入重罪审判后形成；传遍普通法国家。"
+          },
+          "how": {
+            "en": "Two sides each gather and present their own evidence and cross-examine the other's witnesses; a passive judge enforces rules of evidence and a jury or the judge decides. The prosecution must prove guilt; the accused may stay silent.",
+            "zh": "双方各自收集、出示证据并交叉询问对方证人；法官居中消极裁判、执行证据规则，由陪审团或法官作出判决。控方须证明有罪，被告有权保持沉默。"
+          },
+          "pros": {
+            "en": [
+              "Each side has strong incentives to find evidence",
+              "Cross-examination tests witnesses in public"
+            ],
+            "zh": [
+              "双方都有强烈动机去发现证据",
+              "交叉询问公开检验证人"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Outcomes track resources and lawyering skill",
+              "Slow and expensive; most cases end in plea bargains instead"
+            ],
+            "zh": [
+              "结果取决于资源和律师水平",
+              "缓慢昂贵，多数案件转而以辩诉交易结案"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Adversarial system",
+            "url": "https://en.wikipedia.org/wiki/Adversarial_system"
+          }
+        },
+        {
+          "id": "gacaca",
+          "year": 2001,
+          "until": 2012,
+          "name": {
+            "en": "Gacaca community courts",
+            "zh": "加卡卡（Gacaca）社区法庭"
+          },
+          "where": {
+            "en": "Rwanda, created by law in 2001 to try genocide crimes; nationwide from 2005 until closure in 2012.",
+            "zh": "卢旺达，2001年立法设立以审理种族灭绝罪行；2005年起在全国运行，2012年关闭。"
+          },
+          "how": {
+            "en": "Elected lay judges of integrity (inyangamugayo) hold hearings on the grass where the whole village may testify, accuse or defend. Confession and apology earn reduced sentences, often community service.",
+            "zh": "由社区选出的正直者（inyangamugayo）担任非职业法官，在草地上开庭，全村人都可作证、指控或辩护。认罪并道歉可获减刑，常改为社区劳动。"
+          },
+          "pros": {
+            "en": [
+              "Processed over a million cases that formal courts could not",
+              "Truth-telling and reconciliation in the place where harm occurred"
+            ],
+            "zh": [
+              "处理了正式法院无法承受的上百万起案件",
+              "在罪行发生地讲述真相、促成和解"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Weak defence rights and no lawyers",
+              "Risk of false accusations, intimidation and one-sided justice"
+            ],
+            "zh": [
+              "辩护权薄弱，没有律师",
+              "存在诬告、恐吓和单方面正义的风险"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Gacaca court",
+            "url": "https://en.wikipedia.org/wiki/Gacaca_court"
+          }
+        },
+        {
+          "id": "internet-court",
+          "year": 2017,
+          "name": {
+            "en": "Internet courts",
+            "zh": "互联网法院"
+          },
+          "where": {
+            "en": "Hangzhou Internet Court, China (August 2017), followed by Beijing and Guangzhou (2018); compare British Columbia's online Civil Resolution Tribunal (2016).",
+            "zh": "中国杭州互联网法院（2017年8月），2018年增设北京、广州互联网法院；另见加拿大不列颠哥伦比亚省的在线民事纠纷仲裁庭（2016年）。"
+          },
+          "how": {
+            "en": "Filing, evidence exchange, hearings by video and judgment all happen online for internet-related disputes; evidence can be anchored on a blockchain, and software guides parties through each step.",
+            "zh": "涉网纠纷的立案、举证、视频庭审到宣判全程在线完成；证据可通过区块链存证，系统引导当事人逐步操作。"
+          },
+          "pros": {
+            "en": [
+              "Cheap and fast for small, high-volume disputes",
+              "No travel; parties can be anywhere"
+            ],
+            "zh": [
+              "小额、海量纠纷又快又省",
+              "无需出行，当事人身处何地都可参加"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Disadvantages people with poor digital access",
+              "Less visible courtroom, more power to platform design"
+            ],
+            "zh": [
+              "对数字能力不足的人不利",
+              "法庭不再可见，平台设计的权力变大"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Hangzhou Internet Court",
+            "url": "https://en.wikipedia.org/wiki/Hangzhou_Internet_Court"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Trial by Fire and Water: The Medieval Judicial Ordeal",
+          "author": "Robert Bartlett",
+          "year": 1986,
+          "kind": "book",
+          "url": "https://archive.org/details/trialbyfirewater0000bart",
+          "note": {
+            "en": "The standard history of how ordeals worked, why people trusted them and why they ended.",
+            "zh": "关于神判如何运作、人们为何信任它以及它为何终结的经典史著。"
+          }
+        },
+        {
+          "title": "Ordeals",
+          "author": "Peter T. Leeson",
+          "year": 2012,
+          "kind": "paper",
+          "url": "https://www.jstor.org/stable/10.1086/664010",
+          "note": {
+            "en": "Economic analysis arguing ordeals worked because believers sorted themselves by guilt.",
+            "zh": "从经济学角度论证：神判之所以有效，是因为信徒会按有罪与否自我筛选。"
+          }
+        },
+        {
+          "title": "The Origins of Adversary Criminal Trial",
+          "author": "John H. Langbein",
+          "year": 2003,
+          "kind": "book",
+          "url": "https://archive.org/details/originsofadversa0000lang",
+          "note": {
+            "en": "How lawyers took over English criminal trials in the eighteenth century.",
+            "zh": "讲述18世纪律师如何接管英格兰刑事审判。"
+          }
+        },
+        {
+          "title": "Online Courts and the Future of Justice",
+          "author": "Richard Susskind",
+          "year": 2019,
+          "kind": "book",
+          "url": "https://archive.org/details/onlinecourtsfutu0000suss",
+          "note": {
+            "en": "Argues for online courts as a new protocol for access to justice, with case studies.",
+            "zh": "主张把在线法院作为提升司法可及性的新机制，并附案例。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jury",
+      "sector": "law",
+      "name": {
+        "en": "Juries",
+        "zh": "陪审制度"
+      },
+      "problem": {
+        "en": "Who among ordinary people should decide a case, how they are chosen, and how to keep them independent.",
+        "zh": "由哪些普通人来裁决案件、如何挑选他们、如何保证他们独立。"
+      },
+      "summary": {
+        "en": "Juries began as large lotteries of citizens in Athens and as sworn panels of neighbours who knew the facts in medieval England. Over centuries they became impartial strangers who judge only the evidence, gained independence from judges, and spread in mixed forms where lay people sit beside professional judges. Blockchain projects now reuse random selection and economic incentives to draw jurors from the internet.",
+        "zh": "陪审制起源于雅典的大规模公民抽签，以及中世纪英格兰了解案情的邻人宣誓团。数百年间，陪审员变成只依据证据裁判的陌生人，并取得了独立于法官的地位，也演化出普通人与职业法官同席的混合形态。如今区块链项目又借用随机抽选和经济激励，从互联网上招募陪审员。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "athenian-dikasteria",
+          "year": -462,
+          "year_label": "462 BCE",
+          "until": -322,
+          "name": {
+            "en": "Athenian people's courts (dikasteria)",
+            "zh": "雅典民众法庭"
+          },
+          "where": {
+            "en": "Athens after Ephialtes' reforms (462 BCE); jurors paid from the 450s; allotment machine (kleroterion) in the 4th century BCE.",
+            "zh": "厄菲阿尔特改革（公元前462年）后的雅典；公元前450年代起向陪审员支付报酬；公元前4世纪使用抽签机（kleroterion）。"
+          },
+          "how": {
+            "en": "Hundreds of citizen jurors (often 201 to 501) are assigned to courts by lot on the morning of the trial, hear speeches from both parties, and vote by secret ballot with no deliberation and no judge.",
+            "zh": "开庭当天早上用抽签把数百名公民陪审员（常为201至501人）分配到各法庭，听取双方陈述后无记名投票，不经评议，也没有法官。"
+          },
+          "pros": {
+            "en": [
+              "Too many and too random to bribe",
+              "Ordinary citizens directly hold judicial power"
+            ],
+            "zh": [
+              "人数多且随机，难以收买",
+              "普通公民直接掌握审判权"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Swayed by rhetoric; no reasons given",
+              "Excluded women, slaves and foreigners"
+            ],
+            "zh": [
+              "易受修辞左右，判决不说明理由",
+              "排除了妇女、奴隶和外邦人"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Kleroterion",
+            "url": "https://en.wikipedia.org/wiki/Kleroterion"
+          }
+        },
+        {
+          "id": "grand-jury",
+          "year": 1166,
+          "name": {
+            "en": "Presenting (grand) jury",
+            "zh": "大陪审团（起诉陪审团）"
+          },
+          "where": {
+            "en": "England, Assize of Clarendon (1166) under Henry II.",
+            "zh": "英格兰，亨利二世颁布的《克拉伦登诏令》（1166年）。"
+          },
+          "how": {
+            "en": "Twelve sworn men of each hundred report under oath which neighbours are suspected of serious crimes, so royal justices can try them. It survives in the US as the body that decides whether to indict.",
+            "zh": "每个百户区由十二名宣誓男子报告哪些邻人涉嫌重罪，交由王室法官审理。这一制度在美国保留下来，负责决定是否起诉。"
+          },
+          "pros": {
+            "en": [
+              "Uses local knowledge to bring crimes to light",
+              "Puts a check before the state can prosecute"
+            ],
+            "zh": [
+              "利用地方知识揭发犯罪",
+              "在国家起诉前设一道关口"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Secret proceedings dominated by prosecutors today",
+              "Rarely refuses to indict"
+            ],
+            "zh": [
+              "如今程序秘密且由检察官主导",
+              "极少拒绝起诉"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Assize of Clarendon",
+            "url": "https://en.wikipedia.org/wiki/Assize_of_Clarendon"
+          }
+        },
+        {
+          "id": "petit-jury",
+          "year": 1220,
+          "year_label": "c. 1220",
+          "name": {
+            "en": "Trial (petit) jury of twelve",
+            "zh": "十二人小陪审团"
+          },
+          "where": {
+            "en": "England, adopted after the 1215 ban on ordeals left judges without a method of proof.",
+            "zh": "英格兰，1215年禁止神判后法官缺乏证明方法，于是采用。"
+          },
+          "how": {
+            "en": "Twelve men decide guilt by a unanimous verdict. Early jurors were neighbours expected to know the facts; by the 16th and 17th centuries they had become impartial listeners who judge only evidence presented in court.",
+            "zh": "由十二人以一致裁决决定有罪与否。早期陪审员是被认为了解案情的邻人；到16、17世纪，他们变成只依据庭上证据判断的中立听众。"
+          },
+          "pros": {
+            "en": [
+              "Community sense of justice checks the law",
+              "Unanimity forces careful deliberation"
+            ],
+            "zh": [
+              "以社区正义感制衡法律",
+              "一致裁决迫使充分评议"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Costly and slow",
+              "Composition long excluded women and minorities"
+            ],
+            "zh": [
+              "昂贵且缓慢",
+              "长期排斥妇女和少数群体"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Jury trial",
+            "url": "https://en.wikipedia.org/wiki/Jury_trial"
+          }
+        },
+        {
+          "id": "mixed-jury",
+          "year": 1353,
+          "until": 1870,
+          "name": {
+            "en": "Half-and-half jury (de medietate linguae)",
+            "zh": "混合语种陪审团（半数外籍陪审）"
+          },
+          "where": {
+            "en": "England, Statute of the Staple (1353), for trials involving foreign merchants; later used for Jews and in colonial America.",
+            "zh": "英格兰，《羊毛贸易法》（1353年），用于涉及外国商人的审判；后也用于犹太人和北美殖民地。"
+          },
+          "how": {
+            "en": "When one party is a foreigner, half the jury is drawn from his own nation or language and half from locals.",
+            "zh": "当一方是外国人时，陪审团半数从其同国或同语种者中选出，半数为本地人。"
+          },
+          "pros": {
+            "en": [
+              "Builds trust for traders far from home",
+              "Early answer to bias against outsiders"
+            ],
+            "zh": [
+              "让远方商人敢于来做生意",
+              "较早应对对外人的偏见"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Sorts people by group identity",
+              "Abolished in England in 1870"
+            ],
+            "zh": [
+              "按群体身份划分陪审员",
+              "英格兰于1870年废止"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Statute of the Staple",
+            "url": "https://en.wikipedia.org/wiki/Statute_of_the_Staple"
+          }
+        },
+        {
+          "id": "bushels-case",
+          "year": 1670,
+          "name": {
+            "en": "Independent jury (Bushel's Case)",
+            "zh": "陪审独立（布舍尔案）"
+          },
+          "where": {
+            "en": "England, Bushel's Case (1670), after jurors acquitted the Quaker William Penn and were jailed for it.",
+            "zh": "英格兰，布舍尔案（1670年）：陪审员判贵格会信徒威廉·佩恩无罪而遭监禁，随后获释。"
+          },
+          "how": {
+            "en": "Judges may not punish jurors for their verdict. This makes the jury's decision final and opens the door to jury nullification, acquitting despite the law.",
+            "zh": "法官不得因裁决内容惩罚陪审员。陪审团的决定由此具有终局性，也为“陪审团否决”（违背法律判无罪）打开了空间。"
+          },
+          "pros": {
+            "en": [
+              "Shields citizens' conscience from state pressure",
+              "Lets communities refuse to enforce unjust laws"
+            ],
+            "zh": [
+              "保护公民良知免受国家压力",
+              "让社区可以拒绝执行不公正的法律"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Can also shield prejudice, as in acquittals of racist violence",
+              "Verdicts carry no reasons to review"
+            ],
+            "zh": [
+              "也可能包庇偏见，如对种族暴力的无罪判决",
+              "裁决不附理由，难以审查"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Bushel's Case",
+            "url": "https://en.wikipedia.org/wiki/Bushel%27s_Case"
+          }
+        },
+        {
+          "id": "lay-assessors",
+          "year": 1877,
+          "name": {
+            "en": "Mixed courts with lay assessors",
+            "zh": "参审制（人民陪审员）"
+          },
+          "where": {
+            "en": "Germany's Schöffen courts (1877 Courts Constitution Act); China's people's assessors (人民陪审员, in the 1954 Constitution, reformed by the 2018 People's Assessors Law).",
+            "zh": "德国1877年《法院组织法》设立的参审法庭；中国的人民陪审员制度（1954年写入宪法，2018年《人民陪审员法》改革）。"
+          },
+          "how": {
+            "en": "Lay citizens sit on the bench with professional judges, deliberate together and vote on the verdict (in China's 2018 model, on facts only in seven-member panels).",
+            "zh": "普通公民与职业法官同坐审判席，共同评议并表决（中国2018年改革后，七人合议庭中人民陪审员只对事实认定表决）。"
+          },
+          "pros": {
+            "en": [
+              "Lay judgment with professional reasons given",
+              "Cheaper than full juries"
+            ],
+            "zh": [
+              "既有常识判断，又有职业法官说理",
+              "比完整陪审团成本低"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Professionals easily dominate deliberation",
+              "Assessors can become a rubber stamp"
+            ],
+            "zh": [
+              "职业法官容易主导评议",
+              "陪审员可能沦为“陪而不审”"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Lay judge",
+            "url": "https://en.wikipedia.org/wiki/Lay_judge"
+          }
+        },
+        {
+          "id": "saiban-in",
+          "year": 2009,
+          "name": {
+            "en": "Saiban-in system",
+            "zh": "日本裁判员制度"
+          },
+          "where": {
+            "en": "Japan, from May 2009, for serious criminal cases.",
+            "zh": "日本，2009年5月起适用于重大刑事案件。"
+          },
+          "how": {
+            "en": "Six randomly selected citizens and three professional judges decide guilt and sentence together by majority, which must include at least one judge.",
+            "zh": "随机选出的六名公民与三名职业法官共同决定定罪和量刑，以多数决作出，且多数中至少须有一名法官。"
+          },
+          "pros": {
+            "en": [
+              "Brings public sense into a conviction-heavy system",
+              "Shorter, more oral trials"
+            ],
+            "zh": [
+              "把公众常识引入定罪率极高的体系",
+              "审判更短、更重言词"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Heavy burden and secrecy duties deter citizens",
+              "Many selected citizens decline to serve"
+            ],
+            "zh": [
+              "负担重、保密义务终身，令人却步",
+              "大量被选中者请辞"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Saiban-in system",
+            "url": "https://en.wikipedia.org/wiki/Saiban-in"
+          }
+        },
+        {
+          "id": "kleros-jury",
+          "year": 2018,
+          "name": {
+            "en": "Crowdsourced crypto-jury (Kleros)",
+            "zh": "区块链众包陪审（Kleros）"
+          },
+          "where": {
+            "en": "Kleros, on the Ethereum blockchain, live since 2018.",
+            "zh": "Kleros，运行于以太坊，2018年上线。"
+          },
+          "how": {
+            "en": "Anyone may stake tokens to be drawn as a juror, with odds weighted by stake. Jurors vote; those voting with the majority are paid and those in the minority lose part of their stake, betting on a shared focal answer. Losing parties can appeal to larger panels.",
+            "zh": "任何人都可以质押代币进入陪审员池，被抽中的概率与质押量成正比。陪审员投票后，与多数一致者获得报酬，少数派损失部分质押，以此激励大家押中共同的焦点答案。败诉方可上诉至更大的陪审团。"
+          },
+          "pros": {
+            "en": [
+              "Global, fast and cheap for small online disputes",
+              "Selection and payouts are transparent code"
+            ],
+            "zh": [
+              "适合全球化、小额在线纠纷，快且便宜",
+              "抽选和报酬规则是公开代码"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Rewards guessing the majority, not truth",
+              "Wealth buys more jury seats"
+            ],
+            "zh": [
+              "奖励的是猜中多数而非真相",
+              "财富能买到更多陪审席位"
+            ]
+          },
+          "source": {
+            "title": "Kleros whitepaper (Lesaege, George, Ast)",
+            "url": "https://www.gwern.net/docs/www/kleros.io/d7e87742c80d3dbcb25e6b275f2105a7c41b05a0.pdf"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Jury Systems Around the World",
+          "author": "Valerie P. Hans",
+          "year": 2008,
+          "kind": "paper",
+          "url": "https://scholarship.law.cornell.edu/facpub/305/",
+          "note": {
+            "en": "Survey of who uses juries and mixed lay courts worldwide and why.",
+            "zh": "综述全球哪些国家采用陪审团或参审制及其原因。"
+          }
+        },
+        {
+          "title": "Kleros whitepaper",
+          "author": "Clément Lesaege, William George, Federico Ast",
+          "year": 2019,
+          "kind": "paper",
+          "url": "https://www.gwern.net/docs/www/kleros.io/d7e87742c80d3dbcb25e6b275f2105a7c41b05a0.pdf",
+          "note": {
+            "en": "Design of a jury protocol built from lotteries, staking and Schelling points.",
+            "zh": "用抽签、质押和谢林点设计陪审协议的说明书。"
+          }
+        },
+        {
+          "title": "Jury",
+          "author": "Wikipedia",
+          "year": 2024,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Jury",
+          "note": {
+            "en": "Overview of jury types and their history across countries.",
+            "zh": "各国陪审团类型及其历史的概览。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "burden-of-proof",
+      "sector": "law",
+      "name": {
+        "en": "Evidence & standards of proof",
+        "zh": "证据与证明标准"
+      },
+      "problem": {
+        "en": "What counts as proof, who has to supply it, and how sure a court must be before it acts.",
+        "zh": "什么算证据、由谁来举证、法院要确信到什么程度才能作出裁判。"
+      },
+      "summary": {
+        "en": "Early systems counted oaths and oath-helpers; medieval Islamic and Roman-canonical law fixed formal quotas of witnesses, and the European quota led to torture for confessions. Enlightenment reforms replaced counting with the judge's or jury's inner conviction and the 'beyond reasonable doubt' threshold. Since the 1890s science has supplied new kinds of proof, from fingerprints to DNA, along with new rules for screening expert evidence.",
+        "zh": "早期制度看重誓言和助誓人；中世纪伊斯兰法和罗马-教会法规定了证人的法定数量，欧洲的定额制度又引出了为取得口供的刑讯。启蒙时代的改革以法官或陪审团的内心确信和“排除合理怀疑”标准取代了机械计数。19世纪90年代以来，科学提供了从指纹到DNA的新证据，也带来了审查专家证据的新规则。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "compurgation",
+          "year": 500,
+          "year_label": "c. 500",
+          "until": 1833,
+          "name": {
+            "en": "Compurgation (wager of law)",
+            "zh": "助誓（宣誓断讼）"
+          },
+          "where": {
+            "en": "Early medieval Germanic and Anglo-Saxon law; wager of law survived in English civil cases until 1833.",
+            "zh": "中世纪早期日耳曼法和盎格鲁-撒克逊法；英格兰民事诉讼中的“宣誓断讼”直到1833年才废除。"
+          },
+          "how": {
+            "en": "The accused swears to innocence and must bring a set number of oath-helpers (often twelve) who swear he is trustworthy. A slip in the formal words means losing.",
+            "zh": "被告发誓自己无辜，并须带来规定人数（常为十二人）的助誓人，宣誓担保其品格可信。誓词稍有差错即告败诉。"
+          },
+          "pros": {
+            "en": [
+              "Uses reputation in small communities",
+              "Quick and needs no investigation"
+            ],
+            "zh": [
+              "利用小社区中的声誉信息",
+              "迅速，无需调查"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Favours the well-connected",
+              "Tests loyalty, not facts"
+            ],
+            "zh": [
+              "有利于人脉广的人",
+              "检验的是人情而非事实"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Compurgation",
+            "url": "https://en.wikipedia.org/wiki/Compurgation"
+          }
+        },
+        {
+          "id": "bayyina",
+          "year": 650,
+          "year_label": "7th c.",
+          "name": {
+            "en": "Islamic rule of proof (bayyina)",
+            "zh": "伊斯兰举证规则（bayyina）"
+          },
+          "where": {
+            "en": "Early Islamic law, based on hadith and Qur'an 2:282; classical form by the 9th century.",
+            "zh": "早期伊斯兰法，依据圣训和《古兰经》2:282；9世纪形成经典形态。"
+          },
+          "how": {
+            "en": "'Proof is on the claimant, the oath on the one who denies.' Proof normally means two upright male witnesses (or one man and two women in commercial matters); some crimes require four witnesses or confession.",
+            "zh": "“举证在原告，发誓在否认者。”证据通常指两名正直的男性证人（商业事务中可为一男二女）；部分罪行需四名证人或本人供认。"
+          },
+          "pros": {
+            "en": [
+              "Clear, predictable allocation of the burden",
+              "High bar shields people from severe punishments"
+            ],
+            "zh": [
+              "举证责任分配清楚、可预期",
+              "高门槛保护人们免受重刑"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Unequal weight for women and non-Muslims",
+              "Written and circumstantial evidence undervalued"
+            ],
+            "zh": [
+              "妇女和非穆斯林证言分量不等",
+              "书证和间接证据被低估"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Islamic criminal jurisprudence",
+            "url": "https://en.wikipedia.org/wiki/Islamic_criminal_jurisprudence"
+          }
+        },
+        {
+          "id": "statutory-proofs",
+          "year": 1250,
+          "year_label": "13th c.",
+          "until": 1780,
+          "name": {
+            "en": "Statutory proofs and judicial torture",
+            "zh": "法定证据制度与刑讯"
+          },
+          "where": {
+            "en": "Romano-canonical law in continental Europe, 13th to 18th centuries.",
+            "zh": "欧洲大陆的罗马-教会法，13至18世纪。"
+          },
+          "how": {
+            "en": "Full proof for a capital crime requires two eyewitnesses or a confession; circumstantial evidence counts only as 'half proof'. With half proof, the judge may order torture to obtain the missing confession, which must be repeated later without torture.",
+            "zh": "死罪的“完全证据”须有两名目击证人或被告供认；间接证据只算“半个证据”。有了半个证据，法官可下令刑讯以取得缺少的口供，口供须事后在无刑讯时复述确认。"
+          },
+          "pros": {
+            "en": [
+              "Limits judges' arbitrary discretion",
+              "Transparent rule of what is enough"
+            ],
+            "zh": [
+              "限制法官的任意裁量",
+              "何为“足够”规则透明"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Made torture a routine part of proof",
+              "Ignores strong circumstantial evidence"
+            ],
+            "zh": [
+              "使刑讯成为证明的常规环节",
+              "忽视有力的间接证据"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Judicial torture",
+            "url": "https://en.wikipedia.org/wiki/Judicial_torture"
+          }
+        },
+        {
+          "id": "intime-conviction",
+          "year": 1791,
+          "name": {
+            "en": "Free evaluation of evidence (intime conviction)",
+            "zh": "自由心证（内心确信）"
+          },
+          "where": {
+            "en": "Revolutionary France (1791), then the Code of Criminal Instruction (1808) and most civil-law countries.",
+            "zh": "大革命时期的法国（1791年），后入《刑事诉讼法典》（1808年）并为多数大陆法系国家采用。"
+          },
+          "how": {
+            "en": "Abolishes fixed weights for evidence: judges or jurors weigh all evidence freely and convict only if they are inwardly convinced; modern courts must also explain their reasoning.",
+            "zh": "废除对证据的法定权重：法官或陪审员自由衡量全部证据，只有在内心确信时才定罪；现代法院还须说明理由。"
+          },
+          "pros": {
+            "en": [
+              "Any kind of evidence can count",
+              "Removed the incentive to torture"
+            ],
+            "zh": [
+              "任何种类的证据都可以采纳",
+              "消除了刑讯的动机"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Hard to check how conviction was formed",
+              "Depends on judges' training and biases"
+            ],
+            "zh": [
+              "难以检验心证如何形成",
+              "取决于法官的素养和偏见"
+            ]
+          },
+          "source": {
+            "title": "Wikipédia (fr): Intime conviction",
+            "url": "https://fr.wikipedia.org/wiki/Intime_conviction"
+          }
+        },
+        {
+          "id": "reasonable-doubt",
+          "year": 1798,
+          "year_label": "1790s",
+          "name": {
+            "en": "Beyond reasonable doubt / balance of probabilities",
+            "zh": "排除合理怀疑 / 优势证据"
+          },
+          "where": {
+            "en": "English and Irish treason trials of the 1790s (the phrase appears in 1798); later standard throughout the common-law world.",
+            "zh": "18世纪90年代英格兰和爱尔兰的叛国罪审判（1798年已见此语）；后成为普通法世界的通用标准。"
+          },
+          "how": {
+            "en": "Criminal guilt must be proven beyond reasonable doubt; civil claims need only be more likely than not. The higher criminal bar reflects that wrongly convicting is worse than wrongly acquitting.",
+            "zh": "刑事定罪须证明到排除合理怀疑；民事请求只需“可能性大于不可能性”。刑事标准更高，因为错判有罪比错放更严重。"
+          },
+          "pros": {
+            "en": [
+              "Protects the innocent in criminal cases",
+              "Different stakes get different thresholds"
+            ],
+            "zh": [
+              "在刑事案件中保护无辜者",
+              "不同利害对应不同门槛"
+            ]
+          },
+          "cons": {
+            "en": [
+              "'Reasonable doubt' is hard to define for jurors",
+              "Historically meant to ease jurors' conscience about convicting"
+            ],
+            "zh": [
+              "“合理怀疑”难以向陪审员界定",
+              "历史上本意是减轻陪审员定罪时的良心负担"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Reasonable doubt",
+            "url": "https://en.wikipedia.org/wiki/Reasonable_doubt"
+          }
+        },
+        {
+          "id": "fingerprints",
+          "year": 1892,
+          "name": {
+            "en": "Forensic fingerprint identification",
+            "zh": "指纹鉴定"
+          },
+          "where": {
+            "en": "Argentina: Juan Vucetich's identification of Francisca Rojas (1892); Scotland Yard bureau 1901.",
+            "zh": "阿根廷：胡安·武切蒂奇在弗朗西斯卡·罗哈斯案中的指纹识别（1892年）；苏格兰场1901年设立指纹局。"
+          },
+          "how": {
+            "en": "Prints left at a crime scene are compared with a suspect's prints by trained examiners, who testify to a match.",
+            "zh": "由受训鉴定人将现场遗留指纹与嫌疑人指纹比对，并出庭证明是否同一。"
+          },
+          "pros": {
+            "en": [
+              "Physical trace independent of witnesses",
+              "Enabled large identification databases"
+            ],
+            "zh": [
+              "不依赖证人的物证",
+              "催生了大规模身份识别数据库"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Examiners' 'match' is partly subjective; errors happen",
+              "Overstated certainty for decades"
+            ],
+            "zh": [
+              "“比中”部分依赖主观判断，会出错",
+              "其确定性曾被长期夸大"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Fingerprint (forensic history)",
+            "url": "https://en.wikipedia.org/wiki/Fingerprint"
+          }
+        },
+        {
+          "id": "dna-profiling",
+          "year": 1986,
+          "name": {
+            "en": "DNA profiling",
+            "zh": "DNA鉴定"
+          },
+          "where": {
+            "en": "UK, developed by Alec Jeffreys (1984); first used in the Pitchfork murder investigation (1986 to 1988).",
+            "zh": "英国，亚历克·杰弗里斯研发（1984年）；首次用于皮奇福克谋杀案侦查（1986至1988年）。"
+          },
+          "how": {
+            "en": "Biological samples are typed at several genetic markers and compared; the expert reports the probability that a random person would match.",
+            "zh": "对生物样本的若干遗传标记进行分型比对，专家报告随机人群中他人匹配的概率。"
+          },
+          "pros": {
+            "en": [
+              "Strong, quantified evidence",
+              "Has exonerated hundreds of wrongly convicted people"
+            ],
+            "zh": [
+              "证明力强、可量化",
+              "已为数百名被错判者洗清冤屈"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Mixtures and tiny samples are hard to interpret",
+              "Databases raise privacy and bias concerns"
+            ],
+            "zh": [
+              "混合样本和微量样本难以解读",
+              "基因数据库引发隐私和歧视担忧"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: DNA profiling",
+            "url": "https://en.wikipedia.org/wiki/DNA_profiling"
+          }
+        },
+        {
+          "id": "daubert",
+          "year": 1993,
+          "name": {
+            "en": "Gatekeeping of expert evidence (Daubert)",
+            "zh": "专家证据把关（道伯特标准）"
+          },
+          "where": {
+            "en": "US Supreme Court, Daubert v. Merrell Dow (1993); similar reliability tests elsewhere.",
+            "zh": "美国最高法院道伯特诉梅里尔·道制药案（1993年）；其他国家也有类似的可靠性审查。"
+          },
+          "how": {
+            "en": "The judge must screen scientific testimony before the jury hears it, asking whether the method is testable, peer reviewed, has a known error rate and is generally accepted.",
+            "zh": "法官须在陪审团听取前审查科学证言：方法是否可检验、是否经过同行评审、是否有已知错误率、是否被普遍接受。"
+          },
+          "pros": {
+            "en": [
+              "Keeps junk science away from juries",
+              "Ties legal proof to scientific method"
+            ],
+            "zh": [
+              "把伪科学挡在陪审团之外",
+              "把法律证明与科学方法挂钩"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Judges are not trained scientists",
+              "Applied more strictly to civil plaintiffs than to prosecution forensics"
+            ],
+            "zh": [
+              "法官并非科学家",
+              "对民事原告更严，对控方法证反而较宽"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Daubert standard",
+            "url": "https://en.wikipedia.org/wiki/Daubert_standard"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "The Origins of Reasonable Doubt: Theological Roots of the Criminal Trial",
+          "author": "James Q. Whitman",
+          "year": 2008,
+          "kind": "book",
+          "url": "https://yalebooks.yale.edu/book/9780300116007/the-origins-of-reasonable-doubt/",
+          "note": {
+            "en": "Argues the standard began as moral comfort for Christian jurors, not as a rule about facts.",
+            "zh": "论证该标准起初是为基督徒陪审员提供道德安慰，而非事实认定规则。"
+          }
+        },
+        {
+          "title": "Torture and the Law of Proof",
+          "author": "John H. Langbein",
+          "year": 1977,
+          "kind": "book",
+          "url": "https://archive.org/details/torturelawofproo0000lang",
+          "note": {
+            "en": "How the two-witness rule produced judicial torture, and why it disappeared.",
+            "zh": "讲述两证人规则如何导致刑讯，又为何消失。"
+          }
+        },
+        {
+          "title": "Forensic Science in Criminal Courts: Ensuring Scientific Validity of Feature-Comparison Methods",
+          "author": "PCAST",
+          "year": 2016,
+          "kind": "report",
+          "url": "https://obamawhitehouse.archives.gov/sites/default/files/microsites/ostp/PCAST/pcast_forensic_science_report_final.pdf",
+          "note": {
+            "en": "Evaluates how reliable fingerprints, DNA mixtures and other forensic methods really are.",
+            "zh": "评估指纹、DNA混合样本等法证方法的真实可靠性。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "contracts",
+      "sector": "law",
+      "name": {
+        "en": "Making contracts",
+        "zh": "订立合同"
+      },
+      "problem": {
+        "en": "How strangers make promises that are binding, provable later and enforceable.",
+        "zh": "陌生人之间如何作出有约束力、日后可证明并可执行的承诺。"
+      },
+      "summary": {
+        "en": "Contracts moved from ritual words and witnesses toward writing, seals and registration, then toward mass-produced standard forms that one side writes and the other only accepts. Online, acceptance shrank to a click, and smart contracts try to replace enforcement by courts with execution by code.",
+        "zh": "合同从仪式化的言辞和见证人，走向书面、印章和登记，又走向由一方拟定、另一方只能接受的格式合同。到了网上，接受简化为一次点击，智能合约则试图以代码执行取代法院强制执行。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "sealed-tablets",
+          "year": -2000,
+          "year_label": "c. 2000 BCE",
+          "name": {
+            "en": "Sealed clay-tablet contracts",
+            "zh": "泥板封印契约"
+          },
+          "where": {
+            "en": "Mesopotamia; Old Babylonian sales, loans and leases (c. 2000 to 1600 BCE).",
+            "zh": "美索不达米亚；古巴比伦时期的买卖、借贷和租赁（约公元前2000至前1600年）。"
+          },
+          "how": {
+            "en": "Terms are written by a scribe on clay, witnesses are listed by name, and the obligated party rolls a seal on the tablet; loan tablets were often sealed in a clay envelope repeating the text, opened only in a dispute.",
+            "zh": "由书吏把条款写在泥板上，列明见证人姓名，承担义务的一方在泥板上滚印；借贷泥板常包在刻有同样文字的泥封套里，发生争议时才打开。"
+          },
+          "pros": {
+            "en": [
+              "Durable, tamper-evident record",
+              "Witnesses and seals make proof easy"
+            ],
+            "zh": [
+              "记录耐久、篡改可察",
+              "见证人和印章使举证容易"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Needs paid scribes; literacy limited",
+              "Only as strong as the courts behind it"
+            ],
+            "zh": [
+              "需雇用书吏，识字者有限",
+              "效力取决于背后的司法"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Cuneiform law",
+            "url": "https://en.wikipedia.org/wiki/Cuneiform_law"
+          }
+        },
+        {
+          "id": "stipulatio",
+          "year": -450,
+          "year_label": "c. 450 BCE",
+          "name": {
+            "en": "Roman stipulatio",
+            "zh": "罗马要式口约"
+          },
+          "where": {
+            "en": "Roman law, already in use at the time of the Twelve Tables (c. 450 BCE).",
+            "zh": "罗马法，《十二表法》时代（约公元前450年）已在使用。"
+          },
+          "how": {
+            "en": "The creditor asks a formal question ('Do you promise to give 100?') and the debtor answers with the same verb ('I promise'), face to face. The spoken match itself creates the obligation, whatever the reason behind it.",
+            "zh": "债权人当面以固定句式发问（“你允诺给付一百吗？”），债务人用同一动词回答（“我允诺”）。问答一致本身即产生债务，与背后原因无关。"
+          },
+          "pros": {
+            "en": [
+              "Simple, universal form for any promise",
+              "Hard to dispute that a promise was made"
+            ],
+            "zh": [
+              "形式简单，适用于任何承诺",
+              "很难否认承诺已经作出"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Requires both parties present",
+              "Formal slips could void the promise"
+            ],
+            "zh": [
+              "双方必须到场",
+              "措辞失误可能令承诺无效"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Stipulatio",
+            "url": "https://en.wikipedia.org/wiki/Stipulatio"
+          }
+        },
+        {
+          "id": "chinese-qiyue",
+          "year": 618,
+          "year_label": "7th c.",
+          "name": {
+            "en": "Chinese written contracts with middlemen (契约, 中人)",
+            "zh": "中国契约与中人"
+          },
+          "where": {
+            "en": "China from the Tang (Dunhuang and Turfan contracts) through the Qing.",
+            "zh": "中国自唐代（敦煌、吐鲁番文书）至清代。"
+          },
+          "how": {
+            "en": "Parties sign or mark a written deed before a middleman (中人) and witnesses, who share responsibility for performance; land deeds could be taken to the county to pay tax and receive an official red stamp (红契), while unstamped 'white deeds' (白契) stayed private.",
+            "zh": "双方在中人和见证人面前签押书面契约，中人对履行负一定责任；田宅契约可到县衙纳税并加盖官印成为“红契”，未纳税者为“白契”，仅具民间效力。"
+          },
+          "pros": {
+            "en": [
+              "Social guarantors enforce without courts",
+              "Choice between cheap private and safer official deeds"
+            ],
+            "zh": [
+              "靠中人等社会担保而非法院来执行",
+              "可在廉价的白契和更安全的红契之间选择"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Depends on dense local relationships",
+              "Unstamped deeds weak in disputes with the powerful"
+            ],
+            "zh": [
+              "依赖紧密的地方人际网络",
+              "白契在与强势者的纠纷中效力薄弱"
+            ]
+          },
+          "source": {
+            "title": "Valerie Hansen, Negotiating Daily Life in Traditional China (Yale, 1995)",
+            "url": "https://archive.org/details/negotiatingdaily0000hans"
+          }
+        },
+        {
+          "id": "statute-of-frauds",
+          "year": 1677,
+          "name": {
+            "en": "Writing requirement (Statute of Frauds)",
+            "zh": "书面形式要求（《防止欺诈法》）"
+          },
+          "where": {
+            "en": "England, Statute of Frauds (1677); copied across the common-law world.",
+            "zh": "英格兰《防止欺诈法》（1677年）；为普通法国家普遍沿用。"
+          },
+          "how": {
+            "en": "Certain contracts (land sales, guarantees, long-term deals) are unenforceable unless written and signed by the party to be charged.",
+            "zh": "某些合同（土地买卖、保证、长期协议）必须以书面形式并由被追责一方签字，否则不可强制执行。"
+          },
+          "pros": {
+            "en": [
+              "Cuts perjured claims of oral deals",
+              "Makes people pause before big commitments"
+            ],
+            "zh": [
+              "减少伪证捏造的口头约定",
+              "让人在重大承诺前慎重"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Lets people escape real but unwritten promises",
+              "Generated centuries of technical litigation"
+            ],
+            "zh": [
+              "让人得以逃避真实但未成文的承诺",
+              "引发数百年的技术性诉讼"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Statute of Frauds",
+            "url": "https://en.wikipedia.org/wiki/Statute_of_Frauds"
+          }
+        },
+        {
+          "id": "standard-form",
+          "year": 1850,
+          "year_label": "19th c.",
+          "name": {
+            "en": "Standard-form contracts",
+            "zh": "格式合同"
+          },
+          "where": {
+            "en": "19th-century insurers, railways and shipping lines; now nearly all consumer contracts.",
+            "zh": "19世纪的保险公司、铁路和航运公司；如今几乎涵盖所有消费合同。"
+          },
+          "how": {
+            "en": "One party drafts fixed terms once and offers them to everyone on a take-it-or-leave-it basis; courts later developed doctrines against unfair or surprising terms.",
+            "zh": "一方事先拟定固定条款，以“要么接受、要么走人”的方式提供给所有人；法院后来发展出规制不公平或意外条款的规则。"
+          },
+          "pros": {
+            "en": [
+              "Cheap, fast mass transactions",
+              "Uniform terms are predictable for the firm"
+            ],
+            "zh": [
+              "大规模交易便宜快捷",
+              "统一条款对企业可预期"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No real negotiation for the weaker party",
+              "Nobody reads the fine print"
+            ],
+            "zh": [
+              "弱势方无法真正协商",
+              "没人读细则"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Standard form contract",
+            "url": "https://en.wikipedia.org/wiki/Standard_form_contract"
+          }
+        },
+        {
+          "id": "clickwrap",
+          "year": 1996,
+          "name": {
+            "en": "Clickwrap and browsewrap",
+            "zh": "点击合同与浏览合同"
+          },
+          "where": {
+            "en": "US courts: ProCD v. Zeidenberg (1996) upheld shrinkwrap licences; clickwrap generally enforced, browsewrap often not (Specht v. Netscape, 2002).",
+            "zh": "美国法院：ProCD诉Zeidenberg案（1996年）认可拆封许可；点击合同一般有效，浏览合同常被否定（Specht诉Netscape案，2002年）。"
+          },
+          "how": {
+            "en": "Accepting terms by clicking 'I agree' (clickwrap) or merely by using a site with a terms link (browsewrap).",
+            "zh": "点击“我同意”接受条款（点击合同），或仅因使用带有条款链接的网站即视为接受（浏览合同）。"
+          },
+          "pros": {
+            "en": [
+              "Contracting at internet scale with zero friction",
+              "Clear record of assent"
+            ],
+            "zh": [
+              "零摩擦、互联网规模的缔约",
+              "同意有明确记录"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Consent is a fiction; terms change unilaterally",
+              "Often strips users of the right to sue"
+            ],
+            "zh": [
+              "同意流于形式，条款可单方修改",
+              "常剥夺用户的诉讼权利"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Clickwrap",
+            "url": "https://en.wikipedia.org/wiki/Clickwrap"
+          }
+        },
+        {
+          "id": "smart-contracts",
+          "year": 2015,
+          "name": {
+            "en": "Smart contracts",
+            "zh": "智能合约"
+          },
+          "where": {
+            "en": "Concept by Nick Szabo (1994); general-purpose deployment on Ethereum from 2015.",
+            "zh": "尼克·萨博提出概念（1994年）；2015年起在以太坊上大规模部署。"
+          },
+          "how": {
+            "en": "Terms are written as code on a blockchain that holds assets and executes automatically when conditions are met; nobody, including the parties, can stop it once deployed unless the code allows it.",
+            "zh": "条款以代码形式部署在区块链上，代码托管资产并在条件满足时自动执行；一经部署，除非代码允许，任何人（包括当事人）都无法阻止。"
+          },
+          "pros": {
+            "en": [
+              "Performance guaranteed without trusting the other side",
+              "Composable, global and always on"
+            ],
+            "zh": [
+              "无需信任对方即可保证履行",
+              "可组合、全球化、全天候运行"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Bugs are binding: the 2016 DAO hack drained millions",
+              "Cannot handle good faith, mistakes or real-world facts"
+            ],
+            "zh": [
+              "漏洞也有约束力：2016年The DAO被盗数百万美元",
+              "无法处理诚信、错误或链下事实"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Smart contract",
+            "url": "https://en.wikipedia.org/wiki/Smart_contract"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Formalizing and Securing Relationships on Public Networks",
+          "author": "Nick Szabo",
+          "year": 1997,
+          "kind": "essay",
+          "url": "https://firstmonday.org/ojs/index.php/fm/article/view/548",
+          "note": {
+            "en": "The founding essay on smart contracts, framing contracts as protocols.",
+            "zh": "智能合约的奠基文章，把合同理解为协议。"
+          }
+        },
+        {
+          "title": "Blockchain and the Law: The Rule of Code",
+          "author": "Primavera De Filippi, Aaron Wright",
+          "year": 2018,
+          "kind": "book",
+          "url": "https://www.hup.harvard.edu/books/9780674241596",
+          "note": {
+            "en": "How smart contracts and blockchains reshape contract law and regulation.",
+            "zh": "讨论智能合约和区块链如何改写合同法与监管。"
+          }
+        },
+        {
+          "title": "Negotiating Daily Life in Traditional China",
+          "author": "Valerie Hansen",
+          "year": 1995,
+          "kind": "book",
+          "url": "https://archive.org/details/negotiatingdaily0000hans",
+          "note": {
+            "en": "How ordinary Chinese used written contracts, and even contracts with the gods, from 600 to 1400.",
+            "zh": "讲述600至1400年间中国普通人如何使用契约，甚至与神灵订约。"
+          }
+        }
+      ],
+      "work_ids": [
+        "primavera-de-filippi--blockchain-and-the-law",
+        "superflex--2000-watt-society-contract",
+        "jonas-lund--smart-burn-contract"
+      ]
+    },
+    {
+      "id": "arbitration",
+      "sector": "law",
+      "name": {
+        "en": "Arbitration & dispute resolution",
+        "zh": "仲裁与纠纷解决"
+      },
+      "problem": {
+        "en": "How parties settle disputes outside, or before, the state's courts, and make the result stick.",
+        "zh": "当事人如何在国家法院之外或之前解决纠纷，并使结果得到遵守。"
+      },
+      "summary": {
+        "en": "Communities and traders have always preferred their own peacemakers: elders, religious mediators and merchant courts. From the 18th century states used arbitration between themselves, and the 1958 New York Convention made private awards enforceable worldwide. Online platforms then built dispute resolution into software, and blockchain projects built it into token incentives.",
+        "zh": "社区和商人一向偏好自己的调解人：长老、宗教调解者和商人法庭。18世纪起国家之间开始使用仲裁，1958年《纽约公约》使私人仲裁裁决可在全球执行。此后在线平台把纠纷解决写进软件，区块链项目又把它写进代币激励。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "sulh-tahkim",
+          "year": 630,
+          "year_label": "7th c.",
+          "name": {
+            "en": "Sulh and tahkim",
+            "zh": "和解（sulh）与仲裁（tahkim）"
+          },
+          "where": {
+            "en": "Arabia and the Islamic world from the 7th century, recommended in the Qur'an (4:35, 4:128); still common in Middle Eastern communities.",
+            "zh": "7世纪起的阿拉伯和伊斯兰世界，《古兰经》（4:35、4:128）予以推荐；至今在中东社区常见。"
+          },
+          "how": {
+            "en": "Parties choose a respected arbiter (hakam) or mediator; sulh aims at a negotiated settlement and public reconciliation ritual between families, often with compensation.",
+            "zh": "双方选择受尊敬的仲裁人（hakam）或调解人；和解以协商解决为目标，常伴随家族之间的公开和解仪式和赔偿。"
+          },
+          "pros": {
+            "en": [
+              "Restores relationships, not just rights",
+              "Community enforces through honour"
+            ],
+            "zh": [
+              "修复关系，而不仅是确认权利",
+              "社区以荣誉机制保障执行"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Pressure on weaker parties, especially women",
+              "Can shield serious crimes from prosecution"
+            ],
+            "zh": [
+              "弱势方（尤其妇女）承受压力",
+              "可能使重罪逃避追诉"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Sulh",
+            "url": "https://en.wikipedia.org/wiki/Sulh"
+          }
+        },
+        {
+          "id": "piepowder",
+          "year": 1150,
+          "year_label": "12th c.",
+          "name": {
+            "en": "Merchant fair courts (piepowder)",
+            "zh": "集市商人法庭（“灰脚法庭”）"
+          },
+          "where": {
+            "en": "Medieval European fairs and markets (Champagne fairs, English piepowder courts), 12th century onward.",
+            "zh": "中世纪欧洲的集市（香槟集市、英格兰“灰脚法庭”），12世纪起。"
+          },
+          "how": {
+            "en": "A court of merchants sits during the fair and decides traders' disputes the same day, applying mercantile custom (lex mercatoria).",
+            "zh": "集市期间由商人组成的法庭当场开庭，按商业惯例（商人法）当日裁决交易纠纷。"
+          },
+          "pros": {
+            "en": [
+              "Speed matches travelling traders",
+              "Judges understand trade practice"
+            ],
+            "zh": [
+              "速度适合流动商人",
+              "裁判者懂行"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Insider justice that favours established merchants",
+              "Limited reach outside the fair"
+            ],
+            "zh": [
+              "圈内正义，偏向老牌商人",
+              "集市之外效力有限"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Court of piepowders",
+            "url": "https://en.wikipedia.org/wiki/Court_of_piepowders"
+          }
+        },
+        {
+          "id": "interstate-arbitration",
+          "year": 1794,
+          "name": {
+            "en": "Interstate arbitration",
+            "zh": "国家间仲裁"
+          },
+          "where": {
+            "en": "Jay Treaty commissions (US and Britain, 1794); Alabama Claims (1872); Permanent Court of Arbitration (The Hague, 1899).",
+            "zh": "杰伊条约委员会（美英，1794年）；阿拉巴马号索赔案（1872年）；海牙常设仲裁法院（1899年）。"
+          },
+          "how": {
+            "en": "States agree by treaty to submit a dispute to a panel, usually each appointing arbitrators plus a neutral umpire, and to accept the award.",
+            "zh": "国家以条约约定将争端提交仲裁庭，通常各方指定仲裁员并共同选定中立的首席仲裁员，承诺接受裁决。"
+          },
+          "pros": {
+            "en": [
+              "Peaceful alternative to war over claims",
+              "States choose judges and rules"
+            ],
+            "zh": [
+              "以和平方式代替为索赔而开战",
+              "国家自选裁判者和规则"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No enforcement against an unwilling state",
+              "Only cases states agree to submit"
+            ],
+            "zh": [
+              "对不愿履行的国家无法强制",
+              "只审理国家同意提交的案件"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Permanent Court of Arbitration",
+            "url": "https://en.wikipedia.org/wiki/Permanent_Court_of_Arbitration"
+          }
+        },
+        {
+          "id": "peoples-mediation",
+          "year": 1954,
+          "name": {
+            "en": "People's mediation (人民调解)",
+            "zh": "人民调解"
+          },
+          "where": {
+            "en": "China: Provisional Rules on People's Mediation Committees (1954); 'Fengqiao experience' (枫桥经验, 1963); People's Mediation Law (2010).",
+            "zh": "中国：《人民调解委员会暂行组织通则》（1954年）；“枫桥经验”（1963年）；《人民调解法》（2010年）。"
+          },
+          "how": {
+            "en": "Neighbourhood and village committees of residents mediate family, neighbour and small civil disputes for free; agreements can be confirmed by a court to become enforceable.",
+            "zh": "城乡居民组成的调解委员会免费调解家庭、邻里和小额民事纠纷；调解协议可经法院司法确认后具有强制执行力。"
+          },
+          "pros": {
+            "en": [
+              "Free and local, keeps disputes out of court",
+              "Uses social knowledge and relationships"
+            ],
+            "zh": [
+              "免费、就近，把纠纷化解在诉讼之前",
+              "运用熟人社会的知识和关系"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Stability goals can override parties' rights",
+              "Pressure to settle rather than win"
+            ],
+            "zh": [
+              "维稳目标可能压过当事人权利",
+              "被施压和解而非讨回公道"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Fengqiao experience",
+            "url": "https://en.wikipedia.org/wiki/Fengqiao_experience"
+          }
+        },
+        {
+          "id": "new-york-convention",
+          "year": 1958,
+          "name": {
+            "en": "Enforceable commercial arbitration (New York Convention)",
+            "zh": "可执行的商事仲裁（《纽约公约》）"
+          },
+          "where": {
+            "en": "UN Convention on the Recognition and Enforcement of Foreign Arbitral Awards (1958), now over 170 states; ICSID (1965) for investor-state cases.",
+            "zh": "联合国《承认及执行外国仲裁裁决公约》（1958年），现有170多个缔约国；投资者与国家争端另有ICSID（1965年）。"
+          },
+          "how": {
+            "en": "Parties agree in their contract to arbitrate; a private tribunal they help appoint decides confidentially, and courts in member states must enforce the award with only narrow grounds to refuse.",
+            "zh": "当事人在合同中约定仲裁；由其参与选定的私人仲裁庭保密审理，缔约国法院须执行裁决，只能以极少理由拒绝。"
+          },
+          "pros": {
+            "en": [
+              "Neutral forum across borders",
+              "Awards enforceable almost everywhere"
+            ],
+            "zh": [
+              "跨国纠纷有中立场所",
+              "裁决几乎在全球可执行"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Expensive; secrecy hides public-interest issues",
+              "Forced arbitration clauses bar consumers from court"
+            ],
+            "zh": [
+              "费用高；保密掩盖公共利益问题",
+              "强制仲裁条款使消费者无法诉诸法院"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: New York Convention",
+            "url": "https://en.wikipedia.org/wiki/New_York_Convention"
+          }
+        },
+        {
+          "id": "online-dispute-resolution",
+          "year": 1999,
+          "name": {
+            "en": "Online dispute resolution (ODR)",
+            "zh": "在线纠纷解决（ODR）"
+          },
+          "where": {
+            "en": "eBay with SquareTrade (1999), later eBay's own system handling tens of millions of disputes a year; EU ODR platform (2016 to 2025).",
+            "zh": "eBay与SquareTrade合作（1999年），后来eBay自建系统每年处理数千万起纠纷；欧盟ODR平台（2016至2025年）。"
+          },
+          "how": {
+            "en": "Software walks parties through structured negotiation first; if that fails, a mediator or the platform decides, and the platform enforces by refunds or account action.",
+            "zh": "软件先引导双方进行结构化协商；协商不成，由调解员或平台裁决，并通过退款或账户处理来执行。"
+          },
+          "pros": {
+            "en": [
+              "Resolves tiny disputes courts never could",
+              "Fast, often automated"
+            ],
+            "zh": [
+              "解决法院无法承接的小额纠纷",
+              "快速，常可自动处理"
+            ]
+          },
+          "cons": {
+            "en": [
+              "The platform is judge and interested party",
+              "Opaque rules and little appeal"
+            ],
+            "zh": [
+              "平台既是裁判又是利害关系人",
+              "规则不透明，几乎无法上诉"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Online dispute resolution",
+            "url": "https://en.wikipedia.org/wiki/Online_dispute_resolution"
+          }
+        },
+        {
+          "id": "kleros",
+          "year": 2018,
+          "name": {
+            "en": "Decentralized arbitration (Kleros)",
+            "zh": "去中心化仲裁（Kleros）"
+          },
+          "where": {
+            "en": "Kleros on Ethereum (2018); used for escrow, content curation and token listing disputes.",
+            "zh": "运行在以太坊上的Kleros（2018年）；用于托管交易、内容审核和代币上架等纠纷。"
+          },
+          "how": {
+            "en": "A contract names Kleros as arbitrator; randomly drawn token-staking jurors review evidence and vote, and the smart contract executes the ruling automatically, with appeals to larger panels for higher fees.",
+            "zh": "合约指定Kleros为仲裁方；随机抽中的质押代币陪审员审阅证据并投票，智能合约自动执行裁决；可交更高费用上诉至更大陪审团。"
+          },
+          "pros": {
+            "en": [
+              "Rulings enforced by code, no court needed",
+              "Open to anyone, across borders"
+            ],
+            "zh": [
+              "由代码执行裁决，无需法院",
+              "任何人都可跨境使用"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Weak legal recognition outside the chain",
+              "Jurors may lack expertise or local context"
+            ],
+            "zh": [
+              "链下法律认可薄弱",
+              "陪审员可能缺乏专业知识或当地背景"
+            ]
+          },
+          "source": {
+            "title": "Kleros whitepaper",
+            "url": "https://www.gwern.net/docs/www/kleros.io/d7e87742c80d3dbcb25e6b275f2105a7c41b05a0.pdf"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Digital Justice: Technology and the Internet of Disputes",
+          "author": "Ethan Katsh, Orna Rabinovich-Einy",
+          "year": 2017,
+          "kind": "book",
+          "url": "https://archive.org/details/digitaljusticete0000kats",
+          "note": {
+            "en": "History and design of online dispute resolution, from eBay to courts.",
+            "zh": "梳理在线纠纷解决从eBay到法院的历史与设计。"
+          }
+        },
+        {
+          "title": "Order without Law: How Neighbors Settle Disputes",
+          "author": "Robert C. Ellickson",
+          "year": 1991,
+          "kind": "book",
+          "url": "https://www.hup.harvard.edu/books/9780674641693",
+          "note": {
+            "en": "Classic study of how communities resolve conflicts by norms instead of courts.",
+            "zh": "经典研究：社区如何依靠规范而非法院化解冲突。"
+          }
+        },
+        {
+          "title": "Decentralized justice: state of the art, recurring criticisms and next-generation research topics",
+          "author": "Federico Ast, William George, et al.",
+          "year": 2023,
+          "kind": "paper",
+          "url": "https://doi.org/10.3389/fbloc.2023.1204090",
+          "note": {
+            "en": "Reviews blockchain arbitration systems such as Kleros and the main criticisms of them.",
+            "zh": "综述Kleros等区块链仲裁系统及其主要批评。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "arrest-rights",
+      "sector": "law",
+      "name": {
+        "en": "Arrest & suspects' rights",
+        "zh": "逮捕与嫌疑人权利"
+      },
+      "problem": {
+        "en": "How the state may seize and question a person while protecting the innocent from arbitrary detention and forced confession.",
+        "zh": "国家如何抓捕和讯问一个人，同时保护无辜者免于任意羁押和逼供。"
+      },
+      "summary": {
+        "en": "Rights began as promises extracted from kings (no imprisonment without lawful judgment) and as court writs forcing jailers to justify detention. Constitutions then listed them, and from the 20th century courts and statutes turned them into concrete scripts for police: warnings to read, time limits, lawyers in the room and recorders and cameras running.",
+        "zh": "嫌疑人权利起初是从国王那里争得的承诺（非经合法审判不得监禁），以及迫使看守者说明羁押理由的令状。后来宪法把这些权利列明，20世纪起法院和立法又把它们变成警察必须执行的具体程序：宣读告知、时限、律师在场、录音录像。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "magna-carta-39",
+          "year": 1215,
+          "name": {
+            "en": "Lawful judgment of peers (Magna Carta, cl. 39)",
+            "zh": "依法审判（《大宪章》第39条）"
+          },
+          "where": {
+            "en": "England, Magna Carta (1215).",
+            "zh": "英格兰，《大宪章》（1215年）。"
+          },
+          "how": {
+            "en": "No free man may be seized, imprisoned or outlawed except by the lawful judgment of his peers or the law of the land.",
+            "zh": "非经同等地位者的合法审判或依据国法，任何自由人不得被逮捕、监禁或剥夺法律保护。"
+          },
+          "pros": {
+            "en": [
+              "Binds the ruler to legal process",
+              "Became a symbol reused in later charters"
+            ],
+            "zh": [
+              "使统治者受法律程序约束",
+              "成为后世宪章反复援引的象征"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Originally for barons and 'free men', not serfs",
+              "No mechanism to enforce it at first"
+            ],
+            "zh": [
+              "起初只惠及贵族和“自由人”，不包括农奴",
+              "最初缺乏执行机制"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Magna Carta",
+            "url": "https://en.wikipedia.org/wiki/Magna_Carta"
+          }
+        },
+        {
+          "id": "habeas-corpus",
+          "year": 1679,
+          "name": {
+            "en": "Habeas corpus",
+            "zh": "人身保护令"
+          },
+          "where": {
+            "en": "England, writ in use from the Middle Ages, strengthened by the Habeas Corpus Act (1679).",
+            "zh": "英格兰，中世纪即有此令状，1679年《人身保护法》予以强化。"
+          },
+          "how": {
+            "en": "Anyone detained (or someone on their behalf) can ask a judge to order the jailer to bring the prisoner to court and show lawful cause; otherwise the prisoner is freed. The 1679 Act set deadlines and penalties for jailers.",
+            "zh": "任何被羁押者（或其代理人）都可请求法官命令看守者把人带到法庭并说明合法理由，否则须释放。1679年法律规定了期限和对看守者的处罚。"
+          },
+          "pros": {
+            "en": [
+              "Fast, simple check on illegal detention",
+              "Can be invoked by anyone on the prisoner's behalf"
+            ],
+            "zh": [
+              "对非法羁押的快速简便审查",
+              "任何人可代被羁押者申请"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Suspended in wars and emergencies",
+              "Does not reach how a suspect is treated inside"
+            ],
+            "zh": [
+              "战争和紧急状态下常被中止",
+              "管不到羁押期间如何对待嫌疑人"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Habeas Corpus Act 1679",
+            "url": "https://en.wikipedia.org/wiki/Habeas_Corpus_Act_1679"
+          }
+        },
+        {
+          "id": "bill-of-rights",
+          "year": 1791,
+          "name": {
+            "en": "Constitutional criminal-procedure rights",
+            "zh": "宪法上的刑事程序权利"
+          },
+          "where": {
+            "en": "US Bill of Rights (1791): Fourth, Fifth and Sixth Amendments; later echoed in Article 5 and 6 of the European Convention on Human Rights (1950).",
+            "zh": "美国《权利法案》（1791年）第四、五、六修正案；后为《欧洲人权公约》（1950年）第5、6条所呼应。"
+          },
+          "how": {
+            "en": "Searches and arrests need probable cause and usually a warrant; no one can be compelled to testify against himself; the accused has rights to counsel, a speedy public trial and to confront witnesses.",
+            "zh": "搜查和逮捕须有合理根据，通常需令状；任何人不得被迫自证其罪；被告有权获得律师帮助、迅速公开审判并与证人对质。"
+          },
+          "pros": {
+            "en": [
+              "Entrenched rights legislatures cannot easily remove",
+              "Courts can exclude illegally obtained evidence"
+            ],
+            "zh": [
+              "立法机关难以轻易剥夺的宪法权利",
+              "法院可排除非法取得的证据"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Rights on paper depend on courts to enforce",
+              "Public defence often underfunded"
+            ],
+            "zh": [
+              "纸面权利有赖法院落实",
+              "公设辩护常经费不足"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: United States Bill of Rights",
+            "url": "https://en.wikipedia.org/wiki/United_States_Bill_of_Rights"
+          }
+        },
+        {
+          "id": "judges-rules",
+          "year": 1912,
+          "until": 1986,
+          "name": {
+            "en": "Judges' Rules",
+            "zh": "法官规则"
+          },
+          "where": {
+            "en": "England and Wales, issued by the judges of the King's Bench (1912, revised 1918 and 1964).",
+            "zh": "英格兰和威尔士，由王座法庭法官发布（1912年，1918年和1964年修订）。"
+          },
+          "how": {
+            "en": "Guidelines for police: once they decide to charge someone, they must caution him that he need not say anything and that what he says may be used in evidence; statements taken in breach may be excluded.",
+            "zh": "对警察的指引：一旦决定起诉某人，必须警告他可以不说话、所说的话可能被用作证据；违反规则取得的陈述可被排除。"
+          },
+          "pros": {
+            "en": [
+              "First standard police caution",
+              "Gave courts a yardstick for confessions"
+            ],
+            "zh": [
+              "首个标准化的警方告知",
+              "为法院审查口供提供了尺度"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Not law, only guidance; often ignored",
+              "Wrongful convictions continued (e.g. Confait case, 1972)"
+            ],
+            "zh": [
+              "不是法律，只是指引，常被无视",
+              "冤案仍然发生（如1972年康费特案）"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Judges' Rules",
+            "url": "https://en.wikipedia.org/wiki/Judges%27_Rules"
+          }
+        },
+        {
+          "id": "miranda",
+          "year": 1966,
+          "name": {
+            "en": "Miranda warnings",
+            "zh": "米兰达警告"
+          },
+          "where": {
+            "en": "US Supreme Court, Miranda v. Arizona (1966).",
+            "zh": "美国最高法院米兰达诉亚利桑那州案（1966年）。"
+          },
+          "how": {
+            "en": "Before custodial interrogation, police must tell suspects they have the right to remain silent, that anything said can be used against them, and that they can have a lawyer, free if needed. If they ask for silence or a lawyer, questioning must stop.",
+            "zh": "羁押讯问前，警察必须告知嫌疑人有权保持沉默、所说的话可能被用作不利证据、有权请律师且无力负担时可获指派。嫌疑人要求沉默或律师时，讯问必须停止。"
+          },
+          "pros": {
+            "en": [
+              "A clear script easy to check in court",
+              "Widely known; part of popular culture"
+            ],
+            "zh": [
+              "程序清晰，便于在法庭检验",
+              "广为人知，已成大众文化"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Most suspects waive their rights anyway",
+              "Exceptions have narrowed its effect"
+            ],
+            "zh": [
+              "大多数嫌疑人仍会放弃权利",
+              "例外规则削弱了其效果"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Miranda warning",
+            "url": "https://en.wikipedia.org/wiki/Miranda_warning"
+          }
+        },
+        {
+          "id": "pace",
+          "year": 1984,
+          "name": {
+            "en": "Custody rules and recorded interviews (PACE)",
+            "zh": "羁押规则与讯问录音（PACE）"
+          },
+          "where": {
+            "en": "England and Wales, Police and Criminal Evidence Act 1984 and its Codes of Practice.",
+            "zh": "英格兰和威尔士，1984年《警察与刑事证据法》及其执行守则。"
+          },
+          "how": {
+            "en": "An independent custody officer logs everything that happens to a detainee; detention without charge is time-limited (normally 24 hours); suspects get free legal advice; interviews are tape-recorded.",
+            "zh": "由独立的羁押官记录被羁押者的一切情况；未起诉羁押有时限（一般24小时）；嫌疑人可获免费法律咨询；讯问全程录音。"
+          },
+          "pros": {
+            "en": [
+              "Recording ended disputes about what was said",
+              "Free lawyers at the police station"
+            ],
+            "zh": [
+              "录音终结了对讯问内容的争执",
+              "警局内可获免费律师"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Bureaucratic; extensions possible for serious cases",
+              "Legal aid cuts weaken the promise"
+            ],
+            "zh": [
+              "程序繁琐；重案可延长羁押",
+              "法律援助削减削弱了承诺"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Police and Criminal Evidence Act 1984",
+            "url": "https://en.wikipedia.org/wiki/Police_and_Criminal_Evidence_Act_1984"
+          }
+        },
+        {
+          "id": "china-cpl-2012",
+          "year": 2012,
+          "name": {
+            "en": "Ban on forced self-incrimination and exclusionary rule (China)",
+            "zh": "不得强迫自证其罪与非法证据排除（中国）"
+          },
+          "where": {
+            "en": "China, revision of the Criminal Procedure Law (2012), building on 2010 rules on excluding illegal evidence.",
+            "zh": "中国，2012年修订的《刑事诉讼法》，以2010年非法证据排除规定为基础。"
+          },
+          "how": {
+            "en": "Writes 'no one may be forced to prove their own guilt' into law, requires confessions obtained by torture to be excluded, gives lawyers earlier access, and requires audio-video recording of interrogations in serious cases.",
+            "zh": "将“不得强迫任何人证实自己有罪”写入法律，规定刑讯逼供取得的供述应当排除，律师介入提前，重大案件讯问须全程录音录像。"
+          },
+          "pros": {
+            "en": [
+              "Targets the confession-driven wrongful convictions of the past",
+              "Recording creates evidence of how interrogations were run"
+            ],
+            "zh": [
+              "针对以往口供中心导致的冤案",
+              "录音录像为讯问过程留下证据"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No general right to silence; suspects must answer truthfully",
+              "Exclusion rarely granted in practice"
+            ],
+            "zh": [
+              "没有一般性的沉默权，嫌疑人仍须“如实回答”",
+              "实践中非法证据很少被排除"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Criminal procedure law of the People's Republic of China",
+            "url": "https://en.wikipedia.org/wiki/Criminal_Procedure_Law_of_the_People%27s_Republic_of_China"
+          }
+        },
+        {
+          "id": "body-cameras",
+          "year": 2012,
+          "name": {
+            "en": "Police body-worn cameras",
+            "zh": "警用执法记录仪"
+          },
+          "where": {
+            "en": "Rialto, California randomized trial (2012); widespread in the UK, US and China (执法记录仪) since the mid-2010s.",
+            "zh": "加州里亚尔托随机试验（2012年）；2010年代中期起在英、美、中国（执法记录仪）广泛使用。"
+          },
+          "how": {
+            "en": "Officers wear cameras that record encounters, under rules about when to switch on, how long to keep footage and who may see it.",
+            "zh": "警察佩戴摄像设备记录执法过程，并规定何时开机、录像保存多久、谁可以查看。"
+          },
+          "pros": {
+            "en": [
+              "Objective record of disputed encounters",
+              "May reduce complaints and use of force"
+            ],
+            "zh": [
+              "对有争议的执法留下客观记录",
+              "可能减少投诉和使用武力"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Officers control when cameras run",
+              "Mass recording of bystanders and evidence of mixed effect"
+            ],
+            "zh": [
+              "何时录像由警察掌控",
+              "大量拍摄旁观者，且实际效果研究结论不一"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Body worn video",
+            "url": "https://en.wikipedia.org/wiki/Body_worn_video"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Police Interrogation and American Justice",
+          "author": "Richard A. Leo",
+          "year": 2008,
+          "kind": "book",
+          "url": "https://www.hup.harvard.edu/books/9780674035317",
+          "note": {
+            "en": "History of interrogation from the third degree to Miranda and recorded interviews.",
+            "zh": "从刑讯逼供到米兰达规则与讯问录音的审讯史。"
+          }
+        },
+        {
+          "title": "Habeas Corpus: From England to Empire",
+          "author": "Paul D. Halliday",
+          "year": 2010,
+          "kind": "book",
+          "url": "https://www.hup.harvard.edu/books/9780674064188",
+          "note": {
+            "en": "Archive-based history of how the writ actually worked across the British Empire.",
+            "zh": "基于档案，还原人身保护令在大英帝国的实际运作。"
+          }
+        },
+        {
+          "title": "Right to silence",
+          "author": "Wikipedia",
+          "year": 2024,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Right_to_silence",
+          "note": {
+            "en": "Compares the right to silence across many countries in one place.",
+            "zh": "集中比较各国的沉默权制度。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sentencing",
+      "sector": "law",
+      "name": {
+        "en": "Punishment & sentencing",
+        "zh": "刑罚与量刑"
+      },
+      "problem": {
+        "en": "How a society decides what a wrongdoer should suffer or pay, and how to keep like cases alike.",
+        "zh": "社会如何决定违法者应受何种惩罚或赔偿，并做到同案同判。"
+      },
+      "summary": {
+        "en": "Early codes fixed penalties by tariff: an eye for an eye, a price for each injury, a graded scale of beatings, exile and death. From the late 18th century prison replaced bodily punishment and judges gained wide discretion aimed at reform, until disparity led to numeric guidelines and, later, algorithmic risk scores. Restorative justice, drawing on Indigenous practice, puts victim and offender back at the centre.",
+        "zh": "早期法典按价目表规定刑罚：以眼还眼、按伤赔偿、笞杖徒流死的等级刑。18世纪末起监禁取代肉刑，法官为改造罪犯获得广泛裁量权；直到量刑差异过大，又催生了数字化的量刑指南，以及后来的算法风险评分。吸收原住民传统的修复性司法则把被害人和加害人重新放回中心。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "lex-talionis",
+          "year": -1754,
+          "year_label": "c. 1754 BCE",
+          "name": {
+            "en": "Lex talionis",
+            "zh": "同态复仇（以眼还眼）"
+          },
+          "where": {
+            "en": "Code of Hammurabi, Babylon (c. 1754 BCE); also in Exodus and the Twelve Tables.",
+            "zh": "巴比伦《汉谟拉比法典》（约公元前1754年）；亦见于《出埃及记》和《十二表法》。"
+          },
+          "how": {
+            "en": "The punishment mirrors the harm: an eye for an eye, a tooth for a tooth, with different tariffs by social class.",
+            "zh": "刑罚与伤害对等：以眼还眼、以牙还牙，并按社会等级适用不同标准。"
+          },
+          "pros": {
+            "en": [
+              "Caps revenge at the size of the harm",
+              "Easy to understand and predict"
+            ],
+            "zh": [
+              "把复仇限制在伤害程度之内",
+              "易于理解和预测"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Brutal and inflexible",
+              "Unequal by class"
+            ],
+            "zh": [
+              "残酷且僵硬",
+              "因阶层不同而不平等"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Eye for an eye",
+            "url": "https://en.wikipedia.org/wiki/Eye_for_an_eye"
+          }
+        },
+        {
+          "id": "wergild-diya",
+          "year": 600,
+          "year_label": "c. 600",
+          "name": {
+            "en": "Compensation tariffs (wergild, diya)",
+            "zh": "赔命价（偿命金、血金）"
+          },
+          "where": {
+            "en": "Anglo-Saxon and Germanic codes (Laws of Æthelberht, c. 600); Islamic diya (blood money) from the 7th century; similar customs in many societies.",
+            "zh": "盎格鲁-撒克逊和日耳曼法典（《埃塞尔伯特法典》，约600年）；伊斯兰的“迪亚”（血金）始于7世纪；许多社会有类似习俗。"
+          },
+          "how": {
+            "en": "Each injury and each person's life has a price set by law; the offender's kin pay the victim's kin, ending the feud.",
+            "zh": "法律为每种伤害和每个人的生命定价；加害方家族向受害方家族支付赔偿，以此终结仇杀。"
+          },
+          "pros": {
+            "en": [
+              "Victims' families are compensated",
+              "Stops cycles of blood feud"
+            ],
+            "zh": [
+              "受害者家属获得补偿",
+              "终止冤冤相报"
+            ]
+          },
+          "cons": {
+            "en": [
+              "The rich can buy impunity",
+              "Lives priced unequally by rank, sex or religion"
+            ],
+            "zh": [
+              "富人可以花钱免罪",
+              "生命按身份、性别或宗教不等定价"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Weregild",
+            "url": "https://en.wikipedia.org/wiki/Weregild"
+          }
+        },
+        {
+          "id": "five-punishments",
+          "year": 653,
+          "until": 1905,
+          "name": {
+            "en": "Five Punishments tariff (五刑)",
+            "zh": "五刑（笞杖徒流死）"
+          },
+          "where": {
+            "en": "China, fixed in the Sui codes and the Tang Code (653), used until the late Qing reforms (1905 to 1910).",
+            "zh": "中国，定型于隋律和《唐律疏议》（653年），沿用至清末修律（1905至1910年）。"
+          },
+          "how": {
+            "en": "Every statute names an exact penalty on a graded scale: beating with the light stick, the heavy stick, penal servitude, exile, death; aggravating and mitigating rules move a case up or down set steps, and wrongly sentencing was itself punished.",
+            "zh": "每条律文都规定了等级刑罚中的确切刑度：笞、杖、徒、流、死；加重与减轻规则使案件按固定等级升降，官员错判本身也要受罚。"
+          },
+          "pros": {
+            "en": [
+              "Highly predictable, uniform sentences",
+              "Limits officials' discretion"
+            ],
+            "zh": [
+              "量刑高度可预期、统一",
+              "限制官员的自由裁量"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Bodily punishment",
+              "Rigid: harsh where facts did not fit"
+            ],
+            "zh": [
+              "以肉刑为主",
+              "僵硬：事实与条文不符时失之严苛"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Five Punishments",
+            "url": "https://en.wikipedia.org/wiki/Five_Punishments"
+          }
+        },
+        {
+          "id": "penitentiary",
+          "year": 1829,
+          "name": {
+            "en": "The penitentiary",
+            "zh": "现代监狱（感化院）"
+          },
+          "where": {
+            "en": "Eastern State Penitentiary, Philadelphia (1829, separate system) and Auburn, New York (1820s, silent system); spread worldwide.",
+            "zh": "费城东州监狱（1829年，独居制）和纽约奥本监狱（1820年代，沉默制）；后推广至全世界。"
+          },
+          "how": {
+            "en": "Punishment becomes time in a cell: the sentence is measured in years, and prisoners are isolated or kept silent so they may reflect and reform.",
+            "zh": "惩罚变成在囚室中度过的时间：刑期按年计算，犯人被隔离或禁止交谈，以便反省改过。"
+          },
+          "pros": {
+            "en": [
+              "Replaced public torture and executions",
+              "Sentence length scales smoothly with seriousness"
+            ],
+            "zh": [
+              "取代了公开肉刑和处决",
+              "刑期可随罪行轻重平滑调整"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Isolation caused mental breakdown",
+              "Prison often reinforces crime and is costly"
+            ],
+            "zh": [
+              "隔离导致精神崩溃",
+              "监狱常强化犯罪且代价高昂"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Eastern State Penitentiary",
+            "url": "https://en.wikipedia.org/wiki/Eastern_State_Penitentiary"
+          }
+        },
+        {
+          "id": "indeterminate-parole",
+          "year": 1876,
+          "name": {
+            "en": "Indeterminate sentences and parole",
+            "zh": "不定期刑与假释"
+          },
+          "where": {
+            "en": "Elmira Reformatory, New York (1876); standard in the US until the 1970s.",
+            "zh": "纽约埃尔迈拉感化院（1876年）；20世纪70年代前为美国通行做法。"
+          },
+          "how": {
+            "en": "The judge sets a range; a parole board releases the prisoner when he is judged reformed, and supervises him in the community.",
+            "zh": "法官只确定刑期区间；由假释委员会判断犯人已改造好后释放，并在社区中监督。"
+          },
+          "pros": {
+            "en": [
+              "Rewards rehabilitation",
+              "Supervised return to society"
+            ],
+            "zh": [
+              "奖励改造",
+              "有监督地回归社会"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Huge disparity between similar offenders",
+              "Release depends on opaque board judgments"
+            ],
+            "zh": [
+              "相似罪犯之间差距巨大",
+              "释放取决于不透明的委员会判断"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Elmira Correctional Facility",
+            "url": "https://en.wikipedia.org/wiki/Elmira_Correctional_Facility"
+          }
+        },
+        {
+          "id": "restorative-justice",
+          "year": 1974,
+          "name": {
+            "en": "Restorative justice",
+            "zh": "修复性司法"
+          },
+          "where": {
+            "en": "Victim-offender reconciliation in Kitchener, Ontario (1974); New Zealand family group conferences (1989) drawing on Māori practice.",
+            "zh": "加拿大安大略省基奇纳的被害人与加害人和解项目（1974年）；新西兰借鉴毛利传统的家庭小组会议（1989年）。"
+          },
+          "how": {
+            "en": "Offender, victim, families and community meet with a facilitator, discuss the harm, and agree on how the offender will repair it.",
+            "zh": "在主持人引导下，加害人、被害人、双方家庭和社区共同会面，讨论所受伤害，并商定加害人如何弥补。"
+          },
+          "pros": {
+            "en": [
+              "Victims are heard and often more satisfied",
+              "Can reduce reoffending and prison use"
+            ],
+            "zh": [
+              "被害人得到倾听，满意度往往更高",
+              "可降低再犯率和监禁"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Needs a willing victim and admitting offender",
+              "Risk of pressure or uneven outcomes"
+            ],
+            "zh": [
+              "需要被害人愿意、加害人认错",
+              "存在施压或结果不均的风险"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Restorative justice",
+            "url": "https://en.wikipedia.org/wiki/Restorative_justice"
+          }
+        },
+        {
+          "id": "sentencing-guidelines",
+          "year": 1980,
+          "name": {
+            "en": "Sentencing guidelines grids",
+            "zh": "量刑指南（量刑表格）"
+          },
+          "where": {
+            "en": "Minnesota (1980), US federal Sentencing Guidelines (1987); England's Sentencing Council (2010); China's Supreme People's Court sentencing guidance (2010).",
+            "zh": "明尼苏达州（1980年）、美国联邦量刑指南（1987年）；英格兰量刑委员会（2010年）；中国最高人民法院量刑指导意见（2010年）。"
+          },
+          "how": {
+            "en": "A commission scores offence seriousness and criminal history; the sentence is read from a grid cell, with departures requiring stated reasons.",
+            "zh": "由专门委员会对罪行严重程度和前科打分；刑期从表格中对应格子读出，偏离须说明理由。"
+          },
+          "pros": {
+            "en": [
+              "Reduces disparity between judges",
+              "Makes prison population plannable"
+            ],
+            "zh": [
+              "减少法官之间的量刑差异",
+              "使监狱人口可规划"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Mechanical; ignores individual circumstances",
+              "Shifted power to prosecutors who choose charges"
+            ],
+            "zh": [
+              "机械，忽视个案情节",
+              "权力转移到选择罪名的检察官手中"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: United States Federal Sentencing Guidelines",
+            "url": "https://en.wikipedia.org/wiki/United_States_Federal_Sentencing_Guidelines"
+          }
+        },
+        {
+          "id": "risk-algorithms",
+          "year": 2016,
+          "name": {
+            "en": "Algorithmic risk assessment",
+            "zh": "算法风险评估"
+          },
+          "where": {
+            "en": "Tools like COMPAS in US courts; upheld with warnings in State v. Loomis (Wisconsin, 2016), the same year ProPublica reported racial bias.",
+            "zh": "美国法院使用COMPAS等工具；威斯康星州诉卢米斯案（2016年）在附加警示后认可其使用，同年ProPublica报道其存在种族偏差。"
+          },
+          "how": {
+            "en": "A statistical model turns answers and records into a recidivism risk score, which judges consult for bail, sentence or parole.",
+            "zh": "统计模型把问卷回答和记录转换为再犯风险分数，供法官在保释、量刑或假释时参考。"
+          },
+          "pros": {
+            "en": [
+              "Consistent, data-based input",
+              "Can divert low-risk people from jail"
+            ],
+            "zh": [
+              "输入一致、基于数据",
+              "可让低风险者免于羁押"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Proprietary and hard to challenge",
+              "Encodes historical bias in the data"
+            ],
+            "zh": [
+              "专有算法难以质证",
+              "把历史数据中的偏见编码进去"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: COMPAS (software)",
+            "url": "https://en.wikipedia.org/wiki/COMPAS_(software)"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Discipline and Punish: The Birth of the Prison",
+          "author": "Michel Foucault",
+          "year": 1975,
+          "kind": "book",
+          "url": "https://en.wikipedia.org/wiki/Discipline_and_Punish",
+          "note": {
+            "en": "How punishment shifted from the body to time and surveillance in the prison.",
+            "zh": "论述惩罚如何从针对身体转向监狱中的时间与监视。"
+          }
+        },
+        {
+          "title": "Changing Lenses: A New Focus for Crime and Justice",
+          "author": "Howard Zehr",
+          "year": 1990,
+          "kind": "book",
+          "url": "https://archive.org/details/changinglensesne00zehr",
+          "note": {
+            "en": "Founding text of restorative justice, contrasting it with retribution.",
+            "zh": "修复性司法的奠基之作，与报应式司法对照。"
+          }
+        },
+        {
+          "title": "Machine Bias",
+          "author": "Julia Angwin, Jeff Larson, Surya Mattu, Lauren Kirchner",
+          "year": 2016,
+          "kind": "article",
+          "url": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing",
+          "note": {
+            "en": "Investigation of racial bias in a widely used sentencing risk score.",
+            "zh": "调查一款广泛使用的量刑风险评分中的种族偏差。"
+          }
+        },
+        {
+          "title": "Criminal Sentences: Law Without Order",
+          "author": "Marvin E. Frankel",
+          "year": 1973,
+          "kind": "book",
+          "url": "https://archive.org/details/criminalsentence0000fran",
+          "note": {
+            "en": "The judge's critique of sentencing disparity that launched the guidelines movement.",
+            "zh": "一位法官对量刑差异的批判，直接催生了量刑指南运动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "signatures",
+      "sector": "law",
+      "name": {
+        "en": "Signatures, seals & notarization",
+        "zh": "签名、印章与公证"
+      },
+      "problem": {
+        "en": "How to prove who agreed to a document, and that it has not been changed since.",
+        "zh": "如何证明是谁同意了一份文件，以及文件此后未被篡改。"
+      },
+      "summary": {
+        "en": "For millennia people proved assent with objects: seals rolled or stamped into clay, wax or paper, backed by registries and trusted scribes. The handwritten signature became the default in the West only in early modern times. Since the 1970s cryptography has made signatures mathematical, and laws from 2000 onward let a click, a typed name or a video call stand in for ink and the notary's desk.",
+        "zh": "数千年来，人们用实物证明同意：在泥板、蜡或纸上滚压或盖下的印章，再辅以登记簿和可信的书写人。手写签名在西方成为默认方式只是近代的事。20世纪70年代以来，密码学让签名变成了数学，2000年后的法律又让一次点击、一个键入的名字或一次视频通话取代墨水和公证员的桌子。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "cylinder-seals",
+          "year": -3500,
+          "year_label": "c. 3500 BCE",
+          "name": {
+            "en": "Cylinder seals",
+            "zh": "滚筒印章"
+          },
+          "where": {
+            "en": "Mesopotamia, from about 3500 BCE.",
+            "zh": "美索不达米亚，约公元前3500年起。"
+          },
+          "how": {
+            "en": "A carved stone cylinder unique to its owner is rolled across wet clay on tablets, envelopes or jar stoppers, leaving an image that marks consent or ownership and shows tampering.",
+            "zh": "主人独有的雕刻石质滚筒在泥板、泥封套或罐塞的湿泥上滚压，留下图案，以示同意或归属，并能显示是否被拆动。"
+          },
+          "pros": {
+            "en": [
+              "Works for people who cannot write",
+              "Tamper-evident seal on goods and documents"
+            ],
+            "zh": [
+              "不识字的人也能使用",
+              "封存货物和文件，篡改可察"
+            ]
+          },
+          "cons": {
+            "en": [
+              "A lost or stolen seal can be misused",
+              "Verification relies on recognising the image"
+            ],
+            "zh": [
+              "印章丢失或被盗即可被冒用",
+              "验证依赖于辨认图案"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Cylinder seal",
+            "url": "https://en.wikipedia.org/wiki/Cylinder_seal"
+          }
+        },
+        {
+          "id": "chinese-seal",
+          "year": -475,
+          "year_label": "5th c. BCE",
+          "name": {
+            "en": "Seals and chops (印章)",
+            "zh": "印章"
+          },
+          "where": {
+            "en": "China from the Warring States period; spread to Korea and Japan; still used on contracts and company documents.",
+            "zh": "中国自战国时期起；传入朝鲜和日本；至今仍用于合同和公司文件。"
+          },
+          "how": {
+            "en": "An official or personal seal stamped in red ink authenticates a document; official seals mark the authority of an office rather than a person, and company seals (公章) bind the firm whoever holds them.",
+            "zh": "用朱色印泥盖下的官印或私印确认文件真实；官印代表官署职权而非个人，公司公章则不论谁持有都能约束公司。"
+          },
+          "pros": {
+            "en": [
+              "Hard to forge a carved seal well",
+              "Authority attaches to the office or firm, not one person"
+            ],
+            "zh": [
+              "精刻印章难以仿制",
+              "权力附着于官署或公司，而非个人"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Whoever holds the seal holds the power, inviting seal theft",
+              "Slow and paper-bound"
+            ],
+            "zh": [
+              "谁掌印谁掌权，易引发“抢公章”",
+              "缓慢且依赖纸质"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Seal (East Asia)",
+            "url": "https://en.wikipedia.org/wiki/Seal_(East_Asia)"
+          }
+        },
+        {
+          "id": "latin-notary",
+          "year": 1150,
+          "year_label": "12th c.",
+          "name": {
+            "en": "Latin notary",
+            "zh": "拉丁公证人"
+          },
+          "where": {
+            "en": "Roman tabelliones; the professional notary trained at Bologna from the 12th century; now in civil-law countries and China (公证).",
+            "zh": "源于罗马的书记人；12世纪起在博洛尼亚培养职业公证人；今见于大陆法系国家和中国（公证）。"
+          },
+          "how": {
+            "en": "A trained, licensed public official drafts or verifies a deed, identifies the parties, records it in a protocol register, and the notarial deed counts as proof in court without further evidence.",
+            "zh": "受过训练、获得执照的公职人员起草或核实文书，确认当事人身份，登记入公证簿；公证文书在法庭上无需另行举证即具证明力。"
+          },
+          "pros": {
+            "en": [
+              "Strong proof and fewer disputes",
+              "Professional checks identity and legality"
+            ],
+            "zh": [
+              "证明力强，减少纠纷",
+              "由专业人员核实身份与合法性"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Costly fees and a closed profession",
+              "Requires physical attendance"
+            ],
+            "zh": [
+              "收费高，行业准入封闭",
+              "须亲自到场"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Civil-law notary",
+            "url": "https://en.wikipedia.org/wiki/Civil-law_notary"
+          }
+        },
+        {
+          "id": "wet-signature",
+          "year": 1677,
+          "name": {
+            "en": "Handwritten signature with witnesses",
+            "zh": "亲笔签名与见证"
+          },
+          "where": {
+            "en": "England's Statute of Frauds (1677) required documents 'signed by the party'; wills needed witnessed signatures.",
+            "zh": "英格兰1677年《防止欺诈法》要求文件“由当事人签署”；遗嘱须有见证人签名。"
+          },
+          "how": {
+            "en": "The person writes their own name on the document, often in front of witnesses who also sign; disputes are settled by handwriting comparison.",
+            "zh": "当事人亲笔在文件上写下名字，常有见证人在场并一同签名；发生争议时以笔迹比对解决。"
+          },
+          "pros": {
+            "en": [
+              "Anyone literate can do it anywhere",
+              "Personal gesture marks serious intent"
+            ],
+            "zh": [
+              "识字者随时随地可签",
+              "亲手书写表明郑重的意思"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Easy to forge; experts often disagree",
+              "Proves little about the document's contents"
+            ],
+            "zh": [
+              "容易伪造，笔迹专家常有分歧",
+              "难以证明文件内容未被改动"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Signature",
+            "url": "https://en.wikipedia.org/wiki/Signature"
+          }
+        },
+        {
+          "id": "jitsuin",
+          "year": 1873,
+          "name": {
+            "en": "Registered seal (実印) and Japan's move away from hanko",
+            "zh": "日本登记印章（实印）与“去印章化”"
+          },
+          "where": {
+            "en": "Japan: 1873 decree requiring seals on official documents; seal registration at city offices; government drive to drop seals from 2020.",
+            "zh": "日本：1873年太政官布告要求官方文件盖章；在市町村登记印鉴；2020年起政府推动废除盖章。"
+          },
+          "how": {
+            "en": "A person registers one seal with the municipality and receives a certificate; important deals require that seal plus the certificate. In 2020 the government removed seal requirements from most administrative procedures.",
+            "zh": "个人在市町村登记一枚印章并领取印鉴证明；重要交易需同时出示该印章和证明书。2020年政府取消了大多数行政手续的盖章要求。"
+          },
+          "pros": {
+            "en": [
+              "Registry links a seal to a legal identity",
+              "Familiar and trusted ritual"
+            ],
+            "zh": [
+              "登记把印章与法定身份绑定",
+              "熟悉而受信任的仪式"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Physical seals blocked remote work in the 2020 pandemic",
+              "Holder of the seal is not necessarily the person"
+            ],
+            "zh": [
+              "2020年疫情中实体印章阻碍远程办公",
+              "持印者未必是本人"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Seal (East Asia), Japan",
+            "url": "https://en.wikipedia.org/wiki/Seal_(East_Asia)#Japan"
+          }
+        },
+        {
+          "id": "public-key-signature",
+          "year": 1977,
+          "name": {
+            "en": "Public-key digital signatures",
+            "zh": "公钥数字签名"
+          },
+          "where": {
+            "en": "Proposed by Diffie and Hellman (1976); first practical scheme RSA (1977).",
+            "zh": "迪菲与赫尔曼提出（1976年）；首个实用方案RSA（1977年）。"
+          },
+          "how": {
+            "en": "The signer uses a private key to sign a hash of the document; anyone can verify with the public key, and any change to the document breaks the signature. Certificate authorities vouch for which key belongs to whom.",
+            "zh": "签名者用私钥对文件的哈希值签名；任何人都可用公钥验证，文件稍有改动签名即失效。由证书机构担保哪把公钥属于谁。"
+          },
+          "pros": {
+            "en": [
+              "Detects any alteration of the content",
+              "Verifiable by anyone, instantly"
+            ],
+            "zh": [
+              "能发现内容的任何改动",
+              "任何人可即时验证"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Stolen keys sign perfectly",
+              "Depends on trusting certificate authorities"
+            ],
+            "zh": [
+              "私钥被盗后签名毫无破绽",
+              "依赖对证书机构的信任"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Digital signature",
+            "url": "https://en.wikipedia.org/wiki/Digital_signature"
+          }
+        },
+        {
+          "id": "e-signature-laws",
+          "year": 2000,
+          "name": {
+            "en": "Electronic signature laws",
+            "zh": "电子签名立法"
+          },
+          "where": {
+            "en": "UNCITRAL Model Law (2001); US ESIGN Act (2000); China's Electronic Signature Law (2004); EU eIDAS (2014); platforms like DocuSign.",
+            "zh": "联合国贸法会示范法（2001年）；美国《全球与国内商务电子签名法》（2000年）；中国《电子签名法》（2004年）；欧盟eIDAS条例（2014年）；DocuSign等平台。"
+          },
+          "how": {
+            "en": "A signature cannot be refused legal effect just because it is electronic; a typed name, click or drawn mark can sign, while 'qualified' or 'reliable' signatures using certified keys get stronger legal presumptions.",
+            "zh": "签名不能仅因其为电子形式而被否认效力；键入姓名、点击或手绘都可签署，使用认证密钥的“合格”或“可靠”电子签名则享有更强的法律推定。"
+          },
+          "pros": {
+            "en": [
+              "Contracts signed remotely in minutes",
+              "Audit trails record who did what when"
+            ],
+            "zh": [
+              "几分钟即可远程签约",
+              "审计记录留下谁在何时做了什么"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Simple e-signatures prove little about identity",
+              "Different tiers confuse users across borders"
+            ],
+            "zh": [
+              "简单电子签名难以证明身份",
+              "跨国使用时等级划分令人困惑"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Electronic signature",
+            "url": "https://en.wikipedia.org/wiki/Electronic_signature"
+          }
+        },
+        {
+          "id": "remote-online-notarization",
+          "year": 2012,
+          "name": {
+            "en": "Remote online notarization",
+            "zh": "远程在线公证"
+          },
+          "where": {
+            "en": "Virginia, first US state (law signed 2011, effective July 2012); most US states after the 2020 pandemic; China's online notary services.",
+            "zh": "美国弗吉尼亚州率先实行（2011年立法，2012年7月生效）；2020年疫情后美国多数州跟进；中国亦推出在线公证。"
+          },
+          "how": {
+            "en": "The signer appears before a notary by live audio-video, proves identity through knowledge-based questions and ID scanning, signs electronically, and the session is recorded and kept.",
+            "zh": "签署人通过实时音视频面见公证员，经知识问答和证件扫描验证身份后电子签署，全过程录像留存。"
+          },
+          "pros": {
+            "en": [
+              "No travel to a notary's office",
+              "Recording gives better evidence than a paper log"
+            ],
+            "zh": [
+              "不必前往公证处",
+              "录像比纸质登记簿证据更充分"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Identity checks can be spoofed, now with deepfakes",
+              "Rules differ by state and country"
+            ],
+            "zh": [
+              "身份验证可被伪造，深度伪造加剧风险",
+              "各州、各国规则不一"
+            ]
+          },
+          "source": {
+            "title": "NASS: Background on remote electronic notarization",
+            "url": "https://www.nass.org/node/196"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Electronic Signatures in Law (4th ed.)",
+          "author": "Stephen Mason",
+          "year": 2016,
+          "kind": "book",
+          "url": "https://humanities-digital-library.org/index.php/hdl/catalog/book/electronicsignatures",
+          "note": {
+            "en": "Open-access treatise tracing signature forms from manuscripts to cryptography.",
+            "zh": "开放获取的专著，梳理从手写到密码学的各类签名形式。"
+          }
+        },
+        {
+          "title": "Background on Remote Electronic Notarization",
+          "author": "National Association of Secretaries of State",
+          "year": 2016,
+          "kind": "report",
+          "url": "https://www.nass.org/node/196",
+          "note": {
+            "en": "Short history of how US states moved notarization online, state by state.",
+            "zh": "简述美国各州如何逐步把公证搬到线上。"
+          }
+        },
+        {
+          "title": "Seal (East Asia)",
+          "author": "Wikipedia",
+          "year": 2024,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Seal_(East_Asia)",
+          "note": {
+            "en": "Overview of seal culture and law in China, Japan, Korea and Vietnam.",
+            "zh": "概述中国、日本、韩国和越南的印章文化与法律。"
+          }
+        }
+      ],
+      "work_ids": [
+        "simon-de-la-rouviere--the-signature",
+        "agnieszka-kurant--the-end-of-signature"
+      ]
+    },
+    {
+      "id": "land-registry",
+      "sector": "law",
+      "name": {
+        "en": "Land & property titles",
+        "zh": "土地与产权登记"
+      },
+      "problem": {
+        "en": "How everyone can know who owns a piece of land, so it can be bought, borrowed against and defended.",
+        "zh": "如何让所有人都知道一块土地归谁，以便买卖、抵押和维权。"
+      },
+      "summary": {
+        "en": "Early states marked land with boundary stones and mapped it for tax. Deeds registries then let owners record transfers publicly, and the Torrens system made the state guarantee the register itself. Late 20th-century programmes tried to title the poor and Indigenous claims gained recognition; recent pilots put registries on blockchains, though the hard part remains surveying and trusting the data entered.",
+        "zh": "早期国家用界石标示土地，并为征税而绘制地图。后来契据登记让产权转移得以公开记录，托伦斯制度更由国家担保登记簿本身。20世纪后期，各国尝试为穷人确权，原住民的土地权利也开始得到承认；近年的试点把登记簿搬上区块链，但最难的仍是测量和录入数据的可信度。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "kudurru",
+          "year": -1500,
+          "year_label": "c. 1500 BCE",
+          "until": -1150,
+          "name": {
+            "en": "Boundary stones (kudurru)",
+            "zh": "界石（库杜鲁）"
+          },
+          "where": {
+            "en": "Kassite Babylonia, c. 1600 to 1150 BCE.",
+            "zh": "加喜特王朝统治下的巴比伦，约公元前1600至前1150年。"
+          },
+          "how": {
+            "en": "A royal land grant is carved on a stone, with the plot's size, neighbours and witnesses, and curses by many gods on anyone who moves or defaces it; a copy stood in a temple.",
+            "zh": "国王的土地赐予刻在石碑上，写明地块大小、四邻和见证人，并以众神之名诅咒任何移动或毁损它的人；副本存放在神庙中。"
+          },
+          "pros": {
+            "en": [
+              "Public, durable record",
+              "Religious sanctions deter tampering"
+            ],
+            "zh": [
+              "公开且持久的记录",
+              "宗教制裁阻止篡改"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Only for elite grants",
+              "No system for later transfers"
+            ],
+            "zh": [
+              "只用于精英受赐土地",
+              "没有记录后续转让的制度"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Kudurru",
+            "url": "https://en.wikipedia.org/wiki/Kudurru"
+          }
+        },
+        {
+          "id": "fish-scale-registers",
+          "year": 1387,
+          "name": {
+            "en": "Fish-scale registers (鱼鳞图册)",
+            "zh": "鱼鳞图册"
+          },
+          "where": {
+            "en": "Ming China, ordered by the Hongwu Emperor (1387); used through the Qing.",
+            "zh": "明代中国，洪武帝下令编制（1387年）；沿用至清代。"
+          },
+          "how": {
+            "en": "Every plot is surveyed, drawn and numbered on maps that look like fish scales, with its size, soil grade and owner, so land tax follows the land; household registers (黄册) track people separately.",
+            "zh": "每块土地经丈量后绘图编号，形如鱼鳞，注明面积、土质等级和业主，使田赋随地征收；另以黄册登记人户。"
+          },
+          "pros": {
+            "en": [
+              "Ties tax to actual land, limiting evasion",
+              "Map-based record of each plot"
+            ],
+            "zh": [
+              "税随地走，减少逃税",
+              "以地图为基础记录每一块地"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Hard to keep up to date as land changed hands",
+              "Built for the state's tax, not owners' security"
+            ],
+            "zh": [
+              "土地易手后难以及时更新",
+              "为国家征税而设，而非保障业主"
+            ]
+          },
+          "source": {
+            "title": "维基百科：鱼鳞图册",
+            "url": "https://zh.wikipedia.org/wiki/%E9%B1%BC%E9%B3%9E%E5%9B%BE%E5%86%8C"
+          }
+        },
+        {
+          "id": "deed-recording",
+          "year": 1640,
+          "name": {
+            "en": "Deed recording",
+            "zh": "契据登记"
+          },
+          "where": {
+            "en": "Massachusetts Bay Colony recording act (1640); county recorders across the US; similar deeds registries in Europe.",
+            "zh": "马萨诸塞湾殖民地登记法（1640年）；美国各县的登记处；欧洲也有类似的契据登记。"
+          },
+          "how": {
+            "en": "Buyers file a copy of each deed at a public office; a recorded deed beats an unrecorded one. To know who owns land, a buyer or insurer searches back through the chain of deeds.",
+            "zh": "买方把每份契据的副本提交公共登记处；已登记的契据优先于未登记者。要确认谁拥有土地，买方或保险公司须沿着契据链往回查。"
+          },
+          "pros": {
+            "en": [
+              "Public notice protects later buyers",
+              "Cheap to file"
+            ],
+            "zh": [
+              "公示保护后来的买方",
+              "登记费用低"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Registry records documents, not who truly owns",
+              "Title searches and title insurance add cost"
+            ],
+            "zh": [
+              "登记的是文件而非真实权属",
+              "产权调查和产权保险增加成本"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Deed (recording)",
+            "url": "https://en.wikipedia.org/wiki/Deed"
+          }
+        },
+        {
+          "id": "torrens",
+          "year": 1858,
+          "name": {
+            "en": "Torrens title",
+            "zh": "托伦斯登记制度"
+          },
+          "where": {
+            "en": "South Australia, Real Property Act (1858), devised by Robert Torrens; adopted in Australia, New Zealand, Canada and elsewhere.",
+            "zh": "南澳大利亚《不动产法》（1858年），由罗伯特·托伦斯设计；为澳大利亚、新西兰、加拿大等地采用。"
+          },
+          "how": {
+            "en": "The state keeps one register of titles; whoever is registered is the owner, guaranteed by the state, and anyone harmed by a registry error is paid from an assurance fund. No need to trace old deeds.",
+            "zh": "由国家维护唯一的权属登记簿；登记者即为所有人，由国家担保；因登记错误受损者从保证基金获得赔偿。无需追溯旧契据。"
+          },
+          "pros": {
+            "en": [
+              "Simple, certain title",
+              "Cheaper, faster transfers"
+            ],
+            "zh": [
+              "权属简单而确定",
+              "转让更便宜、更快"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Fraudulent registration can still defeat true owners",
+              "Initial registration is costly"
+            ],
+            "zh": [
+              "欺诈登记仍可能使真正业主失权",
+              "首次登记成本高"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Torrens title",
+            "url": "https://en.wikipedia.org/wiki/Torrens_title"
+          }
+        },
+        {
+          "id": "native-title",
+          "year": 1992,
+          "name": {
+            "en": "Recognition of customary and native title",
+            "zh": "习惯地权与原住民地权的承认"
+          },
+          "where": {
+            "en": "Australia, Mabo v Queensland (No 2) (1992) rejecting terra nullius; Native Title Act 1993; similar recognition in Canada and elsewhere.",
+            "zh": "澳大利亚，马伯诉昆士兰案（1992年）否定“无主地”原则；1993年《原住民地权法》；加拿大等地也有类似承认。"
+          },
+          "how": {
+            "en": "Courts recognise that Indigenous peoples' rights under their own laws and customs survived colonisation, where connection to the land continues; claims are mapped and registered by tribunals.",
+            "zh": "法院承认原住民依其自身法律和习俗享有的土地权利在殖民后仍然存续，前提是与土地的联系未曾中断；权利主张经专门机构测绘和登记。"
+          },
+          "pros": {
+            "en": [
+              "Corrects a foundational injustice",
+              "Registers communal, not just individual, rights"
+            ],
+            "zh": [
+              "纠正根本性的不公",
+              "登记集体权利，而不仅是个人权利"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Proof of continuous connection is a heavy burden",
+              "Rights are often weaker than freehold"
+            ],
+            "zh": [
+              "证明持续联系的负担沉重",
+              "权利常弱于完全所有权"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Mabo v Queensland (No 2)",
+            "url": "https://en.wikipedia.org/wiki/Mabo_v_Queensland_(No_2)"
+          }
+        },
+        {
+          "id": "formalization",
+          "year": 1996,
+          "name": {
+            "en": "Mass titling of informal property",
+            "zh": "非正式财产的大规模确权"
+          },
+          "where": {
+            "en": "Peru's COFOPRI (1996), inspired by Hernando de Soto; World Bank-backed titling programmes worldwide.",
+            "zh": "秘鲁“非正式财产正规化委员会”（COFOPRI，1996年），受埃尔南多·德索托启发；世界银行支持的全球确权项目。"
+          },
+          "how": {
+            "en": "The state surveys informal settlements and issues registered titles to occupants in bulk, so homes can be sold or used as collateral.",
+            "zh": "国家对非正式居住区进行测量，并批量向占有人发放登记产权，使住房可以出售或抵押。"
+          },
+          "pros": {
+            "en": [
+              "Secure tenure for millions",
+              "Turns homes into usable assets"
+            ],
+            "zh": [
+              "为数百万人提供产权保障",
+              "让住房成为可用资产"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Credit gains were smaller than promised",
+              "Titles lapse when later sales go unregistered"
+            ],
+            "zh": [
+              "信贷改善不如预期",
+              "后续交易不登记，产权又失效"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Hernando de Soto Polar",
+            "url": "https://en.wikipedia.org/wiki/Hernando_de_Soto_Polar"
+          }
+        },
+        {
+          "id": "rwanda-ltr",
+          "year": 2009,
+          "name": {
+            "en": "Low-cost systematic registration (Rwanda)",
+            "zh": "低成本系统化登记（卢旺达）"
+          },
+          "where": {
+            "en": "Rwanda's Land Tenure Regularisation programme (2009 to 2013).",
+            "zh": "卢旺达土地权属规范化项目（2009至2013年）。"
+          },
+          "how": {
+            "en": "Trained local para-surveyors walk boundaries with neighbours on printed aerial photographs instead of precise surveys; claims are posted publicly for objections, then registered. About 10 million parcels were demarcated in a few years.",
+            "zh": "受训的本地辅助测量员与邻居一起，在打印的航拍照片上踏勘地界，代替精密测量；权利主张公示接受异议后登记。数年内划定了约一千万块土地。"
+          },
+          "pros": {
+            "en": [
+              "Whole country registered quickly and cheaply",
+              "Includes women's joint ownership"
+            ],
+            "zh": [
+              "全国快速、低成本完成登记",
+              "纳入妇女的共同所有权"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Later transfers often go unregistered",
+              "Lower boundary precision"
+            ],
+            "zh": [
+              "后续交易常不登记",
+              "地界精度较低"
+            ]
+          },
+          "source": {
+            "title": "IGC: Land tenure regularisation, the case of Rwanda",
+            "url": "https://www.theigc.org/wp-content/uploads/2019/03/Land-tenure-regularisation-the-case-of-Rwanda-March19-FINAL.pdf"
+          }
+        },
+        {
+          "id": "blockchain-registry",
+          "year": 2016,
+          "name": {
+            "en": "Blockchain land registry",
+            "zh": "区块链土地登记"
+          },
+          "where": {
+            "en": "Georgia's National Agency of Public Registry with Bitfury (announced 2016; titles anchored from 2017); pilots in Sweden and elsewhere.",
+            "zh": "格鲁吉亚国家公共登记署与Bitfury合作（2016年宣布，2017年起锚定产权）；瑞典等地也有试点。"
+          },
+          "how": {
+            "en": "The registry keeps its normal database but publishes a cryptographic hash of each title record to a public blockchain, so later tampering with the official record can be detected.",
+            "zh": "登记机构保留原有数据库，但把每条产权记录的密码学哈希发布到公共区块链上，从而可以发现对官方记录的事后篡改。"
+          },
+          "pros": {
+            "en": [
+              "Tamper-evidence even against registry insiders",
+              "Cheap add-on to existing systems"
+            ],
+            "zh": [
+              "即使登记机构内部人员篡改也可察觉",
+              "可低成本叠加在现有系统上"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Garbage in, garbage out: wrong data stays wrong",
+              "Still depends on the state registry"
+            ],
+            "zh": [
+              "输入错误，链上照样错误",
+              "仍依赖国家登记机构"
+            ]
+          },
+          "source": {
+            "title": "New America: Project capsule, Georgia land titling system",
+            "url": "https://www.newamerica.org/digital-impact-governance-initiative/blog/project-capsule-georgia-land-titling-system/"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "The Mystery of Capital",
+          "author": "Hernando de Soto",
+          "year": 2000,
+          "kind": "book",
+          "url": "https://en.wikipedia.org/wiki/The_Mystery_of_Capital",
+          "note": {
+            "en": "Influential argument that formal property records turn assets into capital.",
+            "zh": "影响深远的论点：正式的产权记录让资产变成资本。"
+          }
+        },
+        {
+          "title": "Project capsule: Georgia land titling system",
+          "author": "New America",
+          "year": 2020,
+          "kind": "article",
+          "url": "https://www.newamerica.org/digital-impact-governance-initiative/blog/project-capsule-georgia-land-titling-system/",
+          "note": {
+            "en": "Case study of the best-known blockchain land registry and its limits.",
+            "zh": "对最知名的区块链土地登记项目及其局限的案例研究。"
+          }
+        },
+        {
+          "title": "Land tenure regularisation: the case of Rwanda",
+          "author": "International Growth Centre",
+          "year": 2019,
+          "kind": "report",
+          "url": "https://www.theigc.org/wp-content/uploads/2019/03/Land-tenure-regularisation-the-case-of-Rwanda-March19-FINAL.pdf",
+          "note": {
+            "en": "How a whole country was registered cheaply, and what happened afterwards.",
+            "zh": "一个国家如何低成本完成全面登记，以及之后的情况。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "patents-copyright",
+      "sector": "law",
+      "name": {
+        "en": "Patents & copyright",
+        "zh": "专利与版权"
+      },
+      "problem": {
+        "en": "How to reward people who invent or create while letting others use and build on their work.",
+        "zh": "如何既回报发明者和创作者，又让他人能够使用并在其成果上继续创造。"
+      },
+      "summary": {
+        "en": "Exclusive rights began as privileges granted case by case by rulers, then became general statutes with fixed terms (Venice 1474, England 1710), and international treaties made them automatic across borders. Since the late 1980s the internet era has produced private licensing protocols (copyleft, Creative Commons), platform takedown systems, and now courts deciding whether AI-made works can be owned at all.",
+        "zh": "专有权最初是统治者逐案授予的特许，后来变为有固定期限的一般法律（威尼斯1474年、英格兰1710年），国际条约又使其跨国自动生效。20世纪80年代末以来的互联网时代，催生了私人许可协议（著佐权、知识共享）、平台下架机制，如今法院还要判断AI生成的作品能否被拥有。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "song-printing-notice",
+          "year": 1190,
+          "year_label": "1190s",
+          "name": {
+            "en": "Printers' 'no copying' notice (Song China)",
+            "zh": "宋代刻书“不许覆板”牌记"
+          },
+          "where": {
+            "en": "Southern Song China; e.g. the 1190s Meishan edition of Dongdu Shilüe (东都事略) bearing the notice 已申上司，不许覆板.",
+            "zh": "南宋；例如12世纪90年代眉山程舍人宅刊本《东都事略》，牌记有“已申上司，不许覆板”。"
+          },
+          "how": {
+            "en": "A publisher registers a book with officials and prints a notice that others may not recut the woodblocks; officials could punish pirate editions on complaint.",
+            "zh": "刻书者向官府申报登记，并在书中刊印禁止他人翻刻的牌记；遇有盗版，可呈请官府查禁。"
+          },
+          "pros": {
+            "en": [
+              "Protects a publisher's investment in carving blocks",
+              "Early public notice of exclusive rights"
+            ],
+            "zh": [
+              "保护刻书者在雕版上的投入",
+              "较早公开宣示专有权利"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Case-by-case protection, mainly for publishers",
+              "Also served censorship"
+            ],
+            "zh": [
+              "个案保护，主要惠及书商",
+              "也服务于官府审查"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: History of copyright (East Asia)",
+            "url": "https://en.wikipedia.org/wiki/History_of_copyright"
+          }
+        },
+        {
+          "id": "venetian-patent",
+          "year": 1474,
+          "name": {
+            "en": "Venetian Patent Statute",
+            "zh": "威尼斯专利法"
+          },
+          "where": {
+            "en": "Republic of Venice (1474).",
+            "zh": "威尼斯共和国（1474年）。"
+          },
+          "how": {
+            "en": "Anyone who builds a new and ingenious device in Venice and registers it gets ten years' protection against copying; infringers pay a fine and their copies are destroyed.",
+            "zh": "任何在威尼斯制造新颖巧妙装置并登记的人，可获得十年的仿制保护；侵权者须交罚款，仿品予以销毁。"
+          },
+          "pros": {
+            "en": [
+              "General rule instead of royal favour",
+              "Requires the invention to be put to use"
+            ],
+            "zh": [
+              "一般性规则取代王室恩赐",
+              "要求发明投入实际使用"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Short term, local reach",
+              "No examination of novelty"
+            ],
+            "zh": [
+              "期限短、仅限本地",
+              "不审查新颖性"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Venetian Patent Statute",
+            "url": "https://en.wikipedia.org/wiki/Venetian_Patent_Statute"
+          }
+        },
+        {
+          "id": "statute-of-anne",
+          "year": 1710,
+          "name": {
+            "en": "Statute of Anne",
+            "zh": "《安妮法》"
+          },
+          "where": {
+            "en": "Great Britain (1710), the first copyright statute.",
+            "zh": "大不列颠（1710年），第一部版权法。"
+          },
+          "how": {
+            "en": "Authors (not only printers' guilds) get the sole right to print their books for 14 years, renewable once for 14 more, after which works enter the public domain; books must be registered and deposited.",
+            "zh": "作者（而不仅是印刷商行会）获得印刷其作品的专有权，期限14年，可续展一次14年，期满进入公有领域；书籍须登记并缴送样本。"
+          },
+          "pros": {
+            "en": [
+              "Rights vest in authors",
+              "Limited term creates a public domain"
+            ],
+            "zh": [
+              "权利归属作者",
+              "有限期限造就了公有领域"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Publishers still captured most value",
+              "Terms later stretched far longer"
+            ],
+            "zh": [
+              "大部分收益仍归出版商",
+              "保护期后来被大幅延长"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Statute of Anne",
+            "url": "https://en.wikipedia.org/wiki/Statute_of_Anne"
+          }
+        },
+        {
+          "id": "berne",
+          "year": 1886,
+          "name": {
+            "en": "Berne Convention",
+            "zh": "《伯尔尼公约》"
+          },
+          "where": {
+            "en": "Berne, Switzerland (1886); today over 180 member states.",
+            "zh": "瑞士伯尔尼（1886年）；如今有180多个成员国。"
+          },
+          "how": {
+            "en": "Copyright arises automatically on creation, with no registration or notice, and each member must protect foreign authors as its own; minimum term life plus 50 years.",
+            "zh": "作品一经创作即自动享有版权，无需登记或标注；各成员国须给予外国作者与本国作者同等保护；最低保护期为作者终生加50年。"
+          },
+          "pros": {
+            "en": [
+              "Global protection without paperwork",
+              "Recognises authors' moral rights"
+            ],
+            "zh": [
+              "无需手续即获全球保护",
+              "承认作者的精神权利"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No registry: owners of orphan works are untraceable",
+              "Long terms lock up culture"
+            ],
+            "zh": [
+              "没有登记：孤儿作品的权利人无从查找",
+              "漫长的期限锁住文化"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Berne Convention",
+            "url": "https://en.wikipedia.org/wiki/Berne_Convention"
+          }
+        },
+        {
+          "id": "copyleft-gpl",
+          "year": 1989,
+          "name": {
+            "en": "Copyleft (GNU GPL)",
+            "zh": "著佐权（GNU GPL）"
+          },
+          "where": {
+            "en": "Richard Stallman and the Free Software Foundation; GNU General Public License v1 (1989).",
+            "zh": "理查德·斯托曼与自由软件基金会；GNU通用公共许可证第1版（1989年）。"
+          },
+          "how": {
+            "en": "Uses copyright against itself: anyone may use, copy and modify the code, but if they distribute modified versions they must release them under the same licence with source code.",
+            "zh": "以版权反制版权：任何人都可使用、复制和修改代码，但分发修改版本时必须以同一许可证公开源代码。"
+          },
+          "pros": {
+            "en": [
+              "Keeps shared code shared",
+              "Enabled Linux and much of the internet's software"
+            ],
+            "zh": [
+              "确保共享的代码保持共享",
+              "成就了Linux及大量互联网软件"
+            ]
+          },
+          "cons": {
+            "en": [
+              "'Viral' terms deter some companies",
+              "Easily sidestepped by cloud services that never distribute"
+            ],
+            "zh": [
+              "“传染性”条款令部分企业却步",
+              "云服务不“分发”软件即可绕开"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: GNU General Public License",
+            "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
+          }
+        },
+        {
+          "id": "notice-and-takedown",
+          "year": 1998,
+          "name": {
+            "en": "Notice-and-takedown",
+            "zh": "通知-删除规则"
+          },
+          "where": {
+            "en": "US Digital Millennium Copyright Act (1998), section 512; China's 2006 regulation; automated by YouTube's Content ID (2007).",
+            "zh": "美国《数字千年版权法》（1998年）第512条；中国2006年《信息网络传播权保护条例》；YouTube的Content ID（2007年）将其自动化。"
+          },
+          "how": {
+            "en": "Platforms are not liable for users' uploads if they remove material promptly when a rights holder sends a notice; the uploader may counter-notify. Content ID matches uploads against reference files and lets owners block or monetise them.",
+            "zh": "权利人发出通知后，平台及时删除即可免除对用户上传内容的责任；上传者可提出反通知。Content ID把上传内容与参考文件比对，由权利人选择屏蔽或获取广告收益。"
+          },
+          "pros": {
+            "en": [
+              "Let user-generated platforms exist",
+              "Fast remedy without courts"
+            ],
+            "zh": [
+              "让用户生成内容平台得以存在",
+              "不经法院即可快速救济"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Abusive or automated false takedowns chill fair use",
+              "Small creators bear the cost of disputes"
+            ],
+            "zh": [
+              "滥用和自动误删压制合理使用",
+              "小创作者承担争议成本"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Notice and take down",
+            "url": "https://en.wikipedia.org/wiki/Notice_and_take_down"
+          }
+        },
+        {
+          "id": "creative-commons",
+          "year": 2002,
+          "name": {
+            "en": "Creative Commons licences",
+            "zh": "知识共享许可协议"
+          },
+          "where": {
+            "en": "Creative Commons, founded by Lawrence Lessig and others; licences released December 2002.",
+            "zh": "知识共享组织，由劳伦斯·莱斯格等人创立；许可协议于2002年12月发布。"
+          },
+          "how": {
+            "en": "Creators pick from standard modules (attribution, non-commercial, no derivatives, share-alike) to grant public permissions in advance, in human-readable, legal and machine-readable layers.",
+            "zh": "创作者从标准模块（署名、非商业性使用、禁止演绎、相同方式共享）中组合，预先向公众授权，并以通俗、法律和机器可读三层文本表达。"
+          },
+          "pros": {
+            "en": [
+              "'Some rights reserved' without lawyers",
+              "Powers Wikipedia and open education"
+            ],
+            "zh": [
+              "无需律师即可“保留部分权利”",
+              "支撑了维基百科和开放教育"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Non-commercial terms are ambiguous",
+              "Licences cannot be revoked once used"
+            ],
+            "zh": [
+              "“非商业性”界定模糊",
+              "授权一经使用不可撤回"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Creative Commons license",
+            "url": "https://en.wikipedia.org/wiki/Creative_Commons_license"
+          }
+        },
+        {
+          "id": "ai-authorship",
+          "year": 2023,
+          "name": {
+            "en": "Human-authorship tests for AI-generated works",
+            "zh": "AI生成作品的人类作者认定"
+          },
+          "where": {
+            "en": "US Copyright Office guidance and Thaler v. Perlmutter (2023, affirmed 2025); Beijing Internet Court, Li v. Liu (November 2023).",
+            "zh": "美国版权局指引及塞勒诉珀尔马特案（2023年，2025年维持）；北京互联网法院李某诉刘某案（2023年11月）。"
+          },
+          "how": {
+            "en": "Courts and offices ask how much creative control a human exercised. The US refuses protection for purely machine-made output; the Beijing court granted copyright to a user who shaped an AI image through detailed prompts and parameter choices.",
+            "zh": "法院和版权机关考察人类施加了多少创造性控制。美国拒绝保护纯机器生成的内容；北京互联网法院则认定通过详细提示词和参数选择塑造AI图像的用户享有著作权。"
+          },
+          "pros": {
+            "en": [
+              "Keeps copyright tied to human creativity",
+              "Case-by-case flexibility"
+            ],
+            "zh": [
+              "保持版权与人类创造力挂钩",
+              "可逐案灵活认定"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Jurisdictions disagree; outcomes unpredictable",
+              "Leaves training-data questions unresolved"
+            ],
+            "zh": [
+              "各法域分歧，结果难以预测",
+              "训练数据问题仍悬而未决"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Artificial intelligence and copyright",
+            "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_and_copyright"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Primary Sources on Copyright (1450-1900)",
+          "author": "Lionel Bently, Martin Kretschmer (eds.)",
+          "year": 2008,
+          "kind": "database",
+          "url": "https://www.copyrighthistory.org/",
+          "note": {
+            "en": "Digitised privileges, statutes and commentary from Venice, France, Germany, Britain and the US.",
+            "zh": "收录威尼斯、法国、德国、英国和美国的特许状、法规和评论的数字化史料库。"
+          }
+        },
+        {
+          "title": "Free Culture",
+          "author": "Lawrence Lessig",
+          "year": 2004,
+          "kind": "book",
+          "url": "https://www.free-culture.cc/",
+          "note": {
+            "en": "How copyright expanded and why Creative Commons was created; free online.",
+            "zh": "讲述版权如何扩张以及知识共享为何诞生；可免费在线阅读。"
+          }
+        },
+        {
+          "title": "Against Intellectual Monopoly",
+          "author": "Michele Boldrin, David K. Levine",
+          "year": 2008,
+          "kind": "book",
+          "url": "http://www.dklevine.com/general/intellectual/againstfinal.htm",
+          "note": {
+            "en": "Economists' history and critique of patents and copyright; free online.",
+            "zh": "经济学家对专利和版权的历史梳理与批判；可免费在线阅读。"
+          }
+        },
+        {
+          "title": "History of patent law",
+          "author": "Wikipedia",
+          "year": 2024,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/History_of_patent_law",
+          "note": {
+            "en": "Survey of patents from Greek and Venetian privileges to modern treaties.",
+            "zh": "从古希腊、威尼斯特许到现代条约的专利史概览。"
+          }
+        }
+      ]
+    }
+  ]
+}

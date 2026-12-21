@@ -6,6 +6,7 @@ cd "$(dirname "$0")/.."
 msg="${1:?commit message required}"
 tmp="${TMPDIR:-/tmp}"
 python3 tools/validate.py --all > "$tmp/proto-validate.txt" || { grep -v "^   note" "$tmp/proto-validate.txt" | grep -v "^✓"; echo "✗ validation failed — not publishing"; exit 1; }
+python3 tools/build_watch.py --check > "$tmp/proto-watch.txt" || { grep "✗" "$tmp/proto-watch.txt"; echo "✗ Protocol Watch validation failed — not publishing"; exit 1; }
 python3 tools/build_data.py 2>&1 | tee "$tmp/proto-build.txt" | grep -E "creators=|REMOVED|unknown work" || true
 if grep -q "REMOVED" "$tmp/proto-build.txt" && [ "${ALLOW_REMOVED:-0}" != "1" ]; then
   echo "✗ works were removed since the last build (see data/dropped.json) — set ALLOW_REMOVED=1 if intended"; exit 1
@@ -13,6 +14,7 @@ fi
 if grep -q "unknown work" "$tmp/proto-build.txt"; then
   grep "unknown work" "$tmp/proto-build.txt"; echo "✗ a collection lists a work that does not exist — not publishing"; exit 1
 fi
+python3 tools/build_watch.py | tail -1
 git rev-parse --git-dir > /dev/null 2>&1 || { echo "✗ not a git repository yet — run git init and add a remote first"; exit 1; }
 git add -A
 git commit -q -m "$msg

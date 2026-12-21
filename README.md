@@ -29,6 +29,7 @@ Every work records its **protocol** (the rules) and its **collective** (what peo
 - **All works**: filter by field, mechanism (instruction, chance, burn, merge, governance…), substrate (text, bodies, post, internet, Ethereum, Tezos…), type and era; full-text search.
 - **Creators**: people, collectives, studios and DAOs, with bios and all their works.
 - **Resources**: a directory of every artist and collective, plus the institutions (museums, prizes, festivals, labs, platforms) and websites (archives, timelines, publications, tools) around protocol art, linked to the works they commissioned, showed or document.
+- **Protocol Watch**: the protocols that already run everyday and institutional life (dating, academic peer review, voting, queueing, triage…), more than 100 domains in 15 sectors. Each domain lays out its protocols in time order, with how each works, pros and cons, a source, and the best essays, books and databases that collect them; dating and peer review are deep dives. Data in [`data/watch/`](data/watch/), format in [`data/watch/SCHEMA.md`](data/watch/SCHEMA.md), research brief in [`data/watch/BRIEF.md`](data/watch/BRIEF.md); full text in [`watch.md`](watch.md) / [`watch.zh.md`](watch.zh.md).
 - **Starred**: star works in your browser, export them as `SKILL.md`, `README.md` or a reading list.
 
 ## For AI assistants
@@ -63,6 +64,7 @@ Open this folder in [Claude Code](https://claude.com/claude-code) and run:
 | `python3 tools/make_icons.py` | Redraw the share image `assets/og-image.png` and the icons (only when the headline or colours change) |
 | `python3 tools/indexnow.py` | Optional, after publishing: send the live sitemap's URLs to Bing, Yandex, Seznam and Naver via IndexNow (key file `3270cca7e9ed6df965bbdca2cbdec689.txt` at the root) |
 | `python3 tools/audit_titles.py` | List same-title works across batches (possible duplicates) |
+| `python3 tools/build_watch.py [--check] [--links]` | Validate Protocol Watch (`data/watch/*.json`) and build `data/watch.js`, `watch.md`, `watch.zh.md`; `--links` opens every URL |
 | `tools/publish.sh "<message>"` | Validate all, rebuild, refuse on errors or unexpected removals, commit and push |
 
 ## Run locally

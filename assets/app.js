@@ -12,7 +12,9 @@
   const SUBSTRATES = TAX.substrates || [];
   const ERAS = [["1959", 0, 1959, "≤1959"], ["1960", 1960, 1979, "1960–79"], ["1980", 1980, 1999, "1980–99"], ["2000", 2000, 2014, "2000–14"], ["2015", 2015, 2020, "2015–20"], ["2021", 2021, 2030, "2021–"]];
   const UPDATES = DATA.updates || [];
-  const VIEWS = ["atlas", ...(UPDATES.length ? ["new"] : []), ...FIELDS.map((f) => f.id), "timeline", "collections", "works", "creators", "resources", "starred"];
+  const WATCH = window.PROTO_WATCH || { sectors: [], domains: [] };
+  const domainById = Object.fromEntries(WATCH.domains.map((d) => [d.id, d]));
+  const VIEWS = ["atlas", ...(UPDATES.length ? ["new"] : []), ...(WATCH.domains.length ? ["watch"] : []), ...FIELDS.map((f) => f.id), "timeline", "collections", "works", "creators", "resources", "starred"];
   const FILTERED = ["works", "timeline", "creators"];
   const EMPTY_FILTERS = () => ({ q: "", mechs: new Set(), subs: new Set(), cols: new Set(), fields: new Set(), kinds: new Set(), era: "", creator: "", video: false, contract: false });
 
@@ -39,7 +41,7 @@
   const subOf = (w) => (fieldById[w.field]?.subs || []).find((s) => s.id === w.sub);
   const src = (p) => S().sources[p] || p;
 
-  const state = { view: "atlas", sort: "new", sub: "", ...EMPTY_FILTERS() };
+  const state = { view: "atlas", sort: "new", sub: "", sec: "", wq: "", ...EMPTY_FILTERS() };
   let currentList = [];
   let openIndex = -1;
   let mediaIndex = 0;
@@ -59,13 +61,14 @@
     const p = new URLSearchParams(location.hash.slice(1));
     state.view = VIEWS.includes(p.get("view")) ? p.get("view") : "atlas";
     Object.assign(state, { q: p.get("q") || "", mechs: set(p, "m"), subs: set(p, "s"), cols: set(p, "col"), fields: set(p, "f"), kinds: set(p, "k"), era: p.get("era") || "",
-      sort: p.get("sort") || "new", creator: p.get("c") || "", video: p.get("v") === "1", contract: p.get("x") === "1", sub: p.get("sub") || "" });
+      sort: p.get("sort") || "new", creator: p.get("c") || "", video: p.get("v") === "1", contract: p.get("x") === "1", sub: p.get("sub") || "", sec: p.get("sec") || "" });
     return { work: p.get("w") };
   }
   function writeHash(workId) {
     const p = new URLSearchParams();
     if (state.view !== "atlas") p.set("view", state.view);
-    if (fieldById[state.view] && state.sub) p.set("sub", state.sub);
+    if ((fieldById[state.view] || state.view === "watch") && state.sub) p.set("sub", state.sub);
+    if (state.view === "watch" && !state.sub && state.sec) p.set("sec", state.sec);
     if (FILTERED.includes(state.view)) {
       if (state.q) p.set("q", state.q);
       [["col", state.cols], ["m", state.mechs], ["s", state.subs], ["f", state.fields], ["k", state.kinds]].forEach(([k, v]) => { if (v.size) p.set(k, [...v].join(",")); });
@@ -335,6 +338,74 @@
         R.websites.length ? grouped(R.websites, ["archive", "timeline", "database", "publication", "community", "course", "tool"]) : `<p class="count mono">${esc(S().res_empty)}</p>`);
     return 1;
   }
+  /* ---------- Protocol Watch: everyday and institutional protocols, domain by domain ---------- */
+  const wt = (o) => (o ? (zh() ? o.zh : o.en) : "");
+  const yearOf = (q) => {
+    if (q.year_label && q.year_label.length <= 14) return q.year_label;
+    const c = q.year_label ? (zh() ? "约 " : "c. ") : "";
+    return q.year < 0 ? (zh() ? `${c}${S().bce} ${-q.year}` : `${c}${-q.year} ${S().bce}`) : c + q.year;
+  };
+  const yearNote = (q) => (q.year_label && q.year_label.length > 14 ? q.year_label : "");
+  const sectorOf = (d) => WATCH.sectors.find((s) => s.domains.includes(d.id));
+  function domainCard(d) {
+    const ys = d.protocols.map((q) => q.year);
+    const lo = Math.min(...ys), hi = Math.max(...ys);
+    const span = Math.max(hi - lo, 1);
+    const dots = d.protocols.map((q) => `<i style="left:${(((q.year - lo) / span) * 100).toFixed(1)}%" title="${esc(yearOf(q) + " · " + wt(q.name))}"></i>`).join("");
+    return `<button class="wd${d.featured ? " wd--feat" : ""}" data-domain="${esc(d.id)}">
+      <span class="wd__name">${esc(wt(d.name))}</span>
+      <span class="wd__problem">${esc(wt(d.problem))}</span>
+      <span class="wd__axis" aria-hidden="true">${dots}</span>
+      <span class="wd__meta mono"><span>${esc(yearOf(d.protocols[0]))}</span><span>${esc(S().w_n_protocols(d.protocols.length))}</span><span>${esc(yearOf(d.protocols[d.protocols.length - 1]))}</span></span></button>`;
+  }
+  function renderWatchIndex() {
+    const q = state.wq.toLowerCase();
+    const hit = (d) => !q || JSON.stringify([d.name, d.problem, d.summary, d.protocols.map((p) => [p.name, p.how, p.where])]).toLowerCase().includes(q);
+    const nP = WATCH.domains.reduce((n, d) => n + d.protocols.length, 0), nR = WATCH.domains.reduce((n, d) => n + d.reading.length, 0);
+    const feat = WATCH.domains.filter((d) => d.featured && hit(d));
+    const secs = WATCH.sectors.filter((s) => !state.sec || s.id === state.sec).map((s) => [s, s.domains.map((id) => domainById[id]).filter((d) => d && hit(d))]).filter(([, ds]) => ds.length);
+    $("#watchList").innerHTML = `<div class="starred__head"><h2 class="starred__title">${esc(S().w_title)}</h2><p class="starred__lede">${esc(S().w_lede)}</p>
+        <p class="count mono">${esc(S().w_counts(WATCH.domains.length, nP, nR))}</p>
+        <label class="search watch__search"><span class="visually-hidden">${esc(S().search_label)}</span><input id="wq" type="search" autocomplete="off" placeholder="${esc(S().w_search_ph)}" value="${esc(state.wq)}"></label>
+        <div class="chips">${WATCH.sectors.map((s) => `<button class="chip" data-sec="${esc(s.id)}" aria-pressed="${state.sec === s.id}">${esc(wt(s.name))}<small>${s.domains.length}</small></button>`).join("")}</div></div>` +
+      (feat.length && !state.sec ? `<section class="scat"><div class="scat__head"><h3 class="scat__title">${esc(S().w_featured)}</h3></div><p class="scat__desc">${esc(S().w_featured_lede)}</p><div class="wd__grid wd__grid--feat">${feat.map(domainCard).join("")}</div></section>` : "") +
+      secs.map(([s, ds]) => `<section class="scat" id="sec-${esc(s.id)}"><div class="scat__head"><h3 class="scat__title">${esc(wt(s.name))}</h3><span class="scat__n mono">${ds.length}</span></div><div class="wd__grid">${ds.map(domainCard).join("")}</div></section>`).join("");
+    const input = $("#wq");
+    input.addEventListener("input", (e) => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.wq = e.target.value.trim(); render(); const i = $("#wq"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }, 200); });
+    return feat.length + secs.length;
+  }
+  function renderWatchDomain(d) {
+    const s = sectorOf(d);
+    const order = WATCH.sectors.flatMap((x) => x.domains).filter((id) => domainById[id]);
+    const k = order.indexOf(d.id);
+    const nav = (id, cls, arrow) => (id ? `<button class="btn mono ${cls}" data-domain="${esc(id)}">${arrow === "←" ? "← " : ""}${esc(wt(domainById[id].name))}${arrow === "→" ? " →" : ""}</button>` : "");
+    const li = (xs) => xs.map((x) => `<li>${esc(x)}</li>`).join("");
+    const proto = (q, i) => `<li class="wp" id="p-${esc(q.id)}"><div class="wp__year mono">${esc(yearOf(q))}${yearNote(q) ? `<small>${esc(yearNote(q))}</small>` : ""}${q.until ? `<small>– ${esc(String(q.until))}</small>` : ""}</div>
+      <div class="wp__body"><h4 class="wp__name"><span class="wp__i mono">${String(i + 1).padStart(2, "0")}</span>${esc(wt(q.name))}</h4>
+        <p class="wp__where mono">${esc(wt(q.where))}</p><p class="wp__how">${esc(wt(q.how))}</p>
+        <div class="wp__pc"><div class="wp__pros"><span class="mono">${esc(S().w_pros)}</span><ul>${li(wt(q.pros))}</ul></div><div class="wp__cons"><span class="mono">${esc(S().w_cons)}</span><ul>${li(wt(q.cons))}</ul></div></div>
+        <a class="wp__src mono" href="${esc(q.source.url)}" target="_blank" rel="noopener">${esc(S().w_source)} · ${esc(q.source.title || new URL(q.source.url).hostname)} ↗</a></div></li>`;
+    const reading = d.reading.map((r) => `<li class="wr"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)} ↗</a>
+      <span class="wr__by mono">${esc([r.author, r.year, S().w_kinds[r.kind] || r.kind].filter(Boolean).join(" · "))}</span><p>${esc(wt(r.note))}</p></li>`).join("");
+    const works = (d.work_ids || []).map((id) => worksById[id]).filter(Boolean);
+    currentList = works;
+    $("#watchList").innerHTML = `<div class="wdom">
+      <p class="wdom__crumb mono"><button data-domain="">${esc(S().w_title)}</button> / <button data-domain="" data-sec="${esc(s?.id || "")}">${esc(wt(s?.name))}</button></p>
+      <h2 class="starred__title">${esc(wt(d.name))}</h2>
+      <p class="wdom__problem">${esc(wt(d.problem))}</p><p class="starred__lede">${esc(wt(d.summary))}</p>
+      <div class="chips wdom__jump">${d.protocols.map((q) => `<a class="chip" href="#p-${esc(q.id)}" data-jump="p-${esc(q.id)}">${esc(yearOf(q))} · ${esc(wt(q.name))}</a>`).join("")}</div>
+      <ol class="wp__list">${d.protocols.map(proto).join("")}</ol>
+      <section class="scat"><div class="scat__head"><h3 class="scat__title">${esc(S().w_reading)}</h3><span class="scat__n mono">${d.reading.length}</span></div><p class="scat__desc">${esc(S().w_reading_lede)}</p><ul class="wr__list">${reading}</ul></section>
+      ${works.length ? `<section class="scat"><div class="scat__head"><h3 class="scat__title">${esc(S().w_gallery)}</h3><span class="scat__n mono">${works.length}</span></div><div class="grid">${works.map(card).join("")}</div></section>` : ""}
+      <div class="wdom__nav">${nav(order[k - 1], "", "←")}${nav(order[k + 1], "wdom__next", "→")}</div></div>`;
+    return 1;
+  }
+  function renderWatch() {
+    currentList = [];
+    const d = domainById[state.sub];
+    if (state.sub && !d) state.sub = "";
+    return d ? renderWatchDomain(d) : renderWatchIndex();
+  }
   function renderStarred() {
     const list = DATA.works.filter((w) => stars.has(w.id));
     currentList = list;
@@ -365,7 +436,7 @@
     $("#starCount").textContent = stars.size ? stars.size : "";
     resetFill();
     renderChips();
-    const n = f ? renderField(f) : { atlas: renderAtlas, new: renderNew, timeline: renderTimeline, collections: renderCollections, works: renderWorks, creators: renderCreators, resources: renderResources, starred: renderStarred }[state.view]();
+    const n = f ? renderField(f) : { atlas: renderAtlas, new: renderNew, timeline: renderTimeline, collections: renderCollections, works: renderWorks, creators: renderCreators, resources: renderResources, watch: renderWatch, starred: renderStarred }[state.view]();
     $("#empty").hidden = n > 0;
     lazyVideos();
     writeHash();
@@ -531,6 +602,8 @@
     if (d.export) return doExport(d.export);
     if (t.classList.contains("tab")) { state.view = d.view; state.sub = ""; return render(); }
     if (d.go) return go(d.go, d.goSub || "");
+    if (d.domain !== undefined) { if (d.sec !== undefined) state.sec = d.sec; state.sub = d.domain; render(); return window.scrollTo({ top: $("#tabs").offsetTop, behavior: "smooth" }); }
+    if (d.sec !== undefined) { state.sec = state.sec === d.sec ? "" : d.sec; return render(); }
     if (d.sub !== undefined) { state.sub = d.sub; return render(); }
     if (d.field) { toggle(state.fields, d.field); return render(); }
     if (d.mech) { toggle(state.mechs, d.mech); return render(); }

@@ -1,0 +1,2765 @@
+{
+  "sector": "play",
+  "domains": [
+    {
+      "id": "officiating",
+      "sector": "play",
+      "name": {
+        "en": "Sports officiating",
+        "zh": "体育裁判"
+      },
+      "problem": {
+        "en": "How do opponents who both want to win accept one ruling on what just happened, in real time?",
+        "zh": "双方都想赢，如何让他们当场接受同一个关于“刚才发生了什么”的裁决？"
+      },
+      "summary": {
+        "en": "Officiating began with gentlemen's agreements and umpires appointed by each side, then moved to a single neutral referee with absolute authority on the field. From the 1980s television replay exposed visible errors, so leagues added review booths, player challenges and video assistants. The current wave hands narrow factual calls (line, offside, strike zone) to tracking cameras while keeping humans for judgement, and fights over how much delay and lost authority fans will tolerate.",
+        "zh": "裁判最早靠绅士协议和双方各派的裁判员，后来变成场上拥有绝对权威的单一中立主裁。1980 年代起，电视回放让错判一目了然，联赛于是增设回放席、球员挑战和视频助理裁判。如今的趋势是把出界、越位、好球区这类窄而客观的判定交给追踪摄像系统，判断性问题仍归人，争议集中在观众能容忍多少延误、裁判又要让出多少权威。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "cricket-umpires",
+          "year": 1744,
+          "name": {
+            "en": "Two umpires, appeal-based (cricket)",
+            "zh": "双裁判与“申诉”制（板球）"
+          },
+          "where": {
+            "en": "England; written into the 1744 Laws of Cricket.",
+            "zh": "英格兰，写入 1744 年《板球规则》。"
+          },
+          "how": {
+            "en": "Two umpires stand at either end. A batter is given out only if the fielding side appeals (\"How's that?\") and an umpire upholds it; the umpire's decision is final.",
+            "zh": "两名裁判分站两端。只有守方提出申诉（“How's that?”）且裁判认可，击球手才出局；裁判的决定即为终局。"
+          },
+          "pros": {
+            "en": [
+              "Players trigger review, so umpires rule only on contested moments",
+              "Finality keeps the game moving"
+            ],
+            "zh": [
+              "由球员发起申诉，裁判只处理有争议的时刻",
+              "裁决即终局，比赛不拖沓"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Early umpires were often appointed by each side and accused of bias",
+              "No way to correct an obvious mistake"
+            ],
+            "zh": [
+              "早期裁判常由双方各自指派，易被指偏袒",
+              "明显错判也无从纠正"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Umpire (cricket)",
+            "url": "https://en.wikipedia.org/wiki/Umpire_(cricket)"
+          }
+        },
+        {
+          "id": "neutral-referee",
+          "year": 1891,
+          "name": {
+            "en": "Single referee on the field",
+            "zh": "场上单一主裁"
+          },
+          "where": {
+            "en": "Association football; the 1891 Laws moved the referee onto the pitch and turned the two club umpires into linesmen.",
+            "zh": "足球；1891 年规则把主裁请进场内，双方的两名裁判员改为边裁。"
+          },
+          "how": {
+            "en": "One neutral referee decides all facts and fouls on their own judgement, no longer waiting for players to appeal; assistants only advise.",
+            "zh": "一名中立主裁凭自己的判断决定所有事实与犯规，不再等球员申诉；助理裁判只提供建议。"
+          },
+          "pros": {
+            "en": [
+              "Clear single authority, fast decisions",
+              "Neutral official removes club bias"
+            ],
+            "zh": [
+              "权威唯一、决策迅速",
+              "中立裁判消除了俱乐部偏袒"
+            ]
+          },
+          "cons": {
+            "en": [
+              "One human eye misses fast or hidden events",
+              "Errors stand even when TV later shows them"
+            ],
+            "zh": [
+              "一双人眼看不清高速或被遮挡的动作",
+              "即使电视回放证明错了，判罚也不改"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Referee (association football)",
+            "url": "https://en.wikipedia.org/wiki/Referee_(association_football)"
+          }
+        },
+        {
+          "id": "nfl-replay",
+          "year": 1986,
+          "name": {
+            "en": "Instant replay review and coach's challenge",
+            "zh": "即时回放复审与教练挑战"
+          },
+          "where": {
+            "en": "NFL: a replay official in the booth from 1986 (dropped 1992), coach's challenge flags from 1999.",
+            "zh": "NFL：1986 年起设包厢回放官（1992 年取消），1999 年起教练可扔挑战旗。"
+          },
+          "how": {
+            "en": "Each coach gets a limited number of challenges; a failed challenge costs a timeout. A referee reviews video and overturns only on indisputable visual evidence.",
+            "zh": "每位教练有有限次挑战，挑战失败要扣一次暂停。裁判看录像，只有“确凿的影像证据”才改判。"
+          },
+          "pros": {
+            "en": [
+              "Fixes the worst visible errors",
+              "Scarce challenges ration delay and shift blame to coaches"
+            ],
+            "zh": [
+              "能纠正最明显的错判",
+              "挑战次数有限，控制延误，也把责任部分转给教练"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Long stoppages",
+              "\"Indisputable\" standard still leaves many errors standing",
+              "Becomes a tactical weapon"
+            ],
+            "zh": [
+              "停顿很长",
+              "“确凿”门槛下仍有许多错误无法纠正",
+              "挑战沦为战术武器"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Instant replay in American football",
+            "url": "https://en.wikipedia.org/wiki/Instant_replay_in_American_football"
+          }
+        },
+        {
+          "id": "third-umpire",
+          "year": 1992,
+          "name": {
+            "en": "TV third umpire",
+            "zh": "电视第三裁判"
+          },
+          "where": {
+            "en": "Cricket; first used in a Test at Kingsmead, Durban, South Africa v India, November 1992.",
+            "zh": "板球；1992 年 11 月南非对印度的德班 Kingsmead 测试赛首次使用。"
+          },
+          "how": {
+            "en": "On-field umpires refer run-outs and stumpings to an off-field umpire who watches TV replays and signals the decision by light.",
+            "zh": "场上裁判把出局（跑垒出局、击柱出局）交给场外裁判，后者看电视回放，再用信号灯公布结果。"
+          },
+          "pros": {
+            "en": [
+              "Replay used only for line-and-frame facts",
+              "Decision visible to the crowd"
+            ],
+            "zh": [
+              "回放只用于“压线”这类可见事实",
+              "观众能看到裁决结果"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Depends on broadcaster cameras and frame rate",
+              "On-field umpires defer even on easy calls"
+            ],
+            "zh": [
+              "依赖转播方的机位和帧率",
+              "场上裁判连简单判罚也推给场外"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Third umpire",
+            "url": "https://en.wikipedia.org/wiki/Third_umpire"
+          }
+        },
+        {
+          "id": "hawk-eye-challenge",
+          "year": 2006,
+          "name": {
+            "en": "Hawk-Eye player challenge",
+            "zh": "鹰眼挑战制"
+          },
+          "where": {
+            "en": "Tennis from 2006 (Miami, then the US Open); cricket's Decision Review System from 2009.",
+            "zh": "网球自 2006 年起（先迈阿密，后美网）；板球 DRS 自 2009 年起。"
+          },
+          "how": {
+            "en": "Multiple cameras triangulate the ball and render a predicted path. A player with challenges left can ask for it; an incorrect challenge uses one up, and the animation is final.",
+            "zh": "多台摄像机三角测量球的位置并生成轨迹动画。球员还有挑战次数时可申请回看；挑战失败扣一次，动画结果即终局。"
+          },
+          "pros": {
+            "en": [
+              "Fast, theatrical, accepted by crowds",
+              "Players control when technology is used"
+            ],
+            "zh": [
+              "快速且有观赏性，观众接受度高",
+              "何时动用技术由球员决定"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Shows a model, not a photo; its margin of error is hidden",
+              "Unchallenged errors still stand"
+            ],
+            "zh": [
+              "展示的是模型而非照片，误差范围被隐藏",
+              "未被挑战的错判仍然有效"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Hawk-Eye",
+            "url": "https://en.wikipedia.org/wiki/Hawk-Eye"
+          }
+        },
+        {
+          "id": "var",
+          "year": 2018,
+          "name": {
+            "en": "Video assistant referee (VAR)",
+            "zh": "视频助理裁判（VAR）"
+          },
+          "where": {
+            "en": "Football; written into the Laws of the Game by IFAB in 2018, used at the 2018 World Cup.",
+            "zh": "足球；2018 年由 IFAB 写入竞赛规则，并用于 2018 年世界杯。"
+          },
+          "how": {
+            "en": "A team in a video room checks every goal, penalty, red card and mistaken identity, and intervenes only for a \"clear and obvious error\"; the referee may review on a pitchside monitor and has the final say.",
+            "zh": "视频室团队复核所有进球、点球、红牌和认错人，只在出现“清晰明显的错误”时介入；主裁可到场边看屏幕，最终仍由主裁定夺。"
+          },
+          "pros": {
+            "en": [
+              "Catches game-changing howlers",
+              "Keeps human authority in the loop"
+            ],
+            "zh": [
+              "能抓住改变比赛的离谱错判",
+              "保留人的最终权威"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Delays kill goal celebrations",
+              "\"Clear and obvious\" is applied inconsistently",
+              "Opaque to fans in the stadium"
+            ],
+            "zh": [
+              "延误让进球庆祝变得尴尬",
+              "“清晰明显”标准执行不一",
+              "现场球迷看不到过程"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Video assistant referee",
+            "url": "https://en.wikipedia.org/wiki/Video_assistant_referee"
+          }
+        },
+        {
+          "id": "semi-automated-offside",
+          "year": 2022,
+          "name": {
+            "en": "Semi-automated offside technology",
+            "zh": "半自动越位识别技术"
+          },
+          "where": {
+            "en": "FIFA, first used at the 2022 World Cup in Qatar.",
+            "zh": "国际足联，2022 年卡塔尔世界杯首次使用。"
+          },
+          "how": {
+            "en": "Roof cameras track up to 29 body points per player and a sensor in the ball marks the kick point; software flags offside lines, a video official confirms, and a 3D animation is shown to the crowd.",
+            "zh": "顶棚摄像机追踪每名球员多达 29 个身体点位，球内传感器标出触球瞬间；软件提示越位线，视频裁判确认后，向观众播放 3D 动画。"
+          },
+          "pros": {
+            "en": [
+              "Much faster offside decisions",
+              "Same geometry applied every time"
+            ],
+            "zh": [
+              "越位判罚快得多",
+              "每次都用同一套几何标准"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Millimetre offsides feel against the spirit of the rule",
+              "Costly, only for top competitions"
+            ],
+            "zh": [
+              "毫米级越位有违规则本意",
+              "成本高，只有顶级赛事用得起"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Semi-automated offside technology",
+            "url": "https://en.wikipedia.org/wiki/Semi-automated_offside_technology"
+          }
+        },
+        {
+          "id": "abs-challenge",
+          "year": 2026,
+          "name": {
+            "en": "Automated ball-strike challenge system",
+            "zh": "自动好坏球挑战系统（ABS）"
+          },
+          "where": {
+            "en": "Major League Baseball, approved September 2025 for the 2026 season after minor-league tests.",
+            "zh": "美国职棒大联盟，经小联盟测试后于 2025 年 9 月批准，2026 赛季启用。"
+          },
+          "how": {
+            "en": "The human umpire still calls every pitch. The pitcher, catcher or batter may tap their cap to challenge; tracking cameras rule at once. Each team has two challenges per game and keeps successful ones.",
+            "zh": "每一球仍由人类主审判定。投手、捕手或打者可拍帽挑战，追踪系统当场给出结果。每队每场两次挑战，挑战成功不扣次数。"
+          },
+          "pros": {
+            "en": [
+              "Keeps the umpire's role and pace",
+              "Corrects the most disputed calls within seconds"
+            ],
+            "zh": [
+              "保留主审角色与比赛节奏",
+              "几秒内纠正最具争议的判罚"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Strike zone becomes a fixed box, not a judgement",
+              "Erodes umpire authority on every other call"
+            ],
+            "zh": [
+              "好球区变成固定方框，不再是判断",
+              "削弱主审在其他判罚上的权威"
+            ]
+          },
+          "source": {
+            "title": "MLB press release: ABS Challenge System coming to the Major Leagues in 2026",
+            "url": "https://www.mlb.com/press-release/press-release-mlb-announces-abs-challenge-system-coming-to-the-major-leagues-beginning-in-the-2026-season"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Hawk-Eye debate: papers on Hawk-Eye, DRS, VAR and the book Bad Call",
+          "author": "Harry Collins, Robert Evans, Christopher Higgins",
+          "year": 2016,
+          "kind": "database",
+          "url": "https://sites.cardiff.ac.uk/harrycollins/welcome-to-the-hawk-eye-page",
+          "note": {
+            "en": "Collects the Cardiff sociologists' work comparing Hawk-Eye, DRS, replay and VAR (including Bad Call, MIT Press 2016): technology should support, not replace, umpires.",
+            "zh": "汇集卡迪夫大学科学社会学家比较鹰眼、DRS、回放与 VAR 的研究（含 2016 年 MIT 出版社的《Bad Call》），主张技术应辅助而非取代裁判。"
+          }
+        },
+        {
+          "title": "Wikipedia: Video assistant referee (history and trials)",
+          "author": "Wikipedia contributors",
+          "year": 2026,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Video_assistant_referee",
+          "note": {
+            "en": "Traces VAR from the Dutch Refereeing 2.0 trials to its adoption, with the protocol's rules and controversies.",
+            "zh": "梳理 VAR 从荷兰 Refereeing 2.0 试验到正式采用的过程，以及规程与争议。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "tournament-formats",
+      "sector": "play",
+      "name": {
+        "en": "Tournament formats",
+        "zh": "赛制"
+      },
+      "problem": {
+        "en": "How do you find a winner, and rank many competitors, with a limited number of matches?",
+        "zh": "比赛场次有限，如何决出冠军并给众多参赛者排出名次？"
+      },
+      "summary": {
+        "en": "Early formats were challenge systems where a holder defended a title against all comers. Clubs and federations then invented the knockout cup (few matches, high drama, lucky draws) and the league (fair but long). Chess's Swiss system found a middle path: many players, few rounds, opponents paired by score. Modern events combine group stages with knockouts, and UEFA's 2024 \"Swiss model\" brought the chess idea to football.",
+        "zh": "早期赛制是擂台式：守擂者迎战所有挑战者。后来俱乐部和协会发明了淘汰制杯赛（场次少、悬念大、抽签运气重）和联赛（公平但漫长）。国际象棋的瑞士制找到折中：人多、轮数少、按积分配对。现代赛事把小组赛与淘汰赛结合，欧足联 2024 年的“瑞士制”联赛阶段又把棋类做法搬进了足球。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "leitai",
+          "year": 960,
+          "year_label": "Song dynasty (960-1279)",
+          "name": {
+            "en": "Lei tai challenge platform",
+            "zh": "擂台（打擂）"
+          },
+          "where": {
+            "en": "China; ancestors in Qin-era wrestling, present form in the Song dynasty.",
+            "zh": "中国；可追溯至秦代角力，现行形式成于宋代。"
+          },
+          "how": {
+            "en": "A fighter holds a raised platform and anyone may challenge; losing means being thrown off or yielding. The holder stays until beaten, and whoever is left when challengers run out is champion.",
+            "zh": "一人守擂台，任何人可上台挑战，被打下台或认输即负。守擂者一直守到被击败，挑战者全部打完后留在台上的就是擂主。"
+          },
+          "pros": {
+            "en": [
+              "Open entry, no organiser needed to seed or draw",
+              "Simple, dramatic rule everyone understands"
+            ],
+            "zh": [
+              "人人可报名，无需组织者排种子或抽签",
+              "规则简单，戏剧性强，一看就懂"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Holder fights tired; order of challengers decides a lot",
+              "Ranks only the winner"
+            ],
+            "zh": [
+              "守擂者越打越累，挑战顺序影响很大",
+              "只决出擂主，不给其他人排名"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Lei tai",
+            "url": "https://en.wikipedia.org/wiki/Lei_tai"
+          }
+        },
+        {
+          "id": "knockout-cup",
+          "year": 1871,
+          "name": {
+            "en": "Single-elimination knockout cup",
+            "zh": "单败淘汰制杯赛"
+          },
+          "where": {
+            "en": "The FA Cup, England, first played 1871-72.",
+            "zh": "英格兰足总杯，1871-72 赛季首届。"
+          },
+          "how": {
+            "en": "Teams are drawn into pairs; each match loser is out and winners advance to the next round until one remains.",
+            "zh": "抽签两两配对，每场输者出局，胜者晋级下一轮，直到只剩一队。"
+          },
+          "pros": {
+            "en": [
+              "Few matches (n-1) for n entrants",
+              "Every match is decisive; underdog upsets possible"
+            ],
+            "zh": [
+              "n 支队只需 n-1 场",
+              "场场生死战，弱队有爆冷机会"
+            ]
+          },
+          "cons": {
+            "en": [
+              "One bad day eliminates the best team",
+              "Draw luck shapes the path; no ranking beyond the top"
+            ],
+            "zh": [
+              "最强队一场失误就出局",
+              "抽签运气决定路径，除冠军外难排名次"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: FA Cup",
+            "url": "https://en.wikipedia.org/wiki/FA_Cup"
+          }
+        },
+        {
+          "id": "round-robin-league",
+          "year": 1888,
+          "name": {
+            "en": "Double round-robin league",
+            "zh": "双循环联赛"
+          },
+          "where": {
+            "en": "The Football League, England, 1888-89: twelve clubs, home and away.",
+            "zh": "英格兰足球联赛，1888-89 赛季：12 家俱乐部，主客场各一。"
+          },
+          "how": {
+            "en": "Every team plays every other team home and away; points for wins and draws are summed and the table decides the champion and the order.",
+            "zh": "每队与其他所有队主客场各赛一次，胜平积分累加，以积分榜决定冠军与名次。"
+          },
+          "pros": {
+            "en": [
+              "Fairest test: everyone faces the same opponents",
+              "Full ranking and steady fixtures for clubs"
+            ],
+            "zh": [
+              "最公平：所有队对手相同",
+              "给出完整排名，俱乐部有稳定赛程"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Many matches (n x (n-1))",
+              "Late-season dead rubbers and collusion risks"
+            ],
+            "zh": [
+              "场次多（n×(n-1)）",
+              "赛季末出现无意义比赛甚至默契球"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: 1888-89 Football League",
+            "url": "https://en.wikipedia.org/wiki/1888%E2%80%9389_Football_League"
+          }
+        },
+        {
+          "id": "swiss-system",
+          "year": 1895,
+          "name": {
+            "en": "Swiss system",
+            "zh": "瑞士制"
+          },
+          "where": {
+            "en": "Chess, first used at a tournament in Zurich in 1895.",
+            "zh": "国际象棋，1895 年苏黎世比赛首次采用。"
+          },
+          "how": {
+            "en": "No one is eliminated. Each round pairs players with equal or similar scores who have not met before; after a fixed number of rounds, total score (with tie-breaks) gives the ranking.",
+            "zh": "无人被淘汰。每轮把积分相同或相近且未交过手的选手配对；固定轮数后按总分（及小分）排名。"
+          },
+          "pros": {
+            "en": [
+              "Handles hundreds of players in few rounds",
+              "Everyone plays every round"
+            ],
+            "zh": [
+              "几轮就能容纳数百人",
+              "所有人每轮都有比赛"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Ties and tie-break rules decide places",
+              "Middle of the table is a rough ranking"
+            ],
+            "zh": [
+              "名次常取决于同分与小分规则",
+              "中游排名比较粗糙"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Swiss-system tournament",
+            "url": "https://en.wikipedia.org/wiki/Swiss-system_tournament"
+          }
+        },
+        {
+          "id": "groups-then-knockout",
+          "year": 1930,
+          "name": {
+            "en": "Group stage then knockout",
+            "zh": "小组赛加淘汰赛"
+          },
+          "where": {
+            "en": "First FIFA World Cup, Uruguay 1930: four groups, winners to semi-finals.",
+            "zh": "1930 年乌拉圭首届世界杯：分四个小组，小组第一进半决赛。"
+          },
+          "how": {
+            "en": "Seeded teams are drawn into small round-robin groups; the top finishers enter a knockout bracket.",
+            "zh": "种子队抽签进入小规模循环小组，小组前几名进入淘汰赛对阵表。"
+          },
+          "pros": {
+            "en": [
+              "Guarantees each team several matches",
+              "Combines fairness early with drama late"
+            ],
+            "zh": [
+              "保证每队至少踢几场",
+              "前段讲公平，后段有悬念"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Final group matches invite collusion (e.g. 1982's \"Disgrace of Gijón\")",
+              "Group draws are uneven"
+            ],
+            "zh": [
+              "小组末轮易出默契球（如 1982 年“希洪之耻”）",
+              "分组强弱不均"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: 1930 FIFA World Cup",
+            "url": "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup"
+          }
+        },
+        {
+          "id": "swiss-model-league-phase",
+          "year": 2024,
+          "name": {
+            "en": "\"Swiss model\" league phase",
+            "zh": "“瑞士制”联赛阶段"
+          },
+          "where": {
+            "en": "UEFA Champions League from 2024-25, replacing the group stage.",
+            "zh": "欧冠自 2024-25 赛季起，取代小组赛。"
+          },
+          "how": {
+            "en": "36 clubs in one table; each plays eight different opponents drawn by computer from four pots. Top eight go to the round of 16, ninth to 24th play a knockout play-off, the rest are out.",
+            "zh": "36 支球队同在一张积分榜，每队由电脑从四档中抽出 8 个不同对手。前 8 名直进 16 强，第 9 至 24 名打附加赛，其余出局。"
+          },
+          "pros": {
+            "en": [
+              "More big-club matches, fewer dead rubbers",
+              "Most teams stay in contention to the last round"
+            ],
+            "zh": [
+              "强强对话更多，无意义比赛更少",
+              "大多数球队到最后一轮仍有希望"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Unequal schedules make one table hard to read",
+              "More matches for players; revenue favours the biggest clubs"
+            ],
+            "zh": [
+              "赛程不同，一张榜不易解读",
+              "球员负担加重，收入向豪门集中"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: 2024-25 UEFA Champions League league phase",
+            "url": "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League_league_phase"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Tournament design: A review from an operational research perspective",
+          "author": "Karel Devriesere, László Csató, Dries Goossens",
+          "year": 2025,
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2404.05034",
+          "note": {
+            "en": "Survey of formats, seeding, draws, scheduling and ranking in tournaments, with open problems.",
+            "zh": "综述赛制、种子、抽签、赛程与排名设计的研究，并列出未解问题。"
+          }
+        },
+        {
+          "title": "The Economic Design of Sporting Contests",
+          "author": "Stefan Szymanski",
+          "year": 2003,
+          "kind": "paper",
+          "url": "https://www.aeaweb.org/articles?id=10.1257/002205103771800004",
+          "note": {
+            "en": "Classic economics review of how contest rules, leagues and incentives shape effort and competitive balance.",
+            "zh": "经济学经典综述：竞赛规则、联赛结构和激励如何影响投入与竞争均衡。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "rating-systems",
+      "sector": "play",
+      "name": {
+        "en": "Rating & ranking players",
+        "zh": "选手评级与排名"
+      },
+      "problem": {
+        "en": "How do you turn scattered results into a trusted, comparable measure of each player's strength?",
+        "zh": "如何把零散的比赛结果变成可信、可比较的选手实力度量？"
+      },
+      "summary": {
+        "en": "Before statistics, rank was conferred by masters or committees: Go dan grades and the sumo banzuke. In the 20th century chess federations replaced judgement with formulas, first simple averages (Harkness) and then Elo's probabilistic model. Computers made points-based world rankings possible, and later Bayesian systems (Glicko, TrueSkill) added uncertainty and team play for online games, where ratings now also drive matchmaking.",
+        "zh": "统计出现之前，段位由宗师或委员会授予，如围棋段位和相扑番付。20 世纪国际象棋协会以公式取代判断，先有简单平均的 Harkness 法，后有 Elo 的概率模型。计算机让积分制世界排名成为可能；之后的贝叶斯系统（Glicko、TrueSkill）加入不确定性与团队对战，服务网络游戏，评分也开始驱动匹配。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "go-dan",
+          "year": 1600,
+          "year_label": "17th c.",
+          "name": {
+            "en": "Go dan grades",
+            "zh": "围棋段位制"
+          },
+          "where": {
+            "en": "Japan; the Go houses formalised teaching and ranking from the early 17th century, associated with Honinbo Dosaku.",
+            "zh": "日本；17 世纪初起各围棋家元把教学与等级制度化，与本因坊道策相关。"
+          },
+          "how": {
+            "en": "Masters of the Go houses award dan grades; rank differences translate into handicap stones, and promotion comes through results in set matches and the masters' approval.",
+            "zh": "由围棋家元的宗师授段；段位差转换成让子数，通过指定对局的成绩和宗师认可升段。"
+          },
+          "pros": {
+            "en": [
+              "Handicaps let unequal players have fair games",
+              "Grades are durable, legible titles"
+            ],
+            "zh": [
+              "让子使实力悬殊者也能公平对局",
+              "段位稳定、易懂，可作身份"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Gatekept by houses with their own interests",
+              "Grades rarely go down, so they inflate"
+            ],
+            "zh": [
+              "授段权握在有自身利益的家元手中",
+              "段位很少下降，容易通胀"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Go ranks and ratings",
+            "url": "https://en.wikipedia.org/wiki/Go_ranks_and_ratings"
+          }
+        },
+        {
+          "id": "banzuke",
+          "year": 1761,
+          "year_label": "by 1761",
+          "name": {
+            "en": "Sumo banzuke",
+            "zh": "相扑番付"
+          },
+          "where": {
+            "en": "Japan; the written ranking sheet can be traced back to 1761.",
+            "zh": "日本；书面排名表可追溯至 1761 年。"
+          },
+          "how": {
+            "en": "After each tournament a committee of elders rewrites the ranking sheet: winning records (kachi-koshi) move a wrestler up, losing records move him down, and the top rank requires the committee's recommendation.",
+            "zh": "每场比赛后由年寄组成的委员会重排番付：胜多于负（胜越）则上升，负多于胜则下降，横纲需另经委员会推荐。"
+          },
+          "pros": {
+            "en": [
+              "Public, ceremonial and easy to follow",
+              "Every tournament matters for every rank"
+            ],
+            "zh": [
+              "公开、有仪式感、易于追踪",
+              "每场比赛对每个级别都有意义"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Committee discretion at the top invites dispute",
+              "Coarse: only win-loss counts, not opponent strength"
+            ],
+            "zh": [
+              "高位晋升有委员会裁量空间，易生争议",
+              "只看胜负数，不计对手强弱"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Banzuke",
+            "url": "https://en.wikipedia.org/wiki/Banzuke"
+          }
+        },
+        {
+          "id": "harkness",
+          "year": 1950,
+          "name": {
+            "en": "Harkness rating system",
+            "zh": "Harkness 评分法"
+          },
+          "where": {
+            "en": "United States Chess Federation, 1950.",
+            "zh": "美国国际象棋联合会，1950 年。"
+          },
+          "how": {
+            "en": "After a tournament a player's new rating is the field's average rating plus or minus a fixed amount per percentage point scored above or below 50%.",
+            "zh": "赛后，选手的新分数等于参赛者平均分，加上或减去其得分率偏离 50% 的固定换算值。"
+          },
+          "pros": {
+            "en": [
+              "Simple enough to compute by hand",
+              "Replaced title-based guesswork with numbers"
+            ],
+            "zh": [
+              "简单到可手算",
+              "用数字取代凭头衔估计"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Ignores individual opponents' ratings",
+              "Can swing sharply on one event"
+            ],
+            "zh": [
+              "不考虑每个对手的具体分数",
+              "一次比赛就可能大起大落"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Chess rating system",
+            "url": "https://en.wikipedia.org/wiki/Chess_rating_system"
+          }
+        },
+        {
+          "id": "elo",
+          "year": 1960,
+          "name": {
+            "en": "Elo rating",
+            "zh": "Elo 等级分"
+          },
+          "where": {
+            "en": "Arpad Elo; adopted by the USCF in 1960 and by FIDE in 1970.",
+            "zh": "阿帕德·埃洛提出；1960 年美国棋联、1970 年国际棋联采用。"
+          },
+          "how": {
+            "en": "The rating gap predicts each player's expected score; after each game the rating moves by K times (actual minus expected) score, so points pass from loser to winner.",
+            "zh": "分差决定双方的预期得分；每局后分数按 K×（实际得分－预期得分）调整，积分从输家流向赢家。"
+          },
+          "pros": {
+            "en": [
+              "Transparent and self-correcting",
+              "Comparable across events; widely reused (FIFA, esports, dating apps)"
+            ],
+            "zh": [
+              "透明且能自我修正",
+              "跨赛事可比，被广泛借用（国际足联、电竞、约会应用）"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Ignores how reliable a rating is",
+              "Incentive to protect a rating by not playing; inflation and deflation over time"
+            ],
+            "zh": [
+              "不反映分数的可靠程度",
+              "选手会为保分而避战，长期有通胀或通缩"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Elo rating system",
+            "url": "https://en.wikipedia.org/wiki/Elo_rating_system"
+          }
+        },
+        {
+          "id": "atp-rankings",
+          "year": 1973,
+          "name": {
+            "en": "Points-based computer rankings",
+            "zh": "积分制电脑排名"
+          },
+          "where": {
+            "en": "ATP men's tennis rankings, first published 23 August 1973.",
+            "zh": "ATP 男子网球排名，1973 年 8 月 23 日首次发布。"
+          },
+          "how": {
+            "en": "Players earn fixed points by round reached at each tier of event; points from a rolling 52-week window are summed, and the ranking decides entry and seeding.",
+            "zh": "按赛事级别和打到的轮次获得固定积分，滚动累计 52 周，排名决定参赛资格与种子位。"
+          },
+          "pros": {
+            "en": [
+              "Players set the rule, ending promoter favouritism in entries",
+              "Easy to understand and plan around"
+            ],
+            "zh": [
+              "规则由球员组织制定，终结了赛事方挑人的偏私",
+              "易懂，选手可据此规划赛程"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Rewards playing many events, not just strength",
+              "Points do not depend on who you beat"
+            ],
+            "zh": [
+              "奖励多参赛，而不只是实力",
+              "积分与击败的对手强弱无关"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: ATP Rankings",
+            "url": "https://en.wikipedia.org/wiki/ATP_Rankings"
+          }
+        },
+        {
+          "id": "glicko",
+          "year": 1995,
+          "name": {
+            "en": "Glicko and Glicko-2",
+            "zh": "Glicko 与 Glicko-2"
+          },
+          "where": {
+            "en": "Mark Glickman, 1995 (Glicko-2 in 2001); used by FICS, Lichess and many online games.",
+            "zh": "马克·格利克曼，1995 年（Glicko-2 于 2001 年）；FICS、Lichess 及众多网游采用。"
+          },
+          "how": {
+            "en": "Each player has a rating and a ratings deviation (uncertainty). Updates are larger when uncertainty is high, and deviation grows while a player is inactive.",
+            "zh": "每名选手有分数和“评分偏差”（不确定度）。不确定度高时调整幅度大，长期不比赛则偏差增大。"
+          },
+          "pros": {
+            "en": [
+              "New and returning players converge fast",
+              "Displays how confident a rating is"
+            ],
+            "zh": [
+              "新手和回归者能快速收敛到真实水平",
+              "能显示评分的可信程度"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Harder for players to understand",
+              "Parameters need tuning per game"
+            ],
+            "zh": [
+              "选手较难理解",
+              "每个游戏都要调参"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Glicko rating system",
+            "url": "https://en.wikipedia.org/wiki/Glicko_rating_system"
+          }
+        },
+        {
+          "id": "trueskill",
+          "year": 2006,
+          "name": {
+            "en": "TrueSkill",
+            "zh": "TrueSkill 技能评分系统"
+          },
+          "where": {
+            "en": "Microsoft Research for Xbox Live matchmaking; published at NeurIPS 2006, TrueSkill 2 in 2018.",
+            "zh": "微软研究院为 Xbox Live 匹配开发；2006 年发表于 NeurIPS，2018 年推出 TrueSkill 2。"
+          },
+          "how": {
+            "en": "A Bayesian model infers each player's skill (mean and variance) from team results and rankings among many players; matchmaking pairs players whose predicted outcome is closest to even.",
+            "zh": "贝叶斯模型根据团队胜负及多人排名推断每名选手的技能（均值与方差）；匹配时把预测胜率最接近五五开的选手配在一起。"
+          },
+          "pros": {
+            "en": [
+              "Handles teams and free-for-all games",
+              "Gives close, fun matches quickly"
+            ],
+            "zh": [
+              "适用于团队赛和多人混战",
+              "能快速匹配势均力敌的对局"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Patented and opaque to players",
+              "Credits a team result to individuals crudely"
+            ],
+            "zh": [
+              "有专利，对玩家不透明",
+              "把团队结果分摊到个人的方式粗糙"
+            ]
+          },
+          "source": {
+            "title": "Herbrich, Minka, Graepel: TrueSkill, a Bayesian skill rating system (NeurIPS 2006)",
+            "url": "https://papers.nips.cc/paper/3079-trueskilltm-a-bayesian-skill-rating-system"
+          }
+        },
+        {
+          "id": "fifa-sum",
+          "year": 2018,
+          "name": {
+            "en": "FIFA \"SUM\" Elo-based ranking",
+            "zh": "国际足联 Elo 式“SUM”排名"
+          },
+          "where": {
+            "en": "FIFA men's world ranking, switched to an Elo-type method in June 2018.",
+            "zh": "国际足联男足世界排名，2018 年 6 月改为 Elo 类方法。"
+          },
+          "how": {
+            "en": "After each match a team gains or loses importance weight times (result minus expected result), where the expected result comes from the rating gap; teams lose no points for knockout-stage defeats at final tournaments.",
+            "zh": "每场比赛后，积分按“比赛重要性权重×（实际结果－由分差得出的预期结果）”增减；大赛淘汰赛阶段的失利不扣分。"
+          },
+          "pros": {
+            "en": [
+              "Beating strong teams counts more",
+              "Ends gaming of the old average-based formula"
+            ],
+            "zh": [
+              "战胜强队得分更多",
+              "杜绝了旧平均分公式被钻空子"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Few matches between confederations limit accuracy",
+              "Rankings decide seeding, so stakes for small teams are high"
+            ],
+            "zh": [
+              "跨大洲比赛少，精度有限",
+              "排名决定种子，弱小球队的利害很大"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: FIFA Men's World Ranking",
+            "url": "https://en.wikipedia.org/wiki/FIFA_Men%27s_World_Ranking"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "A Comprehensive Guide to Chess Ratings",
+          "author": "Mark E. Glickman",
+          "year": 1995,
+          "kind": "paper",
+          "url": "https://www.glicko.net/research/acjpaper.pdf",
+          "note": {
+            "en": "Explains Harkness, Elo and Glicko side by side, with their assumptions and flaws.",
+            "zh": "并列讲解 Harkness、Elo 与 Glicko 的假设与缺陷。"
+          }
+        },
+        {
+          "title": "TrueSkill: A Bayesian Skill Rating System",
+          "author": "Ralf Herbrich, Tom Minka, Thore Graepel",
+          "year": 2006,
+          "kind": "paper",
+          "url": "https://papers.nips.cc/paper/3079-trueskilltm-a-bayesian-skill-rating-system",
+          "note": {
+            "en": "The paper that took ratings from chess to team-based online games, with a clear comparison to Elo.",
+            "zh": "把评分从国际象棋带入团队网游的论文，并与 Elo 作了清楚对比。"
+          }
+        },
+        {
+          "title": "Wikipedia: Chess rating system",
+          "author": "Wikipedia contributors",
+          "year": 2026,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Chess_rating_system",
+          "note": {
+            "en": "Compact history from the 1939 correspondence-chess system through Ingo, Harkness, Elo and Glicko.",
+            "zh": "从 1939 年通信棋评分到 Ingo、Harkness、Elo、Glicko 的简明历史。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "anti-doping",
+      "sector": "play",
+      "name": {
+        "en": "Anti-doping",
+        "zh": "反兴奋剂"
+      },
+      "problem": {
+        "en": "How do competitors credibly commit not to use drugs when each one gains from cheating and it is hard to see?",
+        "zh": "每个人作弊都有好处且难以被发现，选手们如何可信地承诺不用药？"
+      },
+      "summary": {
+        "en": "Anti-doping began as bans without tests, relying on honour. Lab tests at the Olympics from 1968 created a cat-and-mouse race with chemists, and state-run doping showed that national federations could not police themselves. The response was a global regulator (WADA), one code with strict liability, out-of-competition testing and arbitration, then indirect detection through blood profiles and long-term sample storage. A 2026 counter-protocol, the Enhanced Games, drops the ban altogether.",
+        "zh": "反兴奋剂起初只有禁令没有检测，全凭荣誉。1968 年奥运会开始实验室检测，与药物化学家展开猫鼠游戏；国家主导的系统性用药又证明各国协会无法自我监管。于是出现全球监管机构 WADA、统一法典与严格责任、赛外检测和仲裁，再到通过血液档案间接发现用药、长期保存样本复检。2026 年的“增强运动会”则反其道而行，干脆取消禁令。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "iaaf-ban",
+          "year": 1928,
+          "name": {
+            "en": "Federation ban without testing",
+            "zh": "无检测的协会禁令"
+          },
+          "where": {
+            "en": "International Amateur Athletic Federation (now World Athletics), the first sports body to ban doping, 1928.",
+            "zh": "国际业余田径联合会（今世界田联），1928 年首个禁止兴奋剂的体育组织。"
+          },
+          "how": {
+            "en": "Rules forbid stimulants, but with no tests enforcement rests on athletes' word and officials' suspicion.",
+            "zh": "规则禁止兴奋剂，但没有检测，执行只能依靠运动员的承诺和官员的怀疑。"
+          },
+          "pros": {
+            "en": [
+              "Sets a shared norm of fair play",
+              "Costs nothing to run"
+            ],
+            "zh": [
+              "确立了公平竞赛的共同规范",
+              "几乎没有执行成本"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Unenforceable, so honest athletes are disadvantaged",
+              "Arbitrary when officials act on rumours"
+            ],
+            "zh": [
+              "无法执行，诚实者吃亏",
+              "官员凭传言处置时显得武断"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Doping in sport",
+            "url": "https://en.wikipedia.org/wiki/Doping_in_sport"
+          }
+        },
+        {
+          "id": "ioc-testing",
+          "year": 1968,
+          "name": {
+            "en": "In-competition lab testing",
+            "zh": "赛内实验室检测"
+          },
+          "where": {
+            "en": "IOC Medical Commission (1967); tests at the 1968 Grenoble and Mexico City Games. First disqualification: Hans-Gunnar Liljenwall, for alcohol.",
+            "zh": "国际奥委会医学委员会（1967 年）；1968 年格勒诺布尔和墨西哥城奥运会开始检测。首例取消成绩：瑞典选手利延沃尔，因饮酒。"
+          },
+          "how": {
+            "en": "A list of banned substances is published; medallists and random finishers give urine samples after events, analysed in accredited labs.",
+            "zh": "公布禁用物质清单；奖牌得主和随机抽取的选手赛后提供尿样，由认可实验室分析。"
+          },
+          "pros": {
+            "en": [
+              "Turns the ban into a check",
+              "Clear list tells athletes what is forbidden"
+            ],
+            "zh": [
+              "让禁令真正可查",
+              "清单明确告诉选手什么被禁止"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Athletes simply stop before competition",
+              "Always behind new drugs (steroids, EPO)"
+            ],
+            "zh": [
+              "选手赛前停药即可规避",
+              "总落后于新药（类固醇、EPO）"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Doping at the Olympic Games",
+            "url": "https://en.wikipedia.org/wiki/Doping_at_the_Olympic_Games"
+          }
+        },
+        {
+          "id": "cas",
+          "year": 1984,
+          "name": {
+            "en": "Court of Arbitration for Sport",
+            "zh": "国际体育仲裁法庭"
+          },
+          "where": {
+            "en": "Lausanne; created by the IOC in 1984, made more independent in 1994.",
+            "zh": "洛桑；1984 年由国际奥委会设立，1994 年改革以增强独立性。"
+          },
+          "how": {
+            "en": "Athletes and federations agree to send disputes to arbitration panels instead of national courts; ad hoc panels sit at the Games and rule within 24 hours.",
+            "zh": "运动员与协会约定把争议交给仲裁庭而非各国法院；奥运会期间设临时仲裁庭，24 小时内裁决。"
+          },
+          "pros": {
+            "en": [
+              "One forum, fast and specialised",
+              "Same rules for athletes from every country"
+            ],
+            "zh": [
+              "统一、快速、专业的裁决机构",
+              "各国运动员适用同一套规则"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Athletes must accept it to compete, so consent is forced",
+              "Funded by the bodies it judges"
+            ],
+            "zh": [
+              "不接受就不能参赛，同意是被迫的",
+              "经费来自它要审理的机构"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Court of Arbitration for Sport",
+            "url": "https://en.wikipedia.org/wiki/Court_of_Arbitration_for_Sport"
+          }
+        },
+        {
+          "id": "wada-code",
+          "year": 1999,
+          "name": {
+            "en": "WADA and the World Anti-Doping Code",
+            "zh": "世界反兴奋剂机构与《世界反兴奋剂条例》"
+          },
+          "where": {
+            "en": "WADA founded 1999 after the Festina cycling scandal; the Code took effect in 2004.",
+            "zh": "1999 年环法 Festina 丑闻后成立 WADA；条例 2004 年生效。"
+          },
+          "how": {
+            "en": "One code for all sports and countries: strict liability (a positive test is a violation whatever the intent), standard bans, out-of-competition tests, and a whereabouts rule requiring top athletes to give one hour a day when they can be found.",
+            "zh": "所有项目和国家适用同一条例：严格责任（阳性即违规，无论是否故意）、统一禁赛期、赛外检测，以及要求顶尖运动员每天申报一小时可被找到的“行踪”规则。"
+          },
+          "pros": {
+            "en": [
+              "Harmonises rules across sports and nations",
+              "Surprise testing closes the stop-before-competition loophole"
+            ],
+            "zh": [
+              "统一各项目、各国规则",
+              "突击检测堵住了赛前停药的漏洞"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Strict liability punishes contamination cases",
+              "Whereabouts rule intrudes on athletes' private lives",
+              "Depends on national agencies that may be captured"
+            ],
+            "zh": [
+              "严格责任也惩罚误服污染的选手",
+              "行踪规则侵入私人生活",
+              "依赖可能被俘获的各国机构"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: World Anti-Doping Agency",
+            "url": "https://en.wikipedia.org/wiki/World_Anti-Doping_Agency"
+          }
+        },
+        {
+          "id": "biological-passport",
+          "year": 2008,
+          "name": {
+            "en": "Athlete Biological Passport",
+            "zh": "运动员生物护照"
+          },
+          "where": {
+            "en": "Introduced by the UCI in cycling in 2008; WADA guidelines from 2009.",
+            "zh": "国际自盟 2008 年率先在自行车项目引入；WADA 2009 年发布指南。"
+          },
+          "how": {
+            "en": "Instead of finding a drug, experts track each athlete's blood (and later steroid) markers over time; abnormal patterns judged by a panel can lead to a ban.",
+            "zh": "不再寻找药物本身，而是长期追踪每名运动员的血液（后加类固醇）指标；专家组认定异常模式即可禁赛。"
+          },
+          "pros": {
+            "en": [
+              "Catches doping methods with no direct test",
+              "Each athlete is their own baseline"
+            ],
+            "zh": [
+              "能发现没有直接检测方法的用药",
+              "以运动员自身数据为基准"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Relies on expert interpretation, open to challenge",
+              "Micro-dosing can stay within normal ranges"
+            ],
+            "zh": [
+              "依赖专家解读，易遭质疑",
+              "微剂量用药仍可落在正常范围"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Biological passport",
+            "url": "https://en.wikipedia.org/wiki/Biological_passport"
+          }
+        },
+        {
+          "id": "neutral-athletes",
+          "year": 2016,
+          "name": {
+            "en": "Sanctioning a nation: neutral athletes",
+            "zh": "制裁国家：中立运动员"
+          },
+          "where": {
+            "en": "After the McLaren reports (2016) on Russian state-sponsored doping; IAAF Authorised Neutral Athletes, IOC \"Olympic Athletes from Russia\" (2018).",
+            "zh": "2016 年麦克拉伦报告揭露俄罗斯国家支持的系统性用药后；国际田联“授权中立运动员”、国际奥委会“来自俄罗斯的奥林匹克运动员”（2018）。"
+          },
+          "how": {
+            "en": "The national federation is suspended; individual athletes who prove a clean testing history abroad may compete under a neutral flag without anthem.",
+            "zh": "暂停该国协会资格；能证明在境外接受过清白检测的个人，可在中立旗帜下参赛，不奏国歌。"
+          },
+          "pros": {
+            "en": [
+              "Punishes the state system, not every athlete",
+              "Keeps clean individuals in competition"
+            ],
+            "zh": [
+              "惩罚国家体系，而非一刀切惩罚所有运动员",
+              "清白的个人仍能参赛"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Inconsistent and politically charged",
+              "Burden of proof shifts onto individual athletes"
+            ],
+            "zh": [
+              "标准不一，政治色彩浓",
+              "举证责任转到运动员个人身上"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Doping in Russia",
+            "url": "https://en.wikipedia.org/wiki/Doping_in_Russia"
+          }
+        },
+        {
+          "id": "enhanced-games",
+          "year": 2026,
+          "name": {
+            "en": "Enhanced Games (permitted enhancement)",
+            "zh": "增强运动会（允许用药）"
+          },
+          "where": {
+            "en": "Las Vegas, first held 24 May 2026, backed by private investors.",
+            "zh": "拉斯维加斯，2026 年 5 月 24 日首届，由私人投资者支持。"
+          },
+          "how": {
+            "en": "Athletes may use substances approved by regulators for medical use under medical supervision, must disclose them, and receive bonuses for breaking world records; marks are not recognised by official bodies.",
+            "zh": "运动员可在医疗监督下使用已获监管批准的药物，须公开披露；打破世界纪录可获奖金，但成绩不被官方承认。"
+          },
+          "pros": {
+            "en": [
+              "Ends hypocrisy and cost of testing",
+              "Openly disclosed use is easier to study"
+            ],
+            "zh": [
+              "终结检测的虚伪与成本",
+              "公开披露的用药更便于研究"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Health risks shifted onto athletes",
+              "First event produced one unofficial record and widespread scepticism"
+            ],
+            "zh": [
+              "健康风险转嫁给运动员",
+              "首届只诞生一项非官方纪录，各方普遍质疑"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Enhanced Games",
+            "url": "https://en.wikipedia.org/wiki/Enhanced_Games"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "A History of Drug Use in Sport 1876-1976: Beyond Good and Evil",
+          "author": "Paul Dimeo",
+          "year": 2007,
+          "kind": "book",
+          "url": "https://www.routledge.com/A-History-of-Drug-Use-in-Sport-1876---1976-Beyond-Good-and-Evil/Dimeo/p/book/9780415545617",
+          "note": {
+            "en": "How doping went from accepted practice to moral panic, and how testing regimes were built.",
+            "zh": "讲述用药如何从被接受的做法变成道德恐慌，以及检测体制如何建立。"
+          }
+        },
+        {
+          "title": "Wikipedia: Doping in sport",
+          "author": "Wikipedia contributors",
+          "year": 2026,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Doping_in_sport",
+          "note": {
+            "en": "Broad overview of bans, testing methods and major scandals across sports and countries.",
+            "zh": "概览各项目、各国的禁令、检测方法和重大丑闻。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "player-draft",
+      "sector": "play",
+      "name": {
+        "en": "Player drafts & transfers",
+        "zh": "选秀与转会"
+      },
+      "problem": {
+        "en": "How do teams share scarce talent so that the rich do not hoard it, without simply owning the players?",
+        "zh": "球队如何分配稀缺人才，既不让富队垄断，又不把球员当成私有财产？"
+      },
+      "summary": {
+        "en": "Leagues first tied players to clubs (the reserve clause, retain-and-transfer), which kept wages down and was justified as protecting competitive balance. Drafts, which hand the best newcomers to the weakest teams, became the American alternative, while Japan and India devised lotteries and auctions. Courts and arbitrators then freed players at contract end (Seitz 1975, Bosman 1995), so modern systems mix free agency with drafts, lotteries against tanking, and regulated transfer windows.",
+        "zh": "联赛起初把球员绑在俱乐部上（保留条款、保留与转会制度），压低工资，并以维护竞争平衡为名。北美发展出选秀，把最好的新人交给最弱的队；日本和印度则设计了抽签和拍卖。随后仲裁和法院让合同期满的球员获得自由（1975 年 Seitz 裁决、1995 年博斯曼法案），现代制度于是混合了自由球员、防摆烂的选秀抽签和受监管的转会窗口。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "reserve-clause",
+          "year": 1879,
+          "name": {
+            "en": "Reserve clause",
+            "zh": "保留条款"
+          },
+          "where": {
+            "en": "Baseball's National League, 1879; later in every US major league.",
+            "zh": "美国职棒国家联盟，1879 年；后推广到美国各大联盟。"
+          },
+          "how": {
+            "en": "Each club may \"reserve\" its players for the next season; other clubs agree not to sign them, so a player can move only if his club trades or releases him.",
+            "zh": "每家俱乐部可为下赛季“保留”自己的球员，其他俱乐部约定不签他们；球员只有被交易或被释放才能离开。"
+          },
+          "pros": {
+            "en": [
+              "Clubs can plan rosters",
+              "Limits bidding wars between rich and poor clubs"
+            ],
+            "zh": [
+              "俱乐部可稳定阵容",
+              "抑制富队与穷队之间的抢人大战"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Players bound for life, wages suppressed",
+              "Rich clubs still buy players from poor ones"
+            ],
+            "zh": [
+              "球员终身受缚，工资被压低",
+              "富队照样从穷队买人"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Reserve clause",
+            "url": "https://en.wikipedia.org/wiki/Reserve_clause"
+          }
+        },
+        {
+          "id": "retain-and-transfer",
+          "year": 1893,
+          "name": {
+            "en": "Retain-and-transfer system",
+            "zh": "保留与转会制度"
+          },
+          "where": {
+            "en": "English Football League, from 1893-94; the \"retain\" part was struck down in Eastham v Newcastle United (1963).",
+            "zh": "英格兰足球联赛，自 1893-94 赛季起；“保留”部分于 1963 年 Eastham 诉纽卡斯尔联案被判无效。"
+          },
+          "how": {
+            "en": "A registered player cannot join another club without his club's permission, even after his contract ends; the new club pays a transfer fee for the registration.",
+            "zh": "已注册球员即使合同到期，未经原俱乐部同意也不能加盟他队；新俱乐部须为其注册权支付转会费。"
+          },
+          "pros": {
+            "en": [
+              "Fees reward clubs that develop players",
+              "Creates a market price for talent"
+            ],
+            "zh": [
+              "转会费回报培养球员的俱乐部",
+              "为人才形成市场价格"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Players cannot leave at contract end",
+              "Fees flow to clubs, not the players who earn them"
+            ],
+            "zh": [
+              "合同到期也走不了",
+              "转会费归俱乐部，不归创造价值的球员"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Transfer (association football)",
+            "url": "https://en.wikipedia.org/wiki/Transfer_(association_football)"
+          }
+        },
+        {
+          "id": "reverse-order-draft",
+          "year": 1936,
+          "name": {
+            "en": "Reverse-order entry draft",
+            "zh": "倒序选秀"
+          },
+          "where": {
+            "en": "NFL, first draft 1936, proposed by Bert Bell.",
+            "zh": "NFL，1936 年首次选秀，由伯特·贝尔提议。"
+          },
+          "how": {
+            "en": "Teams take turns choosing eligible newcomers, worst record first; a drafted player may negotiate only with the team that picked him.",
+            "zh": "各队按战绩倒序轮流挑选符合资格的新秀，最差的队先选；被选中的球员只能与选中他的球队谈判。"
+          },
+          "pros": {
+            "en": [
+              "Moves talent to weak teams, aiding balance",
+              "Ends bidding wars for rookies"
+            ],
+            "zh": [
+              "人才流向弱队，有利于竞争平衡",
+              "终结抢新秀的竞价战"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Players cannot choose employer",
+              "Rewards losing, inviting tanking"
+            ],
+            "zh": [
+              "球员不能自选雇主",
+              "奖励输球，诱发摆烂"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: NFL draft",
+            "url": "https://en.wikipedia.org/wiki/NFL_draft"
+          }
+        },
+        {
+          "id": "npb-lottery-draft",
+          "year": 1965,
+          "name": {
+            "en": "Draft with lottery for contested picks",
+            "zh": "重复指名抽签选秀"
+          },
+          "where": {
+            "en": "Nippon Professional Baseball draft, Japan, since 1965.",
+            "zh": "日本职业棒球选秀会，自 1965 年起。"
+          },
+          "how": {
+            "en": "In the first round all teams name their choice at once; if several name the same player, their managers draw lots on stage, and losers pick again.",
+            "zh": "第一轮各队同时提交人选；多队指名同一人时，由各队领队当场抽签，未抽中的队重新指名。"
+          },
+          "pros": {
+            "en": [
+              "No incentive to lose for a top pick",
+              "Live lottery is a public spectacle"
+            ],
+            "zh": [
+              "没有为高顺位故意输球的动机",
+              "现场抽签成为公开看点"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Does less to help weak teams",
+              "Star prospects still cannot choose their team"
+            ],
+            "zh": [
+              "对弱队的扶持较弱",
+              "顶级新秀仍不能自选球队"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Nippon Professional Baseball draft",
+            "url": "https://en.wikipedia.org/wiki/Nippon_Professional_Baseball_draft"
+          }
+        },
+        {
+          "id": "free-agency",
+          "year": 1975,
+          "name": {
+            "en": "Free agency at contract end",
+            "zh": "合同期满自由球员"
+          },
+          "where": {
+            "en": "MLB, after arbitrator Peter Seitz's ruling for Andy Messersmith and Dave McNally, December 1975.",
+            "zh": "美国职棒大联盟，1975 年 12 月仲裁员彼得·塞茨就梅瑟史密斯和麦克纳利案作出裁决后。"
+          },
+          "how": {
+            "en": "Once a contract (and any option year) runs out, a player may sign with any team; later deals set minimum service time before free agency.",
+            "zh": "合同（及选项年）到期后，球员可与任何球队签约；后续劳资协议规定了成为自由球员前的最低服役年限。"
+          },
+          "pros": {
+            "en": [
+              "Players earn market wages",
+              "Choice of employer"
+            ],
+            "zh": [
+              "球员获得市场工资",
+              "可以自选雇主"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Rich-market teams can buy stars",
+              "Leagues add salary caps and luxury taxes to compensate"
+            ],
+            "zh": [
+              "大市场球队可以买下球星",
+              "联赛只好再加工资帽与奢侈税来平衡"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Seitz decision",
+            "url": "https://en.wikipedia.org/wiki/Seitz_decision"
+          }
+        },
+        {
+          "id": "draft-lottery",
+          "year": 1985,
+          "name": {
+            "en": "Draft lottery against tanking",
+            "zh": "防摆烂选秀抽签"
+          },
+          "where": {
+            "en": "NBA, since 1985 (weighted odds since 1990, flattened in 2019).",
+            "zh": "NBA，自 1985 年起（1990 年起按战绩加权，2019 年拉平概率）。"
+          },
+          "how": {
+            "en": "Teams that missed the playoffs enter a drawing of numbered balls for the top picks; worse records get better odds but no guarantee.",
+            "zh": "未进季后赛的球队参加摇球抽签决定前几顺位；战绩越差概率越高，但不保证。"
+          },
+          "pros": {
+            "en": [
+              "Weakens the incentive to lose on purpose",
+              "Keeps help for weak teams"
+            ],
+            "zh": [
+              "削弱故意输球的动机",
+              "仍向弱队倾斜"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Tanking persists when odds are steep",
+              "Luck can deny the neediest team"
+            ],
+            "zh": [
+              "概率倾斜大时摆烂依旧",
+              "运气可能让最需要的球队落空"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: NBA draft lottery",
+            "url": "https://en.wikipedia.org/wiki/NBA_draft_lottery"
+          }
+        },
+        {
+          "id": "bosman",
+          "year": 1995,
+          "name": {
+            "en": "Bosman free transfers and transfer windows",
+            "zh": "博斯曼自由转会与转会窗口"
+          },
+          "where": {
+            "en": "European Court of Justice, 15 December 1995; UEFA transfer windows from 2002-03.",
+            "zh": "欧洲法院，1995 年 12 月 15 日判决；欧足联自 2002-03 赛季实行转会窗口。"
+          },
+          "how": {
+            "en": "Players in the EU may move for free when contracts expire, and foreign-player quotas on EU nationals end; transfers during contracts are allowed only in set windows.",
+            "zh": "欧盟内球员合同到期即可免费转会，针对欧盟球员的外援名额限制取消；合同期内的转会只能在固定窗口进行。"
+          },
+          "pros": {
+            "en": [
+              "Players gain bargaining power at contract end",
+              "Windows make squads stable mid-season"
+            ],
+            "zh": [
+              "球员在合同到期时获得议价权",
+              "窗口期让赛季中阵容稳定"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Talent concentrated in rich leagues",
+              "Clubs lock players into long contracts"
+            ],
+            "zh": [
+              "人才集中到富裕联赛",
+              "俱乐部改用长合同锁定球员"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Bosman ruling",
+            "url": "https://en.wikipedia.org/wiki/Bosman_ruling"
+          }
+        },
+        {
+          "id": "ipl-auction",
+          "year": 2008,
+          "name": {
+            "en": "Open player auction",
+            "zh": "公开球员拍卖"
+          },
+          "where": {
+            "en": "Indian Premier League cricket, first auction 2008.",
+            "zh": "印度板球超级联赛，2008 年首次拍卖。"
+          },
+          "how": {
+            "en": "Players register with a base price; franchises bid in an open, televised ascending auction under a fixed purse, with limits on overseas players and some rights to retain or match.",
+            "zh": "球员登记底价；各队在固定预算内公开竞价，全程直播，对海外球员人数设限，并有一定的保留或匹配权。"
+          },
+          "pros": {
+            "en": [
+              "Transparent market prices",
+              "Budget cap spreads talent across teams"
+            ],
+            "zh": [
+              "市场价格公开透明",
+              "预算上限让人才分散到各队"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Players have no say in their team",
+              "Spectacle and bidding errors produce strange prices"
+            ],
+            "zh": [
+              "球员无权选择球队",
+              "表演性与竞价失误会造成离谱价格"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Indian Premier League",
+            "url": "https://en.wikipedia.org/wiki/Indian_Premier_League"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "The Baseball Players' Labor Market",
+          "author": "Simon Rottenberg",
+          "year": 1956,
+          "kind": "paper",
+          "url": "https://www.jstor.org/stable/1826269",
+          "note": {
+            "en": "Founding sports-economics paper: argues the reserve clause does not improve competitive balance (an early Coase-style invariance result).",
+            "zh": "体育经济学奠基论文：指出保留条款并不改善竞争平衡（早期类科斯不变性结论）。"
+          }
+        },
+        {
+          "title": "The Economic Design of Sporting Contests",
+          "author": "Stefan Szymanski",
+          "year": 2003,
+          "kind": "paper",
+          "url": "https://www.aeaweb.org/articles?id=10.1257/002205103771800004",
+          "note": {
+            "en": "Compares North American closed leagues with drafts to European open leagues with transfers.",
+            "zh": "比较北美带选秀的封闭联赛与欧洲带转会的开放联赛。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "lotteries",
+      "sector": "play",
+      "name": {
+        "en": "Lotteries & betting",
+        "zh": "彩票与博彩"
+      },
+      "problem": {
+        "en": "How do you pool many small stakes on an uncertain outcome and pay out in a way people trust?",
+        "zh": "如何把众多小额押注汇集在不确定的结果上，并以人们信任的方式派彩？"
+      },
+      "summary": {
+        "en": "Town lotteries in the Low Countries raised money for walls and the poor, a voluntary tax that states later monopolised. Betting split into two designs: bookmakers who set odds and carry the risk, and pari-mutuel pools where bettors share the pot and the house takes a cut, scaled by the mechanical totalisator. The 20th century brought state lotteries back (New Hampshire 1964, China 1987); the internet added peer-to-peer exchanges and, after 2020, regulated prediction markets on almost any event.",
+        "zh": "低地国家的城镇彩票为修城墙、济贫筹款，是一种自愿税，后来被国家垄断。博彩分化为两种设计：庄家定赔率并承担风险；彩池制让下注者分享奖池、主办方抽成，机械总计算器使其规模化。20 世纪国家彩票复兴（1964 年新罕布什尔、1987 年中国）；互联网带来点对点交易所，2020 年后受监管的预测市场几乎可对任何事件下注。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "town-lottery",
+          "year": 1445,
+          "name": {
+            "en": "Public town lottery",
+            "zh": "城镇公益彩票"
+          },
+          "where": {
+            "en": "Low Countries; a record of 9 May 1445 at L'Ecluse (Sluis) for town walls.",
+            "zh": "低地国家；1445 年 5 月 9 日斯勒伊斯（L'Ecluse）为修城墙发行彩票的记录。"
+          },
+          "how": {
+            "en": "The town sells numbered tickets, holds a public draw, pays fixed money prizes and keeps the rest for public works or poor relief.",
+            "zh": "城镇出售编号彩票，公开开奖，支付固定奖金，余款用于公共工程或济贫。"
+          },
+          "pros": {
+            "en": [
+              "Raises money without compulsory tax",
+              "Public draw makes fraud visible"
+            ],
+            "zh": [
+              "不靠强制征税就能筹款",
+              "公开开奖让舞弊难藏"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Falls hardest on the poor who buy most",
+              "Organisers can skim or rig draws"
+            ],
+            "zh": [
+              "负担主要落在买得最多的穷人身上",
+              "组织者可能截留或操纵开奖"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Lottery (history)",
+            "url": "https://en.wikipedia.org/wiki/Lottery"
+          }
+        },
+        {
+          "id": "bookmaking",
+          "year": 1795,
+          "year_label": "1790s",
+          "name": {
+            "en": "Bookmaking (fixed odds)",
+            "zh": "庄家固定赔率投注"
+          },
+          "where": {
+            "en": "England; Harry Ogden at Newmarket racecourse, c. 1795, is called the first bookmaker.",
+            "zh": "英格兰；约 1795 年在纽马克特赛马场的哈里·奥格登被称为第一位博彩庄家。"
+          },
+          "how": {
+            "en": "The bookmaker offers odds on each outcome, takes bets at those odds and pays winners; prices are set so the book profits whatever happens (the overround).",
+            "zh": "庄家为每个结果开出赔率，按此收注并赔付赢家；赔率设定使庄家无论结果如何都能获利（抽水）。"
+          },
+          "pros": {
+            "en": [
+              "Bettor knows the payout when betting",
+              "Works for any event, any size"
+            ],
+            "zh": [
+              "下注时就知道赔付多少",
+              "适用于任何事件、任何金额"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Bookmaker can refuse or limit winning bettors",
+              "Incentive to fix events"
+            ],
+            "zh": [
+              "庄家可以拒绝或限制赢钱的客户",
+              "存在操纵比赛的动机"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Bookmaker",
+            "url": "https://en.wikipedia.org/wiki/Bookmaker"
+          }
+        },
+        {
+          "id": "pari-mutuel",
+          "year": 1867,
+          "name": {
+            "en": "Pari-mutuel pool and the totalisator",
+            "zh": "彩池投注与总计算器"
+          },
+          "where": {
+            "en": "Invented by Joseph Oller in Paris, 1867; first mechanical totalisator at Ellerslie, Auckland, 1913.",
+            "zh": "1867 年由约瑟夫·奥莱在巴黎发明；1913 年奥克兰 Ellerslie 赛马场装上第一台机械总计算器。"
+          },
+          "how": {
+            "en": "All bets on a race go into one pool per bet type; the operator deducts a fixed percentage and the rest is shared among winning tickets, so odds are set by the crowd.",
+            "zh": "同一场比赛同一玩法的所有投注进入一个奖池；主办方扣除固定比例，其余由中奖彩票均分，赔率由众人下注决定。"
+          },
+          "pros": {
+            "en": [
+              "House has no stake in the result",
+              "Odds aggregate the crowd's information"
+            ],
+            "zh": [
+              "主办方与比赛结果无利害",
+              "赔率汇集众人信息"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Final payout unknown when betting",
+              "High fixed take hurts bettors; often a state monopoly"
+            ],
+            "zh": [
+              "下注时不知道最终赔付",
+              "固定抽成高，且常为国家垄断"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Parimutuel betting",
+            "url": "https://en.wikipedia.org/wiki/Parimutuel_betting"
+          }
+        },
+        {
+          "id": "state-lottery",
+          "year": 1964,
+          "name": {
+            "en": "Modern state lottery",
+            "zh": "现代州立彩票"
+          },
+          "where": {
+            "en": "New Hampshire Sweepstakes, 1964, the first modern US state lottery after Puerto Rico (1934); multi-state Powerball from 1988.",
+            "zh": "1964 年新罕布什尔州彩票，继波多黎各（1934）之后美国首个现代州立彩票；1988 年起有跨州 Powerball。"
+          },
+          "how": {
+            "en": "The state holds a legal monopoly, sells draw and scratch tickets through retailers, pays about half in prizes and earmarks profits for schools or other causes.",
+            "zh": "州政府合法垄断，通过零售点销售开奖彩票和刮刮乐，约一半返奖，利润指定用于教育等公益。"
+          },
+          "pros": {
+            "en": [
+              "Displaces illegal numbers games",
+              "Popular, voluntary revenue"
+            ],
+            "zh": [
+              "挤压非法数字彩票",
+              "受欢迎的自愿财政收入"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Regressive: low-income households spend most",
+              "State becomes a promoter of gambling"
+            ],
+            "zh": [
+              "累退：低收入家庭花得最多",
+              "政府变成赌博推销者"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Lotteries in the United States",
+            "url": "https://en.wikipedia.org/wiki/Lotteries_in_the_United_States"
+          }
+        },
+        {
+          "id": "china-welfare-lottery",
+          "year": 1987,
+          "name": {
+            "en": "China Welfare Lottery",
+            "zh": "中国福利彩票"
+          },
+          "where": {
+            "en": "People's Republic of China, Ministry of Civil Affairs; first tickets sold in Shijiazhuang, July 1987. Sports Lottery added in 1994.",
+            "zh": "中华人民共和国民政部；1987 年 7 月在石家庄售出第一张。1994 年起增设体育彩票。"
+          },
+          "how": {
+            "en": "Gambling stays illegal except two state lotteries; proceeds are split by fixed shares between prizes, costs and a welfare fund for the elderly, disabled and orphans.",
+            "zh": "除两大国家彩票外赌博一律违法；销售收入按固定比例分配给奖金、发行费用和用于养老、助残、救孤的公益金。"
+          },
+          "pros": {
+            "en": [
+              "Channels gambling demand into public welfare",
+              "Tight state control limits fraud by private operators"
+            ],
+            "zh": [
+              "把博彩需求引向社会福利",
+              "国家严控，减少私营经营者舞弊"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Local scandals over misused welfare funds",
+              "Players have little oversight of a monopoly"
+            ],
+            "zh": [
+              "地方屡有挪用公益金丑闻",
+              "彩民难以监督垄断机构"
+            ]
+          },
+          "source": {
+            "title": "维基百科：中国福利彩票",
+            "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E7%A6%8F%E5%88%A9%E5%BD%A9%E7%A5%A8"
+          }
+        },
+        {
+          "id": "betting-exchange",
+          "year": 2000,
+          "name": {
+            "en": "Betting exchange",
+            "zh": "博彩交易所"
+          },
+          "where": {
+            "en": "Betfair, London, launched June 2000.",
+            "zh": "Betfair，伦敦，2000 年 6 月上线。"
+          },
+          "how": {
+            "en": "Bettors back or lay outcomes against each other at prices they set, matched by an order book; the exchange charges a commission on net winnings.",
+            "zh": "下注者彼此“买”或“卖”某个结果，自报价格，由订单簿撮合；交易所按净盈利收取佣金。"
+          },
+          "pros": {
+            "en": [
+              "Better odds than bookmakers",
+              "Winners are not banned, anyone can act as bookmaker"
+            ],
+            "zh": [
+              "赔率优于庄家",
+              "赢家不会被封号，人人都可坐庄"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Laying lets insiders profit from losing on purpose",
+              "Liquidity thin outside big events"
+            ],
+            "zh": [
+              "可押注“输”，内幕人员有故意输球获利的空间",
+              "冷门赛事流动性差"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Betfair",
+            "url": "https://en.wikipedia.org/wiki/Betfair"
+          }
+        },
+        {
+          "id": "prediction-markets",
+          "year": 2020,
+          "name": {
+            "en": "Regulated event contracts and on-chain prediction markets",
+            "zh": "受监管事件合约与链上预测市场"
+          },
+          "where": {
+            "en": "Kalshi, licensed by the US CFTC in November 2020; Polymarket on blockchain, also 2020.",
+            "zh": "Kalshi，2020 年 11 月获美国商品期货交易委员会许可；同年链上平台 Polymarket 上线。"
+          },
+          "how": {
+            "en": "Yes/no contracts on events (elections, sports, economics) trade between 0 and 1 dollar; the price reads as a probability, and contracts settle against a named resolution source.",
+            "zh": "针对选举、体育、经济等事件的“是/否”合约在 0 到 1 美元之间交易；价格可读作概率，到期按指定的结算来源兑付。"
+          },
+          "pros": {
+            "en": [
+              "Prices aggregate information in real time",
+              "Regulated as financial products, not casinos"
+            ],
+            "zh": [
+              "价格实时汇集信息",
+              "作为金融产品而非赌场受监管"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Blurs gambling and finance, sidestepping state betting laws",
+              "Disputes over resolution; insider trading risk"
+            ],
+            "zh": [
+              "模糊赌博与金融，绕开各州博彩法",
+              "结算争议与内幕交易风险"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Kalshi",
+            "url": "https://en.wikipedia.org/wiki/Kalshi"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "On the Economics of State Lotteries",
+          "author": "Charles T. Clotfelter, Philip J. Cook",
+          "year": 1990,
+          "kind": "paper",
+          "url": "https://www.aeaweb.org/articles?id=10.1257/jep.4.4.105",
+          "note": {
+            "en": "Classic account of who plays state lotteries, how they are designed, and why they act as a regressive tax.",
+            "zh": "经典研究：谁在买州立彩票、彩票如何设计、为何是累退税。"
+          }
+        },
+        {
+          "title": "Prediction Markets",
+          "author": "Justin Wolfers, Eric Zitzewitz",
+          "year": 2004,
+          "kind": "paper",
+          "url": "https://www.aeaweb.org/articles?id=10.1257/0895330041371321",
+          "note": {
+            "en": "Compares contract designs and the track record of betting-style markets as forecasting tools.",
+            "zh": "比较各种合约设计，评估博彩式市场作为预测工具的表现。"
+          }
+        }
+      ],
+      "work_ids": [
+        "rhea-myers--lottery-symbol"
+      ]
+    },
+    {
+      "id": "host-selection",
+      "sector": "play",
+      "name": {
+        "en": "Choosing host cities",
+        "zh": "主办城市遴选"
+      },
+      "problem": {
+        "en": "How does a global body pick who hosts a mega-event without bribery, bidding wars or ruinous costs?",
+        "zh": "国际组织如何选出大型赛事的主办者，同时避免贿赂、竞价战和灾难性开支？"
+      },
+      "summary": {
+        "en": "Ancient games had a fixed sacred site. The modern Olympics and World Cup rotated hosts by vote of a small committee, which produced lavish competitive bidding and repeated bribery scandals (Salt Lake City 1998, FIFA 2010). Reforms first restricted contact, then widened the electorate, tried continental rotation, and finally abandoned open contests: the IOC's 2019 \"new approach\" negotiates privately with a preferred host, and FIFA confirmed single bids for 2030 and 2034 by acclamation.",
+        "zh": "古代赛会在固定的圣地举办。现代奥运会和世界杯由小型委员会投票轮换主办地，导致奢华的竞标和一再发生的贿赂丑闻（1998 年盐湖城、2010 年国际足联）。改革先限制接触，再扩大投票人群、尝试大洲轮换，最后放弃公开竞争：国际奥委会 2019 年的“新办法”与优选候选者私下定向对话，国际足联则以鼓掌通过方式确认 2030 和 2034 年的唯一申办者。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "fixed-sacred-site",
+          "year": -776,
+          "year_label": "776 BCE (traditional)",
+          "until": 393,
+          "name": {
+            "en": "Fixed sacred site",
+            "zh": "固定圣地举办"
+          },
+          "where": {
+            "en": "Ancient Olympic Games at the sanctuary of Zeus, Olympia; held by Elis every four years.",
+            "zh": "古代奥运会，在奥林匹亚宙斯圣所举行，由埃利斯城邦每四年主办一次。"
+          },
+          "how": {
+            "en": "The site never changes; heralds announce a sacred truce so athletes and spectators can travel safely.",
+            "zh": "地点永不变更；使者宣布神圣休战，保证运动员和观众安全前往。"
+          },
+          "pros": {
+            "en": [
+              "No bidding, no wasted venues",
+              "Continuity builds tradition and infrastructure"
+            ],
+            "zh": [
+              "无需竞标，不浪费场馆",
+              "连续性积累传统与设施"
+            ]
+          },
+          "cons": {
+            "en": [
+              "One city captures all prestige and income",
+              "Access hard for distant participants"
+            ],
+            "zh": [
+              "一个城邦独占声望与收益",
+              "远方参与者往来不便"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Ancient Olympic Games",
+            "url": "https://en.wikipedia.org/wiki/Ancient_Olympic_Games"
+          }
+        },
+        {
+          "id": "ioc-session-vote",
+          "year": 1894,
+          "name": {
+            "en": "Committee vote by exhaustive ballot",
+            "zh": "委员会多轮淘汰投票"
+          },
+          "where": {
+            "en": "IOC, from its founding congress in Paris (1894) that chose Athens 1896; later the IOC Session in secret rounds.",
+            "zh": "国际奥委会，自 1894 年巴黎成立大会选定 1896 年雅典起；后由全会秘密多轮投票。"
+          },
+          "how": {
+            "en": "Cities bid; IOC members vote in secret, the city with fewest votes drops out each round until one has a majority.",
+            "zh": "城市提交申办；国际奥委会委员秘密投票，每轮淘汰票数最少者，直到有城市获得过半数。"
+          },
+          "pros": {
+            "en": [
+              "Simple and decisive",
+              "Spreads the Games around the world"
+            ],
+            "zh": [
+              "简单、能决出结果",
+              "让奥运走向世界各地"
+            ]
+          },
+          "cons": {
+            "en": [
+              "About 100 voters are easy targets for lobbying and gifts",
+              "Bidding wars inflate costs and promises"
+            ],
+            "zh": [
+              "约百名投票人易被游说和送礼",
+              "竞标战抬高成本和承诺"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Bids for Olympic Games",
+            "url": "https://en.wikipedia.org/wiki/Bids_for_Olympic_Games"
+          }
+        },
+        {
+          "id": "post-salt-lake-reforms",
+          "year": 1999,
+          "name": {
+            "en": "Post-scandal contact rules and evaluation commission",
+            "zh": "丑闻后的接触禁令与评估委员会"
+          },
+          "where": {
+            "en": "IOC 2000 reforms adopted December 1999 after the Salt Lake City 2002 bribery scandal; ten members expelled or resigned.",
+            "zh": "盐湖城 2002 年冬奥会申办贿赂丑闻后，国际奥委会 1999 年 12 月通过“2000 年改革”；十名委员被开除或辞职。"
+          },
+          "how": {
+            "en": "Members may no longer visit bid cities or accept gifts; a technical evaluation commission inspects bids and publishes a report before the vote.",
+            "zh": "委员不得再访问申办城市或收受礼物；由技术评估委员会考察并在投票前公布报告。"
+          },
+          "pros": {
+            "en": [
+              "Cuts the main channel for bribes",
+              "Voters get comparable technical information"
+            ],
+            "zh": [
+              "切断了主要的行贿渠道",
+              "投票人获得可比较的技术信息"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Lobbying moves elsewhere (receptions, consultants)",
+              "Costs and overruns keep rising"
+            ],
+            "zh": [
+              "游说转向别处（招待会、顾问）",
+              "成本与超支继续攀升"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: 2002 Winter Olympic bid scandal",
+            "url": "https://en.wikipedia.org/wiki/2002_Winter_Olympic_bid_scandal"
+          }
+        },
+        {
+          "id": "continental-rotation",
+          "year": 2000,
+          "until": 2007,
+          "name": {
+            "en": "Continental rotation",
+            "zh": "大洲轮流主办"
+          },
+          "where": {
+            "en": "FIFA, decided August 2000 after the contested 2006 vote; produced South Africa 2010 and Brazil 2014, abandoned October 2007.",
+            "zh": "国际足联，在争议很大的 2006 年投票后于 2000 年 8 月决定；产生了 2010 年南非和 2014 年巴西，2007 年 10 月放弃。"
+          },
+          "how": {
+            "en": "Only countries from the confederation whose turn it is may bid; the Executive Committee chooses among them.",
+            "zh": "只有轮到的大洲的国家可以申办，由执委会从中挑选。"
+          },
+          "pros": {
+            "en": [
+              "Guarantees new regions a turn (first African World Cup)",
+              "Fewer bidders, less waste"
+            ],
+            "zh": [
+              "保证新地区有机会（首届非洲世界杯）",
+              "申办者少，浪费少"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Little competition can leave weak or single bids",
+              "Still decided by a small, lobbyable committee"
+            ],
+            "zh": [
+              "竞争少，可能只剩弱势或唯一申办者",
+              "仍由易被游说的小委员会决定"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: FIFA World Cup hosts",
+            "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup_hosts"
+          }
+        },
+        {
+          "id": "double-award",
+          "year": 2017,
+          "name": {
+            "en": "Double award by agreement",
+            "zh": "协议式双城同授"
+          },
+          "where": {
+            "en": "IOC, Lima 2017: Paris 2024 and Los Angeles 2028 awarded together after other cities withdrew.",
+            "zh": "国际奥委会，2017 年利马：在其他城市相继退出后，同时授予 2024 年巴黎和 2028 年洛杉矶。"
+          },
+          "how": {
+            "en": "With only two bidders left, the IOC negotiated with both and gave each a Games, removing the vote's loser.",
+            "zh": "只剩两个申办者时，国际奥委会与双方谈判，各给一届，避免出现落选者。"
+          },
+          "pros": {
+            "en": [
+              "Secures two strong hosts, long planning time",
+              "No wasted losing bid"
+            ],
+            "zh": [
+              "锁定两个实力强的主办城市，筹备期长",
+              "没有白费的落选申办"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Shows open bidding had collapsed",
+              "Decision made by negotiation, not competition"
+            ],
+            "zh": [
+              "表明公开竞标已经崩溃",
+              "以谈判而非竞争决定"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Bids for the 2024 and 2028 Summer Olympics",
+            "url": "https://en.wikipedia.org/wiki/Bids_for_the_2024_and_2028_Summer_Olympics"
+          }
+        },
+        {
+          "id": "congress-vote",
+          "year": 2018,
+          "name": {
+            "en": "Vote by the whole Congress",
+            "zh": "全体代表大会投票"
+          },
+          "where": {
+            "en": "FIFA, after the 2010 double award of 2018 and 2022 by 22 Executive Committee members led to bribery findings; 2026 awarded by Congress in June 2018.",
+            "zh": "国际足联：2010 年由 22 名执委同时决定 2018 和 2022 年主办权，后被查出贿赂；2026 年主办权于 2018 年 6 月由全体大会投票产生。"
+          },
+          "how": {
+            "en": "FIFA's administration scores each bid against published technical criteria and can exclude weak bids; the 200-plus member associations then vote openly, with results published per association.",
+            "zh": "国际足联行政部门按公开的技术标准为各申办打分并可淘汰不合格者；随后 200 多个会员协会投票，并公布各协会的选择。"
+          },
+          "pros": {
+            "en": [
+              "Hundreds of voters are harder to buy",
+              "Published scoring and votes increase accountability"
+            ],
+            "zh": [
+              "数百名投票人更难被收买",
+              "公开评分与投票结果，问责性更强"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Confederation blocs and development money still sway votes",
+              "Technical scores favour rich countries"
+            ],
+            "zh": [
+              "大洲集团和发展资金仍左右投票",
+              "技术评分偏向富国"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: 2026 FIFA World Cup bids",
+            "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_bids"
+          }
+        },
+        {
+          "id": "targeted-dialogue",
+          "year": 2019,
+          "name": {
+            "en": "\"New approach\": continuous and targeted dialogue",
+            "zh": "“新办法”：持续对话与定向对话"
+          },
+          "where": {
+            "en": "IOC from 2019, through Future Host Commissions; first used to choose Brisbane 2032 (elected July 2021). Paused for review in 2025.",
+            "zh": "国际奥委会自 2019 年起，通过“未来主办委员会”实施；首次用于选出 2032 年布里斯班（2021 年 7 月当选）。2025 年暂停复审。"
+          },
+          "how": {
+            "en": "No fixed bid race. A commission holds informal talks with interested hosts, recommends one for exclusive \"targeted dialogue\", and the Session ratifies it, often unopposed.",
+            "zh": "不再有固定的竞标赛程。委员会与有意者非正式沟通，推荐一方进入排他的“定向对话”，再由全会批准，往往无人竞争。"
+          },
+          "pros": {
+            "en": [
+              "Cheap for cities: no costly campaigns",
+              "IOC can steer towards existing venues and sustainability"
+            ],
+            "zh": [
+              "对城市成本低，无需昂贵的申办宣传",
+              "国际奥委会可引导使用现有场馆、注重可持续"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Opaque: choices made behind closed doors",
+              "Members lose a real vote; fewer chances for new regions"
+            ],
+            "zh": [
+              "不透明，闭门决定",
+              "委员失去真正的投票权，新地区机会可能更少"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Bids for the 2032 Summer Olympics",
+            "url": "https://en.wikipedia.org/wiki/Bids_for_the_2032_Summer_Olympics"
+          }
+        },
+        {
+          "id": "single-bid-acclamation",
+          "year": 2024,
+          "name": {
+            "en": "Single bids confirmed by acclamation",
+            "zh": "唯一申办者鼓掌通过"
+          },
+          "where": {
+            "en": "FIFA Congress, 11 December 2024: 2030 (Morocco, Portugal, Spain, with three South American centenary games) and 2034 (Saudi Arabia).",
+            "zh": "国际足联大会，2024 年 12 月 11 日：2030 年（摩洛哥、葡萄牙、西班牙，另有三场南美百年纪念赛）与 2034 年（沙特阿拉伯）。"
+          },
+          "how": {
+            "en": "Eligibility rules (rotation by confederation, short deadlines) left one bid per tournament; Congress approved both together in one acclamation, without a ballot.",
+            "zh": "资格规则（按大洲轮换、截止期短）使每届只剩一个申办者；大会以一次鼓掌同时批准两届，不进行投票。"
+          },
+          "pros": {
+            "en": [
+              "No costly bid contest",
+              "Multi-country hosting shares the burden"
+            ],
+            "zh": [
+              "免去昂贵的申办竞争",
+              "多国合办分担负担"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No real choice for voters",
+              "Human-rights concerns not tested by competition"
+            ],
+            "zh": [
+              "投票人没有真正的选择",
+              "人权问题未经竞争检验"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: 2034 FIFA World Cup bids",
+            "url": "https://en.wikipedia.org/wiki/2034_FIFA_World_Cup_bids"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Regression to the Tail: Why the Olympics Blow Up",
+          "author": "Bent Flyvbjerg, Alexander Budzier, Daniel Lunn",
+          "year": 2021,
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2009.14682",
+          "note": {
+            "en": "Data on cost overruns for every Games since 1960 and why the bidding protocol produces them.",
+            "zh": "1960 年以来历届奥运会超支数据，以及申办机制为何导致超支。"
+          }
+        },
+        {
+          "title": "Circus Maximus: The Economic Gamble Behind Hosting the Olympics and the World Cup",
+          "author": "Andrew Zimbalist",
+          "year": 2015,
+          "kind": "book",
+          "url": "https://www.brookings.edu/books/circus-maximus-2/",
+          "note": {
+            "en": "How the host-selection auction transfers wealth from cities to the IOC and FIFA, with case studies.",
+            "zh": "以案例说明主办权“拍卖”如何把财富从城市转向国际奥委会和国际足联。"
+          }
+        },
+        {
+          "title": "Wikipedia: Bids for Olympic Games",
+          "author": "Wikipedia contributors",
+          "year": 2026,
+          "kind": "database",
+          "url": "https://en.wikipedia.org/wiki/Bids_for_Olympic_Games",
+          "note": {
+            "en": "Every Olympic bid and vote result since 1896, with the changing selection rules.",
+            "zh": "1896 年以来所有奥运申办与投票结果，以及遴选规则的变化。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "speedrunning",
+      "sector": "play",
+      "name": {
+        "en": "Records & verification in games",
+        "zh": "游戏纪录与验证"
+      },
+      "problem": {
+        "en": "How does a scattered community decide that a claimed record really happened, without a referee present?",
+        "zh": "分散各地的玩家群体，在没有裁判在场的情况下，如何认定一项纪录真实发生过？"
+      },
+      "summary": {
+        "en": "Records were first certified by publishers and referees who witnessed or vetted evidence (Guinness, Twin Galaxies). Cheap video and the internet moved verification to volunteer communities: Speed Demos Archive's strict review, TASVideos' reproducible input files, and speedrun.com's per-game moderators. As stakes rose, communities developed forensic methods, from frame analysis of old tapes (the Billy Mitchell case) to statistical tests of random drops (the Dream case).",
+        "zh": "纪录最早由出版机构和裁判认证，他们亲临现场或审查证据（吉尼斯、Twin Galaxies）。廉价录像和互联网把验证交给志愿社区：Speed Demos Archive 的严格审核、TASVideos 可复现的输入文件、speedrun.com 各游戏的版主。利害加大后，社区发展出取证方法，从老录像的逐帧分析（Billy Mitchell 案）到随机掉落的统计检验（Dream 案）。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "guinness",
+          "year": 1955,
+          "name": {
+            "en": "Record book with adjudicators",
+            "zh": "纪录大全与认证官"
+          },
+          "where": {
+            "en": "Guinness Book of Records, London, first edition 1955.",
+            "zh": "《吉尼斯世界纪录大全》，伦敦，1955 年首版。"
+          },
+          "how": {
+            "en": "Claimants follow published guidelines and submit evidence (video, witness statements) or pay for an official adjudicator on site; the company decides and publishes.",
+            "zh": "申请者按公开指南提交证据（视频、证人陈述），或付费请官方认证官到场；由公司裁定并公布。"
+          },
+          "pros": {
+            "en": [
+              "Single trusted brand",
+              "Standard guidelines per record"
+            ],
+            "zh": [
+              "单一可信品牌",
+              "每项纪录有标准指南"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Commercial: paid adjudication favours sponsors",
+              "Little expertise in each game"
+            ],
+            "zh": [
+              "商业化，付费认证偏向赞助方",
+              "对具体游戏缺乏专业了解"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Guinness World Records",
+            "url": "https://en.wikipedia.org/wiki/Guinness_World_Records"
+          }
+        },
+        {
+          "id": "twin-galaxies",
+          "year": 1981,
+          "name": {
+            "en": "Official arcade scoreboard",
+            "zh": "官方街机计分榜"
+          },
+          "where": {
+            "en": "Twin Galaxies, Ottumwa, Iowa, founded by Walter Day, 10 November 1981.",
+            "zh": "Twin Galaxies，爱荷华州奥塔姆瓦，沃尔特·戴于 1981 年 11 月 10 日创立。"
+          },
+          "how": {
+            "en": "Scores are accepted if witnessed by referees at approved arcades or events, later by submitted video; Twin Galaxies publishes the scoreboard and supplies records to Guinness.",
+            "zh": "在认可的街机厅或活动中由裁判见证，后来也可提交录像；Twin Galaxies 公布计分榜，并向吉尼斯提供纪录。"
+          },
+          "pros": {
+            "en": [
+              "First shared standard for video game records",
+              "Gave players recognition and competitions"
+            ],
+            "zh": [
+              "首个电子游戏纪录的共同标准",
+              "让玩家获得认可和比赛机会"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Trust in a small circle of referees",
+              "Old claims hard to recheck"
+            ],
+            "zh": [
+              "信任集中在少数裁判身上",
+              "旧纪录难以复核"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Twin Galaxies",
+            "url": "https://en.wikipedia.org/wiki/Twin_Galaxies"
+          }
+        },
+        {
+          "id": "tasvideos",
+          "year": 2003,
+          "name": {
+            "en": "Tool-assisted runs as reproducible input files",
+            "zh": "以可复现输入文件提交的工具辅助速通"
+          },
+          "where": {
+            "en": "TASVideos (first NESvideos), started by Joel \"Bisqwit\" Yliluoma in 2003.",
+            "zh": "TASVideos（原 NESvideos），由 Joel “Bisqwit” Yliluoma 于 2003 年创办。"
+          },
+          "how": {
+            "en": "Runs made with emulator slow-motion and save states are submitted as input files; judges replay them on the emulator, so the run is verified by anyone who reruns it.",
+            "zh": "用模拟器慢放和存档制作的速通以输入文件提交；评审在模拟器上重放，任何人都可重跑验证。"
+          },
+          "pros": {
+            "en": [
+              "Fully reproducible: verification is mechanical",
+              "Clear separate category ends confusion with human runs"
+            ],
+            "zh": [
+              "完全可复现，验证是机械的",
+              "单独分类，不再与人工速通混淆"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Says nothing about human skill",
+              "Emulator accuracy disputes"
+            ],
+            "zh": [
+              "不反映人的技术",
+              "存在模拟器精确度争议"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Tool-assisted speedrun",
+            "url": "https://en.wikipedia.org/wiki/Tool-assisted_speedrun"
+          }
+        },
+        {
+          "id": "sda-review",
+          "year": 2004,
+          "name": {
+            "en": "Curated archive with expert verifiers",
+            "zh": "专家审核的精选档案"
+          },
+          "where": {
+            "en": "Speed Demos Archive, expanded beyond Quake by Nolan \"Radix\" Pflug in 2004.",
+            "zh": "Speed Demos Archive，2004 年由 Nolan “Radix” Pflug 从《雷神之锤》扩展到其他游戏。"
+          },
+          "how": {
+            "en": "Runners submit full video recorded on original hardware; anonymous verifiers who know the game check for splices and cheats, and only accepted runs are published.",
+            "zh": "跑者提交在原机上录制的完整视频；熟悉该游戏的匿名审核员检查剪辑和作弊，只有通过的才发布。"
+          },
+          "pros": {
+            "en": [
+              "High-quality, trusted archive",
+              "Strict hardware rules reduce cheating"
+            ],
+            "zh": [
+              "档案质量高、可信",
+              "严格的硬件规则减少作弊"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Slow review, few games covered",
+              "Strict rules kept many runners out"
+            ],
+            "zh": [
+              "审核慢，覆盖游戏少",
+              "规则严格，把许多跑者挡在门外"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Speed Demos Archive",
+            "url": "https://en.wikipedia.org/wiki/Speed_Demos_Archive"
+          }
+        },
+        {
+          "id": "speedrun-com",
+          "year": 2014,
+          "name": {
+            "en": "Per-game community moderators",
+            "zh": "按游戏分设的社区版主"
+          },
+          "where": {
+            "en": "speedrun.com, created 2014; hosts leaderboards for tens of thousands of games.",
+            "zh": "speedrun.com，2014 年创建，托管数万款游戏的排行榜。"
+          },
+          "how": {
+            "en": "Each game's community writes its own categories and rules; volunteer moderators from that community check submitted videos and approve or reject them on the leaderboard.",
+            "zh": "每款游戏的社区自定分类和规则；来自该社区的志愿版主审核提交的视频，决定是否上榜。"
+          },
+          "pros": {
+            "en": [
+              "Scales to any game, low barrier",
+              "Rules made by those who know the game"
+            ],
+            "zh": [
+              "可覆盖任何游戏，门槛低",
+              "规则由最懂这款游戏的人制定"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Quality uneven; small games have weak oversight",
+              "Moderators can favour friends; platform now commercially owned"
+            ],
+            "zh": [
+              "质量参差，小众游戏监督薄弱",
+              "版主可能偏袒熟人，平台已被商业公司收购"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Speedrunning",
+            "url": "https://en.wikipedia.org/wiki/Speedrunning"
+          }
+        },
+        {
+          "id": "forensic-dispute",
+          "year": 2018,
+          "name": {
+            "en": "Public forensic dispute",
+            "zh": "公开取证争议"
+          },
+          "where": {
+            "en": "Twin Galaxies' dispute thread on Billy Mitchell's Donkey Kong scores, which were removed in April 2018 (later restored in part by Guinness).",
+            "zh": "Twin Galaxies 针对 Billy Mitchell《大金刚》纪录的争议公示，2018 年 4 月撤销其纪录（后吉尼斯部分恢复）。"
+          },
+          "how": {
+            "en": "Anyone may file a dispute; evidence such as frame-by-frame analysis of tapes is posted publicly, and the organisation rules on whether the run came from original hardware.",
+            "zh": "任何人可发起争议；录像逐帧分析等证据公开张贴，再由机构裁定该成绩是否出自原装硬件。"
+          },
+          "pros": {
+            "en": [
+              "Old records can be challenged",
+              "Evidence and reasoning are public"
+            ],
+            "zh": [
+              "旧纪录可被重新质疑",
+              "证据与理由公开"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Becomes a public trial with legal threats",
+              "Old evidence is often inconclusive"
+            ],
+            "zh": [
+              "演变成伴随诉讼威胁的公开审判",
+              "旧证据往往无法定论"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Billy Mitchell (gamer)",
+            "url": "https://en.wikipedia.org/wiki/Billy_Mitchell_(gamer)"
+          }
+        },
+        {
+          "id": "statistical-verification",
+          "year": 2020,
+          "name": {
+            "en": "Statistical verification of luck",
+            "zh": "对运气的统计验证"
+          },
+          "where": {
+            "en": "Minecraft speedrunning moderators' 2020 investigation of Dream's runs.",
+            "zh": "2020 年《我的世界》速通版主对 Dream 速通的调查。"
+          },
+          "how": {
+            "en": "Moderators collect all of a runner's streams and compare item drop rates with the game's coded probabilities; if the luck is implausibly unlikely the run is rejected, with a published report.",
+            "zh": "版主收集跑者全部直播，把道具掉落率与游戏代码中的概率对比；若运气好到不合理就驳回成绩，并发布报告。"
+          },
+          "pros": {
+            "en": [
+              "Detects cheats invisible on video",
+              "Method is published and can be checked"
+            ],
+            "zh": [
+              "能发现录像中看不出的作弊",
+              "方法公开，可供复核"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Accuses without direct proof; contested by rival analyses",
+              "Needs statistical skill few moderators have"
+            ],
+            "zh": [
+              "缺乏直接证据，常有反方分析质疑",
+              "需要多数版主不具备的统计能力"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Minecraft speedrunning",
+            "url": "https://en.wikipedia.org/wiki/Minecraft_speedrunning"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Dream Investigation Results",
+          "author": "Minecraft Speedrunning Team",
+          "year": 2020,
+          "kind": "report",
+          "url": "https://mcspeedrun.com/dream.pdf",
+          "note": {
+            "en": "A full community verification report: data collection, probability model and ruling, a rare public record of how moderators decide.",
+            "zh": "完整的社区验证报告：数据收集、概率模型与裁决，罕见地公开了版主如何做决定。"
+          }
+        },
+        {
+          "title": "A Practiced Practice: Speedrunning Through Space With de Certeau and Virilio",
+          "author": "Rainforest Scully-Blaker",
+          "year": 2014,
+          "kind": "paper",
+          "url": "https://gamestudies.org/1401/articles/scullyblaker",
+          "note": {
+            "en": "Game studies essay on speedrunning as a community practice that defines its own rules and categories.",
+            "zh": "游戏研究论文，把速通视为自定规则与分类的社区实践。"
+          }
+        },
+        {
+          "title": "Wikipedia: Speedrunning",
+          "author": "Wikipedia contributors",
+          "year": 2026,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Speedrunning",
+          "note": {
+            "en": "History of record-keeping from Twin Galaxies to SDA and speedrun.com, with cheating cases.",
+            "zh": "从 Twin Galaxies 到 SDA 和 speedrun.com 的纪录保存史，附作弊案例。"
+          }
+        }
+      ],
+      "work_ids": []
+    }
+  ]
+}

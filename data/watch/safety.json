@@ -1,0 +1,2675 @@
+{
+  "sector": "safety",
+  "domains": [
+    {
+      "id": "road-rules",
+      "sector": "safety",
+      "name": {
+        "en": "Road rules & traffic signals",
+        "zh": "道路规则与交通信号"
+      },
+      "problem": {
+        "en": "Strangers moving at different speeds must share the same road space without colliding or stalling.",
+        "zh": "速度各异、互不相识的人要共享同一块路面，既不相撞，也不堵死。"
+      },
+      "summary": {
+        "en": "Road protocols began as a single convention (keep to one side), then moved into machines: lamps, coloured lights and signs that tell each driver when to go. In 1968 the Vienna Conventions made signs readable across borders. Since the 1990s designers have argued over who carries the risk, from Vision Zero's safe-system rules to shared-space streets with no signals at all, and since 2021 the rules are also being written for automated cars.",
+        "zh": "道路协议最初只是一条约定（靠一侧行驶），后来交给了机器：灯、彩色信号和标志告诉每个司机何时通行。1968 年的维也纳公约让标志跨国可读。1990 年代以来，设计者争论风险该由谁承担：从「零死亡愿景」的安全系统规则，到完全不设信号的共享街道；2021 年起，规则也开始为自动驾驶汽车而写。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "keep-to-one-side",
+          "year": 1792,
+          "name": {
+            "en": "Keep to one side of the road",
+            "zh": "靠一侧通行"
+          },
+          "where": {
+            "en": "Custom in many places; first written keep-right law on the Philadelphia and Lancaster Turnpike (1792); keep-left made statutory in Britain by the Highway Act 1835.",
+            "zh": "许多地方的旧习惯；美国费城至兰开斯特收费公路 1792 年首次立法靠右，英国 1835 年《公路法》规定靠左。"
+          },
+          "how": {
+            "en": "Every road user keeps to the same side, so oncoming traffic passes on the other. The side is fixed by law for the whole territory.",
+            "zh": "所有人都靠同一侧行驶，对向来车从另一侧交会。哪一侧由法律在整个辖区统一规定。"
+          },
+          "pros": {
+            "en": [
+              "Needs no equipment or authority on the spot",
+              "Easy to learn and to teach",
+              "Makes head-on meetings predictable"
+            ],
+            "zh": [
+              "现场不需要任何设备或指挥",
+              "易学易教",
+              "让迎面相遇变得可预测"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Switching sides is costly (Sweden's 1967 Dagen H)",
+              "Left and right countries clash at borders",
+              "Says nothing about crossings and junctions"
+            ],
+            "zh": [
+              "换边代价巨大（瑞典 1967 年「H 日」）",
+              "左行国与右行国在边境冲突",
+              "对交叉口和路口毫无规定"
+            ]
+          },
+          "source": {
+            "title": "Left- and right-hand traffic (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+          }
+        },
+        {
+          "id": "gas-semaphore",
+          "year": 1868,
+          "until": 1869,
+          "name": {
+            "en": "Gas-lit semaphore signal",
+            "zh": "煤气灯臂板信号"
+          },
+          "where": {
+            "en": "Outside the Houses of Parliament, London, designed by railway engineer J. P. Knight.",
+            "zh": "伦敦议会大厦外，由铁路工程师 J. P. Knight 设计。"
+          },
+          "how": {
+            "en": "A police officer turned railway-style semaphore arms by day and a red or green gas lamp by night to stop or release carriages.",
+            "zh": "警察白天扳动铁路式的信号臂，夜间切换红绿煤气灯，让马车停下或通行。"
+          },
+          "pros": {
+            "en": [
+              "Borrowed a signal code drivers could already read",
+              "One officer could control a busy crossing"
+            ],
+            "zh": [
+              "借用了驾车者已经看得懂的铁路信号语言",
+              "一名警察就能管住繁忙路口"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Gas leak exploded and injured the operator in 1869",
+              "Still needed a person on duty at all times"
+            ],
+            "zh": [
+              "1869 年煤气泄漏爆炸，炸伤操作的警察",
+              "仍需有人时刻值守"
+            ]
+          },
+          "source": {
+            "title": "Traffic light: history (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Traffic_light"
+          }
+        },
+        {
+          "id": "electric-signal",
+          "year": 1914,
+          "name": {
+            "en": "Electric red-green traffic light",
+            "zh": "电动红绿灯"
+          },
+          "where": {
+            "en": "Cleveland, Ohio (1914); three-colour version in Detroit (1920), then worldwide.",
+            "zh": "美国俄亥俄州克利夫兰（1914）；1920 年底特律出现三色灯，随后推广全球。"
+          },
+          "how": {
+            "en": "Coloured lamps give each approach a turn: red means stop, green go, amber clear the junction. Timers, and later sensors, decide the cycle.",
+            "zh": "彩灯让各个方向轮流通行：红灯停，绿灯行，黄灯清空路口。周期先由定时器决定，后来由感应器调节。"
+          },
+          "pros": {
+            "en": [
+              "Works without a police officer",
+              "Language-free and visible at night",
+              "Fair, predictable turn-taking"
+            ],
+            "zh": [
+              "不再需要交警值守",
+              "不依赖语言，夜间可见",
+              "轮流公平、可预测"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Makes everyone wait even when the road is empty",
+              "Turned streets into car space; pedestrians wait on a button",
+              "Drivers watch the light, not each other"
+            ],
+            "zh": [
+              "空路也要等灯",
+              "街道变成汽车空间，行人只能按钮等候",
+              "司机看灯而不看人"
+            ]
+          },
+          "source": {
+            "title": "Traffic light: history (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Traffic_light"
+          }
+        },
+        {
+          "id": "vienna-conventions",
+          "year": 1968,
+          "name": {
+            "en": "Vienna Conventions on road traffic and signs",
+            "zh": "维也纳道路交通及标志公约"
+          },
+          "where": {
+            "en": "UN Economic and Social Council conference, Vienna, 1968; ratified by most of Europe and many other states.",
+            "zh": "1968 年联合国经社理事会维也纳会议；欧洲大部分及许多其他国家批准。"
+          },
+          "how": {
+            "en": "A shared catalogue of sign shapes, colours and symbols (e.g. a red octagon STOP, triangular warnings) and common rules of priority, so drivers can read roads abroad.",
+            "zh": "一套共享的标志形状、颜色和图形目录（如红色八角形 STOP、三角形警告），加上通用的让行规则，让司机出国也能看懂道路。"
+          },
+          "pros": {
+            "en": [
+              "Signs readable across languages and borders",
+              "Pictograms instead of words",
+              "Basis for national licences to be recognised abroad"
+            ],
+            "zh": [
+              "标志跨语言、跨国可读",
+              "用图形代替文字",
+              "为驾照跨国互认打下基础"
+            ]
+          },
+          "cons": {
+            "en": [
+              "The US, China and others kept their own sign systems",
+              "Slow to amend for new vehicles"
+            ],
+            "zh": [
+              "美国、中国等国保留自己的标志体系",
+              "面对新型车辆修订缓慢"
+            ]
+          },
+          "source": {
+            "title": "Vienna Convention on Road Signs and Signals (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Vienna_Convention_on_Road_Signs_and_Signals"
+          }
+        },
+        {
+          "id": "vision-zero",
+          "year": 1997,
+          "name": {
+            "en": "Vision Zero (safe-system rules)",
+            "zh": "零死亡愿景（安全系统）"
+          },
+          "where": {
+            "en": "Adopted by the Swedish parliament in 1997; later taken up by cities from New York to Oslo.",
+            "zh": "1997 年瑞典议会通过；后被纽约、奥斯陆等城市采用。"
+          },
+          "how": {
+            "en": "No death or serious injury is acceptable. Designers, not only drivers, are responsible: speeds are set to what the human body survives, and roads are built so that errors are not fatal.",
+            "zh": "任何死亡和重伤都不可接受。责任不只在司机，也在道路设计者：车速按人体能承受的冲击来定，道路设计要让失误不致命。"
+          },
+          "pros": {
+            "en": [
+              "Shifts blame from victims to system design",
+              "Measurable target and clear design rules",
+              "Sweden's road deaths fell sharply"
+            ],
+            "zh": [
+              "把责任从受害者转向系统设计",
+              "目标可量化、设计规则明确",
+              "瑞典道路死亡人数大幅下降"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Lower speed limits are unpopular with drivers",
+              "Many cities adopt the slogan but not the budget"
+            ],
+            "zh": [
+              "降速令司机不满",
+              "许多城市只喊口号，不投钱"
+            ]
+          },
+          "source": {
+            "title": "Vision Zero (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Vision_Zero"
+          }
+        },
+        {
+          "id": "shared-space",
+          "year": 2003,
+          "name": {
+            "en": "Shared space",
+            "zh": "共享空间"
+          },
+          "where": {
+            "en": "Dutch traffic engineer Hans Monderman, e.g. the Laweiplein junction in Drachten (2003), after earlier village schemes.",
+            "zh": "荷兰交通工程师汉斯·蒙德曼，如德拉赫滕的 Laweiplein 路口（2003），此前已在村镇试行。"
+          },
+          "how": {
+            "en": "Remove signals, signs, kerbs and markings so that drivers, cyclists and walkers negotiate by eye contact and slow down because the rules are unclear.",
+            "zh": "拆除信号灯、标志、路缘和标线，让司机、骑车人和行人靠眼神协商，因为规则不明而自觉减速。"
+          },
+          "pros": {
+            "en": [
+              "Lower speeds and fewer delays at some sites",
+              "Gives street space back to people",
+              "Cheap to maintain"
+            ],
+            "zh": [
+              "部分地点车速降低、延误减少",
+              "把街道还给人",
+              "维护成本低"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Blind and partially sighted people lose cues",
+              "Results depend heavily on local traffic volume",
+              "UK paused schemes in 2018 after complaints"
+            ],
+            "zh": [
+              "盲人和视障者失去提示",
+              "效果极依赖当地车流量",
+              "英国 2018 年因投诉暂停相关项目"
+            ]
+          },
+          "source": {
+            "title": "Shared space (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Shared_space"
+          }
+        },
+        {
+          "id": "alks-regulation",
+          "year": 2021,
+          "name": {
+            "en": "Rules for automated driving (UN Regulation 157)",
+            "zh": "自动驾驶规则（联合国第 157 号法规）"
+          },
+          "where": {
+            "en": "UNECE World Forum WP.29; adopted June 2020, in force 22 January 2021 for 57 contracting parties.",
+            "zh": "联合国欧洲经委会 WP.29 世界论坛；2020 年 6 月通过，2021 年 1 月 22 日对 57 个缔约方生效。"
+          },
+          "how": {
+            "en": "A car may drive itself in a lane on motorways (first at up to 60 km/h) only if it meets type-approval tests, records its decisions, and hands control back to the driver with a warning in time.",
+            "zh": "汽车只有通过型式认证测试、记录自身决策、并能及时提醒司机接管时，才可在高速公路车道内自行驾驶（最初限速 60 公里/小时）。"
+          },
+          "pros": {
+            "en": [
+              "First binding international rule for Level 3 automation",
+              "Clear handover duties between car and driver",
+              "Data recorder helps settle blame"
+            ],
+            "zh": [
+              "首个具约束力的 L3 自动驾驶国际法规",
+              "明确车与人之间的交接义务",
+              "数据记录便于厘清责任"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Narrow use case at first",
+              "Humans are poor at sudden takeovers",
+              "US and China regulate separately"
+            ],
+            "zh": [
+              "最初适用场景很窄",
+              "人类不擅长突然接管",
+              "美国和中国另行监管"
+            ]
+          },
+          "source": {
+            "title": "UN Regulation No. 157 (ALKS), UN Treaty Collection",
+            "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20XI/XI-B-16-157.en.pdf"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Traffic: Why We Drive the Way We Do (and What It Says About Us)",
+          "author": "Tom Vanderbilt",
+          "year": 2008,
+          "kind": "book",
+          "url": "https://archive.org/details/trafficwhywedriv0000vand",
+          "note": {
+            "en": "Popular survey of traffic rules and behaviour, from signals and merging to Monderman's shared space.",
+            "zh": "通俗而全面地考察交通规则与行为，从信号灯、并道到蒙德曼的共享空间。"
+          }
+        },
+        {
+          "title": "Left- and right-hand traffic",
+          "author": "Wikipedia",
+          "year": 2026,
+          "kind": "database",
+          "url": "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic",
+          "note": {
+            "en": "Country-by-country history of the keep-side convention and the costly switches between them.",
+            "zh": "按国家梳理靠左或靠右的约定，以及代价高昂的换边历史。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "aviation-crm",
+      "sector": "safety",
+      "name": {
+        "en": "Cockpit communication",
+        "zh": "驾驶舱沟通"
+      },
+      "problem": {
+        "en": "Two or three pilots must share attention, check each other and speak up about errors without breaking the chain of command.",
+        "zh": "两三名飞行员既要分担注意力、互相核查、敢于指出错误，又不能打乱指挥链。"
+      },
+      "summary": {
+        "en": "Early airline cockpits ran on the captain's unquestioned authority. As aircraft grew complex, protocols moved memory onto paper (checklists), then into how crews talk: crew resource management, the sterile cockpit rule and standard callouts. Accident investigations drove almost every change, and the latest rules (two people always in the cockpit) show protocols can also be withdrawn when they create new risks.",
+        "zh": "早期航空驾驶舱奉行机长的绝对权威。飞机越来越复杂，协议先把记忆搬到纸上（检查单），再深入机组的说话方式：机组资源管理、静默驾驶舱规则和标准喊话。几乎每次变化都源于事故调查；而最新的「驾驶舱始终两人」规则说明，协议一旦带来新风险，也会被撤回。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "captain-authority",
+          "year": 1925,
+          "year_label": "1920s-1970s",
+          "until": 1980,
+          "name": {
+            "en": "Captain's absolute authority",
+            "zh": "机长绝对权威"
+          },
+          "where": {
+            "en": "Early airlines, modelled on ship captains and military command.",
+            "zh": "早期航空公司，仿照船长和军队指挥体制。"
+          },
+          "how": {
+            "en": "The captain decides and flies; the first officer and engineer carry out orders and rarely challenge them.",
+            "zh": "机长决策并驾驶；副驾驶和机械师执行命令，很少提出质疑。"
+          },
+          "pros": {
+            "en": [
+              "Fast, unambiguous decisions",
+              "Clear legal responsibility"
+            ],
+            "zh": [
+              "决策快速明确",
+              "法律责任清晰"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Juniors stay silent about errors they see",
+              "Single point of failure (Tenerife 1977)"
+            ],
+            "zh": [
+              "下属看到错误也不敢说",
+              "单点失效（1977 年特内里费空难）"
+            ]
+          },
+          "source": {
+            "title": "Crew resource management: history (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Crew_resource_management"
+          }
+        },
+        {
+          "id": "checklist",
+          "year": 1935,
+          "name": {
+            "en": "Pilot's checklist",
+            "zh": "飞行检查单"
+          },
+          "where": {
+            "en": "US Army Air Corps after the crash of the Boeing Model 299 (B-17 prototype) in October 1935.",
+            "zh": "1935 年 10 月波音 299 型（B-17 原型机）坠毁后，美国陆军航空队推行。"
+          },
+          "how": {
+            "en": "Before take-off, landing and other phases, one pilot reads each item aloud and the other confirms it is done (challenge and response).",
+            "zh": "起飞、降落等阶段前，一名飞行员逐项朗读，另一名确认已完成（询问与应答）。"
+          },
+          "pros": {
+            "en": [
+              "Takes routine steps off fragile memory",
+              "Makes two people check each item",
+              "Spread to surgery and other fields"
+            ],
+            "zh": [
+              "让例行步骤不再依赖脆弱的记忆",
+              "每一项都由两人核对",
+              "推广到外科手术等领域"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Can become rote recital",
+              "Cannot cover novel emergencies"
+            ],
+            "zh": [
+              "可能变成机械念诵",
+              "覆盖不了全新的紧急情况"
+            ]
+          },
+          "source": {
+            "title": "The Checklist, by Atul Gawande (The New Yorker, 2007)",
+            "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist"
+          }
+        },
+        {
+          "id": "crm",
+          "year": 1979,
+          "name": {
+            "en": "Crew resource management (CRM)",
+            "zh": "机组资源管理（CRM）"
+          },
+          "where": {
+            "en": "NASA workshop 'Resource Management on the Flightdeck' (1979); first airline programme at United Airlines (1981); now required by ICAO.",
+            "zh": "1979 年 NASA「驾驶舱资源管理」研讨会；1981 年美联航首个培训项目；现为 ICAO 要求。"
+          },
+          "how": {
+            "en": "Crews are trained to share plans aloud, invite challenge, and use graded assertiveness so a junior can escalate a concern; the captain still decides.",
+            "zh": "训练机组大声共享计划、欢迎质疑，并用分级坚持的方式让下属逐步升级担忧；最终仍由机长决定。"
+          },
+          "pros": {
+            "en": [
+              "Flattens the authority gradient without removing command",
+              "Credited in saves such as United 232 (1989)",
+              "Adopted in medicine, shipping and firefighting"
+            ],
+            "zh": [
+              "降低权威梯度而不取消指挥",
+              "被认为在美联航 232 号航班（1989）等事件中挽救了生命",
+              "被医疗、航运、消防采用"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Hard to measure; training can be box-ticking",
+              "Clashes with strong hierarchical cultures"
+            ],
+            "zh": [
+              "效果难以衡量，培训可能流于形式",
+              "与等级森严的文化相冲突"
+            ]
+          },
+          "source": {
+            "title": "Crew resource management (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Crew_resource_management"
+          }
+        },
+        {
+          "id": "sterile-cockpit",
+          "year": 1981,
+          "name": {
+            "en": "Sterile cockpit rule",
+            "zh": "静默驾驶舱规则"
+          },
+          "where": {
+            "en": "US FAA (14 CFR 121.542), 1981, after accidents linked to chatter during approach.",
+            "zh": "美国 FAA（14 CFR 121.542），1981 年，起因是进近阶段闲聊导致的事故。"
+          },
+          "how": {
+            "en": "Below 10,000 feet and during taxi, take-off and landing, crew may speak only about the operation of the flight; cabin crew may not call except for safety.",
+            "zh": "在一万英尺以下以及滑行、起飞、降落阶段，机组只能谈论与飞行操作有关的话题；客舱乘务员除安全事项外不得呼叫。"
+          },
+          "pros": {
+            "en": [
+              "Protects attention in the riskiest phases",
+              "Simple, checkable rule"
+            ],
+            "zh": [
+              "在最危险阶段保护注意力",
+              "规则简单、可核查"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Cabin crew may hesitate to report real problems",
+              "Fixed altitude fits some flights poorly"
+            ],
+            "zh": [
+              "乘务员可能不敢报告真实问题",
+              "固定高度线并不适合所有航班"
+            ]
+          },
+          "source": {
+            "title": "Sterile flight deck rule (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Sterile_flight_deck_rule"
+          }
+        },
+        {
+          "id": "losa-tem",
+          "year": 1994,
+          "year_label": "mid-1990s",
+          "name": {
+            "en": "Threat and error management with line audits (LOSA)",
+            "zh": "威胁与差错管理及航线运行安全审计（LOSA）"
+          },
+          "where": {
+            "en": "University of Texas Human Factors Research Project with Delta and Continental; endorsed by ICAO in the 2000s.",
+            "zh": "得克萨斯大学人因研究项目与达美、大陆航空合作；2000 年代获 ICAO 推荐。"
+          },
+          "how": {
+            "en": "Trained observers ride on normal flights, anonymously record threats, crew errors and how they were caught; the airline fixes patterns, not individuals.",
+            "zh": "受训观察员随正常航班飞行，匿名记录威胁、机组差错及其如何被发现；航空公司针对模式而非个人整改。"
+          },
+          "pros": {
+            "en": [
+              "Learns from normal flights, not only crashes",
+              "Non-punitive, so crews behave naturally",
+              "Treats errors as expected and manageable"
+            ],
+            "zh": [
+              "从正常航班学习，而不只从事故学习",
+              "不追责，机组表现更自然",
+              "把差错视为可预期、可管理的"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Costly observers",
+              "Depends on trust that data will not be used to punish"
+            ],
+            "zh": [
+              "观察员成本高",
+              "依赖「数据不会用来处罚」的信任"
+            ]
+          },
+          "source": {
+            "title": "Line Operations Safety Audit (LOSA) (SKYbrary)",
+            "url": "https://skybrary.aero/articles/line-operations-safety-audit-losa"
+          }
+        },
+        {
+          "id": "two-person-rule",
+          "year": 2015,
+          "until": 2017,
+          "name": {
+            "en": "Two persons always in the cockpit",
+            "zh": "驾驶舱始终两人规则"
+          },
+          "where": {
+            "en": "EASA recommendation after the Germanwings 9525 crash (March 2015); most European airlines dropped it by 2017, while US carriers had long applied a similar rule.",
+            "zh": "2015 年 3 月德国之翼 9525 航班坠毁后 EASA 发布建议；多数欧洲航空公司到 2017 年取消，而美国航空公司早有类似规定。"
+          },
+          "how": {
+            "en": "If one pilot leaves the flight deck, a cabin crew member must enter and stay until the pilot returns.",
+            "zh": "若一名飞行员离开驾驶舱，必须有一名乘务员进入并待到飞行员返回。"
+          },
+          "pros": {
+            "en": [
+              "Guards against a single pilot locking the other out",
+              "Cheap to apply"
+            ],
+            "zh": [
+              "防止单个飞行员把另一人锁在外面",
+              "实施成本低"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Opens the door more often, a security risk",
+              "Cabin crew cannot fly or stop a determined pilot"
+            ],
+            "zh": [
+              "开门次数增多，带来安保风险",
+              "乘务员不会飞，也难以阻止蓄意者"
+            ]
+          },
+          "source": {
+            "title": "Germanwings Flight 9525: aftermath (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Germanwings_Flight_9525"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "The Evolution of Crew Resource Management Training in Commercial Aviation",
+          "author": "Robert L. Helmreich, Ashleigh C. Merritt, John A. Wilhelm",
+          "year": 1999,
+          "kind": "paper",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11541445/",
+          "note": {
+            "en": "The standard history of CRM's five generations, from personality training to error management.",
+            "zh": "CRM 五代演变的经典史述，从性格训练到差错管理。"
+          }
+        },
+        {
+          "title": "The Checklist",
+          "author": "Atul Gawande",
+          "year": 2007,
+          "kind": "article",
+          "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+          "note": {
+            "en": "How the 1935 aviation checklist moved into intensive care and surgery, and why it works.",
+            "zh": "讲述 1935 年的航空检查单如何进入重症监护和外科，以及它为何有效。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "maritime-rules",
+      "sector": "safety",
+      "name": {
+        "en": "Rules of the road at sea",
+        "zh": "海上避碰规则"
+      },
+      "problem": {
+        "en": "Ships of every flag, often unable to talk to each other, must decide who gives way before they collide.",
+        "zh": "各国船只往往无法直接对话，却必须在相撞前决定谁让路。"
+      },
+      "summary": {
+        "en": "Collision rules grew from British pilots' customs into national acts, then into a single international code. Each step added a shared language (lights, flags, sound signals) and then traffic lanes and machine-readable identity (AIS). In 2026 IMO adopted the first code for ships with little or no crew on board, raising the question of how a machine reads the rules of good seamanship.",
+        "zh": "避碰规则从英国引航员的习惯，变成各国法律，再统一为国际规则。每一步都在增加共享语言（灯号、旗语、声号），随后又有分道通航和机器可读的身份信息（AIS）。2026 年 IMO 通过首部少人或无人船舶规则，提出新问题：机器如何理解「良好船艺」。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "trinity-house-rules",
+          "year": 1840,
+          "name": {
+            "en": "Trinity House steering rules",
+            "zh": "领港公会操舵规则"
+          },
+          "where": {
+            "en": "Trinity House, London, 1840; made law for steamers by the UK Steam Navigation Act 1846.",
+            "zh": "伦敦领港公会，1840 年；1846 年英国《蒸汽航行法》对蒸汽船立法。"
+          },
+          "how": {
+            "en": "Two vessels meeting head on both alter course to starboard (port helm) and pass port side to port side.",
+            "zh": "两船对遇时都向右转向（当时称「左舵」），左舷对左舷通过。"
+          },
+          "pros": {
+            "en": [
+              "One simple rule both ships can apply without talking",
+              "Codified existing good practice"
+            ],
+            "zh": [
+              "一条简单规则，双方无需交流就能执行",
+              "把已有良好做法成文"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Only British, at first",
+              "Silent on crossing and overtaking cases"
+            ],
+            "zh": [
+              "起初只在英国适用",
+              "对交叉相遇和追越没有规定"
+            ]
+          },
+          "source": {
+            "title": "International Regulations for Preventing Collisions at Sea: history (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/International_Regulations_for_Preventing_Collisions_at_Sea"
+          }
+        },
+        {
+          "id": "code-of-signals",
+          "year": 1857,
+          "name": {
+            "en": "Commercial (International) Code of Signals",
+            "zh": "国际信号规则"
+          },
+          "where": {
+            "en": "British Board of Trade, 1857; revised as the International Code of Signals, now maintained by IMO.",
+            "zh": "英国贸易委员会，1857 年；后修订为《国际信号规则》，现由 IMO 维护。"
+          },
+          "how": {
+            "en": "Flags, and later Morse and radio, encode set phrases by letter group, so ships with no common language can exchange messages such as 'I require assistance'.",
+            "zh": "用旗帜（后来也用莫尔斯码和无线电）按字母组合表示固定短语，没有共同语言的船只也能交流，如「我需要援助」。"
+          },
+          "pros": {
+            "en": [
+              "Language-neutral",
+              "Each ship carries the same codebook"
+            ],
+            "zh": [
+              "不依赖语言",
+              "每艘船都携带同一本码书"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Limited to pre-set phrases",
+              "Flags unreadable at night or in fog"
+            ],
+            "zh": [
+              "只能表达预设短语",
+              "夜间或雾中看不清旗号"
+            ]
+          },
+          "source": {
+            "title": "International Code of Signals (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/International_Code_of_Signals"
+          }
+        },
+        {
+          "id": "international-rules-1889",
+          "year": 1889,
+          "name": {
+            "en": "International rules of the road (Washington 1889)",
+            "zh": "国际海上避碰规则（1889 年华盛顿）"
+          },
+          "where": {
+            "en": "International Marine Conference, Washington DC, building on the Anglo-French rules of 1863 that over 30 states had adopted.",
+            "zh": "华盛顿国际海事会议，在 1863 年英法规则（已有 30 多国采用）的基础上制定。"
+          },
+          "how": {
+            "en": "Common rules for lights (red port, green starboard), sound signals in fog, and who gives way when crossing (the ship with the other on her starboard side).",
+            "zh": "统一灯号（左红右绿）、雾中声号，以及交叉相遇时谁让路（看到对方在自己右舷的船让路）。"
+          },
+          "pros": {
+            "en": [
+              "One rulebook for all major fleets",
+              "Lights tell heading and type at night"
+            ],
+            "zh": [
+              "各大船队共用一套规则",
+              "夜间凭灯号可判断航向和船型"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Each state enacted it separately, unevenly",
+              "Steam and sail priorities caused disputes"
+            ],
+            "zh": [
+              "各国分别立法，执行不一",
+              "汽船与帆船的优先权引发争议"
+            ]
+          },
+          "source": {
+            "title": "International Regulations for Preventing Collisions at Sea: history (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/International_Regulations_for_Preventing_Collisions_at_Sea"
+          }
+        },
+        {
+          "id": "traffic-separation",
+          "year": 1967,
+          "name": {
+            "en": "Traffic separation schemes",
+            "zh": "分道通航制"
+          },
+          "where": {
+            "en": "First in the Dover Strait (1967); made mandatory under COLREGs from 1977 and now adopted by IMO worldwide.",
+            "zh": "最早用于多佛尔海峡（1967）；1977 年起依避碰规则强制执行，现由 IMO 在全球推行。"
+          },
+          "how": {
+            "en": "Busy waters are divided into one-way lanes with a separation zone between them; ships must follow the lane's direction and cross only at right angles.",
+            "zh": "繁忙水域划分为单向航道，中间设分隔带；船舶必须顺航道方向航行，只能直角穿越。"
+          },
+          "pros": {
+            "en": [
+              "Removes head-on encounters in chokepoints",
+              "Easy to monitor by radar"
+            ],
+            "zh": [
+              "消除咽喉水道的对遇局面",
+              "便于雷达监控"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Crossing traffic (ferries, fishing) still conflicts",
+              "Needs coastal-state enforcement"
+            ],
+            "zh": [
+              "横穿的渡轮和渔船仍有冲突",
+              "依赖沿岸国执法"
+            ]
+          },
+          "source": {
+            "title": "Traffic separation scheme (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Traffic_separation_scheme"
+          }
+        },
+        {
+          "id": "colregs-1972",
+          "year": 1972,
+          "name": {
+            "en": "COLREGs 1972",
+            "zh": "《1972 年国际海上避碰规则公约》"
+          },
+          "where": {
+            "en": "IMO convention adopted 1972, in force 1977; applies to vessels on the high seas and connected waters.",
+            "zh": "IMO 公约，1972 年通过，1977 年生效；适用于公海及相连水域的船舶。"
+          },
+          "how": {
+            "en": "Rules for lookout, safe speed and risk of collision, then a hierarchy of who gives way (power gives way to sail, to fishing, to vessels restricted in ability to manoeuvre), with the stand-on vessel keeping course.",
+            "zh": "规定瞭望、安全航速和碰撞危险判断，再规定让路次序（机动船让帆船、渔船和操纵能力受限船），直航船保持航向。"
+          },
+          "pros": {
+            "en": [
+              "Global, stable and taught everywhere",
+              "Clear roles: give-way and stand-on",
+              "Room for judgement via 'good seamanship'"
+            ],
+            "zh": [
+              "全球统一、稳定、各地都教",
+              "角色明确：让路船与直航船",
+              "以「良好船艺」留出判断空间"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Relies on human judgement that machines find hard to encode",
+              "Ambiguous cases still end in collisions"
+            ],
+            "zh": [
+              "依赖人的判断，机器难以编码",
+              "模糊情形仍会导致碰撞"
+            ]
+          },
+          "source": {
+            "title": "Convention on the International Regulations for Preventing Collisions at Sea (IMO)",
+            "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+          }
+        },
+        {
+          "id": "ais",
+          "year": 2002,
+          "name": {
+            "en": "Automatic Identification System (AIS)",
+            "zh": "船舶自动识别系统（AIS）"
+          },
+          "where": {
+            "en": "Required by SOLAS for larger ships from 2002 (phased in to 2004).",
+            "zh": "《国际海上人命安全公约》要求大型船舶自 2002 年起配备（至 2004 年全部完成）。"
+          },
+          "how": {
+            "en": "Every ship broadcasts its identity, position, course and speed by VHF radio every few seconds; others see it on screens and can call it by name.",
+            "zh": "每艘船每隔几秒通过甚高频无线电广播身份、位置、航向和航速；其他船在屏幕上看到并可点名呼叫。"
+          },
+          "pros": {
+            "en": [
+              "Ends 'which ship are you?' confusion",
+              "Data feeds port control and public trackers"
+            ],
+            "zh": [
+              "不再搞不清「你是哪艘船」",
+              "数据供港口管理和公开追踪平台使用"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Can be switched off or spoofed (dark fleets)",
+              "Small boats often not visible"
+            ],
+            "zh": [
+              "可被关闭或伪造（「暗船队」）",
+              "小船往往不可见"
+            ]
+          },
+          "source": {
+            "title": "Automatic identification system (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Automatic_identification_system"
+          }
+        },
+        {
+          "id": "mass-code",
+          "year": 2026,
+          "name": {
+            "en": "MASS Code for autonomous ships",
+            "zh": "海上自主水面船舶规则（MASS Code）"
+          },
+          "where": {
+            "en": "IMO Maritime Safety Committee (MSC 111), adopted May 2026 as a non-mandatory code; a mandatory version is planned for 2032.",
+            "zh": "IMO 海上安全委员会第 111 届会议，2026 年 5 月以非强制规则通过；强制版本计划于 2032 年生效。"
+          },
+          "how": {
+            "en": "Ships with little or no crew on board must show that their remote operators or software meet the same safety goals, including COLREG compliance, and share experience in a trial phase.",
+            "zh": "少人或无人船舶须证明其远程操作员或软件能达到同等安全目标（包括遵守避碰规则），并在试验阶段共享经验。"
+          },
+          "pros": {
+            "en": [
+              "Gives builders a common target before binding law",
+              "Goal-based, so allows new designs"
+            ],
+            "zh": [
+              "在强制法律之前给出共同目标",
+              "以目标为导向，容纳新设计"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Voluntary for now",
+              "Mixing crewed and uncrewed ships is untested at scale"
+            ],
+            "zh": [
+              "目前为自愿性质",
+              "有人船与无人船大规模混行尚未验证"
+            ]
+          },
+          "source": {
+            "title": "IMO adopts MASS Code (IMO press briefing, 2026)",
+            "url": "https://www.imo.org/en/mediacentre/pressbriefings/pages/imo-adopts-mass-code.aspx"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "International Regulations for Preventing Collisions at Sea",
+          "author": "Wikipedia",
+          "year": 2026,
+          "kind": "database",
+          "url": "https://en.wikipedia.org/wiki/International_Regulations_for_Preventing_Collisions_at_Sea",
+          "note": {
+            "en": "History from the 1840 Trinity House rules to COLREGs 1972, with the full rule structure.",
+            "zh": "从 1840 年领港公会规则到 1972 年避碰规则的历史，以及完整的规则结构。"
+          }
+        },
+        {
+          "title": "COLREG convention page",
+          "author": "International Maritime Organization",
+          "year": 2024,
+          "kind": "report",
+          "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx",
+          "note": {
+            "en": "IMO's own summary of the rules, amendments and traffic separation schemes.",
+            "zh": "IMO 官方对规则、历次修订及分道通航制的概述。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "emergency-calls",
+      "sector": "safety",
+      "name": {
+        "en": "Emergency calls",
+        "zh": "紧急呼叫"
+      },
+      "problem": {
+        "en": "A person in danger must reach the right help fast, often under stress, from any phone or place.",
+        "zh": "身处危险的人要在慌乱中，从任何电话、任何地点，尽快找到对的救援。"
+      },
+      "summary": {
+        "en": "Emergency calling began as distress signals at sea and became short, memorable telephone numbers in the 1920s-1960s: one number for all services in Britain and the US, separate numbers per service in Japan and China. Europe's 112 tried to make one number work across borders. Recent protocols send the caller's location automatically from the phone or the car, so help can come even if the caller cannot speak.",
+        "zh": "紧急呼叫起源于海上遇险信号，1920 至 1960 年代变成简短好记的电话号码：英美一个号码通管所有服务，日本和中国按服务分号。欧洲的 112 尝试让一个号码跨国通用。近年的协议由手机或汽车自动发送位置，即便呼叫者无法说话，救援也能找到人。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "sos",
+          "year": 1906,
+          "name": {
+            "en": "SOS distress signal",
+            "zh": "SOS 遇险信号"
+          },
+          "where": {
+            "en": "International Radiotelegraph Convention, Berlin, 1906 (in force 1908); voice 'Mayday' added in the 1920s.",
+            "zh": "1906 年柏林国际无线电报公约（1908 年生效）；1920 年代增加语音「Mayday」。"
+          },
+          "how": {
+            "en": "Any station hearing the fixed Morse pattern (three dots, three dashes, three dots) must stop other traffic and help.",
+            "zh": "任何电台听到这一固定莫尔斯码（三短三长三短），必须中止其他通信并提供援助。"
+          },
+          "pros": {
+            "en": [
+              "Unmistakable, easy to send in panic",
+              "Obliges every listener, not one operator"
+            ],
+            "zh": [
+              "不会混淆，慌乱中也易发送",
+              "所有听到者都有义务，而非单一接线员"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Gives no location by itself",
+              "Replaced by satellite GMDSS in 1999"
+            ],
+            "zh": [
+              "本身不含位置信息",
+              "1999 年起被卫星 GMDSS 取代"
+            ]
+          },
+          "source": {
+            "title": "SOS (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/SOS"
+          }
+        },
+        {
+          "id": "separate-service-numbers",
+          "year": 1927,
+          "name": {
+            "en": "Separate numbers per service (Japan, China)",
+            "zh": "按服务分号（日本、中国）"
+          },
+          "where": {
+            "en": "Japan: 119 for fire from 1927, 110 for police from 1948 (national 1954). China: 119 fire, 120 ambulance, 110 police (first in Guangzhou, 1986).",
+            "zh": "日本：1927 年起 119 报火警，1948 年起 110 报警（1954 年全国统一）。中国：119 火警、120 急救、110 报警（1986 年广州首设）。"
+          },
+          "how": {
+            "en": "Each service runs its own number and centre; the caller chooses which one to call.",
+            "zh": "每种服务各有号码和指挥中心，由呼叫者自己选择拨打哪一个。"
+          },
+          "pros": {
+            "en": [
+              "Call goes straight to the right specialists",
+              "Each service controls its own staffing"
+            ],
+            "zh": [
+              "电话直达对口专业人员",
+              "各部门自行调配人员"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Caller must know which number to dial",
+              "Hard to coordinate when an event needs all three"
+            ],
+            "zh": [
+              "呼叫者必须知道该拨哪个号",
+              "需要多部门时协调困难"
+            ]
+          },
+          "source": {
+            "title": "Emergency telephone number: Asia (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Emergency_telephone_number"
+          }
+        },
+        {
+          "id": "999",
+          "year": 1937,
+          "name": {
+            "en": "999, one number for all services",
+            "zh": "999：一个号码通管所有服务"
+          },
+          "where": {
+            "en": "London, 30 June 1937, after a fatal house fire in which callers could not get through to the exchange.",
+            "zh": "伦敦，1937 年 6 月 30 日，起因是一场致命火灾中呼叫者无法接通交换台。"
+          },
+          "how": {
+            "en": "Dialling 999 sounds a buzzer and flashing light at the exchange; the operator asks 'which service?' and connects police, fire or ambulance.",
+            "zh": "拨 999 会在交换台触发蜂鸣和闪灯；接线员问「需要哪种服务？」，再接通警察、消防或救护。"
+          },
+          "pros": {
+            "en": [
+              "One easy number to remember",
+              "Calls jump the queue at the exchange"
+            ],
+            "zh": [
+              "只需记住一个号码",
+              "在交换台优先接入"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Extra handover step adds seconds",
+              "Hoax and non-urgent calls flood lines"
+            ],
+            "zh": [
+              "多一道转接多耗时",
+              "恶作剧和非紧急电话挤占线路"
+            ]
+          },
+          "source": {
+            "title": "999 (emergency telephone number) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/999_(emergency_telephone_number)"
+          }
+        },
+        {
+          "id": "911",
+          "year": 1968,
+          "name": {
+            "en": "9-1-1 and public safety answering points",
+            "zh": "911 与公共安全应答点"
+          },
+          "where": {
+            "en": "First call in Haleyville, Alabama, 16 February 1968; AT&T reserved 911 nationally; enhanced 911 with caller location from the 1970s-80s.",
+            "zh": "1968 年 2 月 16 日在阿拉巴马州黑利维尔首次拨通；AT&T 在全国保留 911；1970-80 年代推出带来电位置的增强型 911。"
+          },
+          "how": {
+            "en": "Calls route to a local public safety answering point, where a dispatcher triages with scripted questions and sends units; enhanced 911 shows the caller's address.",
+            "zh": "电话被路由到当地公共安全应答点，调度员按标准问话分诊并派出警力；增强型 911 自动显示来电地址。"
+          },
+          "pros": {
+            "en": [
+              "Single national number",
+              "Scripted triage gives consistent help",
+              "Dispatchers coach CPR by phone"
+            ],
+            "zh": [
+              "全国统一号码",
+              "标准化分诊，处置一致",
+              "调度员可电话指导心肺复苏"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Thousands of local centres with uneven funding",
+              "Armed police sent to mental health calls"
+            ],
+            "zh": [
+              "数千个地方中心，经费不均",
+              "心理危机电话也派武装警察"
+            ]
+          },
+          "source": {
+            "title": "9-1-1 (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/9-1-1"
+          }
+        },
+        {
+          "id": "112",
+          "year": 1991,
+          "name": {
+            "en": "112, a cross-border number",
+            "zh": "112：跨境通用号码"
+          },
+          "where": {
+            "en": "European Council decision 91/396/EEC (1991); built into GSM, so most mobile phones redirect it worldwide.",
+            "zh": "欧洲理事会 91/396/EEC 号决定（1991）；写入 GSM 标准，大多数手机在全球都会转接该号码。"
+          },
+          "how": {
+            "en": "Any traveller in the EU can dial 112, free, from any phone, alongside national numbers; centres must answer in several languages.",
+            "zh": "在欧盟任何旅行者都可用任何电话免费拨打 112，与各国号码并存；中心须提供多语种应答。"
+          },
+          "pros": {
+            "en": [
+              "Works across borders",
+              "Even works on phones without a SIM in many places"
+            ],
+            "zh": [
+              "跨国有效",
+              "许多地方无 SIM 卡也能拨"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Many citizens still do not know it",
+              "National numbers persist, causing confusion"
+            ],
+            "zh": [
+              "许多公民仍不知道",
+              "各国号码并存，易混淆"
+            ]
+          },
+          "source": {
+            "title": "112 (emergency telephone number) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/112_(emergency_telephone_number)"
+          }
+        },
+        {
+          "id": "aml",
+          "year": 2014,
+          "name": {
+            "en": "Advanced Mobile Location (AML)",
+            "zh": "高级移动定位（AML）"
+          },
+          "where": {
+            "en": "Developed in the UK by BT, EE and HTC (2014); now built into Android and iOS and required in the EU.",
+            "zh": "2014 年由英国 BT、EE 与 HTC 开发；现已内置于 Android 和 iOS，并在欧盟强制要求。"
+          },
+          "how": {
+            "en": "When an emergency number is dialled, the phone switches on GPS and Wi-Fi location and silently sends it by SMS or data to the emergency centre.",
+            "zh": "拨打紧急号码时，手机自动开启 GPS 和 Wi-Fi 定位，并通过短信或数据静默发送给紧急中心。"
+          },
+          "pros": {
+            "en": [
+              "Location accurate to metres, not kilometres",
+              "Works even if the caller cannot say where they are"
+            ],
+            "zh": [
+              "定位精度从公里级提升到米级",
+              "即使呼叫者说不清位置也有效"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Depends on handset makers and each country's centres",
+              "Privacy concerns over automatic location"
+            ],
+            "zh": [
+              "依赖手机厂商和各国中心配合",
+              "自动发送位置引发隐私担忧"
+            ]
+          },
+          "source": {
+            "title": "Advanced Mobile Location (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Advanced_Mobile_Location"
+          }
+        },
+        {
+          "id": "ecall",
+          "year": 2018,
+          "name": {
+            "en": "eCall from cars",
+            "zh": "车载紧急呼叫（eCall）"
+          },
+          "where": {
+            "en": "Mandatory in all new car models in the EU from 31 March 2018.",
+            "zh": "欧盟自 2018 年 3 月 31 日起强制所有新车型配备。"
+          },
+          "how": {
+            "en": "When airbags deploy, the car dials 112 by itself and sends a data packet with location, time, direction and vehicle type, then opens a voice line.",
+            "zh": "安全气囊弹出时，汽车自动拨打 112，发送包含位置、时间、方向和车型的数据包，并接通语音。"
+          },
+          "pros": {
+            "en": [
+              "Help called even if occupants are unconscious",
+              "Cuts response time in rural areas"
+            ],
+            "zh": [
+              "乘员失去意识也能呼救",
+              "缩短偏远地区的响应时间"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Relies on 2G/3G networks being switched off",
+              "False alarms and fears of tracking"
+            ],
+            "zh": [
+              "依赖正在关停的 2G/3G 网络",
+              "误报和被追踪的担忧"
+            ]
+          },
+          "source": {
+            "title": "eCall (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/ECall"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Emergency telephone number",
+          "author": "Wikipedia",
+          "year": 2026,
+          "kind": "database",
+          "url": "https://en.wikipedia.org/wiki/Emergency_telephone_number",
+          "note": {
+            "en": "Country-by-country table of emergency numbers and the history of single versus separate numbers.",
+            "zh": "各国紧急号码一览，以及「一号通」与「分号」的历史。"
+          }
+        },
+        {
+          "title": "112: the European emergency number",
+          "author": "European Commission",
+          "year": 2024,
+          "kind": "report",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/112",
+          "note": {
+            "en": "EU policy page on 112, caller location (AML) and accessibility rules, with yearly implementation reports.",
+            "zh": "欧盟关于 112、来电定位（AML）与无障碍规则的政策页，附年度实施报告。"
+          }
+        },
+        {
+          "title": "Next Generation 9-1-1",
+          "author": "Wikipedia",
+          "year": 2026,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Next_Generation_9-1-1",
+          "note": {
+            "en": "How US emergency calling is moving from voice lines to IP networks with text, video and data.",
+            "zh": "介绍美国紧急呼叫如何从语音线路迁移到支持短信、视频和数据的 IP 网络。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "incident-command",
+      "sector": "safety",
+      "name": {
+        "en": "Disaster & incident command",
+        "zh": "灾害与事故指挥"
+      },
+      "problem": {
+        "en": "Many agencies that normally work apart must act as one organisation within minutes of a disaster.",
+        "zh": "平时各自为政的多个机构，要在灾害发生几分钟内像一个组织那样行动。"
+      },
+      "summary": {
+        "en": "Incident command protocols began with professional fire brigades under one officer, then grew into modular systems (ICS in California, Gold-Silver-Bronze in Britain) that any agency can plug into. National laws in Japan, the US and China later fixed who leads, and the UN built cluster and search-and-rescue protocols for international aid. The recurring tension is between one clear chain of command and the flexibility that improvised networks show in real disasters.",
+        "zh": "事故指挥协议始于由一名指挥官统领的职业消防队，后发展为任何机构都能接入的模块化体系（加州的 ICS、英国的金银铜三级指挥）。日本、美国和中国的国家立法确定了由谁牵头，联合国则为国际援助建立了集群机制和搜救协议。反复出现的张力在于：一条清晰的指挥链，与真实灾害中临时网络展现出的灵活性之间如何取舍。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "municipal-fire-brigade",
+          "year": 1824,
+          "name": {
+            "en": "Municipal fire brigade under one master",
+            "zh": "由一名总监统领的市政消防队"
+          },
+          "where": {
+            "en": "Edinburgh, 1824, led by James Braidwood; later the London Fire Engine Establishment.",
+            "zh": "爱丁堡，1824 年，由詹姆斯·布雷德伍德领导；后为伦敦消防局。"
+          },
+          "how": {
+            "en": "Trained, paid firefighters respond to every fire in the city regardless of insurer, under a single commander who directs crews on scene.",
+            "zh": "受过训练的带薪消防员响应全城所有火灾，不论房屋由哪家保险公司承保，现场由单一指挥官调度。"
+          },
+          "pros": {
+            "en": [
+              "Replaced rival insurance brigades",
+              "Drill and doctrine made crews interchangeable"
+            ],
+            "zh": [
+              "取代了相互竞争的保险公司消防队",
+              "训练和规程让各队可以互换"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Only one service, one city",
+              "No method for joining police or medics"
+            ],
+            "zh": [
+              "只限一个部门、一座城市",
+              "无法与警察或医疗衔接"
+            ]
+          },
+          "source": {
+            "title": "James Braidwood (firefighter) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/James_Braidwood_(firefighter)"
+          }
+        },
+        {
+          "id": "japan-basic-act",
+          "year": 1961,
+          "name": {
+            "en": "Disaster Countermeasures Basic Act (Japan)",
+            "zh": "日本《灾害对策基本法》"
+          },
+          "where": {
+            "en": "Japan, 1961, after Typhoon Vera (Isewan) killed over 5,000 people in 1959.",
+            "zh": "日本，1961 年，起因是 1959 年伊势湾台风造成五千余人死亡。"
+          },
+          "how": {
+            "en": "Sets disaster headquarters at national, prefectural and municipal level, each with a pre-written disaster plan, and makes the mayor the first responsible commander.",
+            "zh": "在国家、都道府县和市町村三级设立灾害对策本部，各级预先编制防灾计划，市町村长为第一责任指挥者。"
+          },
+          "pros": {
+            "en": [
+              "Plans written and drilled before disaster",
+              "Clear layers from village to cabinet"
+            ],
+            "zh": [
+              "灾前就编好计划并演练",
+              "从村到内阁层级清楚"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Municipal staff overwhelmed in mega-disasters (2011)",
+              "Rigid plans struggled with nuclear accident"
+            ],
+            "zh": [
+              "巨灾中基层人员不堪重负（2011）",
+              "僵化的计划难以应对核事故"
+            ]
+          },
+          "source": {
+            "title": "Typhoon Vera (1959): aftermath and the Disaster Countermeasures Basic Act (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Typhoon_Vera"
+          }
+        },
+        {
+          "id": "ics",
+          "year": 1970,
+          "year_label": "1970s",
+          "name": {
+            "en": "Incident Command System (ICS)",
+            "zh": "事故指挥系统（ICS）"
+          },
+          "where": {
+            "en": "FIRESCOPE programme in California after the 1970 wildfires, where agencies could not coordinate.",
+            "zh": "加州 FIRESCOPE 项目，起因是 1970 年山火中各机构无法协同。"
+          },
+          "how": {
+            "en": "One incident commander, with standard sections (operations, planning, logistics, finance), common terms, a span of control of 3-7 people, and a structure that grows or shrinks with the event.",
+            "zh": "一名事故指挥官，下设标准部门（行动、计划、后勤、财务），统一术语，每人管理 3 到 7 人，结构随事件规模伸缩。"
+          },
+          "pros": {
+            "en": [
+              "Any agency can plug into the same chart",
+              "Scales from a car crash to a hurricane",
+              "Common vocabulary across agencies"
+            ],
+            "zh": [
+              "任何机构都能接入同一张架构图",
+              "从车祸到飓风都能伸缩",
+              "跨机构共用术语"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Military-style hierarchy fits volunteers poorly",
+              "Paperwork-heavy for small events"
+            ],
+            "zh": [
+              "军事化层级不适合志愿者",
+              "小事件也要大量文书"
+            ]
+          },
+          "source": {
+            "title": "Incident Command System (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Incident_Command_System"
+          }
+        },
+        {
+          "id": "gold-silver-bronze",
+          "year": 1985,
+          "name": {
+            "en": "Gold-Silver-Bronze command",
+            "zh": "金银铜三级指挥"
+          },
+          "where": {
+            "en": "London Metropolitan Police after the Broadwater Farm riot (1985); now used across UK emergency services.",
+            "zh": "1985 年布罗德沃特农场骚乱后伦敦警察厅创立；现通用于英国各应急部门。"
+          },
+          "how": {
+            "en": "Gold sets strategy away from the scene, Silver plans tactics, Bronze commands on the ground; each agency fills the same three tiers so equals can talk to equals.",
+            "zh": "金级在现场外定战略，银级做战术规划，铜级在现场指挥；各机构都按这三级配置，同级之间直接对话。"
+          },
+          "pros": {
+            "en": [
+              "Roles, not ranks, so agencies match up",
+              "Keeps strategy separate from the scene"
+            ],
+            "zh": [
+              "按角色而非军衔，各机构容易对接",
+              "让战略层与现场分离"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Inquiries (e.g. Manchester Arena 2017) found tiers failing to share information",
+              "Can slow decisions when Gold is far away"
+            ],
+            "zh": [
+              "调查（如 2017 年曼彻斯特体育馆事件）发现各级信息不通",
+              "金级离得远时决策变慢"
+            ]
+          },
+          "source": {
+            "title": "Gold–silver–bronze command structure (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Gold%E2%80%93silver%E2%80%93bronze_command_structure"
+          }
+        },
+        {
+          "id": "insarag",
+          "year": 1991,
+          "name": {
+            "en": "INSARAG guidelines for international search and rescue",
+            "zh": "国际搜索与救援咨询团（INSARAG）指南"
+          },
+          "where": {
+            "en": "UN network formed in 1991 after teams clashed at the 1985 Mexico City and 1988 Armenia earthquakes.",
+            "zh": "联合国网络，1991 年成立，起因是 1985 年墨西哥城和 1988 年亚美尼亚地震中各国救援队混乱。"
+          },
+          "how": {
+            "en": "Foreign urban search-and-rescue teams are classified by tested capacity, register on arrival at a reception centre, and are assigned sectors by an on-site coordination centre with the host government in charge.",
+            "zh": "外国城市搜救队按经过测评的能力分级，抵达后在接待中心登记，由现场协调中心分配区域，东道国政府保持主导。"
+          },
+          "pros": {
+            "en": [
+              "Avoids teams searching the same rubble",
+              "Host country keeps authority"
+            ],
+            "zh": [
+              "避免多队重复搜索同一废墟",
+              "东道国保持主导权"
+            ]
+          },
+          "cons": {
+            "en": [
+              "International teams usually arrive after most live rescues",
+              "Depends on host consent (e.g. delays in Syria 2023)"
+            ],
+            "zh": [
+              "国际队伍通常在大部分生还救援之后才到",
+              "依赖东道国同意（如 2023 年叙利亚延误）"
+            ]
+          },
+          "source": {
+            "title": "International Search and Rescue Advisory Group (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/International_Search_and_Rescue_Advisory_Group"
+          }
+        },
+        {
+          "id": "nims",
+          "year": 2004,
+          "name": {
+            "en": "National Incident Management System (US)",
+            "zh": "美国国家事故管理系统（NIMS）"
+          },
+          "where": {
+            "en": "US Department of Homeland Security, 2004, under a 2003 presidential directive after 9/11.",
+            "zh": "美国国土安全部，2004 年，依据 9·11 后 2003 年的总统指令。"
+          },
+          "how": {
+            "en": "Makes ICS the required template for every federal, state, local and tribal agency, and ties federal grants to training and use of it.",
+            "zh": "把 ICS 定为联邦、州、地方和部落各级机构的必用模板，并将联邦拨款与培训和使用挂钩。"
+          },
+          "pros": {
+            "en": [
+              "Nationwide common structure",
+              "Funding makes adoption real"
+            ],
+            "zh": [
+              "全国统一结构",
+              "以拨款推动真正落地"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Hurricane Katrina (2005) showed paper compliance without capacity",
+              "Top-down model sidelines community groups"
+            ],
+            "zh": [
+              "卡特里娜飓风（2005）暴露了只合规不具备能力",
+              "自上而下的模式边缘化社区团体"
+            ]
+          },
+          "source": {
+            "title": "National Incident Management System (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/National_Incident_Management_System"
+          }
+        },
+        {
+          "id": "cluster-approach",
+          "year": 2005,
+          "name": {
+            "en": "UN humanitarian cluster approach",
+            "zh": "联合国人道主义集群机制"
+          },
+          "where": {
+            "en": "UN Humanitarian Reform, 2005, after gaps in the Darfur response.",
+            "zh": "2005 年联合国人道主义改革，起因是达尔富尔救援中的缺口。"
+          },
+          "how": {
+            "en": "Each sector (health, shelter, water, food, protection and others) has a named lead agency that coordinates all aid groups working in it and is 'provider of last resort'.",
+            "zh": "每个领域（卫生、住所、供水、粮食、保护等）指定一个牵头机构，协调该领域所有援助组织，并充当「最后保障者」。"
+          },
+          "pros": {
+            "en": [
+              "Clear who to call for each need",
+              "Reduces duplicated aid"
+            ],
+            "zh": [
+              "每类需求都知道找谁",
+              "减少重复援助"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Meetings dominated by large international agencies",
+              "Local and national groups often left out"
+            ],
+            "zh": [
+              "会议由大型国际机构主导",
+              "本地和本国组织常被排除"
+            ]
+          },
+          "source": {
+            "title": "What is the Cluster Approach? (HumanitarianResponse.info)",
+            "url": "https://www.humanitarianresponse.info/en/coordination/clusters/what-cluster-approach"
+          }
+        },
+        {
+          "id": "china-mem",
+          "year": 2018,
+          "name": {
+            "en": "Unified Ministry of Emergency Management (China)",
+            "zh": "中国应急管理部统一指挥"
+          },
+          "where": {
+            "en": "China, March 2018, merging fire, flood, earthquake, forest-fire and work-safety functions from many ministries.",
+            "zh": "中国，2018 年 3 月，整合原分散在多个部委的消防、防汛、地震、森林防火、安全生产等职能。"
+          },
+          "how": {
+            "en": "One ministry commands national fire and rescue forces and leads the response to natural and industrial disasters, with local emergency bureaus mirroring it at each level.",
+            "zh": "由一个部委统一指挥国家综合性消防救援队伍，牵头应对自然灾害和生产安全事故，各级地方设对应的应急管理局。"
+          },
+          "pros": {
+            "en": [
+              "Ends fragmentation across ministries",
+              "One professional rescue force"
+            ],
+            "zh": [
+              "结束多部委分散管理",
+              "形成一支专业化救援队伍"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Health emergencies (e.g. epidemics) remain outside it",
+              "Heavy top-down control can slow local information"
+            ],
+            "zh": [
+              "公共卫生事件（如疫情）不在其职责内",
+              "自上而下的强控可能减慢基层信息上报"
+            ]
+          },
+          "source": {
+            "title": "Ministry of Emergency Management (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Ministry_of_Emergency_Management"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Protocols in (Emergency) Time",
+          "author": "Olivia Steiert",
+          "year": 2023,
+          "kind": "essay",
+          "url": "https://web.archive.org/web/2024/https://summerofprotocols.com/research/protocols-in-emergency-time",
+          "note": {
+            "en": "Summer of Protocols study arguing that protocols emerge from crisis and both change and conserve behaviour.",
+            "zh": "Summer of Protocols 研究，主张协议诞生于危机，既改变行为也保存行为。"
+          }
+        },
+        {
+          "title": "A Critical Evaluation of the Incident Command System and NIMS",
+          "author": "Dick A. Buck, Joseph E. Trainor, Benigno E. Aguirre",
+          "year": 2006,
+          "kind": "paper",
+          "url": "https://doi.org/10.2202/1547-7355.1252",
+          "note": {
+            "en": "Field research on when ICS works (familiar, routine incidents) and when it breaks (large, multi-organisational disasters).",
+            "zh": "实地研究 ICS 何时有效（熟悉的常规事件）、何时失灵（大型多组织灾害）。"
+          }
+        }
+      ],
+      "work_ids": [
+        "olivia-steiert--protocols-in-emergency-time"
+      ]
+    },
+    {
+      "id": "rail-signalling",
+      "sector": "safety",
+      "name": {
+        "en": "Railway signalling",
+        "zh": "铁路信号"
+      },
+      "problem": {
+        "en": "Trains cannot steer and need a long distance to stop, so they must be told in advance whether the track ahead is clear.",
+        "zh": "列车无法转向、制动距离长，必须提前得知前方线路是否空闲。"
+      },
+      "summary": {
+        "en": "Railway signalling is a history of moving trust from people to mechanisms after each disaster: from timing gaps between trains, to telegraphed blocks, to mechanical interlocking that makes conflicting moves physically impossible, to circuits that detect trains automatically. Japan's Shinkansen put the signal inside the cab and let the system brake the train, and European and Chinese systems now send movement authority by radio.",
+        "zh": "铁路信号史就是每次事故后把信任从人转向机制的历史：从按时间间隔发车，到电报闭塞，到让冲突进路在机械上无法排列的联锁，再到自动检测列车的轨道电路。日本新干线把信号搬进驾驶室并由系统自动制动，欧洲和中国的系统如今用无线电下达行车许可。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "time-interval",
+          "year": 1830,
+          "until": 1889,
+          "name": {
+            "en": "Time-interval working",
+            "zh": "时间间隔法"
+          },
+          "where": {
+            "en": "Liverpool and Manchester Railway (1830) and early British lines, with railway 'policemen' at the lineside.",
+            "zh": "利物浦至曼彻斯特铁路（1830）及早期英国铁路，由线路旁的铁路「警察」执行。"
+          },
+          "how": {
+            "en": "A policeman lets a train go only after a set number of minutes since the previous one, signalling with hand flags or arms.",
+            "zh": "前一列车开出满规定分钟数后，警察才用手旗或手臂示意下一列出发。"
+          },
+          "pros": {
+            "en": [
+              "Needs no wires or equipment",
+              "Simple to run on lightly used lines"
+            ],
+            "zh": [
+              "不需要电线或设备",
+              "在车流少的线路上简单易行"
+            ]
+          },
+          "cons": {
+            "en": [
+              "A slow or stalled train is invisible to the next",
+              "Caused rear-end collisions"
+            ],
+            "zh": [
+              "前车慢行或停下，后车无从得知",
+              "导致追尾事故"
+            ]
+          },
+          "source": {
+            "title": "Railway signalling: history (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Railway_signalling"
+          }
+        },
+        {
+          "id": "absolute-block",
+          "year": 1842,
+          "name": {
+            "en": "Absolute block with telegraph",
+            "zh": "电报绝对闭塞"
+          },
+          "where": {
+            "en": "Proposed by William Fothergill Cooke (1842); made compulsory on UK passenger lines by the Regulation of Railways Act 1889 after the Armagh disaster.",
+            "zh": "1842 年由威廉·福瑟吉尔·库克提出；1889 年阿马事故后，英国《铁路管理法》在客运线强制推行。"
+          },
+          "how": {
+            "en": "The line is cut into blocks; a signalman may admit a train only after the next box telegraphs that the previous train has left the block.",
+            "zh": "线路分成若干闭塞区段；只有下一信号楼电报确认前车已出清该区段，信号员才放行下一列车。"
+          },
+          "pros": {
+            "en": [
+              "Separates trains by space, not hope",
+              "Only one train in each block"
+            ],
+            "zh": [
+              "按空间而非侥幸隔开列车",
+              "每个区段只有一列车"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Relies on signalmen not making mistakes",
+              "Limits line capacity"
+            ],
+            "zh": [
+              "依赖信号员不出错",
+              "限制线路通过能力"
+            ]
+          },
+          "source": {
+            "title": "Absolute block signalling (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Absolute_block_signalling"
+          }
+        },
+        {
+          "id": "interlocking",
+          "year": 1856,
+          "name": {
+            "en": "Interlocking",
+            "zh": "联锁"
+          },
+          "where": {
+            "en": "Patented by John Saxby in Britain (1856); later electric, relay and computer interlockings worldwide.",
+            "zh": "1856 年英国约翰·萨克斯比获得专利；后发展为电气、继电和计算机联锁，遍及全球。"
+          },
+          "how": {
+            "en": "Levers for points and signals are mechanically linked so a signal cannot show 'clear' unless the points are set and locked for that route and no conflicting route is set.",
+            "zh": "道岔和信号的手柄在机械上相互锁闭：只有该进路道岔已扳到位并锁定、且无冲突进路时，信号才能开放。"
+          },
+          "pros": {
+            "en": [
+              "Makes the most dangerous errors impossible",
+              "Embeds the rules in hardware"
+            ],
+            "zh": [
+              "让最危险的错误无法发生",
+              "把规则固化在硬件里"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Costly to build and change",
+              "Does not stop a driver passing a red signal"
+            ],
+            "zh": [
+              "建设和改动成本高",
+              "不能阻止司机冒进红灯"
+            ]
+          },
+          "source": {
+            "title": "Interlocking (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Interlocking"
+          }
+        },
+        {
+          "id": "track-circuit",
+          "year": 1872,
+          "name": {
+            "en": "Track circuits and automatic block",
+            "zh": "轨道电路与自动闭塞"
+          },
+          "where": {
+            "en": "Invented by William Robinson in the US (1872); basis of automatic signalling worldwide.",
+            "zh": "1872 年美国威廉·鲁宾逊发明；成为全球自动信号的基础。"
+          },
+          "how": {
+            "en": "A low current runs through the rails; a train's wheels short it, which turns the signal behind it to red automatically. Any failure also shows red (fail-safe).",
+            "zh": "钢轨中通以低电流；列车轮对将其短路，使后方信号自动变红。任何故障也显示红灯（故障导向安全）。"
+          },
+          "pros": {
+            "en": [
+              "Detects trains without a human",
+              "Fails to the safe side",
+              "Allows closer, more frequent trains"
+            ],
+            "zh": [
+              "无需人工即可检测列车",
+              "故障导向安全",
+              "允许列车更密集运行"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Rust or leaves can hide a train",
+              "Still relies on drivers obeying signals"
+            ],
+            "zh": [
+              "锈蚀或落叶可能让列车「隐身」",
+              "仍依赖司机遵守信号"
+            ]
+          },
+          "source": {
+            "title": "Track circuit (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Track_circuit"
+          }
+        },
+        {
+          "id": "token",
+          "year": 1878,
+          "name": {
+            "en": "Token for single lines",
+            "zh": "单线路签（路牌）"
+          },
+          "where": {
+            "en": "Staff-and-ticket in Britain from the 1860s; Tyer's electric tablet (1878); widely used in Britain, India, Japan and Australia.",
+            "zh": "英国 1860 年代起用路签加路票；1878 年泰尔电气路牌；广泛用于英国、印度、日本和澳大利亚。"
+          },
+          "how": {
+            "en": "A driver may enter a single-track section only while holding its physical token; electric machines at each end release only one token at a time.",
+            "zh": "司机只有手持该区间的实物路牌才能进入单线区间；两端的电气机器一次只放出一枚路牌。"
+          },
+          "pros": {
+            "en": [
+              "Permission is a physical object, easy to check",
+              "Prevents head-on collisions on single track"
+            ],
+            "zh": [
+              "许可是一件实物，易于核对",
+              "防止单线上的正面相撞"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Train must stop or slow to exchange tokens",
+              "Low capacity"
+            ],
+            "zh": [
+              "交换路牌须停车或减速",
+              "通过能力低"
+            ]
+          },
+          "source": {
+            "title": "Token (railway signalling) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Token_(railway_signalling)"
+          }
+        },
+        {
+          "id": "shinkansen-atc",
+          "year": 1964,
+          "name": {
+            "en": "Cab signalling with automatic train control (Shinkansen)",
+            "zh": "车载信号与列车自动控制（新干线）"
+          },
+          "where": {
+            "en": "Tokaido Shinkansen, Japan, opened October 1964.",
+            "zh": "日本东海道新干线，1964 年 10 月开通。"
+          },
+          "how": {
+            "en": "No lineside signals: the permitted speed is sent through the rails to a display in the cab, and the train brakes automatically if the driver exceeds it.",
+            "zh": "取消线路旁信号：允许速度经钢轨传到驾驶室显示屏，司机超速时列车自动制动。"
+          },
+          "pros": {
+            "en": [
+              "Readable at 200+ km/h",
+              "System enforces the limit, not the driver",
+              "No passenger deaths from collision or derailment"
+            ],
+            "zh": [
+              "时速 200 公里以上仍可读取",
+              "由系统而非司机执行限速",
+              "从未因碰撞或脱轨造成乘客死亡"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Expensive, dedicated lines",
+              "Proprietary national systems hinder export"
+            ],
+            "zh": [
+              "需要昂贵的专用线路",
+              "各国自有系统难以互通出口"
+            ]
+          },
+          "source": {
+            "title": "Shinkansen: safety record (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Shinkansen"
+          }
+        },
+        {
+          "id": "etcs",
+          "year": 1996,
+          "year_label": "1990s",
+          "name": {
+            "en": "Radio movement authority (ERTMS/ETCS, CTCS)",
+            "zh": "无线行车许可（ERTMS/ETCS、CTCS）"
+          },
+          "where": {
+            "en": "EU interoperability programme from the 1990s; China's CTCS-3 on high-speed lines from 2009.",
+            "zh": "欧盟 1990 年代起的互联互通项目；中国 CTCS-3 自 2009 年起用于高铁。"
+          },
+          "how": {
+            "en": "A radio block centre sends each train a digital 'movement authority' (how far it may go and how fast); onboard computers supervise braking, and balises on the track confirm position.",
+            "zh": "无线闭塞中心向每列车发送数字「行车许可」（可行驶多远、多快）；车载计算机监控制动，轨道应答器校准位置。"
+          },
+          "pros": {
+            "en": [
+              "One standard across national borders",
+              "Fewer lineside signals to maintain",
+              "Allows higher capacity"
+            ],
+            "zh": [
+              "跨国统一标准",
+              "减少需维护的地面信号",
+              "提升通过能力"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Very costly, slow roll-out",
+              "Software and radio become new failure points"
+            ],
+            "zh": [
+              "成本极高，推广缓慢",
+              "软件和无线电成为新的故障点"
+            ]
+          },
+          "source": {
+            "title": "European Train Control System (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/European_Train_Control_System"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Red for Danger: A History of Railway Accidents and Railway Safety",
+          "author": "L. T. C. Rolt",
+          "year": 1955,
+          "kind": "book",
+          "url": "https://archive.org/details/redfordangerhist0000rolt",
+          "note": {
+            "en": "Classic account of how each British rail disaster produced a new signalling rule.",
+            "zh": "经典著作，讲述英国每次铁路事故如何催生新的信号规则。"
+          }
+        },
+        {
+          "title": "Railway signalling",
+          "author": "Wikipedia",
+          "year": 2026,
+          "kind": "database",
+          "url": "https://en.wikipedia.org/wiki/Railway_signalling",
+          "note": {
+            "en": "Overview of signalling methods from time interval to radio-based systems, with links to each.",
+            "zh": "从时间间隔到无线系统的信号方式概览，并链接到各条目。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "time-standards",
+      "sector": "safety",
+      "name": {
+        "en": "Time standards & time zones",
+        "zh": "时间标准与时区"
+      },
+      "problem": {
+        "en": "People and machines in different places must agree on what time it is so that schedules, trains and networks line up.",
+        "zh": "身处不同地点的人和机器必须对「现在几点」达成一致，日程、列车和网络才能对齐。"
+      },
+      "summary": {
+        "en": "Most places once kept their own local time from the sun. Railways and telegraphs forced towns onto shared time, then the 1884 Meridian Conference set Greenwich as the world's reference and time zones spread. States have since used time as policy: daylight saving, single national zones like Beijing time. Atomic clocks split civil time from the Earth's rotation, and computer protocols now synchronise billions of machines, which is why the leap second is being abolished.",
+        "zh": "许多地方曾按太阳确定各自的地方时。铁路和电报迫使城镇统一时间，1884 年子午线会议确立格林尼治为世界基准，时区随之推广。此后国家把时间当作政策工具：夏令时、北京时间这样的全国单一时区。原子钟让民用时间与地球自转脱钩，计算机协议同步着数十亿台机器，这也是闰秒正在被废除的原因。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "temporal-hours",
+          "year": 1603,
+          "year_label": "Edo period",
+          "until": 1873,
+          "name": {
+            "en": "Temporal (unequal) hours",
+            "zh": "不定时法"
+          },
+          "where": {
+            "en": "Edo Japan, kept by temple bells and wadokei clocks; ended when Japan adopted equal hours and the Gregorian calendar on 1 January 1873.",
+            "zh": "江户时代日本，靠寺院钟声和和时计报时；1873 年 1 月 1 日日本改用定时法和公历后废止。"
+          },
+          "how": {
+            "en": "Daylight and night are each split into six equal parts, so an 'hour' is longer in summer days and shorter in winter; clocks had movable hour marks.",
+            "zh": "白天和黑夜各分为六等份，所以夏季白天的一「刻」更长、冬季更短；时钟上的刻度可以移动调整。"
+          },
+          "pros": {
+            "en": [
+              "Matches work to daylight",
+              "Locally meaningful, no outside authority"
+            ],
+            "zh": [
+              "让劳作与日照同步",
+              "在地有意义，无需外部权威"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Clocks needed constant adjustment",
+              "Incompatible with railway and telegraph schedules"
+            ],
+            "zh": [
+              "时钟需不断调整",
+              "与铁路和电报时刻表不兼容"
+            ]
+          },
+          "source": {
+            "title": "Japanese clock (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Japanese_clock"
+          }
+        },
+        {
+          "id": "railway-time",
+          "year": 1840,
+          "name": {
+            "en": "Railway time",
+            "zh": "铁路时间"
+          },
+          "where": {
+            "en": "Great Western Railway (November 1840); most British railways by 1847; legal time in Great Britain from 1880.",
+            "zh": "大西部铁路（1840 年 11 月）；1847 年大部分英国铁路采用；1880 年成为英国法定时间。"
+          },
+          "how": {
+            "en": "All stations keep London (Greenwich) time instead of local solar time; guards carried chronometers, later corrected by telegraph signals from Greenwich.",
+            "zh": "所有车站采用伦敦（格林尼治）时间而非当地太阳时；列车员携带精密计时器，后改由格林尼治的电报信号校准。"
+          },
+          "pros": {
+            "en": [
+              "One timetable for the whole network",
+              "Fewer collisions from mismatched clocks"
+            ],
+            "zh": [
+              "全网只有一份时刻表",
+              "减少因钟表不一致造成的事故"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Towns kept two times on one clock for years",
+              "Imposed by a company, not chosen by residents"
+            ],
+            "zh": [
+              "许多城镇多年来一座钟显示两个时间",
+              "由公司强加，而非居民选择"
+            ]
+          },
+          "source": {
+            "title": "Railway time (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Railway_time"
+          }
+        },
+        {
+          "id": "meridian-conference",
+          "year": 1884,
+          "name": {
+            "en": "Prime meridian and world time zones",
+            "zh": "本初子午线与世界时区"
+          },
+          "where": {
+            "en": "International Meridian Conference, Washington DC, October 1884; US and Canadian railways had adopted hourly zones in November 1883.",
+            "zh": "1884 年 10 月华盛顿国际子午线会议；美加铁路已在 1883 年 11 月采用整点时区。"
+          },
+          "how": {
+            "en": "Greenwich is longitude zero and the reference for a universal day; countries set their clocks at whole-hour offsets from it (zones were adopted country by country over decades).",
+            "zh": "以格林尼治为零度经线和世界日的基准；各国按与其相差整小时设置时钟（各国在随后几十年里陆续采用）。"
+          },
+          "pros": {
+            "en": [
+              "Any two places differ by a simple offset",
+              "Basis for navigation and telegraph"
+            ],
+            "zh": [
+              "任意两地只差一个简单偏移量",
+              "为航海和电报提供基础"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Centred the world on Britain; France held out until 1911",
+              "Zone borders follow politics, not the sun"
+            ],
+            "zh": [
+              "以英国为世界中心；法国直到 1911 年才接受",
+              "时区边界服从政治而非太阳"
+            ]
+          },
+          "source": {
+            "title": "International Meridian Conference (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/International_Meridian_Conference"
+          }
+        },
+        {
+          "id": "daylight-saving",
+          "year": 1916,
+          "name": {
+            "en": "Daylight saving time",
+            "zh": "夏令时"
+          },
+          "where": {
+            "en": "German Empire and Austria-Hungary from 30 April 1916 to save coal; later Britain, the US and many others.",
+            "zh": "1916 年 4 月 30 日德意志帝国和奥匈帝国为节约煤炭率先实行；随后英国、美国等多国跟进。"
+          },
+          "how": {
+            "en": "Clocks move forward one hour in spring and back in autumn, so the working day uses more evening daylight.",
+            "zh": "春季把时钟拨快一小时，秋季拨回，让工作日多利用傍晚的日光。"
+          },
+          "pros": {
+            "en": [
+              "More evening light for leisure and trade",
+              "Coordinated by simply changing clocks"
+            ],
+            "zh": [
+              "傍晚多出日光用于休闲和商业",
+              "只需统一拨钟即可协调"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Health and accident costs around the switch",
+              "Energy savings small or disputed",
+              "Many countries, including China (1986-1991), abandoned it"
+            ],
+            "zh": [
+              "换时前后健康和事故代价",
+              "节能效果微小或存疑",
+              "许多国家放弃，包括中国（1986-1991 年实行后取消）"
+            ]
+          },
+          "source": {
+            "title": "Daylight saving time (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Daylight_saving_time"
+          }
+        },
+        {
+          "id": "beijing-time",
+          "year": 1949,
+          "name": {
+            "en": "Single national time zone (Beijing time)",
+            "zh": "全国统一时区（北京时间）"
+          },
+          "where": {
+            "en": "People's Republic of China from 1949, replacing five zones set in 1912 and 1939; Xinjiang also keeps an unofficial local time.",
+            "zh": "中华人民共和国自 1949 年起，取代 1912 年和 1939 年划定的五个时区；新疆另有非官方的当地时间。"
+          },
+          "how": {
+            "en": "One clock time (UTC+8) for a country spanning about five solar time zones; local offices adjust working hours instead of clocks.",
+            "zh": "横跨约五个太阳时区的国家只用一个时间（UTC+8）；各地通过调整作息时间而非拨钟来适应。"
+          },
+          "pros": {
+            "en": [
+              "Simple national schedules for trains, broadcasts, markets",
+              "Symbol of political unity"
+            ],
+            "zh": [
+              "铁路、广播、市场的全国时刻表简单统一",
+              "象征政治统一"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Sun rises after 9 a.m. in western regions in winter",
+              "Two clocks in daily life in Xinjiang"
+            ],
+            "zh": [
+              "冬季西部地区上午 9 点后才日出",
+              "新疆日常生活中存在两套时间"
+            ]
+          },
+          "source": {
+            "title": "Time in China (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Time_in_China"
+          }
+        },
+        {
+          "id": "utc-leap-seconds",
+          "year": 1972,
+          "name": {
+            "en": "UTC with leap seconds",
+            "zh": "协调世界时与闰秒"
+          },
+          "where": {
+            "en": "International time bodies (BIH, now BIPM and IERS); current UTC with leap seconds since 1972; CGPM voted in 2022 to stop leap seconds by 2035.",
+            "zh": "国际时间机构（原国际时间局，现国际计量局和国际地球自转服务）；带闰秒的现行 UTC 自 1972 年起；2022 年国际计量大会决定 2035 年前停用闰秒。"
+          },
+          "how": {
+            "en": "Clocks tick in atomic seconds; when Earth's rotation drifts nearly 0.9 s behind, a leap second is announced six months ahead and inserted at the end of June or December.",
+            "zh": "时钟按原子秒走时；地球自转落后接近 0.9 秒时，提前半年公告，在 6 月或 12 月末插入一个闰秒。"
+          },
+          "pros": {
+            "en": [
+              "Atomic precision for science and navigation",
+              "Keeps civil time near the sun"
+            ],
+            "zh": [
+              "为科学和导航提供原子级精度",
+              "让民用时间贴近太阳"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Leap seconds crash software (2012 outages)",
+              "Irregular, unpredictable schedule"
+            ],
+            "zh": [
+              "闰秒导致软件崩溃（2012 年宕机事件）",
+              "时间不规律、无法预测"
+            ]
+          },
+          "source": {
+            "title": "Leap second (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Leap_second"
+          }
+        },
+        {
+          "id": "ntp",
+          "year": 1985,
+          "name": {
+            "en": "Network Time Protocol (NTP)",
+            "zh": "网络时间协议（NTP）"
+          },
+          "where": {
+            "en": "David L. Mills, University of Delaware; first specified as RFC 958 (1985); runs on most internet-connected devices.",
+            "zh": "特拉华大学 David L. Mills；1985 年首次以 RFC 958 发布；运行于大多数联网设备。"
+          },
+          "how": {
+            "en": "Computers query a hierarchy of time servers (stratum 0 atomic clocks at the top), measure network delay, and adjust their clocks to within milliseconds of UTC.",
+            "zh": "计算机向分层的时间服务器（顶层为原子钟）查询，测算网络延迟，把本机时钟校准到与 UTC 相差几毫秒以内。"
+          },
+          "pros": {
+            "en": [
+              "Free, open and global",
+              "Robust to bad servers by voting among sources"
+            ],
+            "zh": [
+              "免费、开放、全球可用",
+              "通过多源投票抵御错误服务器"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Original version had no authentication",
+              "Leap seconds forced 'smearing' hacks by Google and others"
+            ],
+            "zh": [
+              "最初版本没有身份验证",
+              "闰秒迫使谷歌等采用「闰秒涂抹」变通"
+            ]
+          },
+          "source": {
+            "title": "Network Time Protocol (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Network_Time_Protocol"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Control and Consciousness of Time",
+          "author": "Saffron Huang",
+          "year": 2024,
+          "kind": "essay",
+          "url": "https://web.archive.org/web/2024/https://summerofprotocols.com/research/control-and-consciousness-of-time",
+          "note": {
+            "en": "Summer of Protocols essay on timekeeping protocols from Roman sundials to colonial clock towers as tools of control.",
+            "zh": "Summer of Protocols 文章，讨论从罗马日晷到殖民地钟楼的计时协议如何成为控制工具。"
+          }
+        },
+        {
+          "title": "Einstein's Clocks, Poincaré's Maps: Empires of Time",
+          "author": "Peter Galison",
+          "year": 2003,
+          "kind": "book",
+          "url": "https://archive.org/details/einsteinsclocksp0000gali",
+          "note": {
+            "en": "How railway and telegraph time coordination shaped both physics and empire around 1900.",
+            "zh": "讲述 1900 年前后铁路和电报的时间协调如何同时塑造了物理学和帝国。"
+          }
+        },
+        {
+          "title": "Standard time",
+          "author": "Wikipedia",
+          "year": 2026,
+          "kind": "database",
+          "url": "https://en.wikipedia.org/wiki/Standard_time",
+          "note": {
+            "en": "Country-by-country dates for adopting standard time and zones.",
+            "zh": "各国采用标准时间和时区的日期汇总。"
+          }
+        }
+      ],
+      "work_ids": [
+        "saffron-huang--control-and-consciousness-of-time"
+      ]
+    },
+    {
+      "id": "air-traffic-control",
+      "sector": "safety",
+      "name": {
+        "en": "Air traffic control",
+        "zh": "空中交通管制"
+      },
+      "problem": {
+        "en": "Fast aircraft that cannot stop in mid-air must share invisible airspace without collisions, often in cloud and across borders.",
+        "zh": "无法在空中停下的高速飞机，要在看不见的空域里共享航线，常常穿云、跨境而行。"
+      },
+      "summary": {
+        "en": "Air traffic control grew from a man waving flags at one airfield into a global system of radio, radar and shared phraseology. Mid-air collisions drove each step: the 1956 Grand Canyon crash created radar-based positive control in the US, and Überlingen (2002) settled that onboard collision alerts beat controller instructions. Today aircraft broadcast their own GPS positions, and towers can be run remotely by video.",
+        "zh": "空管从一个人在机场挥旗，发展为由无线电、雷达和统一用语组成的全球系统。每一步都由空中相撞推动：1956 年大峡谷空难促成美国基于雷达的主动管制，2002 年于伯林根空难确立了机载防撞警告优先于管制员指令。如今飞机自行广播 GPS 位置，塔台也可以靠视频远程运行。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "flag-controller",
+          "year": 1929,
+          "name": {
+            "en": "Flagman controller",
+            "zh": "旗语管制员"
+          },
+          "where": {
+            "en": "Lambert Field, St. Louis, where Archie League became the first air traffic controller in 1929.",
+            "zh": "圣路易斯兰伯特机场，阿奇·利格于 1929 年成为首位空中交通管制员。"
+          },
+          "how": {
+            "en": "From a wheelbarrow at the runway end, the controller waved a checkered flag to tell pilots to go and a red flag to hold.",
+            "zh": "管制员坐在跑道尽头的手推车旁，挥方格旗示意起飞，挥红旗示意等待。"
+          },
+          "pros": {
+            "en": [
+              "Cheap and instantly understood",
+              "One person orders the runway"
+            ],
+            "zh": [
+              "成本低、一看就懂",
+              "一人统一安排跑道"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Useless at night or in bad weather",
+              "Covers only the airfield, not the sky"
+            ],
+            "zh": [
+              "夜间和恶劣天气下无效",
+              "只管机场，不管空中"
+            ]
+          },
+          "source": {
+            "title": "Archie League (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Archie_League"
+          }
+        },
+        {
+          "id": "airway-centers",
+          "year": 1935,
+          "name": {
+            "en": "Airway traffic control centres",
+            "zh": "航路交通管制中心"
+          },
+          "where": {
+            "en": "Newark, New Jersey (December 1935), run by airlines; taken over by the US federal government in 1936.",
+            "zh": "新泽西州纽瓦克（1935 年 12 月），由航空公司运营；1936 年由美国联邦政府接管。"
+          },
+          "how": {
+            "en": "Controllers track flights by radio position reports and move markers on a map table, assigning altitudes and times so aircraft on the same airway are separated.",
+            "zh": "管制员根据飞行员的无线电位置报告跟踪航班，在地图桌上移动标记，分配高度和时间，让同一航路上的飞机保持间隔。"
+          },
+          "pros": {
+            "en": [
+              "Separation in cloud, beyond the airport",
+              "Procedural rules work without radar"
+            ],
+            "zh": [
+              "在云中、在机场之外也能保持间隔",
+              "程序规则无需雷达"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Large safety margins limit capacity",
+              "Relies on pilots' reports being accurate"
+            ],
+            "zh": [
+              "安全余量大，容量受限",
+              "依赖飞行员报告准确"
+            ]
+          },
+          "source": {
+            "title": "Air traffic control: history (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Air_traffic_control"
+          }
+        },
+        {
+          "id": "english-phraseology",
+          "year": 1951,
+          "name": {
+            "en": "English and standard phraseology",
+            "zh": "英语与标准通话用语"
+          },
+          "where": {
+            "en": "ICAO recommendation (1951) that English be available for international radio; language proficiency tests required from 2008.",
+            "zh": "国际民航组织 1951 年建议国际无线电通话须能使用英语；2008 年起要求语言能力考核。"
+          },
+          "how": {
+            "en": "Controllers and pilots use fixed phrases, read back clearances word for word, and spell with the ICAO alphabet (Alfa, Bravo...).",
+            "zh": "管制员和飞行员使用固定短语，逐字复诵许可，并用国际民航字母（Alfa、Bravo……）拼读。"
+          },
+          "pros": {
+            "en": [
+              "Shared language across borders",
+              "Readback catches mishearing"
+            ],
+            "zh": [
+              "跨国共享语言",
+              "复诵可发现听错"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Non-native speakers carry extra burden",
+              "Local-language use can leave others unaware"
+            ],
+            "zh": [
+              "非英语母语者负担更重",
+              "使用本地语言会让其他机组不知情"
+            ]
+          },
+          "source": {
+            "title": "Aviation English (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Aviation_English"
+          }
+        },
+        {
+          "id": "radar-positive-control",
+          "year": 1958,
+          "name": {
+            "en": "Radar positive control",
+            "zh": "雷达主动管制"
+          },
+          "where": {
+            "en": "US Federal Aviation Agency, created 1958 after the 1956 Grand Canyon mid-air collision; similar systems worldwide.",
+            "zh": "1956 年大峡谷空中相撞后，美国于 1958 年成立联邦航空署；各国随后建立类似体系。"
+          },
+          "how": {
+            "en": "In controlled airspace every aircraft must fly under instrument rules and accept controller instructions; controllers keep fixed minimum distances on radar.",
+            "zh": "在管制空域内，所有飞机必须按仪表规则飞行并服从管制指令；管制员在雷达上保持规定的最小间隔。"
+          },
+          "pros": {
+            "en": [
+              "Ends 'see and avoid' at high altitude",
+              "Tighter spacing, more traffic"
+            ],
+            "zh": [
+              "高空不再靠「目视避让」",
+              "间隔更小，容量更大"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Controller workload becomes the bottleneck",
+              "Radar gaps over oceans and remote land"
+            ],
+            "zh": [
+              "管制员负荷成为瓶颈",
+              "海洋和偏远地区缺乏雷达覆盖"
+            ]
+          },
+          "source": {
+            "title": "1956 Grand Canyon mid-air collision (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/1956_Grand_Canyon_mid-air_collision"
+          }
+        },
+        {
+          "id": "tcas",
+          "year": 1993,
+          "name": {
+            "en": "Onboard collision avoidance (TCAS)",
+            "zh": "机载防撞系统（TCAS）"
+          },
+          "where": {
+            "en": "Required on US airliners from 1993 after the 1986 Cerritos collision; ICAO made TCAS advisories override controller instructions after Überlingen (2002).",
+            "zh": "1986 年塞里托斯空难后，美国自 1993 年起要求客机配备；2002 年于伯林根空难后，国际民航组织规定 TCAS 指令优先于管制员指令。"
+          },
+          "how": {
+            "en": "Aircraft interrogate each other's transponders; if a collision threatens, the two systems coordinate so one says 'climb' and the other 'descend', and pilots must obey.",
+            "zh": "飞机互相询问应答机；一旦有相撞危险，两机系统协调，一架提示「爬升」，另一架提示「下降」，飞行员必须服从。"
+          },
+          "pros": {
+            "en": [
+              "Last safety net independent of ground",
+              "Machines coordinate faster than humans"
+            ],
+            "zh": [
+              "独立于地面的最后一道安全网",
+              "机器协调比人更快"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Conflicting human and machine orders proved fatal",
+              "Nuisance alerts in busy airspace"
+            ],
+            "zh": [
+              "人机指令冲突曾酿成惨剧",
+              "繁忙空域中误警频繁"
+            ]
+          },
+          "source": {
+            "title": "Traffic collision avoidance system (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Traffic_collision_avoidance_system"
+          }
+        },
+        {
+          "id": "remote-tower",
+          "year": 2015,
+          "name": {
+            "en": "Remote and digital towers",
+            "zh": "远程数字塔台"
+          },
+          "where": {
+            "en": "Örnsköldsvik Airport, Sweden, controlled from Sundsvall from April 2015; since adopted in the UK, Norway, Germany and elsewhere.",
+            "zh": "瑞典恩舍尔兹维克机场自 2015 年 4 月起由松兹瓦尔远程管制；此后英国、挪威、德国等地采用。"
+          },
+          "how": {
+            "en": "Cameras and sensors at the airport stream a 360-degree view to a centre far away, where controllers issue clearances as if in the tower, sometimes for several airports.",
+            "zh": "机场的摄像机和传感器把 360 度画面传到远方中心，管制员如同身处塔台般发布许可，有时同时管理多个机场。"
+          },
+          "pros": {
+            "en": [
+              "Keeps small airports open at lower cost",
+              "Digital zoom and infrared beat the naked eye"
+            ],
+            "zh": [
+              "以更低成本维持小机场运营",
+              "数字变焦和红外优于肉眼"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Single network link becomes a point of failure",
+              "Fewer local jobs"
+            ],
+            "zh": [
+              "网络链路成为单点故障",
+              "本地岗位减少"
+            ]
+          },
+          "source": {
+            "title": "Remote and virtual tower (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Remote_and_virtual_tower"
+          }
+        },
+        {
+          "id": "ads-b",
+          "year": 2020,
+          "name": {
+            "en": "ADS-B: aircraft broadcast their own position",
+            "zh": "ADS-B：飞机自行广播位置"
+          },
+          "where": {
+            "en": "Mandatory in most US controlled airspace from 1 January 2020; also required in Europe, Australia and China.",
+            "zh": "美国自 2020 年 1 月 1 日起在大部分管制空域强制；欧洲、澳大利亚和中国也有要求。"
+          },
+          "how": {
+            "en": "Each aircraft broadcasts its satellite-derived position, altitude and identity about once a second; ground stations and other aircraft receive it, replacing or supplementing radar.",
+            "zh": "每架飞机约每秒广播一次卫星定位得出的位置、高度和身份；地面站和其他飞机接收，取代或补充雷达。"
+          },
+          "pros": {
+            "en": [
+              "Precise coverage where radar is costly",
+              "Pilots see nearby traffic",
+              "Public flight trackers built on it"
+            ],
+            "zh": [
+              "在雷达昂贵之处实现精确覆盖",
+              "飞行员能看到周边飞机",
+              "公开航班追踪平台基于此"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Unencrypted, can be spoofed",
+              "Reveals private and state flights"
+            ],
+            "zh": [
+              "未加密，可被伪造",
+              "暴露私人和政府航班"
+            ]
+          },
+          "source": {
+            "title": "Automatic Dependent Surveillance–Broadcast (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Automatic_Dependent_Surveillance%E2%80%93Broadcast"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "A Brief History of the FAA",
+          "author": "Federal Aviation Administration",
+          "year": 2024,
+          "kind": "article",
+          "url": "https://www.faa.gov/about/history/brief_history",
+          "note": {
+            "en": "Official timeline from the 1926 Air Commerce Act through airway centres, radar and NextGen.",
+            "zh": "官方时间线，从 1926 年《航空商务法》到航路中心、雷达和 NextGen。"
+          }
+        },
+        {
+          "title": "Air traffic control",
+          "author": "Wikipedia",
+          "year": 2026,
+          "kind": "database",
+          "url": "https://en.wikipedia.org/wiki/Air_traffic_control",
+          "note": {
+            "en": "Overview of the history, airspace classes and the main control methods worldwide.",
+            "zh": "概述空管历史、空域分类以及世界主要管制方式。"
+          }
+        }
+      ],
+      "work_ids": []
+    }
+  ]
+}

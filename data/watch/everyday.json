@@ -1,0 +1,3472 @@
+{
+  "sector": "everyday",
+  "domains": [
+    {
+      "id": "queueing",
+      "sector": "everyday",
+      "name": {
+        "en": "Queueing",
+        "zh": "排队"
+      },
+      "problem": {
+        "en": "Deciding who is served next when many people want the same scarce service at once.",
+        "zh": "许多人同时想要同一种稀缺服务时，决定下一个轮到谁。"
+      },
+      "summary": {
+        "en": "The first-come, first-served line is a visible, self-policing protocol; it was later moved into lists, numbered tickets, single serpentine lines and finally phones. Each step tried to cut cheating and the cost of standing, and each opened a new way to buy or game a place: place-sellers, paid skip-the-line passes, scalpers grabbing app queue numbers.",
+        "zh": "先到先得的队伍是一种看得见、靠众人互相监督的协议；后来它被搬进名单、号票、单一蛇形队伍，最后搬进手机。每一步都想减少插队和站着等的成本，也都打开了买位置、钻空子的新门路：卖位置的人、付费快速通道、抢应用排队号的黄牛。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "orderly-line",
+          "year": 1837,
+          "year_label": "by 1837",
+          "name": {
+            "en": "Orderly first-come line",
+            "zh": "先到先得的队伍"
+          },
+          "where": {
+            "en": "Described in Paris bread lines by Thomas Carlyle (1837); later a point of pride in Britain.",
+            "zh": "托马斯·卡莱尔 1837 年描写巴黎面包店前的队伍，后来成为英国人引以为豪的习惯。"
+          },
+          "how": {
+            "en": "Arrivals stand behind the last person; service goes strictly in arrival order. Everyone in line polices cutting by looking, muttering or speaking up.",
+            "zh": "后来的人站到队尾，严格按到达顺序服务。插队由队里每个人用目光、嘀咕或直接开口来制止。"
+          },
+          "pros": {
+            "en": [
+              "Needs no equipment or authority",
+              "Order is visible to everyone",
+              "Feels fair: time is the only currency"
+            ],
+            "zh": [
+              "不需要设备或管理者",
+              "顺序人人看得见",
+              "感觉公平：时间是唯一的货币"
+            ]
+          },
+          "cons": {
+            "en": [
+              "You must stand there the whole time",
+              "Favours people with free time and able bodies",
+              "Breaks down when supply is scarce and stakes high"
+            ],
+            "zh": [
+              "必须一直站在那里",
+              "有利于时间多、身体好的人",
+              "物资紧缺、利害很大时容易崩溃"
+            ]
+          },
+          "source": {
+            "title": "Queue management system (Wikipedia), on Carlyle's 1837 description",
+            "url": "https://en.wikipedia.org/wiki/Queue_management_system"
+          }
+        },
+        {
+          "id": "soviet-list",
+          "year": 1930,
+          "year_label": "Soviet era (c. 1930s-1980s)",
+          "until": 1991,
+          "name": {
+            "en": "Queue lists and numbers on the palm",
+            "zh": "排队名单与手心写号"
+          },
+          "where": {
+            "en": "Shortage economies of the Soviet Union and Eastern Bloc.",
+            "zh": "苏联与东欧集团的短缺经济。"
+          },
+          "how": {
+            "en": "Volunteers kept a written list; each person's number was inked on their palm. People could leave and return for roll calls, and places were held, swapped or sold.",
+            "zh": "由志愿者记下名单，每人的号码用笔写在手心上。人可以离开，点名时回来确认；位置可以保留、交换，甚至转卖。"
+          },
+          "pros": {
+            "en": [
+              "Lets people wait without standing for days",
+              "Self-organised by the queue itself",
+              "Number is hard to dispute"
+            ],
+            "zh": [
+              "不必连站几天",
+              "由排队者自己组织",
+              "号码难以抵赖"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Roll calls punish anyone who misses one",
+              "Places become a black-market good",
+              "List-keepers can favour friends"
+            ],
+            "zh": [
+              "错过一次点名就出局",
+              "位置变成黑市商品",
+              "记名单的人可以照顾熟人"
+            ]
+          },
+          "source": {
+            "title": "Long lines in the Soviet Union (Russia Beyond)",
+            "url": "https://www.rbth.com/history/331276-lines-soviet-union"
+          }
+        },
+        {
+          "id": "number-ticket",
+          "year": 1950,
+          "year_label": "20th c.",
+          "name": {
+            "en": "Take-a-number ticket",
+            "zh": "取号叫号"
+          },
+          "where": {
+            "en": "Deli counters, post offices, banks, clinics and government offices worldwide; later electronic call displays.",
+            "zh": "全球的熟食柜台、邮局、银行、诊所和政府窗口；后来发展为电子叫号屏。"
+          },
+          "how": {
+            "en": "A machine issues sequential numbered tickets; a display or clerk calls the next number. Your place lives on paper, not in your body's position.",
+            "zh": "机器按顺序出号，屏幕或工作人员叫下一个号。你的位置记在纸上，而不是取决于你站在哪里。"
+          },
+          "pros": {
+            "en": [
+              "You can sit, browse or step away",
+              "No visible line to cut",
+              "Easy to count waiting load"
+            ],
+            "zh": [
+              "可以坐着、逛逛或走开",
+              "没有看得见的队伍可插",
+              "等候人数一目了然"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Miss your number and you start over",
+              "Hard for people who cannot read displays",
+              "Still no estimate of wait time"
+            ],
+            "zh": [
+              "错过叫号就得重来",
+              "看不懂屏幕的人很吃亏",
+              "仍不知道要等多久"
+            ]
+          },
+          "source": {
+            "title": "Queue management system (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Queue_management_system"
+          }
+        },
+        {
+          "id": "serpentine",
+          "year": 1987,
+          "year_label": "by the 1980s",
+          "name": {
+            "en": "Single serpentine line",
+            "zh": "单一蛇形队伍"
+          },
+          "where": {
+            "en": "Banks (Chemical Bank claimed to be first), airlines and fast-food chains such as Wendy's; analysed by Richard Larson.",
+            "zh": "银行（化学银行自称首创）、航空公司和温蒂汉堡等快餐连锁；理查德·拉森对其做过系统分析。"
+          },
+          "how": {
+            "en": "One shared line, held in place by stanchions and ropes, feeds all servers; the person at the front goes to the next free window.",
+            "zh": "用立柱和绳子围出一条共享队伍，排头的人去下一个空出来的窗口。"
+          },
+          "pros": {
+            "en": [
+              "Strict first-come, first-served across all windows",
+              "No luck in picking the 'fast' line",
+              "Cutting is easy to spot"
+            ],
+            "zh": [
+              "所有窗口严格先到先得",
+              "不靠运气选“快”队",
+              "插队一眼就能发现"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Looks long and discourages arrivals",
+              "Needs floor space and stanchions",
+              "Average wait is no shorter"
+            ],
+            "zh": [
+              "看上去很长，劝退来客",
+              "需要场地和隔离带",
+              "平均等待时间并没有缩短"
+            ]
+          },
+          "source": {
+            "title": "Larson, Perspectives on Queues: Social Justice and the Psychology of Queueing (Operations Research, 1987)",
+            "url": "https://ideas.repec.org/a/inm/oropre/v35y1987i6p895-905.html"
+          }
+        },
+        {
+          "id": "fastpass",
+          "year": 1999,
+          "name": {
+            "en": "Virtual return-time queue (FastPass)",
+            "zh": "预约返回时间的虚拟排队（FastPass）"
+          },
+          "where": {
+            "en": "Disney theme parks, 1999; later FastPass+ and MaxPass.",
+            "zh": "迪士尼乐园，1999 年；后来有 FastPass+ 与 MaxPass。"
+          },
+          "how": {
+            "en": "Instead of standing, a guest takes a ticket printed with a return window and comes back then to enter a short separate line.",
+            "zh": "游客不必排队，而是领一张印着返回时段的票，到时间回来走一条较短的独立通道。"
+          },
+          "pros": {
+            "en": [
+              "Waiting time can be spent elsewhere",
+              "Spreads demand across the day",
+              "Free in its original form"
+            ],
+            "zh": [
+              "等待时间可以去做别的",
+              "把需求分散到一整天",
+              "最初版本免费"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Standby line grows slower for everyone else",
+              "Rewards planners and early risers",
+              "Rules change often and confuse visitors"
+            ],
+            "zh": [
+              "普通队伍对其他人变得更慢",
+              "有利于会规划、起得早的人",
+              "规则常变，让游客困惑"
+            ]
+          },
+          "source": {
+            "title": "Virtual queue systems at Disney Parks (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Virtual_queue_systems_at_Disney_Parks"
+          }
+        },
+        {
+          "id": "app-queue",
+          "year": 2015,
+          "year_label": "2010s",
+          "name": {
+            "en": "Remote queue numbers by app",
+            "zh": "手机远程取号"
+          },
+          "where": {
+            "en": "Popular restaurants in China via Meituan/Dianping and other apps; similar apps elsewhere.",
+            "zh": "中国热门餐厅通过美团、大众点评等应用排队；其他国家也有类似应用。"
+          },
+          "how": {
+            "en": "Diners take a number on their phone before arriving and get notified as it nears. By 2026 platforms also block scalpers who bulk-grab and resell numbers.",
+            "zh": "食客到店前就在手机上取号，快轮到时收到提醒。到 2026 年，平台还会拦截批量抢号转卖的黄牛。"
+          },
+          "pros": {
+            "en": [
+              "No crowd at the door",
+              "Shows how many tables are ahead",
+              "Diners can time their arrival"
+            ],
+            "zh": [
+              "门口不再拥挤",
+              "前面还有几桌一目了然",
+              "食客可以掐着时间到"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Scalpers and bots grab numbers to resell",
+              "Excludes people without smartphones",
+              "Platform controls who gets seen first"
+            ],
+            "zh": [
+              "黄牛和脚本抢号倒卖",
+              "没有智能手机的人被排除",
+              "平台掌握谁先被看到"
+            ]
+          },
+          "source": {
+            "title": "Xinhua: Meituan upgrades restaurant digital services, blocks queue-number scalpers (Dec 2026)",
+            "url": "https://www.news.cn/tech/20261202/0897b69ffb6044219df2bebc0077dbdb/c.html"
+          }
+        },
+        {
+          "id": "paid-priority",
+          "year": 2021,
+          "name": {
+            "en": "Paid skip-the-line pass",
+            "zh": "付费插队通道"
+          },
+          "where": {
+            "en": "Disney Genie+ and Lightning Lane (2021); similar passes at airports, museums and theme parks.",
+            "zh": "迪士尼 Genie+ 与 Lightning Lane（2021）；机场、博物馆、主题公园也有类似通行证。"
+          },
+          "how": {
+            "en": "Guests pay per day or per ride to book a return time and use a priority entrance, while others wait in the standby line.",
+            "zh": "游客按天或按项目付费预约时段、走优先入口，其他人继续排普通队。"
+          },
+          "pros": {
+            "en": [
+              "Turns waiting into revenue",
+              "Lets time-poor visitors buy certainty",
+              "Operator can price peak demand"
+            ],
+            "zh": [
+              "把等待变成收入",
+              "时间紧的人可以买到确定性",
+              "运营方能为高峰定价"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Ends the idea that everyone waits equally",
+              "Standby guests subsidise the fast lane with time",
+              "Prices out poorer visitors"
+            ],
+            "zh": [
+              "打破了人人平等排队的观念",
+              "普通游客用时间补贴快速通道",
+              "把收入较低的游客挡在外面"
+            ]
+          },
+          "source": {
+            "title": "Virtual queue systems at Disney Parks (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Virtual_queue_systems_at_Disney_Parks"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Perspectives on Queues: Social Justice and the Psychology of Queueing",
+          "author": "Richard C. Larson",
+          "year": 1987,
+          "kind": "paper",
+          "url": "https://ideas.repec.org/a/inm/oropre/v35y1987i6p895-905.html",
+          "note": {
+            "en": "The founding paper on queue fairness: why cutting enrages us and how single lines, tickets and slips compare.",
+            "zh": "排队公平研究的奠基论文：为什么插队让人愤怒，单一队伍、号票等方案各有何利弊。"
+          }
+        },
+        {
+          "title": "The Psychology of Waiting Lines",
+          "author": "David H. Maister",
+          "year": 1985,
+          "kind": "essay",
+          "url": "https://davidmaister.com/articles/the-psychology-of-waiting-lines/",
+          "note": {
+            "en": "The classic list of why waits feel longer than they are (idle, unexplained, unfair) and how to design around it.",
+            "zh": "经典清单：为什么等待显得比实际更长（无所事事、没有解释、不公平），以及如何在设计上应对。"
+          }
+        },
+        {
+          "title": "Queue Theory and Design (episode 49)",
+          "author": "99% Invisible",
+          "year": 2012,
+          "kind": "podcast",
+          "url": "https://99percentinvisible.org/episode/episode-49-queue-theory-and-design/transcript/",
+          "note": {
+            "en": "Larson and others on serpentine lines, mirrors by elevators and who claims to have invented what.",
+            "zh": "拉森等人谈蛇形队伍、电梯旁的镜子，以及谁声称发明了什么。"
+          }
+        }
+      ],
+      "work_ids": [
+        "marina-abramovic--the-artist-is-present",
+        "lina-lapelyte--serendipity-island"
+      ]
+    },
+    {
+      "id": "greetings",
+      "sector": "everyday",
+      "name": {
+        "en": "Greetings",
+        "zh": "问候与见面礼"
+      },
+      "problem": {
+        "en": "Signalling recognition, rank and peaceful intent in the first seconds of an encounter.",
+        "zh": "在见面的头几秒里表明认出对方、彼此身份和善意。"
+      },
+      "summary": {
+        "en": "Greetings encode relationships: palms joined or clasped at a distance in India and China, bows graded by depth in Japan, touch-based handshakes and nose-presses elsewhere. The telephone made a placeless 'hello' standard, and epidemics from 2006 onward pushed contact-free alternatives such as the elbow bump.",
+        "zh": "问候把关系编进动作：印度和中国保持距离合掌或拱手，日本按深浅分级鞠躬，别处用握手或碰鼻。电话让不分时地的“hello”成了标准，2006 年以来的几次疫情又推动了碰肘之类不接触的替代方式。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "namaste",
+          "year": -1500,
+          "year_label": "Vedic period (c. 1500-1200 BCE)",
+          "name": {
+            "en": "Namaste (añjali mudrā)",
+            "zh": "合十礼（Namaste）"
+          },
+          "where": {
+            "en": "South Asia; the word appears in the Rigveda and the gesture in the Natya Shastra.",
+            "zh": "南亚；这个词见于《梨俱吠陀》，手势见于《舞论》。"
+          },
+          "how": {
+            "en": "Palms pressed together, fingers up, with a slight bow; held higher for gods and elders, at the chest for friends. No touching.",
+            "zh": "双掌相合、指尖向上，微微鞠躬；对神明和长辈手举得高，对朋友放在胸前。彼此不接触。"
+          },
+          "pros": {
+            "en": [
+              "No physical contact",
+              "Scales respect by hand height",
+              "Works across distance and in crowds"
+            ],
+            "zh": [
+              "没有身体接触",
+              "用手的高度表示敬意深浅",
+              "隔着距离、人多时也能用"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Can encode caste and rank deference",
+              "Misread as purely religious abroad",
+              "Less warm for some cultures"
+            ],
+            "zh": [
+              "可能固化种姓与等级",
+              "在外国常被误解为纯宗教手势",
+              "在某些文化里显得不够亲热"
+            ]
+          },
+          "source": {
+            "title": "Namaste (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Namaste"
+          }
+        },
+        {
+          "id": "gongshou",
+          "year": -1046,
+          "year_label": "Zhou dynasty (from 1046 BCE)",
+          "name": {
+            "en": "Fist-and-palm salute (gongshou / zuoyi)",
+            "zh": "拱手礼与作揖"
+          },
+          "where": {
+            "en": "Zhou-dynasty China, part of the ritual system (礼); still used at festivals and in martial arts.",
+            "zh": "周代中国，属于礼制的一部分；今天节庆和武术场合仍在用。"
+          },
+          "how": {
+            "en": "Hands joined in front of the chest, one covering the other (left over right for men, reversed for women), often with a small bow; deeper for superiors.",
+            "zh": "双手在胸前相合，一只手包住另一只（男子左手在外，女子相反），常伴随微微躬身；对尊长更深。"
+          },
+          "pros": {
+            "en": [
+              "No touching, so hygienic",
+              "Rank shown by depth of bow",
+              "Revived as a handshake substitute in COVID"
+            ],
+            "zh": [
+              "不接触，比较卫生",
+              "鞠躬深浅显示尊卑",
+              "新冠期间被重新用来代替握手"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Gendered rules confuse newcomers",
+              "Feels old-fashioned in daily life",
+              "Wrong hand can signal mourning"
+            ],
+            "zh": [
+              "男女有别的规则让新手困惑",
+              "日常用起来显得老派",
+              "手放反了可能表示丧礼"
+            ]
+          },
+          "source": {
+            "title": "Gongshou (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Gongshou"
+          }
+        },
+        {
+          "id": "handshake",
+          "year": -850,
+          "year_label": "9th c. BCE",
+          "name": {
+            "en": "Handshake",
+            "zh": "握手"
+          },
+          "where": {
+            "en": "Assyrian relief of Shalmaneser III (9th c. BCE); Greek dexiosis (5th c. BCE); by 1900 the standard Western greeting.",
+            "zh": "亚述沙尔马那塞尔三世浮雕（公元前 9 世纪）；希腊的 dexiosis（公元前 5 世纪）；到 1900 年成为西方的标准问候。"
+          },
+          "how": {
+            "en": "Two people clasp right hands, shake briefly and let go; grip, length and who offers first signal status and warmth.",
+            "zh": "两人握住右手，轻摇后松开；力度、时长和谁先伸手都传达身份和亲疏。"
+          },
+          "pros": {
+            "en": [
+              "Treats parties as equals",
+              "Seals agreements as well as greets",
+              "Universally recognised in business"
+            ],
+            "zh": [
+              "把双方当作平等的人",
+              "既能问候也能成交",
+              "商务场合全球通用"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Spreads germs",
+              "Excludes those who avoid touching the other sex",
+              "Grip contests turn greeting into dominance"
+            ],
+            "zh": [
+              "传播病菌",
+              "让避免异性接触的人为难",
+              "比握力把问候变成较劲"
+            ]
+          },
+          "source": {
+            "title": "Handshake (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Handshake"
+          }
+        },
+        {
+          "id": "ojigi",
+          "year": 600,
+          "year_label": "5th-8th c.",
+          "name": {
+            "en": "Graded bowing (ojigi)",
+            "zh": "分级鞠躬（お辞儀）"
+          },
+          "where": {
+            "en": "Japan; arrived with Buddhism (5th-8th c.), formalised in samurai manuals, spread to commoners in the Edo period.",
+            "zh": "日本；随佛教传入（5 至 8 世纪），在武士礼法书中定型，江户时代普及到平民。"
+          },
+          "how": {
+            "en": "Bow from the waist at set angles: about 15° (eshaku) for peers, 30° (keirei) for clients, 45° or more (saikeirei) for apologies and great respect. Lower-status person bows deeper and longer.",
+            "zh": "从腰部弯身，角度有规定：约 15 度（会釈）对同辈，30 度（敬礼）对客户，45 度以上（最敬礼）用于道歉和极大的敬意。地位低者鞠得更深更久。"
+          },
+          "pros": {
+            "en": [
+              "No contact",
+              "Fine-grained signal of respect",
+              "Doubles as thanks and apology"
+            ],
+            "zh": [
+              "不接触",
+              "敬意表达非常细致",
+              "同时可以表示感谢和道歉"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Hard for outsiders to calibrate",
+              "Makes hierarchy explicit in every meeting",
+              "Endless bow-offs about who stops first"
+            ],
+            "zh": [
+              "外人很难拿捏分寸",
+              "每次见面都把等级摆在明处",
+              "互相鞠躬不知谁先停"
+            ]
+          },
+          "source": {
+            "title": "Bowing in Japan (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Bowing_in_Japan"
+          }
+        },
+        {
+          "id": "hongi",
+          "year": 1300,
+          "year_label": "Māori tradition (undated)",
+          "name": {
+            "en": "Hongi (pressing noses)",
+            "zh": "碰鼻礼（hongi）"
+          },
+          "where": {
+            "en": "Māori of Aotearoa New Zealand, especially at the pōwhiri welcome ceremony.",
+            "zh": "新西兰毛利人，尤其在 pōwhiri 迎宾仪式上。"
+          },
+          "how": {
+            "en": "Two people press noses and often foreheads together and share breath (hā); through it, visitors (manuhiri) join the people of the land (tangata whenua).",
+            "zh": "两人鼻子相碰、常常额头也相贴，交换气息（hā）；客人（manuhiri）由此与当地人（tangata whenua）结为一体。"
+          },
+          "pros": {
+            "en": [
+              "Marks guests as no longer strangers",
+              "Deep sense of shared life",
+              "Honoured at state visits"
+            ],
+            "zh": [
+              "表示客人不再是陌生人",
+              "带有共享生命的深意",
+              "国事访问也会使用"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Close contact spreads disease",
+              "Some iwi paused it in 2020 (rāhui)",
+              "Awkward for visitors unsure of protocol"
+            ],
+            "zh": [
+              "近距离接触易传染",
+              "2020 年部分部落暂停使用（rāhui）",
+              "不熟悉礼节的访客会尴尬"
+            ]
+          },
+          "source": {
+            "title": "Hongi (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Hongi"
+          }
+        },
+        {
+          "id": "hello",
+          "year": 1877,
+          "name": {
+            "en": "\"Hello\" on the telephone",
+            "zh": "电话里的“Hello”"
+          },
+          "where": {
+            "en": "Proposed by Thomas Edison in 1877 for telephones (Bell preferred 'ahoy'); by 1889 operators were 'hello-girls'.",
+            "zh": "爱迪生 1877 年提议用于电话（贝尔更喜欢“ahoy”）；到 1889 年接线员被称为“hello girls”。"
+          },
+          "how": {
+            "en": "Whoever picks up says a short, loud, time-neutral word to open the channel; the caller then identifies themself.",
+            "zh": "接听的人先说一个短促、响亮、不分早晚的词打开通话，然后打电话的人自报家门。"
+          },
+          "pros": {
+            "en": [
+              "Works across time zones and ranks",
+              "Short and easy to hear",
+              "Spread worldwide with the phone (喂, もしもし have local cousins)"
+            ],
+            "zh": [
+              "跨时区、不分身份都能用",
+              "短而清楚",
+              "随电话传遍世界（“喂”“もしもし”是各地的近亲）"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Strips away rank and time-of-day cues",
+              "Answerer speaks before knowing who calls",
+              "Felt rude to older etiquette"
+            ],
+            "zh": [
+              "抹去了身份和时间的提示",
+              "接听者在不知道对方是谁时先开口",
+              "在老派礼仪看来有些粗鲁"
+            ]
+          },
+          "source": {
+            "title": "Hello (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Hello"
+          }
+        },
+        {
+          "id": "elbow-bump",
+          "year": 2006,
+          "year_label": "2006 (mainstream 2020)",
+          "name": {
+            "en": "Elbow bump and no-touch greetings",
+            "zh": "碰肘与零接触问候"
+          },
+          "where": {
+            "en": "Proposed by WHO during avian flu (2006); mainstream in COVID-19 (2020), when WHO urged a hand on the heart instead.",
+            "zh": "世界卫生组织在禽流感期间（2006）提出；新冠疫情（2020）时流行开来，世卫组织又建议改为手放胸前。"
+          },
+          "how": {
+            "en": "People touch elbows, or simply nod, wave or put hand on heart from a distance, replacing the handshake while infection risk is high.",
+            "zh": "人们碰碰手肘，或者隔着距离点头、挥手、手放胸前，在传染风险高时代替握手。"
+          },
+          "pros": {
+            "en": [
+              "Keeps the warmth of touch with less risk",
+              "Easy to learn instantly",
+              "Lighthearted, eases tension"
+            ],
+            "zh": [
+              "保留一点接触的亲切感，风险更低",
+              "一学就会",
+              "带点幽默，缓解紧张"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Still requires standing close",
+              "Feels like a joke in formal settings",
+              "Faded as handshakes returned"
+            ],
+            "zh": [
+              "仍然要靠得很近",
+              "在正式场合像开玩笑",
+              "握手回归后逐渐淡出"
+            ]
+          },
+          "source": {
+            "title": "Elbow bump (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Elbow_bump"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Universal and Culture-Specific Properties of Greetings",
+          "author": "Alessandro Duranti",
+          "year": 1997,
+          "kind": "paper",
+          "url": "https://doi.org/10.1525/jlin.1997.7.1.63",
+          "note": {
+            "en": "Classic linguistic-anthropology comparison of what all greetings share and how they differ.",
+            "zh": "语言人类学经典：比较各种问候的共同点与差异。"
+          }
+        },
+        {
+          "title": "Why Do We Touch Strangers So Much? A History of the Handshake Offers Clues",
+          "author": "National Geographic",
+          "year": 2020,
+          "kind": "article",
+          "url": "https://www.nationalgeographic.com/history/article/why-touch-others-history-handshake-offers-clues",
+          "note": {
+            "en": "Short history of the handshake and its rivals, written as COVID suspended it.",
+            "zh": "在新冠让握手暂停时写的一篇握手及其替代方式简史。"
+          }
+        }
+      ],
+      "work_ids": [
+        "mierle-laderman-ukeles--touch-sanitation",
+        "botao-amber-hu--autonomous-realities"
+      ]
+    },
+    {
+      "id": "tipping",
+      "sector": "everyday",
+      "name": {
+        "en": "Tipping",
+        "zh": "小费"
+      },
+      "problem": {
+        "en": "Deciding how service workers are paid and how customers reward or punish service.",
+        "zh": "决定服务人员如何拿到报酬，以及顾客如何奖励或惩罚服务。"
+      },
+      "summary": {
+        "en": "Tipping began as gifts to other people's servants in early modern England and became, in the United States, a legal part of wages. Attempts to abolish it (state bans, service-included pricing) keep failing, while much of East Asia never adopted it. Card terminals since the 2010s have spread tip prompts to counters that never had them.",
+        "zh": "小费起源于近代早期英国给别人家仆人的赏钱，到了美国成为法定工资的一部分。废除它的尝试（州法禁令、服务费含在价里）屡屡失败，而东亚大部分地区从未接受它。2010 年代以来，刷卡终端把小费提示带到了以前从不收小费的柜台。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "vails",
+          "year": 1600,
+          "year_label": "17th c.",
+          "name": {
+            "en": "Vails to household servants",
+            "zh": "给仆人的赏钱（vails）"
+          },
+          "where": {
+            "en": "Tudor and Stuart England: guests staying in private houses.",
+            "zh": "都铎与斯图亚特时代的英国：住在别人家里的客人。"
+          },
+          "how": {
+            "en": "On leaving, a guest hands money to the host's servants who served them; the term 'tip' for this appears by 1706.",
+            "zh": "客人离开时把钱交给服侍过自己的主人家仆人；“tip”一词用于此义最早见于 1706 年。"
+          },
+          "pros": {
+            "en": [
+              "Rewards labour the host does not pay for",
+              "Personal thanks to the actual worker"
+            ],
+            "zh": [
+              "奖励主人没有付钱的劳动",
+              "直接感谢干活的人"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Lets employers underpay servants",
+              "Guests feel taxed for visiting",
+              "Servants favour rich guests"
+            ],
+            "zh": [
+              "让雇主可以少付工资",
+              "客人觉得登门像被收税",
+              "仆人只殷勤对待阔客"
+            ]
+          },
+          "source": {
+            "title": "Gratuity (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Gratuity"
+          }
+        },
+        {
+          "id": "restaurant-tip",
+          "year": 1865,
+          "year_label": "1850s-60s",
+          "name": {
+            "en": "Restaurant tipping in the United States",
+            "zh": "美国餐馆小费"
+          },
+          "where": {
+            "en": "Imported from Europe after the Civil War; spread with Pullman cars, hotels and restaurants.",
+            "zh": "南北战争后从欧洲传入；随卧铺车厢、酒店和餐馆扩散。"
+          },
+          "how": {
+            "en": "The customer adds a discretionary sum to the bill for the server, nominally tied to service quality; the worker's base pay assumes it.",
+            "zh": "顾客在账单之外自行加一笔钱给服务员，名义上取决于服务好坏；员工的底薪默认包括这笔钱。"
+          },
+          "pros": {
+            "en": [
+              "Customer can reward good service directly",
+              "Servers can earn well in busy places",
+              "Keeps menu prices looking low"
+            ],
+            "zh": [
+              "顾客可以直接奖励好服务",
+              "繁忙店里服务员收入可观",
+              "菜单价格看上去低"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Shifts wage risk onto workers",
+              "Tips track bias, not just service",
+              "Kitchen staff left out"
+            ],
+            "zh": [
+              "把工资风险转嫁给员工",
+              "小费反映偏见，不只反映服务",
+              "后厨人员拿不到"
+            ]
+          },
+          "source": {
+            "title": "Gratuity (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Gratuity"
+          }
+        },
+        {
+          "id": "no-tip-japan",
+          "year": 1900,
+          "year_label": "long-standing (undated)",
+          "name": {
+            "en": "No-tipping norm with envelope exception",
+            "zh": "不收小费，特殊场合用信封"
+          },
+          "where": {
+            "en": "Japan (and much of East Asia), where service is treated as part of the price.",
+            "zh": "日本（以及东亚许多地方），服务被视为价格的一部分。"
+          },
+          "how": {
+            "en": "Customers do not tip; staff may refuse or chase you with left change. Where thanks is wanted (ryokan, guides), money goes in a small envelope, never handed over bare.",
+            "zh": "顾客不给小费；店员可能会拒收，甚至追出来还零钱。确实想表达谢意时（旅馆、导游），把钱装进小信封再给，绝不直接递现金。"
+          },
+          "pros": {
+            "en": [
+              "Price shown is price paid",
+              "Service not dependent on guessing rewards",
+              "No awkward calculations"
+            ],
+            "zh": [
+              "标价就是实付价",
+              "服务不靠猜赏钱",
+              "不用尴尬地算账"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Visitors from tipping cultures feel ungrateful",
+              "Little direct way to reward exceptional service"
+            ],
+            "zh": [
+              "来自小费文化的游客觉得过意不去",
+              "很难直接奖励特别好的服务"
+            ]
+          },
+          "source": {
+            "title": "Tipping in Japan (Japan National Tourism Organization)",
+            "url": "https://www.japan.travel/en/plan/tipping-in-japan/"
+          }
+        },
+        {
+          "id": "anti-tipping-laws",
+          "year": 1909,
+          "until": 1926,
+          "name": {
+            "en": "State anti-tipping laws",
+            "zh": "州立禁止小费法"
+          },
+          "where": {
+            "en": "Six US states, starting with Washington in 1909; Mississippi repealed the last in 1926.",
+            "zh": "美国六个州，华盛顿州 1909 年率先立法；密西西比州 1926 年废除了最后一部。"
+          },
+          "how": {
+            "en": "Giving or accepting a tip was made a misdemeanour, on the view that tipping was servile and un-American.",
+            "zh": "给小费或收小费被定为轻罪，理由是小费带有奴性、不合美国的平等观。"
+          },
+          "pros": {
+            "en": [
+              "Asserted equality between customer and worker",
+              "Pushed employers to pay full wages"
+            ],
+            "zh": [
+              "宣示顾客与员工平等",
+              "迫使雇主支付全额工资"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Nearly impossible to enforce",
+              "Tipping continued in secret",
+              "Repealed within two decades"
+            ],
+            "zh": [
+              "几乎无法执行",
+              "小费转入地下",
+              "不到二十年就被废除"
+            ]
+          },
+          "source": {
+            "title": "Gratuity (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Gratuity"
+          }
+        },
+        {
+          "id": "tip-credit",
+          "year": 1966,
+          "name": {
+            "en": "Tipped minimum wage (tip credit)",
+            "zh": "小费抵扣最低工资"
+          },
+          "where": {
+            "en": "US Fair Labor Standards Act amendments of 1966; frozen at $2.13 an hour since 1991/1996.",
+            "zh": "美国 1966 年《公平劳动标准法》修正案；自 1991/1996 年起冻结在每小时 2.13 美元。"
+          },
+          "how": {
+            "en": "Employers may pay tipped workers a sub-minimum cash wage and count tips toward the full minimum, topping up only if tips fall short.",
+            "zh": "雇主可以给拿小费的员工支付低于最低工资的现金工资，用小费补足最低工资，只有小费不够时才补差。"
+          },
+          "pros": {
+            "en": [
+              "Lowers labour costs for restaurants",
+              "High earners in busy venues keep upside"
+            ],
+            "zh": [
+              "降低餐馆人工成本",
+              "繁忙店里的高收入者保留上升空间"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Makes customers responsible for wages",
+              "Top-up rule poorly enforced",
+              "Linked to higher poverty among servers"
+            ],
+            "zh": [
+              "让顾客承担工资",
+              "补差规定执行不力",
+              "与服务员较高的贫困率相关"
+            ]
+          },
+          "source": {
+            "title": "Congressional Research Service, The Tip Credit Provisions of the Fair Labor Standards Act (RL33348)",
+            "url": "https://www.everycrsreport.com/reports/RL33348.html"
+          }
+        },
+        {
+          "id": "screen-prompt",
+          "year": 2012,
+          "year_label": "2010s",
+          "name": {
+            "en": "Tip prompts on payment screens",
+            "zh": "支付屏上的小费提示"
+          },
+          "where": {
+            "en": "Card terminals and tablet point-of-sale systems in the US, spreading to coffee counters, self-checkout and delivery apps.",
+            "zh": "美国的刷卡终端和平板收银系统，扩散到咖啡柜台、自助结账和外卖应用。"
+          },
+          "how": {
+            "en": "At payment the screen turns to the customer with preset percentages (often 18-25%) and a smaller 'no tip' option, sometimes with the worker watching.",
+            "zh": "付款时屏幕转向顾客，给出预设比例（常见 18% 至 25%），“不给小费”的选项则较小，有时员工就站在一旁看着。"
+          },
+          "pros": {
+            "en": [
+              "Lets counter staff earn tips",
+              "One tap, no cash needed",
+              "Defaults raise average tips"
+            ],
+            "zh": [
+              "柜台员工也能拿到小费",
+              "点一下就行，不需要现金",
+              "默认选项提高了平均小费"
+            ]
+          },
+          "cons": {
+            "en": [
+              "'Tipflation': tips expected everywhere",
+              "Defaults and social pressure nudge payers",
+              "72% of Americans say tipping is expected in more places"
+            ],
+            "zh": [
+              "“小费通胀”：处处都要给",
+              "默认值和旁人目光在推着你付",
+              "72% 的美国人认为要给小费的地方变多了"
+            ]
+          },
+          "source": {
+            "title": "Pew Research Center, Tipping Culture in America (2023)",
+            "url": "https://www.pewresearch.org/2023/11/09/tipping-culture-in-america-public-sees-a-changed-landscape/"
+          }
+        },
+        {
+          "id": "hospitality-included",
+          "year": 2015,
+          "until": 2020,
+          "name": {
+            "en": "'Hospitality Included' no-tip pricing",
+            "zh": "“服务已含”免小费定价"
+          },
+          "where": {
+            "en": "Danny Meyer's Union Square Hospitality Group, New York, 2015; reversed July 2020.",
+            "zh": "丹尼·迈耶的联合广场餐饮集团，纽约，2015 年；2020 年 7 月取消。"
+          },
+          "how": {
+            "en": "Tip lines are removed and menu prices raised to fund higher, steadier pay for both front and back of house; tips are politely refused.",
+            "zh": "账单上不再有小费栏，菜价上调，用来给前厅和后厨更高、更稳定的工资；小费会被婉拒。"
+          },
+          "pros": {
+            "en": [
+              "Fairer pay between servers and cooks",
+              "Price on menu is the real price",
+              "Stable income for staff"
+            ],
+            "zh": [
+              "服务员与厨师收入更公平",
+              "菜单价就是真实价格",
+              "员工收入稳定"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Top servers left for tipping rivals",
+              "Menus look pricier than competitors",
+              "Abandoned when the pandemic hit"
+            ],
+            "zh": [
+              "顶尖服务员跳槽到收小费的店",
+              "菜单显得比同行贵",
+              "疫情来袭后被放弃"
+            ]
+          },
+          "source": {
+            "title": "Fortune: Danny Meyer is eliminating tipping at his restaurants (2015)",
+            "url": "https://fortune.com/2015/10/14/danny-meyer-tipping/"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Twenty-Three Years and Still Waiting for Change: Why It's Time to Give Tipped Workers the Regular Minimum Wage",
+          "author": "Sylvia Allegretto & David Cooper (EPI)",
+          "year": 2014,
+          "kind": "report",
+          "url": "https://irle.berkeley.edu/publications/brief/twenty-three-years-and-still-waiting-for-change/",
+          "note": {
+            "en": "History of the US tip credit since 1966 and its effects on pay and poverty.",
+            "zh": "梳理美国自 1966 年以来的小费抵扣制度及其对收入和贫困的影响。"
+          }
+        },
+        {
+          "title": "Tipping Culture in America: Public Sees a Changed Landscape",
+          "author": "Pew Research Center",
+          "year": 2023,
+          "kind": "report",
+          "url": "https://www.pewresearch.org/2023/11/09/tipping-culture-in-america-public-sees-a-changed-landscape/",
+          "note": {
+            "en": "Survey of 11,945 Americans on where, how much and why they tip, including screen prompts.",
+            "zh": "对 11,945 名美国人的调查：在哪里给、给多少、为什么给，包括支付屏提示。"
+          }
+        },
+        {
+          "title": "Gratuity",
+          "author": "Wikipedia contributors",
+          "year": 2026,
+          "kind": "database",
+          "url": "https://en.wikipedia.org/wiki/Gratuity",
+          "note": {
+            "en": "Compact history from vails to anti-tipping laws to tipflation, with country-by-country customs.",
+            "zh": "从仆人赏钱、禁止小费法到小费通胀的简明历史，并有各国习俗。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "bill-splitting",
+      "sector": "everyday",
+      "name": {
+        "en": "Paying the bill",
+        "zh": "买单与分账"
+      },
+      "problem": {
+        "en": "Deciding who pays when a group eats or drinks together, and how the debt is remembered.",
+        "zh": "一群人一起吃喝时，决定谁付钱，以及这笔人情或账怎样被记住。"
+      },
+      "summary": {
+        "en": "Older protocols treat paying as a gift that builds long-term reciprocity: one person treats and others owe a return. Splitting each share on the spot (going Dutch, AA制, warikan) settles accounts immediately but can read as cold. Apps since 2009 turned the group tab into a ledger and a social feed.",
+        "zh": "较早的协议把买单当作礼物，用来建立长期的互惠：一人请客，其他人欠下回请。当场各付各的（going Dutch、AA 制、割り勘）立即两清，却可能显得冷淡。2009 年以来，应用把一桌人的账变成了账本和社交动态。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "treating",
+          "year": -100,
+          "year_label": "Book of Rites principle (c. 1st c. BCE)",
+          "name": {
+            "en": "Host treats, guests reciprocate (请客)",
+            "zh": "请客与回请"
+          },
+          "where": {
+            "en": "China and much of East Asia; rooted in the ritual principle 礼尚往来 of the Book of Rites.",
+            "zh": "中国和东亚许多地方；源于《礼记》“礼尚往来”的原则。"
+          },
+          "how": {
+            "en": "One person pays for everyone, often after a mock fight over the bill (抢着买单); the others remember and return the treat next time.",
+            "zh": "一个人替所有人付钱，常常先上演一番抢着买单；其他人记在心里，下次回请。"
+          },
+          "pros": {
+            "en": [
+              "Builds long-term ties and face",
+              "No awkward arithmetic at the table",
+              "Generous hosts gain status"
+            ],
+            "zh": [
+              "建立长期关系，也给足面子",
+              "饭桌上不用算账",
+              "大方的东道主获得声望"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Hidden ledger of obligations",
+              "Pressure on poorer members to keep up",
+              "Bill fights can turn sour"
+            ],
+            "zh": [
+              "背后有一本看不见的人情账",
+              "收入低的人被迫跟上",
+              "抢单可能闹得不愉快"
+            ]
+          },
+          "source": {
+            "title": "China Story: Why do Chinese people fight for the check in restaurants? (2019)",
+            "url": "https://www.chinastory.cn/ywdbk/english/v1/detail/20190720/1012700000042741563624132123500559_1.html"
+          }
+        },
+        {
+          "id": "going-dutch",
+          "year": 1660,
+          "year_label": "term from 17th c.",
+          "name": {
+            "en": "Going Dutch / each pays their own",
+            "zh": "各付各的（AA 制）"
+          },
+          "where": {
+            "en": "The English 'Dutch treat' dates from 17th-century Anglo-Dutch rivalry; equivalents include 割り勘 (Japan), AA制 (China), pagare alla romana (Italy).",
+            "zh": "英语“Dutch treat”源于 17 世纪的英荷对立；类似说法有日本的割り勘、中国的 AA 制、意大利的“罗马式付账”。"
+          },
+          "how": {
+            "en": "Each diner pays for their own items, or the total is divided equally per head, settled at the table.",
+            "zh": "每人付自己点的东西，或把总额按人头平分，当场结清。"
+          },
+          "pros": {
+            "en": [
+              "No lingering debts",
+              "Fair to light eaters (itemised)",
+              "Easy among strangers and new couples"
+            ],
+            "zh": [
+              "不留人情债",
+              "按项分时对吃得少的人公平",
+              "陌生人、新情侣之间都方便"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Can seem stingy or distant",
+              "Equal splits invite over-ordering",
+              "Arithmetic slows checkout"
+            ],
+            "zh": [
+              "可能显得小气或疏远",
+              "平均分摊会让人多点",
+              "算账拖慢结账"
+            ]
+          },
+          "source": {
+            "title": "Going Dutch (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Going_Dutch"
+          }
+        },
+        {
+          "id": "rounds",
+          "year": 1890,
+          "name": {
+            "en": "Buying rounds (shouting)",
+            "zh": "轮流请一轮（shout）"
+          },
+          "where": {
+            "en": "British and Irish pubs; called 'shouting' in Australia and New Zealand (in print by 1890).",
+            "zh": "英国和爱尔兰的酒吧；澳大利亚、新西兰叫“shout”（1890 年已见于文字）。"
+          },
+          "how": {
+            "en": "Each member in turn buys drinks for the whole group; you join the round only if you will buy one yourself.",
+            "zh": "每人轮流给整桌买一轮酒；只有准备自己也请一轮的人才加入。"
+          },
+          "pros": {
+            "en": [
+              "One order per round, quick service",
+              "Reciprocity is visible and immediate",
+              "Bonds a group"
+            ],
+            "zh": [
+              "每轮一次下单，上酒快",
+              "互惠看得见、马上兑现",
+              "让一群人更亲近"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Pace set by the fastest drinker",
+              "Big groups mean many drinks",
+              "Leaving early breaks the deal"
+            ],
+            "zh": [
+              "节奏由喝得最快的人决定",
+              "人多就要喝很多轮",
+              "提早离开就坏了规矩"
+            ]
+          },
+          "source": {
+            "title": "Buying a round (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Buying_a_round"
+          }
+        },
+        {
+          "id": "no-treating",
+          "year": 1916,
+          "until": 1919,
+          "name": {
+            "en": "Wartime ban on treating",
+            "zh": "战时禁止请酒令"
+          },
+          "where": {
+            "en": "UK State Management Scheme in munitions areas, July 1916 to June 1919.",
+            "zh": "英国军火产区的国家管理计划，1916 年 7 月至 1919 年 6 月。"
+          },
+          "how": {
+            "en": "Buying drinks for anyone else was forbidden; each drinker had to order and pay for their own, to curb heavy drinking among war workers.",
+            "zh": "禁止给别人买酒，每人只能自己点、自己付，以减少军工工人酗酒。"
+          },
+          "pros": {
+            "en": [
+              "Cut social pressure to keep drinking",
+              "Simple rule, easy to see broken"
+            ],
+            "zh": [
+              "减少被迫继续喝的社交压力",
+              "规则简单，违规一眼可见"
+            ]
+          },
+          "cons": {
+            "en": [
+              "State intrusion into sociability",
+              "Resented and evaded in pubs",
+              "Ended after the war"
+            ],
+            "zh": [
+              "国家干预社交生活",
+              "在酒吧里遭到抵触和规避",
+              "战后即告结束"
+            ]
+          },
+          "source": {
+            "title": "Buying a round (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Buying_a_round"
+          }
+        },
+        {
+          "id": "venmo",
+          "year": 2009,
+          "name": {
+            "en": "Peer payment apps with a social feed (Venmo)",
+            "zh": "带社交动态的转账应用（Venmo）"
+          },
+          "where": {
+            "en": "Venmo, founded 2009 by two University of Pennsylvania roommates; owned by PayPal since 2013.",
+            "zh": "Venmo，2009 年由两位宾夕法尼亚大学室友创立；2013 年起归 PayPal 所有。"
+          },
+          "how": {
+            "en": "One person pays the whole bill; others send their share by phone, with a note or emoji that appears in a public feed by default.",
+            "zh": "一人先付全单，其他人用手机转来自己那份，附言或表情默认出现在公开动态里。"
+          },
+          "pros": {
+            "en": [
+              "Restaurant sees one card",
+              "Debts settled in seconds",
+              "Requests make reminding less awkward"
+            ],
+            "zh": [
+              "餐厅只刷一张卡",
+              "几秒钟就还清",
+              "发“请求”让催账不那么尴尬"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Public-by-default feed leaks private life",
+              "Payer fronts the risk",
+              "Turns friendship into precise accounting"
+            ],
+            "zh": [
+              "默认公开的动态泄露私生活",
+              "垫付的人承担风险",
+              "把友情变成精确记账"
+            ]
+          },
+          "source": {
+            "title": "Venmo (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Venmo"
+          }
+        },
+        {
+          "id": "splitwise",
+          "year": 2011,
+          "name": {
+            "en": "Shared IOU ledger (Splitwise)",
+            "zh": "共享欠条账本（Splitwise）"
+          },
+          "where": {
+            "en": "Splitwise, launched 2011 (first as SplitTheRent) for housemates and trips.",
+            "zh": "Splitwise，2011 年上线（最初叫 SplitTheRent），用于合租和结伴旅行。"
+          },
+          "how": {
+            "en": "Group members log every shared expense and how it is split; the app nets the debts and shows the fewest transfers needed to settle.",
+            "zh": "组员记下每一笔共同开销和分摊方式；应用把欠款相互抵消，给出最少几笔转账即可结清。"
+          },
+          "pros": {
+            "en": [
+              "Handles many small shared costs",
+              "Debt simplification cuts transfers",
+              "Transparent record ends 'who paid' disputes"
+            ],
+            "zh": [
+              "适合大量零碎共同开销",
+              "简化债务，减少转账次数",
+              "透明记录终结“谁付过”的争执"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Someone must log everything",
+              "Itemising can feel petty",
+              "Free tier limits push paid plans"
+            ],
+            "zh": [
+              "得有人把每笔都记下来",
+              "逐项记账显得斤斤计较",
+              "免费版限制多，推人付费"
+            ]
+          },
+          "source": {
+            "title": "Splitwise (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Splitwise"
+          }
+        },
+        {
+          "id": "in-app-aa",
+          "year": 2014,
+          "year_label": "2010s",
+          "name": {
+            "en": "Built-in AA split in WeChat Pay and Alipay",
+            "zh": "微信、支付宝内置 AA 收款"
+          },
+          "where": {
+            "en": "Mainland China, where WeChat Pay and Alipay add bill-splitting and group collection to chat groups.",
+            "zh": "中国大陆，微信支付和支付宝在聊天群里提供分账和群收款。"
+          },
+          "how": {
+            "en": "The payer starts an AA collection in the group chat; members tap to pay their share, and the app shows who has paid.",
+            "zh": "付款人在群里发起 AA 收款，成员点一下付自己那份，应用显示谁已付、谁未付。"
+          },
+          "pros": {
+            "en": [
+              "Settles inside the chat where plans were made",
+              "Everyone sees who has paid",
+              "Normalises splitting among the young"
+            ],
+            "zh": [
+              "在约饭的群里直接结清",
+              "谁付了谁没付一目了然",
+              "让年轻人之间 AA 成为常态"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Public unpaid list shames people",
+              "Locks group life into two platforms",
+              "Clashes with treat-and-reciprocate norms"
+            ],
+            "zh": [
+              "未付名单公开，让人难堪",
+              "群体生活被绑定在两家平台上",
+              "与请客回请的习俗冲突"
+            ]
+          },
+          "source": {
+            "title": "Going Dutch (Wikipedia), on China",
+            "url": "https://en.wikipedia.org/wiki/Going_Dutch"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "The Inefficiency of Splitting the Bill",
+          "author": "Uri Gneezy, Ernan Haruvy & Hadas Yafe",
+          "year": 2004,
+          "kind": "paper",
+          "url": "https://ideas.repec.org/a/ecj/econjl/v114y2004i495p265-280.html",
+          "note": {
+            "en": "Field experiment: diners who split equally order more than those who pay their own.",
+            "zh": "实地实验：平均分摊的食客比各付各的点得更多。"
+          }
+        },
+        {
+          "title": "Going Dutch",
+          "author": "Wikipedia contributors",
+          "year": 2026,
+          "kind": "database",
+          "url": "https://en.wikipedia.org/wiki/Going_Dutch",
+          "note": {
+            "en": "Collects names and norms for splitting bills in dozens of countries, from warikan to KKB.",
+            "zh": "收集数十个国家分账的叫法和规范，从割り勘到 KKB。"
+          }
+        },
+        {
+          "title": "Why do Chinese People Fight for the Check in Restaurants?",
+          "author": "China Story",
+          "year": 2019,
+          "kind": "article",
+          "url": "https://www.chinastory.cn/ywdbk/english/v1/detail/20190720/1012700000042741563624132123500559_1.html",
+          "note": {
+            "en": "Explains face, renqing and rotation behind the Chinese bill fight.",
+            "zh": "解释抢着买单背后的面子、人情和轮流回请。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "conversation-turns",
+      "sector": "everyday",
+      "name": {
+        "en": "Conversational turn-taking",
+        "zh": "对话轮替"
+      },
+      "problem": {
+        "en": "Deciding who speaks next so that talk neither collides nor stalls.",
+        "zh": "决定下一个由谁说话，让交谈既不撞车也不冷场。"
+      },
+      "summary": {
+        "en": "Ordinary talk runs on an unwritten protocol of one speaker at a time with fast handovers. Where stakes or channels made that fail, groups added tokens (talking sticks), chairs (parliamentary rules), spoken signals ('over') and speaker queues, later rebuilt as software buttons in audio rooms and video calls.",
+        "zh": "日常交谈靠一套不成文的协议运行：一次一人说话，交接很快。在利害重大或信道受限、这套协议失灵的地方，人们加入了信物（发言杖）、主持人（议事规则）、口令（“完毕”）和发言队列，后来又在语音房和视频会议里变成软件按钮。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "talking-stick",
+          "year": 1800,
+          "year_label": "Indigenous tradition (undated)",
+          "name": {
+            "en": "Talking stick",
+            "zh": "发言杖"
+          },
+          "where": {
+            "en": "Indigenous peoples of the Pacific Northwest Coast such as the Kwakwaka'wakw, at potlatches and councils; Akan speaker's staffs in West Africa.",
+            "zh": "北美太平洋西北海岸原住民（如夸夸嘉夸族）在夸富宴和议事会上使用；西非阿坎人也有发言权杖。"
+          },
+          "how": {
+            "en": "Only the person holding the carved stick may speak; it is passed around the circle or held by the chief or designated speaker.",
+            "zh": "只有手持雕刻木杖的人可以发言；木杖在圈中传递，或由酋长、指定发言人持有。"
+          },
+          "pros": {
+            "en": [
+              "Makes the floor a visible object",
+              "Gives everyone a turn when passed round",
+              "Slows heated debate"
+            ],
+            "zh": [
+              "把发言权变成看得见的东西",
+              "依次传递时人人都有机会",
+              "让激烈争论慢下来"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Slow for large groups",
+              "Holder can monopolise",
+              "Often borrowed out of context by outsiders"
+            ],
+            "zh": [
+              "人多时很慢",
+              "持杖者可能霸占发言",
+              "常被外人脱离语境挪用"
+            ]
+          },
+          "source": {
+            "title": "Talking stick (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Talking_stick"
+          }
+        },
+        {
+          "id": "roberts-rules",
+          "year": 1876,
+          "name": {
+            "en": "Recognition by the chair (Robert's Rules)",
+            "zh": "由主席准许发言（罗伯特议事规则）"
+          },
+          "where": {
+            "en": "Henry Martyn Robert, United States, 1876, codifying British parliamentary practice.",
+            "zh": "亨利·马丁·罗伯特，美国，1876 年，整理自英国议会惯例。"
+          },
+          "how": {
+            "en": "Members must rise and be recognised by the chair before speaking; debate follows motions, with limits on how often and how long each may speak.",
+            "zh": "成员须起立、经主席准许后才能发言；辩论围绕动议进行，每人发言次数和时长都有限制。"
+          },
+          "pros": {
+            "en": [
+              "Scales to hundreds of people",
+              "Protects minority right to be heard",
+              "Clear rules for disputes"
+            ],
+            "zh": [
+              "可容纳几百人",
+              "保障少数派发言权",
+              "有清楚的争议处理规则"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Experts in procedure dominate",
+              "Formal and slow",
+              "Chair's bias decides who speaks"
+            ],
+            "zh": [
+              "熟悉程序的人占上风",
+              "正式而缓慢",
+              "主席偏向谁就由谁发言"
+            ]
+          },
+          "source": {
+            "title": "Robert's Rules of Order (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Robert%27s_Rules_of_Order"
+          }
+        },
+        {
+          "id": "voice-procedure",
+          "year": 1927,
+          "name": {
+            "en": "Radio voice procedure ('over', 'out')",
+            "zh": "无线电通话规程（“完毕”“结束”）"
+          },
+          "where": {
+            "en": "Two-way radio; calling order set by the 1927 International Radiotelegraph Convention in Washington, prowords adapted from Morse prosigns.",
+            "zh": "双向无线电；呼叫顺序由 1927 年华盛顿国际无线电报公约规定，程序用语改编自摩尔斯电码的程序信号。"
+          },
+          "how": {
+            "en": "Only one station can transmit on a channel, so each speaker names the called and calling station, then ends with 'over' (reply expected) or 'out' (none).",
+            "zh": "一个频道同时只能有一方发射，所以发话者先报被叫方和呼叫方，结尾说“完毕”（请回答）或“结束”（不需回答）。"
+          },
+          "pros": {
+            "en": [
+              "Prevents collisions on a shared channel",
+              "Unambiguous handover",
+              "Works under noise and stress"
+            ],
+            "zh": [
+              "避免共享频道上的冲突",
+              "交接毫不含糊",
+              "在噪声和压力下也有效"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Stiff and slow for casual talk",
+              "Requires training",
+              "No way to interrupt in an emergency without rules"
+            ],
+            "zh": [
+              "用于闲聊太生硬、太慢",
+              "需要训练",
+              "紧急时没有规则就无法打断"
+            ]
+          },
+          "source": {
+            "title": "Voice procedure (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Voice_procedure"
+          }
+        },
+        {
+          "id": "everyday-turns",
+          "year": 1974,
+          "year_label": "described 1974",
+          "name": {
+            "en": "Everyday turn-taking system",
+            "zh": "日常对话轮替系统"
+          },
+          "where": {
+            "en": "Described by Sacks, Schegloff and Jefferson (1974); found in all ten languages studied by Stivers et al. (2009), with local styles such as Japanese aizuchi.",
+            "zh": "由萨克斯、谢格洛夫和杰斐逊（1974）描述；斯蒂弗斯等人（2009）在研究的十种语言中都发现了它，各地有本地风格，如日语的相槌（aizuchi）。"
+          },
+          "how": {
+            "en": "At each possible completion point the current speaker may pick the next; if not, the first listener to start gets the turn; if no one does, the speaker may go on. Listeners send short backchannels without taking the floor.",
+            "zh": "在每个可能的结束点，当前说话人可以指定下一个人；否则谁先开口谁接话；若无人接，原说话人可以继续。听者发出简短回应（嗯、对）但不抢话。"
+          },
+          "pros": {
+            "en": [
+              "Needs no chair or token",
+              "Gaps between turns are very short",
+              "Flexible for any group size up to a few"
+            ],
+            "zh": [
+              "不需要主持人或信物",
+              "轮次间隔极短",
+              "在几个人以内的小群体里很灵活"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Rewards fast, confident speakers",
+              "Different gap norms read as rude across cultures",
+              "Breaks down in large groups"
+            ],
+            "zh": [
+              "有利于反应快、自信的人",
+              "不同文化的停顿习惯会被误读为失礼",
+              "人多时失效"
+            ]
+          },
+          "source": {
+            "title": "Sacks, Schegloff & Jefferson, A Simplest Systematics for the Organization of Turn-Taking for Conversation (Language, 1974)",
+            "url": "https://doi.org/10.2307/412243"
+          }
+        },
+        {
+          "id": "progressive-stack",
+          "year": 2011,
+          "name": {
+            "en": "Progressive stack",
+            "zh": "进步式发言队列"
+          },
+          "where": {
+            "en": "General assemblies of Occupy Wall Street and related movements, 2011.",
+            "zh": "2011 年“占领华尔街”及相关运动的全体大会。"
+          },
+          "how": {
+            "en": "A stack-keeper lists people who want to speak but moves members of marginalised groups up the list, asking others to 'step back'.",
+            "zh": "由专人记录想发言的人，但把边缘群体成员往前排，并请其他人“退后一步”。"
+          },
+          "pros": {
+            "en": [
+              "Amplifies voices usually drowned out",
+              "Makes floor allocation explicit",
+              "Fits consensus decision-making"
+            ],
+            "zh": [
+              "放大平时被淹没的声音",
+              "发言权分配公开透明",
+              "适合共识决策"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Who counts as marginalised is contested",
+              "Critics call it discriminatory",
+              "Stack-keeper holds much power"
+            ],
+            "zh": [
+              "谁算边缘群体有争议",
+              "批评者认为它带有歧视",
+              "记录者权力很大"
+            ]
+          },
+          "source": {
+            "title": "Progressive stack (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Progressive_stack"
+          }
+        },
+        {
+          "id": "raise-hand",
+          "year": 2020,
+          "name": {
+            "en": "Raise-hand button and stage (Clubhouse, video calls)",
+            "zh": "举手按钮与上台（Clubhouse、视频会议）"
+          },
+          "where": {
+            "en": "Clubhouse audio rooms (launched March 2020) and Zoom-era video calls.",
+            "zh": "Clubhouse 语音房（2020 年 3 月上线）和疫情时期的视频会议。"
+          },
+          "how": {
+            "en": "Listeners are muted by default and tap 'raise hand'; a moderator brings them onto the stage, where they can unmute and speak.",
+            "zh": "听众默认静音，点“举手”；主持人把他们请上台，上台后才能开麦说话。"
+          },
+          "pros": {
+            "en": [
+              "Stops crosstalk on laggy audio",
+              "Thousands can listen in order",
+              "Queue of hands is visible to the host"
+            ],
+            "zh": [
+              "避免延迟音频里的抢话",
+              "成千上万人可以有序收听",
+              "主持人能看到举手队列"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Moderators become gatekeepers",
+              "Kills spontaneous back-and-forth",
+              "Quiet people still rarely get on stage"
+            ],
+            "zh": [
+              "主持人成了守门人",
+              "扼杀了自然的你来我往",
+              "内向的人仍很少上台"
+            ]
+          },
+          "source": {
+            "title": "Clubhouse (app) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Clubhouse_(app)"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "A Simplest Systematics for the Organization of Turn-Taking for Conversation",
+          "author": "Harvey Sacks, Emanuel Schegloff & Gail Jefferson",
+          "year": 1974,
+          "kind": "paper",
+          "url": "https://doi.org/10.2307/412243",
+          "note": {
+            "en": "The foundational paper that spelled out conversation's turn-allocation rules.",
+            "zh": "奠基论文，首次写清对话中分配发言轮次的规则。"
+          }
+        },
+        {
+          "title": "Universals and Cultural Variation in Turn-Taking in Conversation",
+          "author": "Tanya Stivers et al.",
+          "year": 2009,
+          "kind": "paper",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2705608/",
+          "note": {
+            "en": "Compares turn timing across ten languages: the same system, different local tempos.",
+            "zh": "比较十种语言的轮次时间：系统相同，节奏各异。"
+          }
+        },
+        {
+          "title": "Turn-taking",
+          "author": "Wikipedia contributors",
+          "year": 2026,
+          "kind": "database",
+          "url": "https://en.wikipedia.org/wiki/Turn-taking",
+          "note": {
+            "en": "Overview of turn-taking research, overlap, backchannels and cross-cultural findings.",
+            "zh": "轮替研究、重叠、反馈语和跨文化发现的综述。"
+          }
+        }
+      ],
+      "work_ids": [
+        "rotozaza--etiquette",
+        "lauren-lee-mccarthy--host"
+      ]
+    },
+    {
+      "id": "apologies",
+      "sector": "everyday",
+      "name": {
+        "en": "Apologies",
+        "zh": "道歉"
+      },
+      "problem": {
+        "en": "Repairing a relationship after one party has wronged another, without escalating to revenge or courts.",
+        "zh": "一方伤害了另一方之后修复关系，避免升级为报复或诉讼。"
+      },
+      "summary": {
+        "en": "Many traditions make apology a costly public ritual: thorns on the back, mats over the head, kneeling. Religious and customary systems tie forgiveness to facing the victim. Modern states turned the ritual into national gestures, while 'apology laws' since 1986 try to make saying sorry legally safe.",
+        "zh": "许多传统把道歉变成代价高昂的公开仪式：背上荆条、头上盖席子、下跪。宗教和习惯法把宽恕与直面受害者绑在一起。现代国家把这种仪式变成国家姿态，而 1986 年以来的“道歉法”试图让说对不起在法律上不再有风险。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "fujing-qingzui",
+          "year": -279,
+          "year_label": "c. 3rd c. BCE",
+          "name": {
+            "en": "Carrying thorns to ask for punishment (负荆请罪)",
+            "zh": "负荆请罪"
+          },
+          "where": {
+            "en": "State of Zhao, Warring States China: general Lian Po apologising to minister Lin Xiangru; recorded in the Shiji.",
+            "zh": "战国赵国：大将廉颇向上卿蔺相如请罪；见于《史记》。"
+          },
+          "how": {
+            "en": "The offender goes to the wronged person's door stripped and carrying thorny branches, offering to be beaten; forgiveness restores the alliance.",
+            "zh": "犯错者袒露上身、背着荆条到对方门前，请求责打；对方宽恕后两人重归于好。"
+          },
+          "pros": {
+            "en": [
+              "Costly signal proves sincerity",
+              "Public, so reconciliation is witnessed",
+              "Hands power to the wronged"
+            ],
+            "zh": [
+              "代价高昂，证明诚意",
+              "公开进行，和解有人见证",
+              "把主动权交给受害方"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Humiliation may breed new resentment",
+              "Easily staged as theatre",
+              "Works best between status equals"
+            ],
+            "zh": [
+              "羞辱可能埋下新怨",
+              "容易沦为表演",
+              "在地位相当者之间最有效"
+            ]
+          },
+          "source": {
+            "title": "Lian Po (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Lian_Po"
+          }
+        },
+        {
+          "id": "mehilah",
+          "year": 200,
+          "year_label": "c. 200 CE",
+          "name": {
+            "en": "Appease the person before God (mehilah)",
+            "zh": "先求受害者宽恕（mehilah）"
+          },
+          "where": {
+            "en": "Mishnah Yoma 8:9 (c. 200 CE); practised before Yom Kippur in Jewish communities.",
+            "zh": "《密释纳·赎罪日》8:9（约公元 200 年）；犹太社群在赎罪日前践行。"
+          },
+          "how": {
+            "en": "Yom Kippur atones for sins against God, but not for wrongs to another person until the wronged person is appeased; the offender must go and ask forgiveness directly.",
+            "zh": "赎罪日可以赎对上帝的罪，但对他人的过错，在受害者原谅之前不得赦免；犯错者必须亲自去请求原谅。"
+          },
+          "pros": {
+            "en": [
+              "Victim, not clergy, decides",
+              "Annual deadline prompts repair",
+              "Separates inner repentance from making amends"
+            ],
+            "zh": [
+              "由受害者而非神职人员决定",
+              "每年的期限推动修复关系",
+              "区分内心悔改与实际弥补"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Pressure on victims to forgive",
+              "Ritual apologies can become rote",
+              "Hard when the victim is gone"
+            ],
+            "zh": [
+              "给受害者带来必须原谅的压力",
+              "例行道歉可能流于形式",
+              "受害者不在时难以完成"
+            ]
+          },
+          "source": {
+            "title": "Repentance in Judaism (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Repentance_in_Judaism"
+          }
+        },
+        {
+          "id": "dogeza",
+          "year": 300,
+          "year_label": "Kofun period (3rd-7th c.)",
+          "name": {
+            "en": "Dogeza (kneeling bow to the floor)",
+            "zh": "土下座"
+          },
+          "where": {
+            "en": "Japan; prostration is recorded in the Chinese account of Wa and shown in Kofun-period haniwa; still used for deep apology.",
+            "zh": "日本；中国史书《魏志倭人传》记载过伏地礼，古坟时代的埴轮也有此姿态；今天仍用于深切道歉。"
+          },
+          "how": {
+            "en": "The apologiser kneels and bows until the forehead nears or touches the floor, below the other person, before speaking the apology.",
+            "zh": "道歉者跪下并俯身，额头贴近或碰到地面，身体低于对方，然后说出道歉的话。"
+          },
+          "pros": {
+            "en": [
+              "Unmistakable sign of contrition",
+              "Often softens the other's anger",
+              "Needs no words or props"
+            ],
+            "zh": [
+              "悔意明确无误",
+              "通常能平息对方怒气",
+              "不需要言语或道具"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Can be coerced as humiliation",
+              "Performed without real change",
+              "Reinforces hierarchy"
+            ],
+            "zh": [
+              "可能被强迫，沦为羞辱",
+              "做了也不一定真改",
+              "强化等级关系"
+            ]
+          },
+          "source": {
+            "title": "Dogeza (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Dogeza"
+          }
+        },
+        {
+          "id": "ifoga",
+          "year": 1800,
+          "year_label": "Samoan tradition (undated)",
+          "name": {
+            "en": "Ifoga (public submission under mats)",
+            "zh": "伊佛加（覆席请罪）"
+          },
+          "where": {
+            "en": "Samoa and the Samoan diaspora; performed by New Zealand's prime minister for the Dawn Raids in 2021.",
+            "zh": "萨摩亚及海外萨摩亚社群；2021 年新西兰总理为“黎明突袭”事件行此礼。"
+          },
+          "how": {
+            "en": "The offender's family sits before the wronged family's house covered in fine mats; if the wronged family lifts the mats, forgiveness is granted, followed by speeches and gifts.",
+            "zh": "犯错一方的家族坐在受害方家门前，身上盖着精编草席；受害方掀开草席即表示原谅，随后发表讲话、交换礼物。"
+          },
+          "pros": {
+            "en": [
+              "Collective repair between families, not just individuals",
+              "Prevents cycles of revenge",
+              "Can count at sentencing"
+            ],
+            "zh": [
+              "在家族之间修复关系，不只是个人",
+              "阻止冤冤相报",
+              "量刑时可作为悔意证据"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Social pressure to accept quickly",
+              "Unsuited to domestic violence",
+              "Does not replace prosecution"
+            ],
+            "zh": [
+              "社会压力促使对方很快接受",
+              "不适合家庭暴力案件",
+              "不能取代刑事追诉"
+            ]
+          },
+          "source": {
+            "title": "Ifoga (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Ifoga"
+          }
+        },
+        {
+          "id": "hooponopono",
+          "year": 1958,
+          "year_label": "traditional; documented 1958",
+          "name": {
+            "en": "Hoʻoponopono (family reconciliation)",
+            "zh": "荷欧波诺波诺（家庭和解）"
+          },
+          "where": {
+            "en": "Hawaiʻi; documented by Mary Kawena Pukui (1958); adapted for individuals by Morrnah Simeona (1976).",
+            "zh": "夏威夷；玛丽·卡韦娜·普库伊于 1958 年记录；1976 年莫尔娜·西梅奥纳改编为个人修习法。"
+          },
+          "how": {
+            "en": "A senior relative or mediator gathers the family; after prayer, each wrong is named, confessed and forgiven, all release one another (kala) and close with a shared meal.",
+            "zh": "由长辈或调解人召集全家；祈祷后，逐一说出过错、认错并得到原谅，彼此“释放”（kala），最后一起吃饭作结。"
+          },
+          "pros": {
+            "en": [
+              "Mutual, not one-sided, release",
+              "Mediator keeps it from becoming blame",
+              "Can be held regularly to prevent conflict"
+            ],
+            "zh": [
+              "双向释放，而非单方面",
+              "调解人防止变成互相指责",
+              "可以定期举行以预防冲突"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Depends on a trusted elder",
+              "Commercial versions strip context",
+              "Hard with outsiders"
+            ],
+            "zh": [
+              "依赖受信任的长者",
+              "商业化版本剥离了语境",
+              "难以用于家族以外的人"
+            ]
+          },
+          "source": {
+            "title": "Hoʻoponopono (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Ho%CA%BBoponopono"
+          }
+        },
+        {
+          "id": "state-apology",
+          "year": 1970,
+          "name": {
+            "en": "National apology gesture",
+            "zh": "国家层面的道歉"
+          },
+          "where": {
+            "en": "Willy Brandt's kneeling at the Warsaw Ghetto memorial (7 Dec 1970); later formal state apologies, e.g. Australia to the Stolen Generations (2008).",
+            "zh": "勃兰特在华沙犹太区起义纪念碑前下跪（1970 年 12 月 7 日）；后来有正式的国家道歉，如澳大利亚向“被偷走的一代”道歉（2008）。"
+          },
+          "how": {
+            "en": "A head of state or government acknowledges a historical wrong on behalf of the nation, by gesture or formal statement, often tied to treaties or reparations.",
+            "zh": "国家元首或政府首脑代表国家，以动作或正式声明承认历史过错，常与条约或赔偿相连。"
+          },
+          "pros": {
+            "en": [
+              "Recognises victims publicly",
+              "Can open diplomatic or legal repair",
+              "Sets a national story"
+            ],
+            "zh": [
+              "公开承认受害者",
+              "可以打开外交或法律修复的通道",
+              "确立国家叙事"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Divisive at home (48% of West Germans called it excessive)",
+              "Words without reparations ring hollow",
+              "Who apologises for whom is contested"
+            ],
+            "zh": [
+              "国内意见分裂（48% 的西德人认为过分）",
+              "只有言辞没有赔偿显得空洞",
+              "谁代表谁道歉存在争议"
+            ]
+          },
+          "source": {
+            "title": "Kniefall von Warschau (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Kniefall_von_Warschau"
+          }
+        },
+        {
+          "id": "apology-law",
+          "year": 1986,
+          "name": {
+            "en": "Apology laws ('I'm sorry' laws)",
+            "zh": "道歉法（“对不起”法）"
+          },
+          "where": {
+            "en": "Massachusetts (1986), the first US state; about 38 states by the 2010s, mainly for medical errors and accidents.",
+            "zh": "马萨诸塞州（1986）率先立法；到 2010 年代约 38 个州跟进，主要针对医疗差错和事故。"
+          },
+          "how": {
+            "en": "Statements of sympathy or benevolence after an accident cannot be used as evidence of liability; 'full' versions also protect admissions of fault.",
+            "zh": "事故后表达同情或善意的话不能作为承担责任的证据；“完全型”法律连承认过错也一并保护。"
+          },
+          "pros": {
+            "en": [
+              "Lets doctors and drivers say sorry",
+              "May reduce lawsuits and settlements",
+              "Encourages disclosure of errors"
+            ],
+            "zh": [
+              "让医生和司机敢于道歉",
+              "可能减少诉讼和赔偿",
+              "鼓励公开差错"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Partial laws protect only sympathy",
+              "Victims may receive strategic apologies",
+              "Patchwork rules across states"
+            ],
+            "zh": [
+              "部分型法律只保护同情话语",
+              "受害者可能收到策略性的道歉",
+              "各州规则不一"
+            ]
+          },
+          "source": {
+            "title": "Massachusetts General Laws c. 233 § 23D (benevolent statements)",
+            "url": "https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleII/Chapter233/Section23D"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Political Apologies database",
+          "author": "Institute for the Study of Human Rights, Columbia University",
+          "year": 2026,
+          "kind": "database",
+          "url": "https://web.archive.org/web/2024/https://humanrightscolumbia.org/ahda/political-apologies",
+          "note": {
+            "en": "Searchable chronology of political apologies worldwide since the 1940s.",
+            "zh": "可检索的全球政治道歉年表，覆盖 1940 年代至今。"
+          }
+        },
+        {
+          "title": "Ifoga",
+          "author": "Wikipedia contributors",
+          "year": 2026,
+          "kind": "database",
+          "url": "https://en.wikipedia.org/wiki/Ifoga",
+          "note": {
+            "en": "Concise account of a customary apology protocol and its place in modern Samoan and New Zealand law.",
+            "zh": "简明介绍一种习惯法道歉协议，以及它在当代萨摩亚和新西兰法律中的位置。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "hospitality",
+      "sector": "everyday",
+      "name": {
+        "en": "Hospitality & hosting strangers",
+        "zh": "款待与接待陌生人"
+      },
+      "problem": {
+        "en": "Letting travellers and strangers sleep and eat safely in someone else's home or territory.",
+        "zh": "让旅人和陌生人能在别人家里或地盘上安全地吃住。"
+      },
+      "summary": {
+        "en": "Ancient codes made hosting strangers a sacred duty backed by gods or honour, with matching duties for guests. Religious houses and endowed caravanserais institutionalised it. After 1949, travel networks rebuilt free hosting through vetting and references, and Airbnb turned the same trust machinery into a market.",
+        "zh": "古代的规范把接待陌生人当作神圣义务，以神明或荣誉为后盾，客人也有相应的义务。修道院和有宗教捐赠的商队驿站把它制度化。1949 年后，旅行网络用审核和推荐重建免费接待，Airbnb 又把同一套信任机制做成了市场。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "xenia",
+          "year": -750,
+          "year_label": "8th c. BCE (Homer)",
+          "name": {
+            "en": "Xenia (guest-friendship)",
+            "zh": "希腊的宾客之谊（xenia）"
+          },
+          "where": {
+            "en": "Ancient Greece, as portrayed in Homer's epics; guarded by Zeus Xenios.",
+            "zh": "古希腊，见于荷马史诗；由“宾客之神”宙斯守护。"
+          },
+          "how": {
+            "en": "The host offers a bath, food, drink and gifts and asks no questions until the guest has eaten; the guest brings news, does no harm and hosts in return later.",
+            "zh": "主人提供沐浴、饮食和礼物，客人吃完前不问来历；客人带来消息、不添麻烦，日后对方来访时回报款待。"
+          },
+          "pros": {
+            "en": [
+              "Makes travel possible without inns",
+              "Creates lasting bonds between families",
+              "Divine sanction deters abuse"
+            ],
+            "zh": [
+              "没有旅店也能出门远行",
+              "在家族之间结下长久情谊",
+              "神明的惩罚吓阻滥用"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Burden falls on the host household",
+              "Breaches can start wars (Paris and Helen)",
+              "Limited to those seen as civilised"
+            ],
+            "zh": [
+              "负担落在主人一家",
+              "违背它可能引发战争（帕里斯与海伦）",
+              "只限于被视为“文明人”的人"
+            ]
+          },
+          "source": {
+            "title": "Xenia (Greek) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Xenia_(Greek)"
+          }
+        },
+        {
+          "id": "melmastia",
+          "year": -500,
+          "year_label": "pre-Islamic (undated)",
+          "name": {
+            "en": "Melmastia and nanawatai (Pashtunwali)",
+            "zh": "普什图法则中的款待与庇护"
+          },
+          "where": {
+            "en": "Pashtun communities of Afghanistan and Pakistan; part of the pre-Islamic code Pashtunwali.",
+            "zh": "阿富汗和巴基斯坦的普什图人；属于前伊斯兰时代即有的普什图法则。"
+          },
+          "how": {
+            "en": "Every visitor, regardless of origin, receives hospitality with no expectation of return; a fugitive who asks for refuge (nanawatai) must be protected at all costs.",
+            "zh": "任何来访者，不论出身，都受到不求回报的款待；前来求庇护（nanawatai）的人，必须不惜代价加以保护。"
+          },
+          "pros": {
+            "en": [
+              "Strong safety net in harsh terrain",
+              "Honour makes it reliable",
+              "Covers even fugitives"
+            ],
+            "zh": [
+              "在严酷环境中是可靠的安全网",
+              "以荣誉为保证，十分可靠",
+              "连逃亡者也受保护"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Costly for poor hosts",
+              "Can shelter wrongdoers from justice",
+              "Breaches trigger feuds"
+            ],
+            "zh": [
+              "贫穷的主人代价很大",
+              "可能让犯罪者逃避惩处",
+              "违背者会引发世仇"
+            ]
+          },
+          "source": {
+            "title": "Pashtunwali (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Pashtunwali"
+          }
+        },
+        {
+          "id": "benedict-53",
+          "year": 530,
+          "year_label": "c. 530",
+          "name": {
+            "en": "Rule of Saint Benedict, chapter 53",
+            "zh": "《圣本笃会规》第 53 章"
+          },
+          "where": {
+            "en": "Benedictine monasteries across Europe, from c. 530.",
+            "zh": "约 530 年起遍及欧洲的本笃会修道院。"
+          },
+          "how": {
+            "en": "All guests are received as Christ; the abbot or his deputy greets them, a monk is assigned to look after them, and the abbot eats with guests.",
+            "zh": "所有客人都被当作基督来接待；院长或其代理人迎接，指派一名修士照料，院长与客人同桌用餐。"
+          },
+          "pros": {
+            "en": [
+              "Institutional hosting, not dependent on one family",
+              "Network of houses along pilgrim routes",
+              "Special care for the poor"
+            ],
+            "zh": [
+              "机构化接待，不依赖某一家人",
+              "朝圣路线上连成网络",
+              "特别照顾穷人"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Guests kept apart from monastic life",
+              "Costs strain smaller houses",
+              "Depends on religious authority"
+            ],
+            "zh": [
+              "客人与修士生活隔开",
+              "小修道院负担沉重",
+              "依赖宗教权威"
+            ]
+          },
+          "source": {
+            "title": "Rule of Saint Benedict (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Rule_of_Saint_Benedict"
+          }
+        },
+        {
+          "id": "caravanserai",
+          "year": 710,
+          "year_label": "early 8th c.",
+          "name": {
+            "en": "Caravanserai and endowed inns",
+            "zh": "商队驿站与宗教捐赠客栈"
+          },
+          "where": {
+            "en": "Islamic world and the Silk Road; earliest identified Islamic example at Qasr al-Hayr al-Sharqi (early 8th c.).",
+            "zh": "伊斯兰世界与丝绸之路；已知最早的伊斯兰实例是东海尔宫（8 世纪初）。"
+          },
+          "how": {
+            "en": "Fortified courtyards about a day's journey apart lodge merchants, animals and goods; many were funded or run through a waqf endowment.",
+            "zh": "大约每隔一天路程有一座带围墙的院落，供商人、牲畜和货物住宿；许多由瓦克夫（宗教捐赠）出资或管理。"
+          },
+          "pros": {
+            "en": [
+              "Predictable shelter on long routes",
+              "Security for goods and animals",
+              "Endowments keep it running for centuries"
+            ],
+            "zh": [
+              "长途路线上有可预期的落脚点",
+              "货物和牲畜安全",
+              "捐赠让它运转几百年"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Fixed to trade routes",
+              "Hosting becomes impersonal",
+              "Declines when routes shift"
+            ],
+            "zh": [
+              "只在商路沿线",
+              "接待变得不讲人情",
+              "商路改道便衰落"
+            ]
+          },
+          "source": {
+            "title": "Caravanserai (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Caravanserai"
+          }
+        },
+        {
+          "id": "servas",
+          "year": 1949,
+          "name": {
+            "en": "Servas: vetted free homestays for peace",
+            "zh": "Servas：经审核的和平免费寄宿"
+          },
+          "where": {
+            "en": "Founded in Denmark in 1949 by Bob Luitweiler and students after the Second World War.",
+            "zh": "二战后由鲍勃·吕特维勒与学生于 1949 年在丹麦创立。"
+          },
+          "how": {
+            "en": "Members are interviewed by a national coordinator before joining; hosts offer free stays and share daily life, travellers come to meet people rather than sightsee.",
+            "zh": "成员加入前要接受各国协调人面谈；主人免费提供住宿并分享日常生活，旅行者为结识人而来，不为观光。"
+          },
+          "pros": {
+            "en": [
+              "Interview vetting builds trust",
+              "Explicit peace-building purpose",
+              "No money changes hands"
+            ],
+            "zh": [
+              "面谈审核建立信任",
+              "明确以促进和平为目的",
+              "不涉及金钱"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Slow, paper-based joining",
+              "Small network",
+              "Annual fees and gatekeeping"
+            ],
+            "zh": [
+              "入会慢、依赖纸面流程",
+              "网络规模小",
+              "有年费和门槛"
+            ]
+          },
+          "source": {
+            "title": "Servas International (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Servas_International"
+          }
+        },
+        {
+          "id": "couchsurfing",
+          "year": 2004,
+          "name": {
+            "en": "Couchsurfing",
+            "zh": "沙发客（Couchsurfing）"
+          },
+          "where": {
+            "en": "Website launched 2004; became for-profit in 2011 and introduced a membership fee in 2020.",
+            "zh": "网站 2004 年上线；2011 年转为营利公司，2020 年开始收会员费。"
+          },
+          "how": {
+            "en": "Hosts offer a free couch to strangers found online; public references after each stay and optional verification let others judge who to trust.",
+            "zh": "主人通过网络把沙发免费借给陌生人；每次住宿后留下公开评价，再加上可选的身份验证，供其他人判断能否信任。"
+          },
+          "pros": {
+            "en": [
+              "Free, cross-cultural travel at scale",
+              "Reputation replaces personal introduction",
+              "Global community events"
+            ],
+            "zh": [
+              "大规模、跨文化的免费旅行",
+              "用信誉代替熟人介绍",
+              "全球社群活动"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Safety risks, especially for women",
+              "Members felt betrayed by the for-profit turn",
+              "Fee in 2020 drove users away"
+            ],
+            "zh": [
+              "安全风险，尤其是对女性",
+              "转为营利让成员觉得被背叛",
+              "2020 年收费导致用户流失"
+            ]
+          },
+          "source": {
+            "title": "Couchsurfing (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Couchsurfing"
+          }
+        },
+        {
+          "id": "airbnb",
+          "year": 2008,
+          "name": {
+            "en": "Airbnb: paid hosting with two-way reviews",
+            "zh": "Airbnb：付费接待与双向评价"
+          },
+          "where": {
+            "en": "Founded in San Francisco in 2008; now in most countries.",
+            "zh": "2008 年创立于旧金山；如今覆盖大多数国家。"
+          },
+          "how": {
+            "en": "Hosts list rooms or homes at a price; the platform handles payment, and guests and hosts review each other, with reviews revealed only after both submit.",
+            "zh": "房东定价出租房间或整套房；平台处理付款，房客和房东互相评价，双方都提交后评价才公开。"
+          },
+          "pros": {
+            "en": [
+              "Strangers trust each other at global scale",
+              "Income for hosts",
+              "Reviews discipline both sides"
+            ],
+            "zh": [
+              "陌生人在全球范围内互相信任",
+              "给房东带来收入",
+              "评价约束双方"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Hospitality becomes a business",
+              "Pushes up rents and hollows neighbourhoods",
+              "Ratings inflate and hide bias"
+            ],
+            "zh": [
+              "款待变成生意",
+              "推高房租、掏空街区",
+              "评分虚高并掩盖偏见"
+            ]
+          },
+          "source": {
+            "title": "Airbnb (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Airbnb"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Of Hospitality",
+          "author": "Jacques Derrida & Anne Dufourmantelle",
+          "year": 2000,
+          "kind": "book",
+          "url": "https://web.archive.org/web/2023/https://www.sup.org/books/title/?id=633",
+          "note": {
+            "en": "Philosophical classic on the tension between unconditional hospitality and the host's rules.",
+            "zh": "哲学经典：讨论无条件的款待与主人规则之间的张力。"
+          }
+        },
+        {
+          "title": "Hospitality and Islam: Welcoming in God's Name",
+          "author": "Mona Siddiqui",
+          "year": 2015,
+          "kind": "book",
+          "url": "https://yalebooks.yale.edu/book/9780300211863/hospitality-and-islam/",
+          "note": {
+            "en": "Traces hospitality across Islamic law, Sufi writing and everyday practice, comparing Christian ideas.",
+            "zh": "梳理伊斯兰法、苏菲著作与日常实践中的款待，并与基督教观念比较。"
+          }
+        },
+        {
+          "title": "Surfing a Web of Trust: Reputation and Reciprocity on CouchSurfing.com",
+          "author": "Debra Lauterbach, Hung Truong, Tanuj Shah & Lada Adamic",
+          "year": 2009,
+          "kind": "paper",
+          "url": "https://doi.org/10.1109/CSE.2009.345",
+          "note": {
+            "en": "Data study of how references and vouching make free hosting between strangers work.",
+            "zh": "数据研究：推荐评价与担保如何让陌生人之间的免费接待运转起来。"
+          }
+        }
+      ],
+      "work_ids": [
+        "rirkrit-tiravanija--untitled-free",
+        "lauren-lee-mccarthy--host"
+      ]
+    },
+    {
+      "id": "invitations",
+      "sector": "everyday",
+      "name": {
+        "en": "Invitations & RSVPs",
+        "zh": "邀请与回复"
+      },
+      "problem": {
+        "en": "Letting a host know in advance who will come, so space, food and seating can be planned.",
+        "zh": "让主人事先知道谁会来，好安排场地、饮食和座位。"
+      },
+      "summary": {
+        "en": "Invitations moved from cards left at the door and engraved letters requiring a reply in kind, to machine-readable calendar replies and link-based guest lists. Each step made replying cheaper; hosts complain that cheap replies are also less binding.",
+        "zh": "邀请从门口留下的名片、要求同样格式回复的雕版信函，演变为机器可读的日历回复和链接式宾客名单。每一步都让回复更省事；主人则抱怨，省事的回复也更没有约束力。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "visiting-card",
+          "year": 1615,
+          "name": {
+            "en": "Visiting cards and calls",
+            "zh": "拜帖与名片拜访"
+          },
+          "where": {
+            "en": "France ('carte d'adresse', 1615-1800), then European and American high society through the 19th c.",
+            "zh": "法国（1615 至 1800 年称“carte d'adresse”），后流行于 19 世纪欧美上流社会。"
+          },
+          "how": {
+            "en": "A visitor leaves a card at a house; a card sent back invites a visit, silence or a card in an envelope declines. A folded corner shows it was delivered in person.",
+            "zh": "来访者在门口留下名片；对方回送名片表示欢迎来访，不回或装进信封送回表示婉拒。折角表示是本人亲自送来的。"
+          },
+          "pros": {
+            "en": [
+              "Asks without forcing a face-to-face refusal",
+              "Rich code of subtle signals",
+              "Leaves a record of who called"
+            ],
+            "zh": [
+              "请求见面而不必当面被拒",
+              "有一套细腻的信号",
+              "留下谁来过的记录"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Opaque to outsiders and newcomers",
+              "Time-consuming social labour",
+              "Reinforces class boundaries"
+            ],
+            "zh": [
+              "外人和新来者看不懂",
+              "耗时的社交劳动",
+              "强化阶层边界"
+            ]
+          },
+          "source": {
+            "title": "Visiting card (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Visiting_card"
+          }
+        },
+        {
+          "id": "red-invitation",
+          "year": 1900,
+          "year_label": "traditional (undated)",
+          "name": {
+            "en": "Red wedding invitation and gift-money ledger",
+            "zh": "红色请柬与礼金簿"
+          },
+          "where": {
+            "en": "Chinese weddings in China and the diaspora.",
+            "zh": "中国及海外华人的婚礼。"
+          },
+          "how": {
+            "en": "A red invitation (请柬) names the banquet; guests reply by attending and giving money in a red envelope, recorded in a ledger so the couple can reciprocate at the guests' own events.",
+            "zh": "红色请柬写明喜宴；宾客以出席并送红包回应，礼金记入礼簿，新人日后在对方办事时回礼。"
+          },
+          "pros": {
+            "en": [
+              "Banquet costs shared by guests",
+              "Ledger keeps reciprocity fair",
+              "Clear signal of inclusion in a network"
+            ],
+            "zh": [
+              "宾客分担喜宴开销",
+              "礼簿让礼尚往来有据可查",
+              "清楚表明被纳入关系网"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Invitations can feel like bills (红色炸弹)",
+              "Rising gift amounts strain young guests",
+              "Hard to decline without offence"
+            ],
+            "zh": [
+              "请柬像账单（“红色炸弹”）",
+              "礼金水涨船高，年轻人吃不消",
+              "很难不得罪人地推辞"
+            ]
+          },
+          "source": {
+            "title": "Red envelope (Wikipedia), on weddings",
+            "url": "https://en.wikipedia.org/wiki/Red_envelope"
+          }
+        },
+        {
+          "id": "formal-rsvp",
+          "year": 1922,
+          "name": {
+            "en": "Formal invitation with RSVP",
+            "zh": "附 RSVP 的正式请柬"
+          },
+          "where": {
+            "en": "Anglo-American etiquette, codified in Emily Post's Etiquette (1922); 'répondez s'il vous plaît' borrowed from French.",
+            "zh": "英美礼仪，由艾米莉·波斯特《礼仪》（1922）系统化；“répondez s'il vous plaît”借自法语。"
+          },
+          "how": {
+            "en": "An engraved third-person invitation asks for a reply; the guest answers promptly in the same form, by hand, accepting or regretting.",
+            "zh": "以第三人称印制的请柬要求回复；客人须尽快以同样格式亲笔回复，接受或致歉。"
+          },
+          "pros": {
+            "en": [
+              "Host gets a firm headcount",
+              "Written record of commitment",
+              "Signals seriousness of event"
+            ],
+            "zh": [
+              "主人得到确切人数",
+              "书面承诺有据可查",
+              "显示活动的正式程度"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Slow and costly",
+              "Many guests ignore it ('regrets only' arose)",
+              "Rules exclude those not taught them"
+            ],
+            "zh": [
+              "慢且昂贵",
+              "很多人不回（于是有了“不来再回复”）",
+              "没学过规矩的人被排除在外"
+            ]
+          },
+          "source": {
+            "title": "Emily Post, Etiquette (1922), Project Gutenberg",
+            "url": "https://www.gutenberg.org/ebooks/14314"
+          }
+        },
+        {
+          "id": "evite",
+          "year": 1998,
+          "name": {
+            "en": "Online invitations (Evite)",
+            "zh": "在线邀请（Evite）"
+          },
+          "where": {
+            "en": "Evite, founded 1998 in the US.",
+            "zh": "Evite，1998 年创立于美国。"
+          },
+          "how": {
+            "en": "The host emails a link; guests click yes, no or maybe and can see the guest list and comments; the host gets a live tally.",
+            "zh": "主人发出邮件链接；客人点“去”“不去”或“可能”，可以看到宾客名单和留言；主人实时看到统计。"
+          },
+          "pros": {
+            "en": [
+              "Free and instant",
+              "Automatic headcount and reminders",
+              "'Maybe' lowers social pressure"
+            ],
+            "zh": [
+              "免费、即时",
+              "自动统计人数、自动提醒",
+              "“可能”降低了社交压力"
+            ]
+          },
+          "cons": {
+            "en": [
+              "'Maybe' makes planning harder",
+              "Feels less personal than paper",
+              "Easy to ignore in a full inbox"
+            ],
+            "zh": [
+              "“可能”让安排更难",
+              "比纸质请柬冷淡",
+              "满满的收件箱里很容易被忽略"
+            ]
+          },
+          "source": {
+            "title": "Evite (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Evite"
+          }
+        },
+        {
+          "id": "itip",
+          "year": 1998,
+          "name": {
+            "en": "Calendar invites (iCalendar / iTIP)",
+            "zh": "日历邀请（iCalendar / iTIP）"
+          },
+          "where": {
+            "en": "IETF standards RFC 2445 and RFC 2446 (1998), used by Outlook, Google Calendar and Apple Calendar.",
+            "zh": "IETF 标准 RFC 2445 与 RFC 2446（1998），被 Outlook、Google 日历、苹果日历采用。"
+          },
+          "how": {
+            "en": "The organiser sends a machine-readable REQUEST; each attendee's software returns a REPLY of ACCEPTED, DECLINED or TENTATIVE, and the event lands in their calendar.",
+            "zh": "发起人发出机器可读的 REQUEST；每位参与者的软件回复 REPLY：接受、拒绝或暂定，活动随即写入日历。"
+          },
+          "pros": {
+            "en": [
+              "Works across different calendar apps",
+              "Replies update automatically",
+              "Clashes visible before accepting"
+            ],
+            "zh": [
+              "跨不同日历软件通用",
+              "回复自动更新",
+              "接受前就能看到时间冲突"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Accepting is so cheap it means little",
+              "Spam invites inject events",
+              "Formal tone for social life"
+            ],
+            "zh": [
+              "接受太容易，承诺分量轻",
+              "垃圾邀请可以塞进日程",
+              "用于社交显得过于正式"
+            ]
+          },
+          "source": {
+            "title": "RFC 2446: iCalendar Transport-Independent Interoperability Protocol (iTIP)",
+            "url": "https://www.rfc-editor.org/rfc/rfc2446"
+          }
+        },
+        {
+          "id": "partiful",
+          "year": 2019,
+          "name": {
+            "en": "Link-based party invites (Partiful)",
+            "zh": "链接式派对邀请（Partiful）"
+          },
+          "where": {
+            "en": "Partiful, founded 2019; popular with Gen Z and millennials, Google Play's Best App of 2024.",
+            "zh": "Partiful，2019 年创立；在 Z 世代和千禧一代中流行，获 Google Play 2024 年度最佳应用。"
+          },
+          "how": {
+            "en": "Host shares a link by text or social media; guests RSVP with a verified phone number, no app needed, react with emojis and get text blasts and photo albums.",
+            "zh": "主人通过短信或社交媒体分享链接；客人用验证过的手机号回复，不需要装应用，可以发表情回应，还会收到群发短信和相册。"
+          },
+          "pros": {
+            "en": [
+              "Frictionless for guests",
+              "Guest list and hype visible",
+              "Host can poll dates and collect money"
+            ],
+            "zh": [
+              "对客人几乎零门槛",
+              "宾客名单和热度看得见",
+              "主人能投票选日期、收钱"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Public lists create FOMO and exclusion",
+              "Phone number becomes the price of entry",
+              "Social life runs through a startup"
+            ],
+            "zh": [
+              "公开名单制造错失恐惧和排斥",
+              "手机号成了入场券",
+              "社交生活经由一家创业公司"
+            ]
+          },
+          "source": {
+            "title": "Partiful (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Partiful"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Etiquette in Society, in Business, in Politics, and at Home",
+          "author": "Emily Post",
+          "year": 1922,
+          "kind": "book",
+          "url": "https://www.gutenberg.org/ebooks/14314",
+          "note": {
+            "en": "The canonical rulebook for formal invitations and replies, free online.",
+            "zh": "关于正式请柬与回复的权威规范书，可免费在线阅读。"
+          }
+        },
+        {
+          "title": "If You Want Me to RSVP, Then You Need to Actually Invite Me",
+          "author": "Krystal D'Costa",
+          "year": 2013,
+          "kind": "essay",
+          "url": "https://www.scientificamerican.com/blog/anthropology-in-practice/if-you-want-me-to-rsvp-then-you-need-to-actually-invite-me/",
+          "note": {
+            "en": "An anthropologist on why mass digital invitations weaken the obligation to reply.",
+            "zh": "一位人类学家分析：为什么群发的数字邀请削弱了回复的义务。"
+          }
+        },
+        {
+          "title": "Is it R.I.P. for the RSVP?",
+          "author": "The Seattle Times",
+          "year": 2003,
+          "kind": "article",
+          "url": "https://archive.seattletimes.com/archive/20031207/rsvp07/is-it-rip-for-the-rsvp-what-to-do-when-guests-dont-reply-to-invitations",
+          "note": {
+            "en": "Etiquette teachers on the long decline of replies, before and after e-invites.",
+            "zh": "礼仪教师谈回复率的长期下滑，以及电子邀请前后的变化。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "lost-and-found",
+      "sector": "everyday",
+      "name": {
+        "en": "Lost and found",
+        "zh": "失物招领"
+      },
+      "problem": {
+        "en": "Returning lost things to their owners when finders have no direct way to reach them.",
+        "zh": "在拾得者无法直接联系失主时，把失物还给失主。"
+      },
+      "summary": {
+        "en": "Religious law made the finder a temporary trustee with a duty to announce; states then centralised found property in offices and police posts, and Japan added rewards and deadlines that make returns routine. Since 2013, Bluetooth trackers let the owner's own network of strangers' phones find the item.",
+        "zh": "宗教法让拾得者成为临时保管人，负有公告义务；随后国家把拾得物集中到招领处和警察局，日本又加上报酬和期限，让归还成为常规。2013 年以来，蓝牙追踪器借助陌生人的手机网络，让失主自己找到东西。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "stone-of-claims",
+          "year": -100,
+          "year_label": "Second Temple era",
+          "name": {
+            "en": "Announcement at the Stone of Claims",
+            "zh": "“认领石”上的公告"
+          },
+          "where": {
+            "en": "Jerusalem in the Second Temple period, as described in the Talmud; based on the Torah's duty to return lost property.",
+            "zh": "据《塔木德》记载，第二圣殿时期的耶路撒冷；基于《托拉》归还失物的义务。"
+          },
+          "how": {
+            "en": "Finders announced found objects at a known stone; claimants had to give identifying marks before taking the item back.",
+            "zh": "拾得者在一块众所周知的石头旁公告拾到的东西；认领者须说出特征才能领回。"
+          },
+          "pros": {
+            "en": [
+              "One known place to look",
+              "Identifying marks prevent false claims",
+              "Duty is moral and legal"
+            ],
+            "zh": [
+              "有一个固定的地方可找",
+              "说出特征防止冒领",
+              "既是道德义务也是法律义务"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Owner must travel to the city",
+              "Works only during pilgrim gatherings",
+              "Unmarked items cannot be claimed"
+            ],
+            "zh": [
+              "失主必须进城",
+              "只在朝圣人群聚集时有效",
+              "没有特征的东西无法认领"
+            ]
+          },
+          "source": {
+            "title": "Lost property office (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Lost_property_office"
+          }
+        },
+        {
+          "id": "luqata",
+          "year": 630,
+          "year_label": "7th c.",
+          "name": {
+            "en": "Luqaṭa: announce for a year",
+            "zh": "拾遗（luqaṭa）：公告一年"
+          },
+          "where": {
+            "en": "Islamic law, from hadith narrated by Zayd ibn Khalid (Sahih al-Bukhari).",
+            "zh": "伊斯兰法，源自宰德·本·哈立德传述的圣训（《布哈里圣训实录》）。"
+          },
+          "how": {
+            "en": "The finder is a trustee: note the container and tie, announce the find publicly for a year, return it to anyone who describes it; only then may the finder use it, still owing the owner if they appear.",
+            "zh": "拾得者是受托人：记下容器和系绳，公开公告一年，谁能描述清楚就还给谁；之后拾得者才可使用，失主出现时仍需偿还。"
+          },
+          "pros": {
+            "en": [
+              "Clear duty and deadline",
+              "Description test is cheap to apply",
+              "Lost animals have separate rules"
+            ],
+            "zh": [
+              "义务和期限都清楚",
+              "描述检验简便易行",
+              "走失牲畜另有规则"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Year-long burden on the finder",
+              "Announcing relies on markets and mosques",
+              "Descriptions can be guessed"
+            ],
+            "zh": [
+              "拾得者要负担一整年",
+              "公告依赖市场和清真寺",
+              "特征可能被猜中"
+            ]
+          },
+          "source": {
+            "title": "Sahih al-Bukhari 2438, on found property (sunnah.com)",
+            "url": "https://sunnah.com/bukhari:2438"
+          }
+        },
+        {
+          "id": "yoro-code",
+          "year": 718,
+          "name": {
+            "en": "State finder's rules in Japan's Yōrō Code",
+            "zh": "日本《养老律令》中的拾得物规定"
+          },
+          "where": {
+            "en": "Japan's Yōrō Code of 718, the root of its lost-property system.",
+            "zh": "日本 718 年《养老律令》，日本失物制度的源头。"
+          },
+          "how": {
+            "en": "Finders were to hand found property to officials, who kept it and sought the owner, making the state, not the finder, the custodian.",
+            "zh": "拾得者须把拾得物交给官府，由官府保管并寻找失主；保管者是国家，而不是拾得者。"
+          },
+          "pros": {
+            "en": [
+              "Central custody beats scattered finders",
+              "Creates a written legal duty to report"
+            ],
+            "zh": [
+              "集中保管胜过分散在各个拾得者手里",
+              "确立了上交的成文法律义务"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Bureaucratic, slow to reach owners",
+              "Depends on trust in officials"
+            ],
+            "zh": [
+              "官僚化，找到失主慢",
+              "依赖对官府的信任"
+            ]
+          },
+          "source": {
+            "title": "Lost property office (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Lost_property_office"
+          }
+        },
+        {
+          "id": "paris-office",
+          "year": 1805,
+          "name": {
+            "en": "Municipal lost property office",
+            "zh": "市政失物招领处"
+          },
+          "where": {
+            "en": "Paris, ordered by Napoleon in 1805; later Transport for London and city offices worldwide.",
+            "zh": "巴黎，1805 年由拿破仑下令设立；后来有伦敦交通局和世界各城市的失物处。"
+          },
+          "how": {
+            "en": "Anything found in the streets or on transport goes to one central office, logged by type and date; owners search and claim, unclaimed items are sold or donated after a set period.",
+            "zh": "街上或交通工具上拾到的东西都送到一个中心处，按类别和日期登记；失主前来查找认领，过期无人认领则拍卖或捐赠。"
+          },
+          "pros": {
+            "en": [
+              "One place to look in a big city",
+              "Professional logging and storage",
+              "Deadline clears the shelves"
+            ],
+            "zh": [
+              "大城市里有一个固定地方可找",
+              "专业登记和保管",
+              "期限一到就清库"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Owners must know it exists",
+              "Matching by hand is slow",
+              "Most items never reunited"
+            ],
+            "zh": [
+              "失主得知道有这个地方",
+              "人工比对很慢",
+              "大部分物品从未物归原主"
+            ]
+          },
+          "source": {
+            "title": "Lost property office (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Lost_property_office"
+          }
+        },
+        {
+          "id": "japan-reward",
+          "year": 1899,
+          "name": {
+            "en": "Police custody with finder's reward (Japan)",
+            "zh": "警察保管加拾得报酬（日本）"
+          },
+          "where": {
+            "en": "Japan's Lost Property Act (1899, revised 2006); handled at kōban police boxes; Tokyo processes millions of items a year.",
+            "zh": "日本《遗失物法》（1899 年制定，2006 年修订）；在派出所（交番）处理；东京每年经手数百万件物品。"
+          },
+          "how": {
+            "en": "Finders report within 7 days to police (24 hours to a facility); police hold items 3 months; the owner pays the finder 5-20% of the value, or the finder gets the item if unclaimed.",
+            "zh": "拾得者须在 7 天内交给警察（在设施内拾得则 24 小时内交管理者）；警察保管 3 个月；失主付给拾得者价值 5% 至 20% 的报酬，无人认领则归拾得者。"
+          },
+          "pros": {
+            "en": [
+              "Rewards honesty on both sides",
+              "Dense kōban network makes reporting easy",
+              "Very high return rates"
+            ],
+            "zh": [
+              "对双方的诚实都有回报",
+              "交番密布，报失和交送都方便",
+              "归还率极高"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Paperwork for finders",
+              "Costly police workload",
+              "Reward claims can feel awkward"
+            ],
+            "zh": [
+              "拾得者要填表",
+              "警察工作量大、成本高",
+              "索要报酬可能显得尴尬"
+            ]
+          },
+          "source": {
+            "title": "National Police Agency of Japan: If you found property on the road",
+            "url": "https://www.npa.go.jp/bureau/soumu/ishitsubutsu/otoshimono/en/pickedup-road.html"
+          }
+        },
+        {
+          "id": "crowd-trackers",
+          "year": 2013,
+          "year_label": "2013-2021",
+          "name": {
+            "en": "Crowd-sourced Bluetooth trackers",
+            "zh": "众包蓝牙追踪器"
+          },
+          "where": {
+            "en": "Tile (2013), Apple's Find My offline network and AirTag (2021), Google's Find My Device network.",
+            "zh": "Tile（2013）、苹果“查找”离线网络与 AirTag（2021）、谷歌“查找我的设备”网络。"
+          },
+          "how": {
+            "en": "A small tag broadcasts an encrypted Bluetooth signal; any nearby phone in the network anonymously relays its location to the owner, who can also mark it lost and show contact details to a finder.",
+            "zh": "小标签发出加密蓝牙信号；网络中任何附近的手机都会匿名把位置转给失主，失主还可以标记丢失，向拾得者显示联系方式。"
+          },
+          "pros": {
+            "en": [
+              "Owner finds the item without a finder's effort",
+              "Huge network of passers-by",
+              "Works on stolen items too"
+            ],
+            "zh": [
+              "不靠拾得者主动，失主自己就能找到",
+              "路人组成巨大网络",
+              "被偷的东西也能追踪"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Used to stalk people",
+              "Ties you to one platform",
+              "Every phone becomes a sensor"
+            ],
+            "zh": [
+              "被用来跟踪他人",
+              "把你绑定在一家平台上",
+              "每部手机都成了传感器"
+            ]
+          },
+          "source": {
+            "title": "AirTag (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/AirTag"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Losers: Recovering Lost Property in Japan and the United States",
+          "author": "Mark D. West",
+          "year": 2003,
+          "kind": "paper",
+          "url": "https://doi.org/10.1111/1540-5893.3702007",
+          "note": {
+            "en": "Compares finders' law, rewards and police kōban to explain why Japan returns so much lost property.",
+            "zh": "比较拾得物法律、报酬制度和交番，解释日本为何能归还如此多的失物。"
+          }
+        },
+        {
+          "title": "Civic Honesty Around the Globe",
+          "author": "Alain Cohn, Michel André Maréchal, David Tannenbaum & Christian Lukas Zünd",
+          "year": 2019,
+          "kind": "paper",
+          "url": "https://doi.org/10.1126/science.aau8712",
+          "note": {
+            "en": "Lost-wallet field experiment in 40 countries: more money in the wallet, more returns.",
+            "zh": "在 40 个国家进行的丢钱包实验：钱包里钱越多，归还越多。"
+          }
+        },
+        {
+          "title": "Lost property office",
+          "author": "Wikipedia contributors",
+          "year": 2026,
+          "kind": "database",
+          "url": "https://en.wikipedia.org/wiki/Lost_property_office",
+          "note": {
+            "en": "Short history from the Stone of Claims and the Yōrō Code to Paris, London and Tokyo.",
+            "zh": "从“认领石”、《养老律令》到巴黎、伦敦、东京的简史。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "reviews-ratings",
+      "sector": "everyday",
+      "name": {
+        "en": "Customer reviews & ratings",
+        "zh": "用户评价与打分"
+      },
+      "problem": {
+        "en": "Letting strangers judge the quality of a restaurant, seller or product before they pay.",
+        "zh": "让陌生人在付钱之前判断一家餐厅、一个卖家或一件商品的好坏。"
+      },
+      "summary": {
+        "en": "Judgement moved from anonymous expert inspectors (Michelin) to aggregated amateur surveys (Zagat), then to open online feedback where anyone can rate anyone (eBay, 大众点评, Yelp). Each widening made ratings more abundant and more gameable, leading to filters, paid manipulation and, by 2024, laws against fake and AI-written reviews.",
+        "zh": "评判从匿名专家评审（米其林）转向汇总的业余调查（Zagat），再到人人可以给任何人打分的线上反馈（eBay、大众点评、Yelp）。每一次扩大都让评分更多，也更容易被操纵，于是出现了过滤算法、付费刷评，以及 2024 年禁止虚假和 AI 代写评论的法规。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "michelin",
+          "year": 1926,
+          "name": {
+            "en": "Michelin stars",
+            "zh": "米其林星级"
+          },
+          "where": {
+            "en": "Michelin Guide, France; one star from 1926, the zero-to-three star scale from 1931; now in dozens of countries including mainland China.",
+            "zh": "法国米其林指南；1926 年开始评一星，1931 年起为零到三星；如今覆盖数十个国家，包括中国大陆。"
+          },
+          "how": {
+            "en": "Anonymous, paid-for inspectors eat at restaurants and award stars: one 'worth a stop', two 'worth a detour', three 'worth a special journey'.",
+            "zh": "匿名、自费用餐的评审员到餐厅吃饭后评星：一星“值得停车一尝”，二星“值得绕道前往”，三星“值得专程造访”。"
+          },
+          "pros": {
+            "en": [
+              "Consistent expert standard",
+              "Hard to bribe or game",
+              "Simple, prestigious signal"
+            ],
+            "zh": [
+              "标准一致、专业",
+              "难以收买或操纵",
+              "信号简单而有分量"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Few restaurants ever covered",
+              "Biased toward French fine dining",
+              "Stars can crush chefs under pressure"
+            ],
+            "zh": [
+              "覆盖的餐厅极少",
+              "偏向法式高级餐饮",
+              "星级压力可能压垮厨师"
+            ]
+          },
+          "source": {
+            "title": "Michelin Guide (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Michelin_Guide"
+          }
+        },
+        {
+          "id": "zagat",
+          "year": 1979,
+          "name": {
+            "en": "Aggregated diner survey (Zagat)",
+            "zh": "汇总食客调查（Zagat）"
+          },
+          "where": {
+            "en": "Tim and Nina Zagat, New York, 1979; bought by Google in 2011.",
+            "zh": "蒂姆与妮娜·扎加特，纽约，1979 年；2011 年被谷歌收购。"
+          },
+          "how": {
+            "en": "Thousands of ordinary diners score food, decor and service; scores are averaged into numbers (originally out of 30) with quoted snippets in a pocket guide.",
+            "zh": "成千上万普通食客分别给食物、装潢和服务打分；平均后成为数字（最初满分 30），配上引语，印成口袋书。"
+          },
+          "pros": {
+            "en": [
+              "Many voices, not one critic",
+              "Separate scores for different qualities",
+              "Covers ordinary restaurants"
+            ],
+            "zh": [
+              "多人意见而非一位评论家",
+              "不同方面分开打分",
+              "覆盖普通餐厅"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Survey-takers skew affluent",
+              "Annual print lags reality",
+              "Averages flatten distinctive places"
+            ],
+            "zh": [
+              "参与者偏富裕",
+              "年刊跟不上变化",
+              "平均分抹平了有个性的店"
+            ]
+          },
+          "source": {
+            "title": "Zagat (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Zagat"
+          }
+        },
+        {
+          "id": "ebay-feedback",
+          "year": 1996,
+          "name": {
+            "en": "Two-way feedback scores (eBay)",
+            "zh": "双向信用评价（eBay）"
+          },
+          "where": {
+            "en": "eBay Feedback Forum, launched February 1996 by Pierre Omidyar.",
+            "zh": "eBay 信用评价论坛，皮埃尔·奥米迪亚 1996 年 2 月推出。"
+          },
+          "how": {
+            "en": "After each trade, buyer and seller leave each other positive, neutral or negative feedback with a comment; the running score sits next to every username.",
+            "zh": "每次交易后，买卖双方互评好评、中评或差评并留言；累计分数显示在每个用户名旁边。"
+          },
+          "pros": {
+            "en": [
+              "Lets strangers trade without meeting",
+              "Reputation is portable and visible",
+              "Cheap to run at scale"
+            ],
+            "zh": [
+              "陌生人无需见面即可交易",
+              "信誉可见、可累积",
+              "大规模运行成本低"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Fear of retaliation suppresses negatives",
+              "New sellers start with nothing",
+              "Scores inflate toward 100%"
+            ],
+            "zh": [
+              "怕被报复，差评被压低",
+              "新卖家从零开始",
+              "分数普遍虚高接近 100%"
+            ]
+          },
+          "source": {
+            "title": "Pierre Omidyar, Founder's letter on the Feedback Forum (eBay, 1996)",
+            "url": "https://pages.ebay.com/services/forum/feedback-foundersnote.html"
+          }
+        },
+        {
+          "id": "dianping",
+          "year": 2003,
+          "name": {
+            "en": "Crowd reviews of local business (大众点评)",
+            "zh": "本地生活大众点评"
+          },
+          "where": {
+            "en": "Dianping, founded in Shanghai in April 2003 by Zhang Tao; merged with Meituan in 2015.",
+            "zh": "大众点评，张涛 2003 年 4 月在上海创立；2015 年与美团合并。"
+          },
+          "how": {
+            "en": "Users rate restaurants and shops with stars and sub-scores for taste, environment and service, write reviews with photos, and see a ranked list of local places.",
+            "zh": "用户给餐厅和店铺打星，并对口味、环境、服务分项评分，写图文点评，看到本地商家排行榜。"
+          },
+          "pros": {
+            "en": [
+              "Covers every street-level shop",
+              "Sub-scores guide different needs",
+              "Photos show what you will get"
+            ],
+            "zh": [
+              "覆盖街头巷尾的每家店",
+              "分项评分满足不同需要",
+              "照片让你知道会吃到什么"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Paid fake reviews (刷单) and review-for-gift deals",
+              "Merchants pressured to buy promotion",
+              "Bad reviewers harassed by shops"
+            ],
+            "zh": [
+              "刷单和“好评返现”",
+              "商家被迫购买推广",
+              "给差评的人遭商家骚扰"
+            ]
+          },
+          "source": {
+            "title": "PEdaily: Dianping's seven years, from near-death to transformation (2014)",
+            "url": "https://news.pedaily.cn/201403/20140327362361.shtml"
+          }
+        },
+        {
+          "id": "yelp",
+          "year": 2004,
+          "name": {
+            "en": "Open star ratings with filtering (Yelp)",
+            "zh": "带过滤的开放星级评价（Yelp）"
+          },
+          "where": {
+            "en": "Yelp, San Francisco, 2004; similar models at Google Maps and TripAdvisor.",
+            "zh": "Yelp，旧金山，2004 年；Google 地图、TripAdvisor 采用类似模式。"
+          },
+          "how": {
+            "en": "Anyone can post a 1-5 star review; software hides reviews it judges unreliable, and an 'Elite' squad of prolific reviewers adds weight.",
+            "zh": "任何人都能发 1 至 5 星的评价；软件把它认为不可靠的评价隐藏起来，高产评论者组成的“精英”群体更有分量。"
+          },
+          "pros": {
+            "en": [
+              "Vast coverage and fresh opinions",
+              "Owners can respond publicly",
+              "Filter fights obvious spam"
+            ],
+            "zh": [
+              "覆盖广、意见新",
+              "店主可以公开回应",
+              "过滤算法挡住明显的垃圾评论"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Filter is opaque and contested",
+              "Extremes post more than the satisfied middle",
+              "A few stars move revenue sharply"
+            ],
+            "zh": [
+              "过滤规则不透明、有争议",
+              "极端意见比满意的大多数更爱发声",
+              "相差几颗星收入就大起大落"
+            ]
+          },
+          "source": {
+            "title": "Yelp (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Yelp"
+          }
+        },
+        {
+          "id": "ftc-rule",
+          "year": 2024,
+          "name": {
+            "en": "Legal ban on fake and AI-written reviews",
+            "zh": "禁止虚假与 AI 代写评论的法规"
+          },
+          "where": {
+            "en": "US Federal Trade Commission rule, announced August 2024, effective October 2024; similar rules in the EU and UK.",
+            "zh": "美国联邦贸易委员会规定，2024 年 8 月公布、10 月生效；欧盟和英国也有类似规定。"
+          },
+          "how": {
+            "en": "Businesses may not buy, sell or write fake reviews (including AI-generated ones), hide negative reviews, or use insider reviews without disclosure; violators face civil penalties per violation.",
+            "zh": "企业不得购买、出售或撰写虚假评论（包括 AI 生成的），不得压制差评，内部人员评论须披露；违者每次违规都可被处以民事罚款。"
+          },
+          "pros": {
+            "en": [
+              "Restores some trust in ratings",
+              "Targets the paid-review industry",
+              "Covers AI-generated fakes"
+            ],
+            "zh": [
+              "恢复一些对评分的信任",
+              "打击付费刷评产业",
+              "把 AI 伪造纳入监管"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Hard to detect at scale",
+              "Platforms abroad out of reach",
+              "Does not fix honest but biased reviews"
+            ],
+            "zh": [
+              "大规模检测困难",
+              "管不到境外平台",
+              "解决不了真实但有偏的评价"
+            ]
+          },
+          "source": {
+            "title": "Federal Register: Trade Regulation Rule on the Use of Consumer Reviews and Testimonials (FTC, 22 Aug 2024)",
+            "url": "https://www.federalregister.gov/documents/2024/08/22/2024-18519/trade-regulation-rule-on-the-use-of-consumer-reviews-and-testimonials"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Reputation Systems",
+          "author": "Paul Resnick, Ko Kuwabara, Richard Zeckhauser & Eric Friedman",
+          "year": 2000,
+          "kind": "paper",
+          "url": "https://presnick.people.si.umich.edu/papers/cacm00/reputations.pdf",
+          "note": {
+            "en": "The classic analysis of how online feedback lets strangers trust each other, and where it fails.",
+            "zh": "经典分析：在线反馈如何让陌生人互相信任，又在哪里失灵。"
+          }
+        },
+        {
+          "title": "The Digitization of Word of Mouth: Promise and Challenges of Online Feedback Mechanisms",
+          "author": "Chrysanthos Dellarocas",
+          "year": 2003,
+          "kind": "paper",
+          "url": "https://econpapers.repec.org/RePEc:mit:sloanp:1851",
+          "note": {
+            "en": "Surveys design choices in online rating systems and their vulnerabilities.",
+            "zh": "综述在线评分系统的设计选择及其弱点。"
+          }
+        },
+        {
+          "title": "Reviews, Reputation, and Revenue: The Case of Yelp.com",
+          "author": "Michael Luca",
+          "year": 2016,
+          "kind": "paper",
+          "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=41233",
+          "note": {
+            "en": "Shows that one extra Yelp star raises independent restaurant revenue by 5-9%.",
+            "zh": "研究表明，Yelp 每多一颗星，独立餐厅收入提高 5% 至 9%。"
+          }
+        }
+      ],
+      "work_ids": []
+    }
+  ]
+}

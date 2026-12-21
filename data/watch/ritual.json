@@ -1,0 +1,1990 @@
+{
+  "sector": "ritual",
+  "domains": [
+    {
+      "id": "papal-conclave",
+      "sector": "ritual",
+      "name": {
+        "en": "Electing religious leaders",
+        "zh": "宗教领袖的选举"
+      },
+      "problem": {
+        "en": "Choosing a new head of a religious community in a way that the faithful accept as legitimate, and ideally as God's choice rather than a faction's.",
+        "zh": "选出宗教团体的新领袖，并让信众认可其正当性，最好被视为神意而非派系之争的结果。"
+      },
+      "summary": {
+        "en": "Religious successions mix three ingredients: a vote by a qualified body, a random draw read as divine will, and signs that reveal a chosen person. The Catholic Church moved from popular acclaim to a vote of cardinals locked in until a two-thirds majority appears. The Coptic Church and the Amish combine a vote with a final lot. Tibetan Buddhism searches for a reincarnated child, and the Qing and modern Chinese states inserted their own lottery and licensing to control that search.",
+        "zh": "宗教领袖的继承通常混合三种成分：由合格团体投票、被解释为神意的抽签，以及揭示被选者的征兆。天主教会从民众欢呼拥立，走向枢机主教闭门投票直到出现三分之二多数。科普特教会和阿米什人把投票与最后的抽签结合起来。藏传佛教寻访转世灵童，而清朝和现代中国国家则加入自己的抽签和审批程序来控制这一寻访。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "lot-of-matthias",
+          "year": 30,
+          "year_label": "c. 30 CE",
+          "name": {
+            "en": "Casting lots between nominees",
+            "zh": "在候选人之间掣签"
+          },
+          "where": {
+            "en": "The apostles' choice of Matthias to replace Judas (Acts 1:23-26); the model for later church lots.",
+            "zh": "使徒们选马提亚接替犹大（《使徒行传》1:23-26）；成为后世教会抽签的范本。"
+          },
+          "how": {
+            "en": "The community nominates two qualified men, prays, and casts lots; the lot falls on one, read as God's choice.",
+            "zh": "团体提名两名合格者，祷告后掣签；签落在谁身上，即视为上帝的拣选。"
+          },
+          "pros": {
+            "en": [
+              "No campaigning, no loser's grudge",
+              "Human judgement limits the pool"
+            ],
+            "zh": [
+              "没有拉票，落选者也无怨可结",
+              "由人的判断限定候选范围"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Chance may pick the weaker nominee",
+              "Relies on shared belief in providence"
+            ],
+            "zh": [
+              "可能抽中较弱的候选人",
+              "依赖共同的天意信仰"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Saint Matthias",
+            "url": "https://en.wikipedia.org/wiki/Saint_Matthias"
+          }
+        },
+        {
+          "id": "shura-committee",
+          "year": 644,
+          "name": {
+            "en": "Shura committee",
+            "zh": "协商委员会（舒拉）"
+          },
+          "where": {
+            "en": "Election of the third caliph, Uthman, Medina, 644; the reference case for consultation (shura) in Islamic politics.",
+            "zh": "第三任哈里发奥斯曼的推选，麦地那，644 年；成为伊斯兰政治中“协商”（舒拉）的经典先例。"
+          },
+          "how": {
+            "en": "The dying caliph Umar names a committee of six senior companions to choose one of themselves; Abd al-Rahman ibn Awf withdraws, consults widely, and gives the deciding choice to Uthman.",
+            "zh": "临终的哈里发欧麦尔指定六位资深圣门弟子，从中推选一人；阿卜杜·拉赫曼·伊本·奥夫退出候选，广泛征询意见后作出决定，选定奥斯曼。"
+          },
+          "pros": {
+            "en": [
+              "Fast, among peers who know the candidates",
+              "Consultation gives broad buy-in"
+            ],
+            "zh": [
+              "迅速，由熟悉候选人的同侪决定",
+              "广泛协商带来认同"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Tiny elite electorate",
+              "Losers' supporters disputed it; seeds of later schism"
+            ],
+            "zh": [
+              "选民仅限极少数精英",
+              "落选者支持者不服，埋下日后分裂的种子"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Election of Uthman",
+            "url": "https://en.wikipedia.org/wiki/Election_of_Uthman"
+          }
+        },
+        {
+          "id": "cardinal-electors",
+          "year": 1059,
+          "name": {
+            "en": "Election by cardinals",
+            "zh": "由枢机主教选举"
+          },
+          "where": {
+            "en": "Pope Nicholas II's decree In nomine Domini (1059); a two-thirds majority was added in 1179.",
+            "zh": "教宗尼各老二世的敕令《以主之名》（1059）；1179 年增加三分之二多数的要求。"
+          },
+          "how": {
+            "en": "The cardinal bishops choose the pope, other cardinals then join, and clergy and people only assent; emperors and Roman nobles lose their role.",
+            "zh": "由枢机主教级的主教选出教宗，其他枢机随后加入，教士和民众仅表示赞同；皇帝和罗马贵族失去参与权。"
+          },
+          "pros": {
+            "en": [
+              "Frees the church from lay and imperial control",
+              "Clear, small electorate"
+            ],
+            "zh": [
+              "使教会摆脱世俗和皇帝控制",
+              "选民明确且人数少"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Long deadlocks among factions",
+              "Laity lose any voice"
+            ],
+            "zh": [
+              "派系间常长期僵持",
+              "平信徒失去发言权"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: In nomine Domini",
+            "url": "https://en.wikipedia.org/wiki/In_nomine_Domini"
+          }
+        },
+        {
+          "id": "conclave",
+          "year": 1274,
+          "name": {
+            "en": "Locked conclave",
+            "zh": "闭门选举（秘密会议）"
+          },
+          "where": {
+            "en": "Gregory X's Ubi periculum (1274), after the almost three-year election at Viterbo; current rules in Universi Dominici Gregis (1996); used to elect Leo XIV in May 2025.",
+            "zh": "格列高利十世的《危险之处》（1274），起因是维泰博近三年的选举；现行规则为《主的普世羊群》（1996）；2025 年 5 月据此选出良十四世。"
+          },
+          "how": {
+            "en": "Cardinal electors under 80 are locked in (cum clave) with no outside contact, vote by secret written ballot up to four times a day until one candidate has two thirds; ballots are burned, black smoke for no result, white for a pope.",
+            "zh": "80 岁以下的枢机选举人被锁闭在内（cum clave，“用钥匙锁上”），与外界隔绝，每天最多四轮无记名书面投票，直到某人获三分之二票；选票焚烧，黑烟表示未果，白烟表示选出教宗。"
+          },
+          "pros": {
+            "en": [
+              "Isolation and pressure force a decision",
+              "Supermajority yields a broadly accepted pope"
+            ],
+            "zh": [
+              "隔离和压力迫使尽快决定",
+              "超级多数产生被广泛接受的教宗"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Secret, so deals stay unseen",
+              "Electorate is appointed by previous popes"
+            ],
+            "zh": [
+              "秘密进行，交易无从得知",
+              "选民由历任教宗任命"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Papal conclave",
+            "url": "https://en.wikipedia.org/wiki/Papal_conclave"
+          }
+        },
+        {
+          "id": "reincarnation-search",
+          "year": 1475,
+          "year_label": "late 15th c.",
+          "name": {
+            "en": "Search for a reincarnation",
+            "zh": "寻访转世灵童"
+          },
+          "where": {
+            "en": "Gelug school of Tibetan Buddhism, from the recognition of Gendun Gyatso as Gendun Drup's rebirth; the Dalai Lama said in July 2025 that only his Gaden Phodrang Trust may recognise his successor.",
+            "zh": "藏传佛教格鲁派，自根敦嘉措被认定为根敦朱巴转世开始；达赖喇嘛于 2025 年 7 月表示，只有其甘丹颇章基金会有权认定继任者。"
+          },
+          "how": {
+            "en": "After a lama dies, senior monks read signs, consult oracles and visions (e.g. at Lhamo La-tso lake), search for children born near the death, and test candidates, for example by asking them to pick the predecessor's belongings.",
+            "zh": "上师圆寂后，高僧们解读征兆，求问护法神谕和湖中显影（如拉姆拉错），寻找在其圆寂前后出生的孩子，并测试候选者，例如让其辨认前世的遗物。"
+          },
+          "pros": {
+            "en": [
+              "Continuity of a lineage beyond one life",
+              "Leader is chosen as a child, outside factions"
+            ],
+            "zh": [
+              "法脉超越个体生命延续",
+              "领袖幼年即被选出，超脱派系"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Long regencies while the child grows up",
+              "Search teams and states can steer the result"
+            ],
+            "zh": [
+              "灵童成年前需长期摄政",
+              "寻访团和国家权力可以左右结果"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Dalai Lama",
+            "url": "https://en.wikipedia.org/wiki/Dalai_Lama"
+          }
+        },
+        {
+          "id": "amish-lot",
+          "year": 1700,
+          "year_label": "c. 1700 onward",
+          "name": {
+            "en": "Nomination then lot (Amish)",
+            "zh": "先提名后抽签（阿米什人）"
+          },
+          "where": {
+            "en": "Amish congregations, following Acts 1; similar lots among some Mennonites and the early Moravians.",
+            "zh": "阿米什会众，依据《使徒行传》第一章；部分门诺派和早期摩拉维亚弟兄会也用类似抽签。"
+          },
+          "how": {
+            "en": "Members whisper nominations; men with enough votes each pick a hymnal, one of which hides a slip of paper with a Bible verse. Whoever finds it serves as minister for life, untrained and unpaid.",
+            "zh": "成员低声提名；得票足够的男子各取一本赞美诗集，其中一本夹着写有经文的纸条。谁拿到它，谁就终身担任牧师，不受训练也不领薪酬。"
+          },
+          "pros": {
+            "en": [
+              "No one seeks office; no campaigns",
+              "Community still filters who is eligible"
+            ],
+            "zh": [
+              "无人谋求职位，没有竞选",
+              "社群仍能筛选合格人选"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Office can fall on the unwilling",
+              "Women are excluded"
+            ],
+            "zh": [
+              "职位可能落到不情愿的人身上",
+              "女性被排除在外"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Amish religious practices",
+            "url": "https://en.wikipedia.org/wiki/Amish_religious_practices"
+          }
+        },
+        {
+          "id": "golden-urn",
+          "year": 1793,
+          "name": {
+            "en": "Golden Urn lottery",
+            "zh": "金瓶掣签"
+          },
+          "where": {
+            "en": "Qing dynasty, Qianlong Emperor's 29-Article Ordinance (1793), for high Tibetan and Mongolian reincarnations; revived by the PRC to choose a Panchen Lama in 1995.",
+            "zh": "清朝乾隆帝《钦定藏内善后章程二十九条》（1793），用于西藏和蒙古的高级转世；1995 年中华人民共和国用其选定班禅喇嘛。"
+          },
+          "how": {
+            "en": "Names of the candidate children are written on ivory slips placed in a golden urn; in front of the imperial resident (amban) one slip is drawn, and that child is enthroned.",
+            "zh": "候选灵童的名字写在象牙签上放入金瓶，在驻藏大臣面前掣出一签，中签者坐床。"
+          },
+          "pros": {
+            "en": [
+              "Limits capture by powerful noble families",
+              "A public, checkable step in a secret search"
+            ],
+            "zh": [
+              "限制权贵家族操纵转世",
+              "在秘密寻访中加入公开、可查验的一步"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Puts the state above religious authority",
+              "Often waived or contested; 1995 result rejected in exile"
+            ],
+            "zh": [
+              "把国家置于宗教权威之上",
+              "常被豁免或受争议；1995 年结果遭流亡方拒绝"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Golden Urn",
+            "url": "https://en.wikipedia.org/wiki/Golden_Urn"
+          }
+        },
+        {
+          "id": "altar-lot",
+          "year": 1957,
+          "name": {
+            "en": "Altar lot (Coptic papal election)",
+            "zh": "祭坛抽签（科普特教宗选举）"
+          },
+          "where": {
+            "en": "Coptic Orthodox Church, rules of 1957; used for Cyril VI (1959), Shenouda III (1971) and Tawadros II (2012).",
+            "zh": "科普特正教会，1957 年规章；用于选出西里尔六世（1959）、谢努达三世（1971）和塔瓦德罗斯二世（2012）。"
+          },
+          "how": {
+            "en": "An electoral college of clergy and lay notables votes the field down to three; their names are sealed on the altar, and after a liturgy a blindfolded child draws one.",
+            "zh": "由神职人员和平信徒代表组成的选举团投票选出三名候选人；名字密封后放在祭坛上，礼拜之后由一名蒙眼儿童抽出一个。"
+          },
+          "pros": {
+            "en": [
+              "Votes ensure all three are acceptable",
+              "Final draw is read as God's will and ends rivalry"
+            ],
+            "zh": [
+              "投票确保三人都可接受",
+              "最终抽签被视为神意，消弭竞争"
+            ]
+          },
+          "cons": {
+            "en": [
+              "The most-voted candidate may lose",
+              "Electorate is limited to notables"
+            ],
+            "zh": [
+              "得票最多者可能落选",
+              "选举团仅限于头面人物"
+            ]
+          },
+          "source": {
+            "title": "Daily News Egypt (2012), Papal elections then and now",
+            "url": "https://dailynewsegypt.com/2012/10/31/papal-elections-then-and-now/"
+          }
+        },
+        {
+          "id": "state-approval",
+          "year": 2007,
+          "name": {
+            "en": "State licensing of reincarnation",
+            "zh": "国家审批活佛转世"
+          },
+          "where": {
+            "en": "PRC State Religious Affairs Bureau Order No. 5 (2007).",
+            "zh": "中华人民共和国国家宗教事务局令第 5 号（2007）。"
+          },
+          "how": {
+            "en": "Recognising a 'living Buddha' requires an application and approval by government religious-affairs offices, with major cases approved in Beijing; foreign individuals or groups may not interfere.",
+            "zh": "认定“活佛”须提出申请并经政府宗教事务部门批准，重大案例报北京批准；不允许境外组织或个人干预。"
+          },
+          "pros": {
+            "en": [
+              "Clear, written procedure",
+              "Blocks rival claimants the state deems illegitimate"
+            ],
+            "zh": [
+              "程序清晰、成文",
+              "阻止被国家认定为不合法的竞争者"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Secular state decides a religious question",
+              "Rejected by many Tibetan Buddhists"
+            ],
+            "zh": [
+              "由世俗国家裁决宗教问题",
+              "被许多藏传佛教信徒拒绝"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: State Religious Affairs Bureau Order No. 5",
+            "url": "https://en.wikipedia.org/wiki/State_Religious_Affairs_Bureau_Order_No._5"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Papal conclave",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Papal_conclave",
+          "note": {
+            "en": "Detailed history of every rule change in papal elections, from acclamation to the 2025 conclave.",
+            "zh": "详述教宗选举每次规则变化，从欢呼拥立到 2025 年秘密会议。"
+          }
+        },
+        {
+          "title": "Golden Urn",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Golden_Urn",
+          "note": {
+            "en": "Lists every case where the urn was used or waived, showing how often the rule bent to politics.",
+            "zh": "列出金瓶掣签每次使用或豁免的案例，可见规则多常向政治让步。"
+          }
+        },
+        {
+          "title": "Papal elections then and now",
+          "author": "Daily News Egypt",
+          "year": 2012,
+          "kind": "article",
+          "url": "https://dailynewsegypt.com/2012/10/31/papal-elections-then-and-now/",
+          "note": {
+            "en": "Explains the 1957 Coptic election rules, the vote-then-altar-lot procedure and disputes around it.",
+            "zh": "解释 1957 年科普特选举规章、先投票后祭坛抽签的程序及相关争议。"
+          }
+        },
+        {
+          "title": "Sortition",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Sortition",
+          "note": {
+            "en": "Places religious lots alongside Athenian, Venetian and modern uses of random selection.",
+            "zh": "把宗教抽签与雅典、威尼斯及现代的随机选拔放在一起比较。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "calendars",
+      "sector": "ritual",
+      "name": {
+        "en": "Calendars & festival dating",
+        "zh": "历法与节日定期"
+      },
+      "problem": {
+        "en": "Getting a whole community to keep the same festivals on the same day, when the moon and sun cycles do not fit neatly together.",
+        "zh": "让整个群体在同一天过同一个节日，而月亮与太阳的周期又无法整齐吻合。"
+      },
+      "summary": {
+        "en": "Festival dating swings between observation and calculation. Babylon, the Sanhedrin and Islam began months by sighting the new moon; Babylon then fixed a 19-year cycle, Judaism published a calculated calendar, and Christians argued for centuries over the formula for Easter. Rulers used calendar authority as power: the Qing monopolised the almanac, revolutionary France and Meiji Japan replaced calendars outright. Today most societies run a solar civil calendar while keeping lunar festivals beside it.",
+        "zh": "节日定期在“观测”与“推算”之间摇摆。巴比伦、犹太公会和伊斯兰都以看到新月为月首；之后巴比伦固定了 19 年周期，犹太教公布了推算历，基督徒为复活节的计算公式争论了几个世纪。统治者把历法当作权力：清朝垄断颁历，革命法国和明治日本则彻底更换历法。如今多数社会以太阳历作为民用历法，同时保留阴历节日。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "metonic-cycle",
+          "year": -499,
+          "year_label": "c. 499 BCE",
+          "name": {
+            "en": "Fixed 19-year intercalation cycle",
+            "zh": "固定的 19 年置闰周期"
+          },
+          "where": {
+            "en": "Babylonian calendar; later the basis of the Hebrew calendar and the Christian Easter tables.",
+            "zh": "巴比伦历法；后来成为希伯来历和基督教复活节表的基础。"
+          },
+          "how": {
+            "en": "Earlier, a leap month was added by royal decree when needed; from about 499 BCE a fixed rule inserts 7 leap months every 19 years (235 months), so anyone can compute the calendar in advance.",
+            "zh": "此前由王室按需下令加插闰月；约自公元前 499 年起，固定规则为每 19 年插入 7 个闰月（共 235 个月），任何人都可预先推算历法。"
+          },
+          "pros": {
+            "en": [
+              "Predictable years ahead",
+              "Removes the king's discretion"
+            ],
+            "zh": [
+              "可提前多年预知",
+              "取消了国王的随意裁量"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Slowly drifts from real sky",
+              "Needs scribes who can calculate"
+            ],
+            "zh": [
+              "与实际天象慢慢偏离",
+              "需要会计算的书吏"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Babylonian calendar",
+            "url": "https://en.wikipedia.org/wiki/Babylonian_calendar"
+          }
+        },
+        {
+          "id": "easter-computus",
+          "year": 325,
+          "name": {
+            "en": "Easter computus",
+            "zh": "复活节推算法"
+          },
+          "where": {
+            "en": "Council of Nicaea (325) asked for a common Easter; Alexandrian tables, adopted in Rome via Dionysius Exiguus (525) and in Britain at the Synod of Whitby (664).",
+            "zh": "尼西亚公会议（325）要求统一复活节；亚历山大的推算表，经狄奥尼修斯（525）传入罗马，惠特比宗教会议（664）在不列颠采用。"
+          },
+          "how": {
+            "en": "Easter is the first Sunday after the ecclesiastical full moon on or after 21 March, computed from tables, not observed, so churches everywhere can agree without contact.",
+            "zh": "复活节定为 3 月 21 日或之后第一个教会历满月之后的第一个星期日，依表推算而非观测，使各地教会无需联络也能取得一致。"
+          },
+          "pros": {
+            "en": [
+              "Same day across distant churches",
+              "Keeps the link to Passover's lunar timing"
+            ],
+            "zh": [
+              "相隔遥远的教会可同一天过节",
+              "保留与逾越节月相时间的联系"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Rival tables split churches for centuries",
+              "East and West still differ (Julian vs Gregorian)"
+            ],
+            "zh": [
+              "不同推算表让教会分裂数百年",
+              "东西方至今仍不一致（儒略历与格里历）"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Computus",
+            "url": "https://en.wikipedia.org/wiki/Computus"
+          }
+        },
+        {
+          "id": "hebrew-fixed-calendar",
+          "year": 359,
+          "year_label": "traditionally 359 CE",
+          "name": {
+            "en": "Calculated Hebrew calendar",
+            "zh": "推算的希伯来历"
+          },
+          "where": {
+            "en": "Attributed by tradition to Hillel II (358-359); in fact a gradual change between 70 and 1178 CE.",
+            "zh": "传统上归于希勒尔二世（358-359）；实际上是公元 70 至 1178 年间的渐进转变。"
+          },
+          "how": {
+            "en": "Before, the Sanhedrin declared each new month on witnesses' testimony of the new moon. The fixed calendar computes months with a 19-year leap cycle plus postponement rules so certain holidays never fall on certain weekdays.",
+            "zh": "此前由犹太公会根据证人目击新月来宣布每月开始。固定历法以 19 年闰周期推算月份，并设推迟规则，使某些节日不会落在特定星期几。"
+          },
+          "pros": {
+            "en": [
+              "Diaspora communities can keep dates without a central court",
+              "Fully predictable"
+            ],
+            "zh": [
+              "散居各地的社群无需中央法庭也能守节",
+              "完全可预知"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Loses the living link to the observed moon",
+              "Slow drift against the seasons"
+            ],
+            "zh": [
+              "失去与实际观测月亮的直接联系",
+              "相对季节缓慢漂移"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Hebrew calendar",
+            "url": "https://en.wikipedia.org/wiki/Hebrew_calendar"
+          }
+        },
+        {
+          "id": "hilal-sighting",
+          "year": 632,
+          "year_label": "7th c.",
+          "name": {
+            "en": "Crescent-moon sighting (hilal)",
+            "zh": "观测新月（希拉勒）"
+          },
+          "where": {
+            "en": "Islamic calendar, purely lunar since intercalation was banned in 632; moon-sighting committees in many countries today.",
+            "zh": "伊斯兰历，632 年禁止置闰后成为纯阴历；今天许多国家设有观月委员会。"
+          },
+          "how": {
+            "en": "Each month, including Ramadan and the Eid, begins when trustworthy witnesses see the thin crescent after sunset and a judge or committee accepts their testimony.",
+            "zh": "每个月（包括斋月和开斋节）都从可信证人在日落后看到细弯新月、并经法官或委员会认可其证词开始。"
+          },
+          "pros": {
+            "en": [
+              "Anyone can take part by looking at the sky",
+              "Keeps worship tied to nature"
+            ],
+            "zh": [
+              "任何人抬头看天即可参与",
+              "使宗教生活与自然相连"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Dates unknown until the night before",
+              "Neighbouring countries often start Ramadan on different days"
+            ],
+            "zh": [
+              "前一晚才知道日期",
+              "邻国常在不同日子开始斋月"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Islamic calendar",
+            "url": "https://en.wikipedia.org/wiki/Islamic_calendar"
+          }
+        },
+        {
+          "id": "gregorian-reform",
+          "year": 1582,
+          "name": {
+            "en": "Gregorian reform",
+            "zh": "格里高利历改革"
+          },
+          "where": {
+            "en": "Pope Gregory XIII's bull Inter gravissimas (1582); Catholic states at once, Britain 1752, Russia 1918, Greece 1923; Orthodox churches still date Easter by the Julian calendar.",
+            "zh": "教宗格里高利十三世的诏书《在最重要的关切中》（1582）；天主教国家立即采用，英国 1752 年，俄国 1918 年，希腊 1923 年；东正教会至今仍按儒略历定复活节。"
+          },
+          "how": {
+            "en": "Ten days were skipped, and century years are leap years only if divisible by 400, keeping the equinox near 21 March for the Easter rule.",
+            "zh": "一次性跳过十天，并规定世纪年只有能被 400 整除时才闰，使春分保持在 3 月 21 日前后以配合复活节规则。"
+          },
+          "pros": {
+            "en": [
+              "Accurate to a day in about 3,000 years",
+              "Became the global civil standard"
+            ],
+            "zh": [
+              "约 3000 年才差一天",
+              "成为全球民用标准"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Issued by a pope, so rejected by Protestants and Orthodox for generations",
+              "Split Christian feast days"
+            ],
+            "zh": [
+              "由教宗颁布，新教和东正教世代拒绝",
+              "导致基督教节日分裂"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Gregorian calendar",
+            "url": "https://en.wikipedia.org/wiki/Gregorian_calendar"
+          }
+        },
+        {
+          "id": "imperial-almanac",
+          "year": 1645,
+          "name": {
+            "en": "Imperial almanac monopoly",
+            "zh": "钦定颁历"
+          },
+          "where": {
+            "en": "Qing China's Shixian calendar (1645), computed by the Jesuit Adam Schall at the Imperial Astronomical Bureau; earlier dynasties also controlled the calendar.",
+            "zh": "清朝的时宪历（1645），由耶稣会士汤若望在钦天监主持推算；历代王朝也都掌控历法。"
+          },
+          "how": {
+            "en": "Only the court's bureau may compute and print the calendar and almanac, including lucky and unlucky days; private calendar-making is forbidden; accepting the calendar signals loyalty.",
+            "zh": "只有朝廷的钦天监可以推算和刊印历书及黄历（含宜忌吉凶）；禁止私造历书；奉行正朔即表示臣服。"
+          },
+          "pros": {
+            "en": [
+              "One authoritative date for the whole empire",
+              "Invested in the best astronomy available"
+            ],
+            "zh": [
+              "全国只有一个权威日期",
+              "投入当时最好的天文学"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Calendar became a political weapon (the 1664 Calendar Case)",
+              "Private knowledge suppressed"
+            ],
+            "zh": [
+              "历法成为政治武器（1664 年历狱）",
+              "压制民间天文知识"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Chongzhen calendar (Shixian calendar)",
+            "url": "https://en.wikipedia.org/wiki/Chongzhen_calendar"
+          }
+        },
+        {
+          "id": "revolutionary-calendar",
+          "year": 1793,
+          "until": 1805,
+          "name": {
+            "en": "Revolutionary decimal calendar",
+            "zh": "革命的十进制历法"
+          },
+          "where": {
+            "en": "French First Republic, 1793 to the end of 1805.",
+            "zh": "法兰西第一共和国，1793 年至 1805 年底。"
+          },
+          "how": {
+            "en": "Twelve months of three 10-day weeks plus five or six festival days; Sundays and saints' days replaced by days named for plants, animals and tools.",
+            "zh": "十二个月，每月三个十日旬，外加五到六个节日；星期日和圣徒纪念日被以植物、动物和农具命名的日子取代。"
+          },
+          "pros": {
+            "en": [
+              "Rational, regular structure",
+              "Broke the church's grip on time"
+            ],
+            "zh": [
+              "结构理性、整齐",
+              "打破教会对时间的掌控"
+            ]
+          },
+          "cons": {
+            "en": [
+              "One rest day in ten instead of seven",
+              "Out of step with the rest of Europe; abolished by Napoleon"
+            ],
+            "zh": [
+              "十天才休息一天，而非七天",
+              "与欧洲其他地方不同步，被拿破仑废除"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: French Republican calendar",
+            "url": "https://en.wikipedia.org/wiki/French_Republican_calendar"
+          }
+        },
+        {
+          "id": "meiji-switch",
+          "year": 1873,
+          "name": {
+            "en": "Overnight switch to the solar calendar",
+            "zh": "一夜改用太阳历"
+          },
+          "where": {
+            "en": "Meiji Japan: the 3rd day of the 12th lunar month of 1872 became 1 January 1873.",
+            "zh": "明治日本：明治五年十二月初三被定为 1873 年 1 月 1 日。"
+          },
+          "how": {
+            "en": "The government decreed the Gregorian calendar; festivals were moved either to the same numbered day (Tanabata on 7 July) or about a month later (Obon in mid-August).",
+            "zh": "政府下令改用格里历；节日或保留同一数字日期（七夕在 7 月 7 日），或推迟约一个月（盂兰盆节在 8 月中旬）。"
+          },
+          "pros": {
+            "en": [
+              "Aligned Japan with trade and diplomacy",
+              "Saved paying a 13th month's salary"
+            ],
+            "zh": [
+              "使日本与国际贸易和外交接轨",
+              "省下一个闰月的官俸"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Festivals lost their seasonal fit",
+              "Regions still disagree on when to hold Obon"
+            ],
+            "zh": [
+              "节日失去与季节的契合",
+              "各地至今对盂兰盆节日期不一"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Japanese calendar",
+            "url": "https://en.wikipedia.org/wiki/Japanese_calendar"
+          }
+        },
+        {
+          "id": "dual-calendar-holidays",
+          "year": 1912,
+          "name": {
+            "en": "Solar civil year with lunar holidays",
+            "zh": "公历纪年与农历节日并行"
+          },
+          "where": {
+            "en": "China: the Republic adopted the Gregorian calendar in 1912; the PRC made Qingming, Dragon Boat and Mid-Autumn statutory holidays from 2008, alongside Spring Festival.",
+            "zh": "中国：民国 1912 年采用公历；中华人民共和国自 2008 年起把清明、端午、中秋与春节一并列为法定假日。"
+          },
+          "how": {
+            "en": "Work, school and law run on the solar calendar, while the state each year publishes holiday dates computed from the lunar calendar, with weekend make-up workdays to create long breaks.",
+            "zh": "工作、学校和法律按公历运行，国家每年按农历推算公布节假日安排，并以周末调休拼出长假。"
+          },
+          "pros": {
+            "en": [
+              "Keeps traditional festivals alive",
+              "Compatible with global business"
+            ],
+            "zh": [
+              "让传统节日延续",
+              "与全球商业兼容"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Holiday dates move every year",
+              "Make-up workdays are widely disliked"
+            ],
+            "zh": [
+              "假期日期每年变动",
+              "调休普遍不受欢迎"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Public holidays in China",
+            "url": "https://en.wikipedia.org/wiki/Public_holidays_in_China"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Calendar FAQ",
+          "author": "Claus Tøndering",
+          "year": 2014,
+          "kind": "database",
+          "url": "https://www.tondering.dk/claus/calendar.html",
+          "note": {
+            "en": "Clear explanations and algorithms for the Christian, Hebrew, Islamic, Chinese and French calendars, including Easter.",
+            "zh": "清楚解释基督教、希伯来、伊斯兰、中国和法国历法及复活节的算法。"
+          }
+        },
+        {
+          "title": "Computus",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Computus",
+          "note": {
+            "en": "The full history of the Easter controversy and its competing formulas.",
+            "zh": "复活节之争及其各种算法的完整历史。"
+          }
+        },
+        {
+          "title": "List of calendars",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "database",
+          "url": "https://en.wikipedia.org/wiki/List_of_calendars",
+          "note": {
+            "en": "Index of calendars in use and historical, useful to see the design space at a glance.",
+            "zh": "现行及历史历法索引，可一览设计空间。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "confession",
+      "sector": "ritual",
+      "name": {
+        "en": "Confession & penance",
+        "zh": "告解与赎罪"
+      },
+      "problem": {
+        "en": "Letting people admit wrongdoing and be restored to the community, while deciding who hears the confession, what stays secret and what the penalty is.",
+        "zh": "让人承认过错并重新被群体接纳，同时决定由谁来听、什么要保密、如何补赎。"
+      },
+      "summary": {
+        "en": "Confession moved from public to private and from rare to routine. Early Christians did public penance once in a lifetime; Irish monks invented private, repeatable confession with a price list of penances; the Fourth Lateran Council made it an annual duty with a strict seal of secrecy, and the confessional box added anonymity. Modern versions secularised it: the twelve-step 'fifth step', the Communist Party's self-criticism meeting, anonymous postcards online, and in 2024 an AI Jesus in a Swiss confessional.",
+        "zh": "告解从公开走向私密，从罕见走向日常。早期基督徒一生只能做一次公开补赎；爱尔兰修士发明了可重复的私下告解，并配有补赎“价目表”；第四次拉特兰公会议规定每年必须告解并严守秘密，告解亭又增加了匿名性。现代版本将其世俗化：十二步戒瘾法的“第五步”、共产党的批评与自我批评会、网上的匿名明信片，以及 2024 年瑞士告解亭里的 AI 耶稣。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "patimokkha",
+          "year": -400,
+          "year_label": "c. 5th-4th c. BCE",
+          "name": {
+            "en": "Fortnightly monastic confession (Pātimokkha)",
+            "zh": "半月诵戒与发露（波罗提木叉）"
+          },
+          "where": {
+            "en": "Buddhist monastic communities, on uposatha days (new and full moon), still practised in Theravada monasteries.",
+            "zh": "佛教僧团，在布萨日（新月和满月）举行；今日上座部寺院仍在实行。"
+          },
+          "how": {
+            "en": "Before the assembly recites the monastic rules, monks confess offences privately to a fellow monk; the reciter asks three times if anyone is impure, and silence declares the assembly pure.",
+            "zh": "僧众诵读戒条之前，比丘先向另一位比丘私下发露所犯过失；诵戒者三次询问是否有人不清净，众人默然即表示清净。"
+          },
+          "pros": {
+            "en": [
+              "Regular, light-touch accountability",
+              "Peers, not a hierarchy, hear the confession"
+            ],
+            "zh": [
+              "定期且温和的问责",
+              "由同修而非上级听取发露"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Only for ordained members",
+              "Relies on honesty; silence can hide faults"
+            ],
+            "zh": [
+              "仅限出家人",
+              "依赖诚实，沉默可能掩盖过失"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Pāṭimokkha",
+            "url": "https://en.wikipedia.org/wiki/P%C4%81%E1%B9%ADimokkha"
+          }
+        },
+        {
+          "id": "public-penance",
+          "year": 250,
+          "year_label": "3rd-6th c.",
+          "name": {
+            "en": "Public canonical penance",
+            "zh": "公开的教会法补赎"
+          },
+          "where": {
+            "en": "Early Christian churches, especially in the Latin West.",
+            "zh": "早期基督教会，尤其是拉丁西方。"
+          },
+          "how": {
+            "en": "A serious sinner joins the order of penitents, is barred from communion, and performs visible penance for months or years until the bishop reconciles them, typically on Maundy Thursday; it could be done only once in life.",
+            "zh": "犯重罪者加入“悔罪者行列”，被禁领圣餐，公开补赎数月至数年，直到主教为其和好，通常在濯足节；一生只能进行一次。"
+          },
+          "pros": {
+            "en": [
+              "Community sees justice done",
+              "Clear path back after grave sin"
+            ],
+            "zh": [
+              "社群目睹公义得到伸张",
+              "犯重罪后有明确的回归之路"
+            ]
+          },
+          "cons": {
+            "en": [
+              "So harsh many delayed it to their deathbed",
+              "Public shame; no second chance"
+            ],
+            "zh": [
+              "过于严苛，许多人拖到临终才做",
+              "公开受辱，没有第二次机会"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Penance in the Catholic Church",
+            "url": "https://en.wikipedia.org/wiki/Penance_in_the_Catholic_Church"
+          }
+        },
+        {
+          "id": "tariff-penance",
+          "year": 550,
+          "year_label": "6th c.",
+          "name": {
+            "en": "Private confession with a penance tariff",
+            "zh": "私下告解与补赎价目"
+          },
+          "where": {
+            "en": "Irish and British monasteries; spread to the continent by missionaries such as Columbanus.",
+            "zh": "爱尔兰和不列颠的修道院；由高隆邦等传教士传到欧洲大陆。"
+          },
+          "how": {
+            "en": "The sinner confesses privately to a priest, who looks up the sin in a penitential book listing a fixed penance (days of fasting, prayers), which could later be commuted; it can be repeated as often as needed.",
+            "zh": "罪人私下向神父告解，神父查阅“补赎书”，其中为每种罪列出固定补赎（禁食天数、祷告），后来还可折换；需要时可反复进行。"
+          },
+          "pros": {
+            "en": [
+              "Private and repeatable",
+              "Predictable, standard penalties"
+            ],
+            "zh": [
+              "私密且可重复",
+              "处罚可预期、有标准"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Mechanical sin accounting",
+              "Commutation for money invited abuse"
+            ],
+            "zh": [
+              "把罪当作机械账目",
+              "可用金钱折抵，容易被滥用"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Penitential",
+            "url": "https://en.wikipedia.org/wiki/Penitential"
+          }
+        },
+        {
+          "id": "annual-confession",
+          "year": 1215,
+          "name": {
+            "en": "Compulsory annual confession under seal",
+            "zh": "强制每年告解与告解保密"
+          },
+          "where": {
+            "en": "Fourth Lateran Council (1215), canon Omnis utriusque sexus; binding on all Latin Christians.",
+            "zh": "第四次拉特兰公会议（1215）的教规《男女信徒》；约束所有拉丁基督徒。"
+          },
+          "how": {
+            "en": "Every Christian past the age of discretion must confess at least once a year to their own parish priest before Easter communion; a priest who reveals a confession is deposed and confined.",
+            "zh": "每位达到懂事年龄的基督徒每年至少须向本堂神父告解一次，然后才能领复活节圣餐；泄露告解内容的神父将被免职并关入修院。"
+          },
+          "pros": {
+            "en": [
+              "Regular moral check-in for everyone",
+              "Strict secrecy makes honesty safe"
+            ],
+            "zh": [
+              "人人定期进行道德自省",
+              "严格保密让人敢于坦白"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Gave clergy deep knowledge of and power over lay lives",
+              "Seal now clashes with abuse-reporting laws"
+            ],
+            "zh": [
+              "让神职人员深入掌握并控制平信徒的生活",
+              "保密原则如今与虐待举报法相冲突"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Fourth Council of the Lateran",
+            "url": "https://en.wikipedia.org/wiki/Fourth_Council_of_the_Lateran"
+          }
+        },
+        {
+          "id": "confessional-box",
+          "year": 1563,
+          "year_label": "16th c.",
+          "name": {
+            "en": "Confessional booth",
+            "zh": "告解亭"
+          },
+          "where": {
+            "en": "Catholic Reformation after the Council of Trent; promoted by Charles Borromeo in Milan, then standard in Catholic churches.",
+            "zh": "特伦托公会议之后的天主教改革；米兰的嘉禄·鲍荣茂大力推行，后成为天主教堂的标准设施。"
+          },
+          "how": {
+            "en": "Priest and penitent sit in separate compartments divided by a screen or grille, in the open church, so they hear but need not see each other.",
+            "zh": "神父和告解者分坐于以屏风或格栅隔开的两个隔间，置于开放的教堂中，彼此能听见却不必相见。"
+          },
+          "pros": {
+            "en": [
+              "Anonymity lowers shame",
+              "Protects penitents from solicitation by priests"
+            ],
+            "zh": [
+              "匿名减轻羞耻感",
+              "防止神父借机骚扰告解者"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Impersonal; less spiritual guidance",
+              "Furniture fixes the rite in one place"
+            ],
+            "zh": [
+              "缺少人情，灵性指导变少",
+              "家具把仪式固定在一个地方"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Confessional",
+            "url": "https://en.wikipedia.org/wiki/Confessional"
+          }
+        },
+        {
+          "id": "fifth-step",
+          "year": 1939,
+          "name": {
+            "en": "The twelve-step 'fifth step'",
+            "zh": "十二步法的“第五步”"
+          },
+          "where": {
+            "en": "Alcoholics Anonymous's Big Book (1939); copied by hundreds of mutual-help groups worldwide.",
+            "zh": "匿名戒酒会的《大书》（1939）；被全球数百个互助团体沿用。"
+          },
+          "how": {
+            "en": "After a written moral inventory, the member 'admitted to God, to ourselves, and to another human being the exact nature of our wrongs', usually to a sponsor, followed by making amends.",
+            "zh": "在书面完成道德清单后，成员“向上帝、向自己、向另一个人承认我们过错的确切性质”，通常是向辅导人倾诉，之后再去弥补伤害。"
+          },
+          "pros": {
+            "en": [
+              "No clergy needed; peer-to-peer",
+              "Tied to concrete repair of harm"
+            ],
+            "zh": [
+              "不需要神职人员，同伴之间进行",
+              "与具体弥补伤害相结合"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No legal secrecy like the clergy seal",
+              "Quality depends on the sponsor"
+            ],
+            "zh": [
+              "不像神职人员那样有法律保密保障",
+              "效果取决于辅导人"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Twelve-step program",
+            "url": "https://en.wikipedia.org/wiki/Twelve-step_program"
+          }
+        },
+        {
+          "id": "self-criticism",
+          "year": 1942,
+          "name": {
+            "en": "Criticism and self-criticism meeting",
+            "zh": "批评与自我批评"
+          },
+          "where": {
+            "en": "Chinese Communist Party's Yan'an Rectification Movement (1942-1945); later party life meetings (民主生活会) to this day.",
+            "zh": "中国共产党延安整风运动（1942-1945）；此后延续为至今的民主生活会。"
+          },
+          "how": {
+            "en": "In small group meetings each member confesses political and personal faults, often in writing, and others criticise them until the group accepts the self-examination.",
+            "zh": "在小组会上，每个成员交代自己的政治和个人缺点，常需写成书面检查，其他人提出批评，直到小组认可其自我检讨。"
+          },
+          "pros": {
+            "en": [
+              "Builds discipline and shared norms",
+              "Surfaces problems inside the organisation"
+            ],
+            "zh": [
+              "培养纪律与共同规范",
+              "暴露组织内部的问题"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Coercive; confessions extracted under pressure",
+              "Escalated into violent struggle sessions"
+            ],
+            "zh": [
+              "带有强制性，检讨在压力下被迫作出",
+              "曾升级为暴力批斗"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Yan'an Rectification Movement",
+            "url": "https://en.wikipedia.org/wiki/Yan%27an_Rectification_Movement"
+          }
+        },
+        {
+          "id": "anonymous-postcards",
+          "year": 2004,
+          "name": {
+            "en": "Anonymous public confession online",
+            "zh": "网络匿名公开告白"
+          },
+          "where": {
+            "en": "PostSecret, a community art project by Frank Warren (2004); later confession apps and forums.",
+            "zh": "PostSecret，弗兰克·沃伦发起的社群艺术项目（2004）；之后有各种告白应用和论坛。"
+          },
+          "how": {
+            "en": "Anyone mails a decorated postcard with a secret, unsigned; selected cards are posted publicly each week. No one judges, absolves or replies.",
+            "zh": "任何人都可匿名寄出一张写有秘密、加以装饰的明信片；每周精选若干公开发布。没有人审判、赦免或回复。"
+          },
+          "pros": {
+            "en": [
+              "Relief of telling without consequences",
+              "Readers find they are not alone"
+            ],
+            "zh": [
+              "说出来而无需承担后果，得以释放",
+              "读者发现自己并不孤单"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No repair or reconciliation",
+              "Curator decides which secrets are shown"
+            ],
+            "zh": [
+              "没有弥补或和解",
+              "由策展人决定展示哪些秘密"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: PostSecret",
+            "url": "https://en.wikipedia.org/wiki/PostSecret"
+          }
+        },
+        {
+          "id": "ai-confessional",
+          "year": 2024,
+          "name": {
+            "en": "AI in the confessional",
+            "zh": "告解亭里的 AI"
+          },
+          "where": {
+            "en": "'Deus in Machina', Peterskapelle, Lucerne (2024), an art installation with Lucerne University of Applied Sciences and Arts.",
+            "zh": "“机器中的神”，卢塞恩圣彼得教堂（2024），与卢塞恩应用科技大学合作的艺术装置。"
+          },
+          "how": {
+            "en": "Visitors sit in the confessional and talk with a generative-AI Jesus avatar on a screen; it gives counsel but explicitly does not hear sacramental confession or absolve.",
+            "zh": "参观者坐进告解亭，与屏幕上的生成式 AI 耶稣形象对话；它提供劝慰，但明确不聆听圣事告解，也不赦罪。"
+          },
+          "pros": {
+            "en": [
+              "Always available, no human judgement",
+              "Opens debate on technology in faith"
+            ],
+            "zh": [
+              "随时可用，没有人的评判",
+              "引发关于信仰中科技角色的讨论"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Privacy of what people disclose",
+              "No sacramental authority; risks trivialising"
+            ],
+            "zh": [
+              "人们吐露内容的隐私风险",
+              "没有圣事权柄，可能流于轻佻"
+            ]
+          },
+          "source": {
+            "title": "HSLU Immersive Realities Research Lab, Deus in machina: AI Jesus",
+            "url": "https://sites.hslu.ch/immersive-realities/en/deus-in-machina-ai-jesus-english/"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Penance in the Catholic Church",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Penance_in_the_Catholic_Church",
+          "note": {
+            "en": "Traces the shift from public penance to private, repeatable confession and its later rules.",
+            "zh": "追溯从公开补赎到私下可重复告解的转变及后续规则。"
+          }
+        },
+        {
+          "title": "Penitential",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Penitential",
+          "note": {
+            "en": "Explains the early medieval 'price lists' of sins and penances and how they spread.",
+            "zh": "解释中世纪早期罪与补赎的“价目表”及其传播。"
+          }
+        },
+        {
+          "title": "What Happens When an AI Jesus Steps in for the Clergy",
+          "author": "The Common Reader",
+          "year": 2025,
+          "kind": "essay",
+          "url": "https://commonreader.wustl.edu/what-happens-when-an-ai-jesus-steps-in-for-the-clergy/",
+          "note": {
+            "en": "Reflects on the Lucerne AI Jesus and what machine confession means for religious authority.",
+            "zh": "反思卢塞恩 AI 耶稣，以及机器告解对宗教权威意味着什么。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "pilgrimage",
+      "sector": "ritual",
+      "name": {
+        "en": "Pilgrimage",
+        "zh": "朝圣"
+      },
+      "problem": {
+        "en": "Coordinating huge numbers of travellers to the same sacred place at the same time, and proving who really made the journey.",
+        "zh": "协调大量旅人在同一时间前往同一圣地，并证明谁真正完成了旅程。"
+      },
+      "summary": {
+        "en": "Pilgrimage protocols fix a time (Hajj dates, Kumbh astrology, holy years), a way of proving the journey (stamps in a credential or temple book, a certificate) and, when crowds outgrow the site, a way to ration places. Japanese villages sent delegates chosen by lot on everyone's behalf; since the late 1980s Islamic states share Hajj places by a population quota, and since 2022 Saudi Arabia allocates them through national platforms and apps.",
+        "zh": "朝圣协议规定时间（朝觐日期、大壶节的星象、圣年），规定证明旅程的方式（朝圣护照或纳经帐上的印章、证书），并在人潮超过圣地容量时规定名额分配方式。日本村落以抽签选出代表替全体参拜；自 1980 年代末起伊斯兰国家按人口配额分配朝觐名额，2022 年起沙特通过国家平台和应用来分配。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "hajj-rites",
+          "year": 632,
+          "name": {
+            "en": "Hajj on fixed days in ihram",
+            "zh": "身着戒衣、按固定日期朝觐"
+          },
+          "where": {
+            "en": "Mecca, codified by Muhammad's Farewell Pilgrimage (632).",
+            "zh": "麦加，由先知穆罕默德的辞朝（632）定型。"
+          },
+          "how": {
+            "en": "Every able Muslim should go once in life, between the 8th and 13th of Dhu al-Hijjah, performing the same rites in the same order; pilgrims wear simple ihram garments that erase rank.",
+            "zh": "有能力的穆斯林一生应朝觐一次，在伊斯兰历十二月八日至十三日间，按相同顺序完成相同仪式；朝觐者穿简朴的戒衣，抹去身份差别。"
+          },
+          "pros": {
+            "en": [
+              "Global unity of time and ritual",
+              "Equality of dress across classes and nations"
+            ],
+            "zh": [
+              "全球时间与仪式统一",
+              "不同阶层和国家的人衣着平等"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Millions in one place over a few days",
+              "Deadly crowd crushes and heat"
+            ],
+            "zh": [
+              "数百万人在几天内聚集一地",
+              "踩踏和高温可致命"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Hajj",
+            "url": "https://en.wikipedia.org/wiki/Hajj"
+          }
+        },
+        {
+          "id": "santiago-credential",
+          "year": 1122,
+          "year_label": "12th c.",
+          "name": {
+            "en": "Holy Years, credential and Compostela",
+            "zh": "圣年、朝圣护照与完成证书"
+          },
+          "where": {
+            "en": "Camino de Santiago, Spain; Holy Years attributed to Pope Callixtus II in the 12th century; the modern credencial and Compostela are issued by the cathedral's Pilgrim's Office.",
+            "zh": "西班牙圣地亚哥朝圣之路；圣年传统归于 12 世纪的教宗加里斯都二世；现代的朝圣护照和完成证书由大教堂朝圣者办公室发放。"
+          },
+          "how": {
+            "en": "A Holy Year falls whenever 25 July is a Sunday. Pilgrims carry a credencial stamped at churches and hostels along the way; walking at least the last 100 km (200 km by bicycle) earns the Compostela certificate.",
+            "zh": "每逢 7 月 25 日为星期日即为圣年。朝圣者携带朝圣护照，沿途在教堂和旅舍盖章；至少步行最后 100 公里（骑车 200 公里）即可获得完成证书。"
+          },
+          "pros": {
+            "en": [
+              "Simple, checkable proof of the journey",
+              "Credential unlocks cheap pilgrim hostels"
+            ],
+            "zh": [
+              "简单、可查验的旅程证明",
+              "护照可入住廉价朝圣者旅舍"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Crowds on the last 100 km",
+              "Stamps can be collected without the spirit"
+            ],
+            "zh": [
+              "最后 100 公里人满为患",
+              "盖章可以集齐，精神未必到位"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Camino de Santiago",
+            "url": "https://en.wikipedia.org/wiki/Camino_de_Santiago"
+          }
+        },
+        {
+          "id": "jubilee",
+          "year": 1300,
+          "name": {
+            "en": "Jubilee year indulgence",
+            "zh": "禧年大赦朝圣"
+          },
+          "where": {
+            "en": "Rome, first proclaimed by Pope Boniface VIII (1300); ordinary jubilees every 25 years since 1475; most recently 2025.",
+            "zh": "罗马，教宗博尼法斯八世于 1300 年首次宣布；1475 年起每 25 年一次常年禧年；最近一次为 2025 年。"
+          },
+          "how": {
+            "en": "During the declared year, pilgrims who visit Rome's major basilicas (passing through the Holy Doors in later practice), confess and pray receive a plenary indulgence.",
+            "zh": "在宣布的禧年内，前往罗马各大教堂朝拜（后来还要穿过圣门）、办告解并祈祷的朝圣者可获全大赦。"
+          },
+          "pros": {
+            "en": [
+              "Clear, time-limited reason to travel",
+              "Concentrates pilgrims and alms in Rome"
+            ],
+            "zh": [
+              "给出清楚、有期限的出行理由",
+              "把朝圣者和捐献集中到罗马"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Floods the city in one year",
+              "Indulgences became a target of the Reformation"
+            ],
+            "zh": [
+              "一年内城市不堪重负",
+              "大赦成为宗教改革的攻击对象"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Jubilee in the Catholic Church",
+            "url": "https://en.wikipedia.org/wiki/Jubilee_(Christianity)"
+          }
+        },
+        {
+          "id": "kumbh-mela",
+          "year": 1600,
+          "year_label": "by early 1600s",
+          "name": {
+            "en": "Astrologically timed bathing festival",
+            "zh": "按星象定期的沐浴节（大壶节）"
+          },
+          "where": {
+            "en": "Kumbh Mela at Haridwar (attested from the early 1600s), Prayagraj, Nashik and Ujjain; the 2025 Prayag Maha Kumbh drew record crowds.",
+            "zh": "哈里德瓦尔（17 世纪初已有记载）、普拉亚格拉杰、纳西克和乌贾因的大壶节；2025 年普拉亚格拉杰大壶节人数创纪录。"
+          },
+          "how": {
+            "en": "The festival falls when Jupiter and the Sun reach set zodiac signs, about every 12 years at each site; ascetic orders (akharas) bathe first in a fixed order on the main days, then the public.",
+            "zh": "当木星和太阳到达特定星座时举行，每处约 12 年一次；主沐浴日由各苦行僧团（阿卡拉）按固定次序先行入水，之后才是公众。"
+          },
+          "pros": {
+            "en": [
+              "Date known years ahead from the sky",
+              "Bathing order settles rivalry between sects"
+            ],
+            "zh": [
+              "凭天象可提前多年确定日期",
+              "入水次序化解教派之争"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Tens of millions on one riverbank",
+              "Deadly stampedes, including in 2025"
+            ],
+            "zh": [
+              "数千万人聚集在同一河岸",
+              "发生致命踩踏，2025 年亦然"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Kumbh Mela",
+            "url": "https://en.wikipedia.org/wiki/Kumbh_Mela"
+          }
+        },
+        {
+          "id": "ise-ko",
+          "year": 1603,
+          "year_label": "Edo period",
+          "name": {
+            "en": "Proxy pilgrimage by confraternity lot",
+            "zh": "讲社抽签代参"
+          },
+          "where": {
+            "en": "Ise confraternities (Ise-kō) in Japanese villages during the Edo period, organised with Ise's oshi priests.",
+            "zh": "江户时代日本村落的伊势讲，与伊势的御师合作组织。"
+          },
+          "how": {
+            "en": "Members pay into a common fund; each New Year a few representatives are chosen by lot, bidding or rotation to travel to Ise on behalf of all, bringing back purification charms and souvenirs for everyone.",
+            "zh": "成员向共同基金缴款；每年新年以抽签、竞拍或轮流选出几名代表，代全体前往伊势参拜，回乡时为每人带回祓除护符和土产。"
+          },
+          "pros": {
+            "en": [
+              "Poor villagers share in a costly journey",
+              "Everyone eventually gets a turn"
+            ],
+            "zh": [
+              "贫穷村民也能分享昂贵的旅程",
+              "人人迟早轮得到"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Most members never see the shrine themselves",
+              "Debt and pressure if the fund runs short"
+            ],
+            "zh": [
+              "多数成员终究没亲眼见到神宫",
+              "基金不足时带来债务和压力"
+            ]
+          },
+          "source": {
+            "title": "Ise Tourism, The Ise pilgrimage connected by the oshi: its history and present day",
+            "url": "https://en.ise-kanko.jp/focus/onshi2026/"
+          }
+        },
+        {
+          "id": "temple-stamp-book",
+          "year": 1687,
+          "year_label": "17th c.",
+          "name": {
+            "en": "Circuit pilgrimage with a stamp book",
+            "zh": "持纳经帐巡拜"
+          },
+          "where": {
+            "en": "Shikoku 88-temple pilgrimage, popularised by the monk Shinnen's guidebook (1687); similar circuits across Japan.",
+            "zh": "四国八十八所巡礼，因僧人真念的指南书（1687）而普及；日本各地有类似巡礼路线。"
+          },
+          "how": {
+            "en": "Pilgrims visit numbered temples in a circuit, chanting at each, and get a calligraphic seal in their nōkyōchō book; locals offer gifts (osettai) to pilgrims. In the Edo period the book also served as a travel pass.",
+            "zh": "朝圣者按编号依次参拜各寺并诵经，在纳经帐上请得书法朱印；当地人向巡礼者布施（御接待）。江户时代纳经帐还兼作通行凭证。"
+          },
+          "pros": {
+            "en": [
+              "Can be done in sections, at any time",
+              "Stamp book is a personal record and keepsake"
+            ],
+            "zh": [
+              "可分段完成，不限时间",
+              "纳经帐是个人记录和纪念品"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Stamp collecting can eclipse devotion",
+              "Long walks along modern roads"
+            ],
+            "zh": [
+              "集印可能盖过信仰本身",
+              "长途步行要走在现代公路上"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Shikoku Pilgrimage",
+            "url": "https://en.wikipedia.org/wiki/Shikoku_Pilgrimage"
+          }
+        },
+        {
+          "id": "hajj-quota",
+          "year": 1987,
+          "name": {
+            "en": "National Hajj quotas",
+            "zh": "国家朝觐配额"
+          },
+          "where": {
+            "en": "Organisation of Islamic Cooperation formula adopted after the 1987 Mecca clashes (foreign ministers' meeting in Amman, dated 1987 or 1988 by different sources); still the basis of allocation.",
+            "zh": "伊斯兰合作组织在 1987 年麦加冲突后采用的分配公式（安曼外长会议，不同来源记为 1987 或 1988 年）；至今仍是名额分配的基础。"
+          },
+          "how": {
+            "en": "Each country gets about 1,000 Hajj visas per million Muslims; each government then allocates its share by waiting list, lottery or savings scheme (e.g. Malaysia's Tabung Haji).",
+            "zh": "每个国家按每百万穆斯林约 1000 个朝觐签证分配；各国政府再以排队名单、抽签或储蓄计划（如马来西亚朝觐基金局）分配本国名额。"
+          },
+          "pros": {
+            "en": [
+              "Caps crowds at a manageable size",
+              "Simple, population-based fairness between states"
+            ],
+            "zh": [
+              "把人数控制在可管理范围",
+              "国家之间按人口分配，简单公平"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Waits of decades in Indonesia and elsewhere",
+              "Fuels unregistered, unsafe pilgrims"
+            ],
+            "zh": [
+              "印度尼西亚等国需等待数十年",
+              "催生未登记、不安全的朝觐者"
+            ]
+          },
+          "source": {
+            "title": "Majlis Ugama Islam Singapura, Haj general information (OIC 0.1% quota formula)",
+            "url": "https://www.muis.gov.sg/haj/general-information/"
+          },
+          "year_label": "1987-88"
+        },
+        {
+          "id": "hajj-platform",
+          "year": 2022,
+          "name": {
+            "en": "State booking platform and lottery",
+            "zh": "国家订票平台与抽签"
+          },
+          "where": {
+            "en": "Saudi Arabia's Motawif portal (2022, a random draw for pilgrims from Europe, the Americas and Australia), replaced by the Nusuk platform from 2023.",
+            "zh": "沙特的 Motawif 门户（2022，为欧洲、美洲和澳大利亚朝觐者设随机抽签），2023 年起由 Nusuk 平台取代。"
+          },
+          "how": {
+            "en": "Pilgrims from those regions must apply online to the government platform instead of travel agents; in 2022 places were drawn at random, from 2023 allocated by package and priority; a digital card proves registration at holy sites.",
+            "zh": "这些地区的朝觐者必须在政府平台上在线申请，而非通过旅行社；2022 年名额随机抽取，2023 年起按套餐和优先顺序分配；数字卡在圣地证明已登记。"
+          },
+          "pros": {
+            "en": [
+              "Cuts out overpriced middlemen",
+              "Central data for crowd control"
+            ],
+            "zh": [
+              "绕开要价过高的中介",
+              "集中数据，便于人流管控"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Glitches and confusion stranded pilgrims in 2022",
+              "Loss of trusted local agents; heavy surveillance"
+            ],
+            "zh": [
+              "2022 年系统故障让许多朝觐者滞留",
+              "失去可信的本地中介，监控加强"
+            ]
+          },
+          "source": {
+            "title": "Al Jazeera (2023), How did this year's pilgrims get chosen for Hajj?",
+            "url": "https://www.aljazeera.com/news/2023/6/26/how-did-this-years-pilgrims-get-chosen-for-hajj"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Pilgrimage to Mecca: An Industry Under Control",
+          "author": "Sylvia Chiffoleau",
+          "year": 2014,
+          "kind": "essay",
+          "url": "https://laviedesidees.fr/Pilgrimage-to-Mecca-An-Industry-Under-Control",
+          "note": {
+            "en": "How Hajj control moved from colonial quarantine stations to Saudi quotas and permits.",
+            "zh": "朝觐管控如何从殖民时代的检疫站演变为沙特的配额与许可制度。"
+          }
+        },
+        {
+          "title": "Pilgrimage",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Pilgrimage",
+          "note": {
+            "en": "Comparative overview of pilgrimage across religions and regions.",
+            "zh": "跨宗教、跨地区的朝圣概览。"
+          }
+        },
+        {
+          "title": "Camino de Santiago",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Camino_de_Santiago",
+          "note": {
+            "en": "Covers the credential, Compostela and Holy Year rules and the modern revival of the route.",
+            "zh": "介绍朝圣护照、完成证书、圣年规则及这条路线的现代复兴。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "rites-of-passage",
+      "sector": "ritual",
+      "name": {
+        "en": "Coming-of-age rites",
+        "zh": "成年礼"
+      },
+      "problem": {
+        "en": "Marking, in a way everyone recognises, the moment a young person takes on adult duties and status.",
+        "zh": "以众所公认的方式，标记年轻人承担成人责任、获得成人身份的时刻。"
+      },
+      "summary": {
+        "en": "Classic coming-of-age rites tie adulthood to religious duty and lineage: the sacred thread, the capping ceremony, the bar mitzvah, initiation schools. Modern changes opened rites to girls (bat mitzvah 1922), created secular state versions (Jugendweihe, Japan's Coming of Age Day) and brought old initiations under health regulation. The legal age of majority now often differs from the ritual age, as in Japan since 2022.",
+        "zh": "传统成年礼把成年与宗教义务和宗族联系在一起：圣线礼、冠礼、成人礼（巴尔米茨瓦）、割礼学校。现代变化包括向女孩开放（1922 年首个巴特米茨瓦）、出现国家主导的世俗版本（青年献礼、日本成人日），以及让古老的成年仪式接受卫生监管。法定成年年龄如今常与仪式年龄不同，日本自 2022 年起即是如此。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "upanayana",
+          "year": -800,
+          "year_label": "Vedic period",
+          "name": {
+            "en": "Sacred-thread initiation (upanayana)",
+            "zh": "圣线礼（入法礼）"
+          },
+          "where": {
+            "en": "Vedic and Hindu tradition in South Asia, still practised.",
+            "zh": "南亚吠陀与印度教传统，至今仍在实行。"
+          },
+          "how": {
+            "en": "A boy of the three upper varnas is taken to a teacher, invested with the sacred thread and taught the Gayatri mantra, beginning Vedic study; he becomes 'twice-born'.",
+            "zh": "三个高种姓的男孩被带到老师面前，佩戴圣线，学习《伽耶特里》真言，开始学习吠陀，从此成为“再生者”。"
+          },
+          "pros": {
+            "en": [
+              "Links adulthood to learning and duty",
+              "Clear, visible marker worn for life"
+            ],
+            "zh": [
+              "把成年与学习和义务相连",
+              "终身佩戴的清晰可见标志"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Classically excluded women and lower castes",
+              "Marks caste as much as age"
+            ],
+            "zh": [
+              "传统上排除女性和低种姓",
+              "标记种姓与标记年龄同样明显"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Upanayana",
+            "url": "https://en.wikipedia.org/wiki/Upanayana"
+          }
+        },
+        {
+          "id": "guanli",
+          "year": -500,
+          "year_label": "Zhou dynasty",
+          "name": {
+            "en": "Capping and hairpin ceremonies",
+            "zh": "冠礼与笄礼"
+          },
+          "where": {
+            "en": "China, described in Zhou-era ritual texts (Yili, Liji); revived since the 2000s in Hanfu circles and some schools.",
+            "zh": "中国，见于周代礼书（《仪礼》《礼记》）；2000 年代以来在汉服圈和部分学校复兴。"
+          },
+          "how": {
+            "en": "At about 20, a young man receives three successive caps from a respected guest and is given a courtesy name (zi); a young woman's hair is pinned up at about 15 in the ji ceremony.",
+            "zh": "男子约 20 岁时由德高望重的宾客为其三次加冠，并取字；女子约 15 岁行笄礼，把头发盘起插笄。"
+          },
+          "pros": {
+            "en": [
+              "Public, family-witnessed change of status",
+              "New name signals new social role"
+            ],
+            "zh": [
+              "在家族见证下公开转换身份",
+              "取字标志新的社会角色"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Elite ritual; lapsed for most people",
+              "Different ages and rites by gender"
+            ],
+            "zh": [
+              "属精英礼仪，多数人早已不行",
+              "男女年龄和仪式不同"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Guan Li",
+            "url": "https://en.wikipedia.org/wiki/Guan_Li"
+          }
+        },
+        {
+          "id": "bar-mitzvah",
+          "year": 1300,
+          "year_label": "Middle Ages",
+          "name": {
+            "en": "Bar mitzvah",
+            "zh": "巴尔米茨瓦（男孩成人礼）"
+          },
+          "where": {
+            "en": "Jewish communities; the age of 13 is set in early rabbinic sources, the celebration appears in the Middle Ages.",
+            "zh": "犹太社群；13 岁成年见于早期拉比文献，庆祝仪式出现于中世纪。"
+          },
+          "how": {
+            "en": "At 13 a boy becomes responsible for the commandments automatically; the rite is being called up to read from the Torah in synagogue, often followed by a speech and a party.",
+            "zh": "男孩满 13 岁即自动承担诫命；仪式是在会堂被召上台诵读《妥拉》，之后常有演讲和聚会。"
+          },
+          "pros": {
+            "en": [
+              "Status comes by age, not by passing a test",
+              "Public reading shows learning to the community"
+            ],
+            "zh": [
+              "身份按年龄获得，而非考试",
+              "公开诵读向社群展示所学"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Long excluded girls",
+              "Parties can overshadow the religious meaning"
+            ],
+            "zh": [
+              "长期把女孩排除在外",
+              "派对可能盖过宗教含义"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Bar and bat mitzvah",
+            "url": "https://en.wikipedia.org/wiki/Bar_and_bat_mitzvah"
+          }
+        },
+        {
+          "id": "jugendweihe",
+          "year": 1852,
+          "name": {
+            "en": "Secular youth consecration (Jugendweihe)",
+            "zh": "世俗青年献礼（Jugendweihe）"
+          },
+          "where": {
+            "en": "German freethinkers from 1852; made a state ceremony in East Germany from 1954; still popular in eastern Germany.",
+            "zh": "德国自由思想者 1852 年创立；东德自 1954 年起将其办成国家仪式；至今在德国东部仍很流行。"
+          },
+          "how": {
+            "en": "At about 14, after a course of moral and civic instruction, young people attend a ceremony with speeches and a gift book; in the GDR they swore a pledge to the socialist state.",
+            "zh": "约 14 岁时，青少年在修完道德和公民课程后参加典礼，听致辞并获赠书；在东德他们还要宣誓效忠社会主义国家。"
+          },
+          "pros": {
+            "en": [
+              "Rite of passage without religion",
+              "Shared marker across a whole cohort"
+            ],
+            "zh": [
+              "没有宗教的成年仪式",
+              "整届同龄人共享的标志"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Used by the GDR to displace church confirmation",
+              "Pressure to take part"
+            ],
+            "zh": [
+              "东德用它排挤教会坚信礼",
+              "存在参与压力"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Jugendweihe",
+            "url": "https://en.wikipedia.org/wiki/Jugendweihe"
+          }
+        },
+        {
+          "id": "bat-mitzvah",
+          "year": 1922,
+          "name": {
+            "en": "Bat mitzvah",
+            "zh": "巴特米茨瓦（女孩成人礼）"
+          },
+          "where": {
+            "en": "First public celebration for Judith Kaplan by her father Mordecai Kaplan, New York, 18 March 1922; now usual in non-Orthodox Judaism.",
+            "zh": "1922 年 3 月 18 日，莫迪凯·卡普兰在纽约为女儿朱迪丝举行首次公开庆祝；现为非正统派犹太教的常规仪式。"
+          },
+          "how": {
+            "en": "A girl at 12 or 13 marks religious adulthood with a public Torah reading or speech, mirroring the boys' rite.",
+            "zh": "女孩在 12 或 13 岁时以公开诵读《妥拉》或演讲来标志宗教成年，与男孩的仪式对应。"
+          },
+          "pros": {
+            "en": [
+              "Equal recognition for girls",
+              "Adapted an old rite instead of inventing a new one"
+            ],
+            "zh": [
+              "女孩获得同等认可",
+              "改造旧仪式而非另起炉灶"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Not accepted in the same form by Orthodox communities",
+              "Split practice across movements"
+            ],
+            "zh": [
+              "正统派社群不以同样形式接受",
+              "不同派别做法不一"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Bar and bat mitzvah",
+            "url": "https://en.wikipedia.org/wiki/Bar_and_bat_mitzvah"
+          }
+        },
+        {
+          "id": "seijin-shiki",
+          "year": 1948,
+          "name": {
+            "en": "Municipal coming-of-age ceremony",
+            "zh": "市町村成人式"
+          },
+          "where": {
+            "en": "Japan's Coming of Age Day, a national holiday since 1948 (second Monday of January since 2000); the age of majority fell to 18 in 2022 but most towns kept the ceremony at 20.",
+            "zh": "日本成人日，1948 年起为国定假日（2000 年起定在一月第二个星期一）；2022 年法定成年年龄降为 18 岁，但多数市町村仍在 20 岁举行仪式。"
+          },
+          "how": {
+            "en": "Each city invites all residents who reach the set age that year to a ceremony with speeches; participants often wear furisode kimono or suits, then celebrate with former classmates.",
+            "zh": "各市邀请当年达到规定年龄的全体居民参加有致辞的典礼；参加者多穿振袖和服或西装，之后与老同学聚会。"
+          },
+          "pros": {
+            "en": [
+              "Whole birth cohort marked together",
+              "Run by local government, open to all"
+            ],
+            "zh": [
+              "同一年出生的人一起被标记",
+              "由地方政府举办，人人可参加"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Ritual age no longer matches legal age",
+              "Costly kimono rental and occasional rowdiness"
+            ],
+            "zh": [
+              "仪式年龄与法定年龄不再一致",
+              "租和服花费高，偶有喧闹失序"
+            ]
+          },
+          "source": {
+            "title": "Wikipedia: Coming of Age Day",
+            "url": "https://en.wikipedia.org/wiki/Coming_of_Age_Day"
+          }
+        },
+        {
+          "id": "regulated-initiation",
+          "year": 2021,
+          "name": {
+            "en": "State-regulated initiation schools",
+            "zh": "国家监管的成年礼学校"
+          },
+          "where": {
+            "en": "South Africa's Customary Initiation Act (in force September 2021), covering rites such as Xhosa ulwaluko.",
+            "zh": "南非《传统成年礼法》（2021 年 9 月施行），涵盖科萨人的 ulwaluko 等仪式。"
+          },
+          "how": {
+            "en": "Initiation schools must register, initiates need medical screening and consent, officials may inspect and close illegal schools; the traditional rite in seclusion continues under these rules.",
+            "zh": "成年礼学校必须登记，参加者需经医学检查并表示同意，官员可检查并关闭非法学校；隐居山野的传统仪式在这些规则下继续进行。"
+          },
+          "pros": {
+            "en": [
+              "Aims to stop deaths and injuries",
+              "Keeps the rite legal and respected"
+            ],
+            "zh": [
+              "旨在杜绝死亡和伤害",
+              "让仪式保持合法并受尊重"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Weak enforcement; dozens still die each season",
+              "Tension between state and traditional authority"
+            ],
+            "zh": [
+              "执法不力，每季仍有数十人死亡",
+              "国家与传统权威之间关系紧张"
+            ]
+          },
+          "source": {
+            "title": "South African Government, Customary Initiation Act 2 of 2021",
+            "url": "https://www.gov.za/documents/customary-initiation-act-2-2021-english-siswati-4-jun-2021-0000"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "The Rites of Passage",
+          "author": "Arnold van Gennep",
+          "year": 1909,
+          "kind": "book",
+          "url": "https://archive.org/details/ritesofpassage00genn",
+          "note": {
+            "en": "The founding comparison: every rite moves through separation, transition and incorporation.",
+            "zh": "奠基性的比较研究：一切通过仪式都经历分离、过渡和融入三个阶段。"
+          }
+        },
+        {
+          "title": "Rite of passage",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Rite_of_passage",
+          "note": {
+            "en": "Overview of van Gennep's and Turner's theory with examples from many cultures.",
+            "zh": "概述范热内普和特纳的理论，并列举多种文化的例子。"
+          }
+        },
+        {
+          "title": "Coming of age",
+          "author": "Wikipedia",
+          "year": 2025,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Coming_of_age",
+          "note": {
+            "en": "Catalogue of coming-of-age ceremonies by religion and country.",
+            "zh": "按宗教和国家分类的成年礼目录。"
+          }
+        }
+      ],
+      "work_ids": []
+    }
+  ]
+}

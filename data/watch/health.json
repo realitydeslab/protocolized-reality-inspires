@@ -1,0 +1,3909 @@
+{
+  "sector": "health",
+  "domains": [
+    {
+      "id": "clinical-trials",
+      "sector": "health",
+      "name": {
+        "en": "Clinical trials",
+        "zh": "临床试验"
+      },
+      "problem": {
+        "en": "How to tell whether a treatment really works when doctors, patients and sellers all want it to.",
+        "zh": "在医生、病人和卖药的人都希望疗法有效的情况下，如何判断它是否真的有效。"
+      },
+      "summary": {
+        "en": "Trials moved from a doctor comparing a few patients side by side, to hiding who got what (blinding), to letting chance decide (randomisation), to forcing every trial into a public register so bad results cannot vanish. The newest designs let one running protocol test many drugs at once and change its own odds as data arrive.",
+        "zh": "临床试验从医生并排比较几名病人开始，后来学会隐藏谁接受了什么（盲法），再交给运气分组（随机化），又要求所有试验公开登记，让不利结果无法消失。最新的设计让一个持续运行的方案同时检验多种药物，并随数据积累调整分组概率。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "lind-comparison",
+          "year": 1747,
+          "name": {
+            "en": "Side-by-side comparison",
+            "zh": "并排对照比较"
+          },
+          "where": {
+            "en": "James Lind on HMS Salisbury, Royal Navy.",
+            "zh": "英国皇家海军索尔兹伯里号上的詹姆斯·林德。"
+          },
+          "how": {
+            "en": "Twelve sailors with scurvy, kept on the same diet and quarters, were split into six pairs, each given a different remedy; the pair given oranges and lemons recovered.",
+            "zh": "十二名患坏血病的水手吃同样的饭、住同样的舱，分成六对，每对用一种疗法；吃橙子和柠檬的那一对康复了。"
+          },
+          "pros": {
+            "en": [
+              "Holds conditions equal so remedies can be compared",
+              "Cheap, fast, needs no theory"
+            ],
+            "zh": [
+              "保持条件一致，疗法之间可以比较",
+              "便宜、快，不需要理论"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Tiny groups, chosen by the doctor",
+              "Result ignored for decades by the navy"
+            ],
+            "zh": [
+              "组很小，由医生挑人",
+              "结果被海军忽视了几十年"
+            ]
+          },
+          "source": {
+            "title": "James Lind (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/James_Lind"
+          }
+        },
+        {
+          "id": "blind-assessment",
+          "year": 1784,
+          "name": {
+            "en": "Blinded assessment",
+            "zh": "盲法评估"
+          },
+          "where": {
+            "en": "French royal commission on Mesmer's animal magnetism, with Benjamin Franklin and Lavoisier.",
+            "zh": "法国王室调查梅斯梅尔“动物磁力”的委员会，成员有富兰克林和拉瓦锡。"
+          },
+          "how": {
+            "en": "Subjects were blindfolded or misled about whether they were being 'magnetised'; effects followed belief, not treatment, so the commission ruled the force imaginary.",
+            "zh": "受试者被蒙住眼睛，或被误导以为自己正在或没有被“磁化”；反应跟着信念走而不是跟着处理走，委员会据此判定所谓磁力并不存在。"
+          },
+          "pros": {
+            "en": [
+              "Separates the remedy from the patient's expectation",
+              "Turns a dispute into a test anyone can repeat"
+            ],
+            "zh": [
+              "把疗法本身与病人的期待分开",
+              "把争论变成任何人都能重复的检验"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Requires deceiving subjects",
+              "Used to debunk, rarely to approve, for a century"
+            ],
+            "zh": [
+              "需要欺骗受试者",
+              "之后一个世纪多用于揭穿而非证明疗效"
+            ]
+          },
+          "source": {
+            "title": "Royal Commission on Animal Magnetism (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Royal_Commission_on_Animal_Magnetism"
+          }
+        },
+        {
+          "id": "alternate-allocation",
+          "year": 1898,
+          "name": {
+            "en": "Alternate-day allocation",
+            "zh": "隔日交替分组"
+          },
+          "where": {
+            "en": "Johannes Fibiger's diphtheria serum trial, Copenhagen.",
+            "zh": "约翰内斯·菲比格在哥本哈根的白喉血清试验。"
+          },
+          "how": {
+            "en": "Patients admitted on one day got serum, those admitted the next day did not, so the doctor could not pick who was treated.",
+            "zh": "某一天入院的病人用血清，第二天入院的不用，医生无法挑选谁接受治疗。"
+          },
+          "pros": {
+            "en": [
+              "Removes the doctor's choice from allocation",
+              "Large groups, simple to run"
+            ],
+            "zh": [
+              "分组不再由医生决定",
+              "样本大，执行简单"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Schedule is predictable and can be gamed",
+              "Untreated patients knowingly denied a likely remedy"
+            ],
+            "zh": [
+              "规律可预测，容易被人为操纵",
+              "对照组明知可能有效却得不到治疗"
+            ]
+          },
+          "source": {
+            "title": "Johannes Fibiger (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Johannes_Fibiger"
+          }
+        },
+        {
+          "id": "rct",
+          "year": 1948,
+          "name": {
+            "en": "Randomised controlled trial",
+            "zh": "随机对照试验"
+          },
+          "where": {
+            "en": "UK Medical Research Council streptomycin trial for tuberculosis, designed by Austin Bradford Hill.",
+            "zh": "英国医学研究理事会的链霉素治疗肺结核试验，由布拉德福德·希尔设计。"
+          },
+          "how": {
+            "en": "Allocation came from sealed envelopes with random numbers, opened only after a patient enrolled; outcomes such as X-rays were read by assessors who did not know the group.",
+            "zh": "用装有随机数的密封信封分组，病人入组后才拆开；胸片等结果由不知道分组的人判读。"
+          },
+          "pros": {
+            "en": [
+              "Balances unknown factors between groups by chance",
+              "Became the evidence standard for regulators"
+            ],
+            "zh": [
+              "靠随机性平衡未知因素",
+              "成为监管机构认可的证据标准"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Slow and expensive",
+              "Strict entry rules exclude many real patients"
+            ],
+            "zh": [
+              "慢且昂贵",
+              "入组标准严，把许多真实病人排除在外"
+            ]
+          },
+          "source": {
+            "title": "Randomized controlled trial: history (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Randomized_controlled_trial"
+          }
+        },
+        {
+          "id": "registration",
+          "year": 2000,
+          "name": {
+            "en": "Public trial registration",
+            "zh": "试验公开注册"
+          },
+          "where": {
+            "en": "ClinicalTrials.gov (US, 2000); made a condition of publication by the ICMJE journal editors from 2005; WHO registry platform from 2007.",
+            "zh": "美国 ClinicalTrials.gov（2000）；2005 年起国际医学期刊编辑委员会（ICMJE）把注册定为发表前提；2007 年起有 WHO 注册平台。"
+          },
+          "how": {
+            "en": "Before the first patient enrols, the sponsor must post the trial's design and planned outcomes in a public register; later, results must be reported there too.",
+            "zh": "第一个病人入组前，申办方必须在公开平台登记试验设计和预设终点；之后还须在那里报告结果。"
+          },
+          "pros": {
+            "en": [
+              "Makes buried negative trials visible",
+              "Lets readers spot switched outcomes"
+            ],
+            "zh": [
+              "让被藏起来的阴性试验浮出水面",
+              "读者能发现终点被偷换"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Compliance with results reporting still patchy",
+              "Registration alone does not check quality"
+            ],
+            "zh": [
+              "结果报告的执行仍不完整",
+              "登记本身不检查试验质量"
+            ]
+          },
+          "source": {
+            "title": "ClinicalTrials.gov (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/ClinicalTrials.gov"
+          }
+        },
+        {
+          "id": "adaptive-trial",
+          "year": 2010,
+          "name": {
+            "en": "Adaptive randomisation",
+            "zh": "适应性随机化"
+          },
+          "where": {
+            "en": "I-SPY 2 breast cancer trial (US, 2010) and other Bayesian adaptive designs.",
+            "zh": "美国 I-SPY 2 乳腺癌试验（2010）等贝叶斯适应性设计。"
+          },
+          "how": {
+            "en": "Pre-written rules let the trial change itself mid-way: drugs that look better get more patients, weak arms are dropped, promising ones graduate to the next phase.",
+            "zh": "事先写好的规则允许试验中途自我调整：表现好的药分到更多病人，差的组被淘汰，有希望的药直接进入下一阶段。"
+          },
+          "pros": {
+            "en": [
+              "Fewer patients on losing treatments",
+              "Answers arrive faster"
+            ],
+            "zh": [
+              "较少病人接受劣势疗法",
+              "更快得出答案"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Complex statistics, hard to audit",
+              "Early swings can mislead"
+            ],
+            "zh": [
+              "统计复杂，难以审查",
+              "早期波动可能误导"
+            ]
+          },
+          "source": {
+            "title": "Adaptive design (medicine) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Adaptive_design_(medicine)"
+          }
+        },
+        {
+          "id": "platform-trial",
+          "year": 2020,
+          "name": {
+            "en": "Platform trial",
+            "zh": "平台试验"
+          },
+          "where": {
+            "en": "RECOVERY trial for COVID-19, United Kingdom, run across most NHS hospitals.",
+            "zh": "英国 COVID-19 的 RECOVERY 试验，在大多数 NHS 医院同时运行。"
+          },
+          "how": {
+            "en": "One master protocol with a shared control arm; treatments are added or removed as evidence comes in, and any hospital can enrol patients with a short online form.",
+            "zh": "一个主方案、一个共享对照组；疗法随证据进出平台，任何医院都可用简短的线上表格让病人入组。"
+          },
+          "pros": {
+            "en": [
+              "Found dexamethasone saves lives within 100 days",
+              "Turns routine care into research at national scale"
+            ],
+            "zh": [
+              "百日之内发现地塞米松能救命",
+              "把日常诊疗变成全国规模的研究"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Needs a national health system and fast governance",
+              "Simple outcomes miss subtler effects"
+            ],
+            "zh": [
+              "需要全国性医疗体系和快速审批",
+              "简单的终点会漏掉细微效果"
+            ]
+          },
+          "source": {
+            "title": "RECOVERY Trial (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/RECOVERY_Trial"
+          }
+        },
+        {
+          "id": "decentralised-trial",
+          "year": 2020,
+          "year_label": "2020s",
+          "name": {
+            "en": "Decentralised trial",
+            "zh": "去中心化试验"
+          },
+          "where": {
+            "en": "Spread during COVID-19 lockdowns; US FDA guidance on decentralised elements finalised in 2024.",
+            "zh": "COVID-19 封控期间普及；美国 FDA 于 2024 年发布关于去中心化要素的正式指南。"
+          },
+          "how": {
+            "en": "Consent, visits and data collection move to the participant's home through e-consent, telemedicine, home nurses and wearables, instead of fixed study sites.",
+            "zh": "知情同意、随访和数据采集通过电子知情同意、远程医疗、上门护士和可穿戴设备在受试者家中完成，不再依赖固定研究中心。"
+          },
+          "pros": {
+            "en": [
+              "Reaches rural and less mobile people",
+              "Less travel burden for participants"
+            ],
+            "zh": [
+              "能覆盖农村和行动不便的人",
+              "减轻受试者往返负担"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Data quality and identity harder to verify",
+              "Excludes people without devices or connectivity"
+            ],
+            "zh": [
+              "数据质量和身份更难核实",
+              "没有设备或网络的人被排除"
+            ]
+          },
+          "source": {
+            "title": "FDA: Conducting Clinical Trials With Decentralized Elements (2024)",
+            "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/conducting-clinical-trials-decentralized-elements"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "The James Lind Library",
+          "author": "James Lind Initiative",
+          "year": 2003,
+          "kind": "database",
+          "url": "https://www.jameslindlibrary.org/",
+          "note": {
+            "en": "Searchable archive of key documents and essays on the history of fair tests of treatments, from antiquity to now.",
+            "zh": "收录自古至今“公平检验疗法”历史关键文献与评述的可检索资料库。"
+          }
+        },
+        {
+          "title": "Evolution of clinical research: a history before and beyond James Lind",
+          "author": "Arun Bhatt",
+          "year": 2010,
+          "kind": "paper",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3149409/",
+          "note": {
+            "en": "Short open-access timeline of trial methods: controls, blinding, randomisation, ethics and regulation.",
+            "zh": "一篇开放获取的简明时间线，梳理对照、盲法、随机化、伦理与监管的演变。"
+          }
+        },
+        {
+          "title": "Randomized controlled trial: history",
+          "author": "Wikipedia",
+          "year": 2024,
+          "kind": "article",
+          "url": "https://en.wikipedia.org/wiki/Randomized_controlled_trial#History",
+          "note": {
+            "en": "Compact history of how randomisation became the standard, with links to the landmark trials.",
+            "zh": "简要讲述随机化如何成为标准，并链接各个里程碑试验。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "triage",
+      "sector": "health",
+      "name": {
+        "en": "Triage",
+        "zh": "分诊"
+      },
+      "problem": {
+        "en": "Who gets treated first when there are more patients than hands, beds or machines.",
+        "zh": "当病人多于人手、床位或设备时，谁先得到治疗。"
+      },
+      "summary": {
+        "en": "Triage began on battlefields, where surgeons replaced rank with urgency, and moved into civilian disasters and then everyday emergency rooms as short colour-coded scales. When even sorting by urgency is not enough, as with early dialysis or COVID ventilators, the rules turn from clinical to openly ethical, and recently to phone algorithms that triage before anyone reaches hospital.",
+        "zh": "分诊起源于战场，外科医生用伤情急迫程度取代军衔，后来进入民用灾难救援，再成为急诊室日常使用的分级色标。当按急迫程度排序也不够时，比如早期透析或新冠疫情中的呼吸机，规则就从临床问题变成公开的伦理问题；最近则出现了病人到医院之前就先做分诊的电话算法。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "larrey",
+          "year": 1793,
+          "year_label": "1790s",
+          "name": {
+            "en": "Treat by severity, not rank",
+            "zh": "按伤情而非军衔救治"
+          },
+          "where": {
+            "en": "Dominique-Jean Larrey, surgeon in Napoleon's armies, with his 'flying ambulances'.",
+            "zh": "拿破仑军队外科医生拉雷及其“飞行救护车”。"
+          },
+          "how": {
+            "en": "Wounded soldiers were collected during battle and treated in order of how dangerous their wounds were, regardless of rank or side.",
+            "zh": "战斗进行中就收容伤员，按伤势危险程度先后救治，不论军衔、不分敌我。"
+          },
+          "pros": {
+            "en": [
+              "Saves the savable first",
+              "Breaks the privilege of officers"
+            ],
+            "zh": [
+              "先救能救的人",
+              "打破军官特权"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Depends on one surgeon's judgement",
+              "Lightly wounded wait a long time"
+            ],
+            "zh": [
+              "依赖外科医生个人判断",
+              "轻伤者要等很久"
+            ]
+          },
+          "source": {
+            "title": "Dominique Jean Larrey (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Dominique_Jean_Larrey"
+          }
+        },
+        {
+          "id": "pirogov",
+          "year": 1854,
+          "name": {
+            "en": "Sorting into groups",
+            "zh": "分组分拣"
+          },
+          "where": {
+            "en": "Nikolay Pirogov at the siege of Sevastopol, Crimean War.",
+            "zh": "克里米亚战争塞瓦斯托波尔围城中的皮罗戈夫。"
+          },
+          "how": {
+            "en": "Arrivals were sorted into fixed groups: hopeless, needing urgent operation, able to wait, and fit to be sent back, each routed to a different place and team.",
+            "zh": "伤员被分进固定的几类：无望救治、需紧急手术、可以等待、可后送，每类送往不同地点和团队。"
+          },
+          "pros": {
+            "en": [
+              "Turns judgement into a repeatable procedure",
+              "Uses scarce surgeons where they matter"
+            ],
+            "zh": [
+              "把判断变成可重复的流程",
+              "把稀缺的外科医生用在关键处"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Labelling someone 'hopeless' ends their care",
+              "Categories are coarse"
+            ],
+            "zh": [
+              "被判为“无望”就等于停止救治",
+              "分类粗糙"
+            ]
+          },
+          "source": {
+            "title": "Nikolay Pirogov (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Nikolay_Pirogov"
+          }
+        },
+        {
+          "id": "seattle-committee",
+          "year": 1962,
+          "name": {
+            "en": "Lay selection committee",
+            "zh": "非专业遴选委员会"
+          },
+          "where": {
+            "en": "Seattle Artificial Kidney Center, around Belding Scribner's new long-term dialysis.",
+            "zh": "西雅图人工肾中心，围绕斯克里布纳新发明的长期透析。"
+          },
+          "how": {
+            "en": "Doctors screened out the medically unsuitable; an anonymous committee of seven townspeople then chose among the rest, weighing factors such as dependants and 'social worth'.",
+            "zh": "医生先排除医学上不合适的人；再由七名匿名市民组成的委员会在剩下的人中挑选，考虑家属负担和“社会价值”等因素。"
+          },
+          "pros": {
+            "en": [
+              "Shares a tragic choice with the community",
+              "Makes the rationing visible"
+            ],
+            "zh": [
+              "让社区分担悲剧性的选择",
+              "让配给变得可见"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Favoured people like the committee",
+              "Nicknamed the 'God committee'"
+            ],
+            "zh": [
+              "偏向与委员们相似的人",
+              "被称为“上帝委员会”"
+            ]
+          },
+          "source": {
+            "title": "Belding Hibbard Scribner (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Belding_Hibbard_Scribner"
+          }
+        },
+        {
+          "id": "start",
+          "year": 1983,
+          "name": {
+            "en": "START mass-casualty triage",
+            "zh": "START 大规模伤亡分检"
+          },
+          "where": {
+            "en": "Hoag Hospital and Newport Beach fire department, California.",
+            "zh": "加州霍格医院与纽波特海滩消防局。"
+          },
+          "how": {
+            "en": "First responders with little training check walking, breathing, pulse or capillary refill and obeying commands in under a minute, and tag each casualty green, yellow, red or black.",
+            "zh": "受训不多的现场人员在一分钟内检查能否行走、呼吸、脉搏或毛细血管充盈、能否听从指令，给每位伤员挂上绿、黄、红、黑标签。"
+          },
+          "pros": {
+            "en": [
+              "Anyone can apply it fast",
+              "Common language across agencies"
+            ],
+            "zh": [
+              "任何人都能快速使用",
+              "各救援机构有共同语言"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Over- and under-triage are common",
+              "Designed for adults, not children"
+            ],
+            "zh": [
+              "过度和不足分诊都很常见",
+              "为成人设计，不适合儿童"
+            ]
+          },
+          "source": {
+            "title": "Simple triage and rapid treatment (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Simple_triage_and_rapid_treatment"
+          }
+        },
+        {
+          "id": "ed-scales",
+          "year": 1994,
+          "name": {
+            "en": "Five-level emergency department scale",
+            "zh": "急诊五级分诊量表"
+          },
+          "where": {
+            "en": "Australasian (first National) Triage Scale (1994), Manchester Triage System (UK, 1996), Emergency Severity Index (US, 1999), CTAS (Canada).",
+            "zh": "澳大拉西亚分诊量表（前身为 1994 年的国家分诊量表）、英国曼彻斯特分诊系统（1996）、美国急诊严重度指数（1999）、加拿大 CTAS。"
+          },
+          "how": {
+            "en": "A triage nurse assigns each arrival one of five urgency levels with a maximum safe waiting time; the queue is ordered by level, then by arrival.",
+            "zh": "分诊护士给每位来诊者定为五个急迫等级之一，每级对应最长安全等待时间；队列先按等级、再按到达先后排序。"
+          },
+          "pros": {
+            "en": [
+              "Standard, auditable waiting targets",
+              "Nurses can start care before a doctor"
+            ],
+            "zh": [
+              "等待时间目标统一、可审计",
+              "护士可在医生之前启动处理"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Low-urgency patients wait for hours",
+              "Scores vary between nurses"
+            ],
+            "zh": [
+              "低急迫病人可能等上几个小时",
+              "不同护士打分不一致"
+            ]
+          },
+          "source": {
+            "title": "Triage (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Triage"
+          }
+        },
+        {
+          "id": "nhs-111",
+          "year": 2013,
+          "name": {
+            "en": "Algorithmic telephone triage",
+            "zh": "算法电话分诊"
+          },
+          "where": {
+            "en": "NHS 111 in England, using the NHS Pathways decision software.",
+            "zh": "英格兰 NHS 111 热线，使用 NHS Pathways 决策软件。"
+          },
+          "how": {
+            "en": "A non-clinical call handler follows a scripted question tree; the software outputs a disposition, from self-care to an ambulance, before the patient reaches any service.",
+            "zh": "非医务接线员按脚本问答树提问，软件给出处置去向，从自我护理到派救护车，在病人到达任何医疗机构之前就完成分流。"
+          },
+          "pros": {
+            "en": [
+              "Cheap, open all hours, consistent",
+              "Keeps minor cases out of A&E"
+            ],
+            "zh": [
+              "便宜、全天候、标准一致",
+              "让小病不进急诊"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Risk-averse scripts send many to A&E anyway",
+              "Misses atypical serious illness"
+            ],
+            "zh": [
+              "保守的脚本仍把许多人送进急诊",
+              "容易漏掉表现不典型的重病"
+            ]
+          },
+          "source": {
+            "title": "NHS 111 (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/NHS_111"
+          }
+        },
+        {
+          "id": "crisis-standards",
+          "year": 2020,
+          "name": {
+            "en": "Crisis standards of care",
+            "zh": "危机医疗标准"
+          },
+          "where": {
+            "en": "US state and hospital ventilator-allocation protocols during COVID-19, building on New York's 2015 guidelines.",
+            "zh": "COVID-19 期间美国各州与医院的呼吸机分配方案，以纽约州 2015 年指南为基础。"
+          },
+          "how": {
+            "en": "When demand exceeds supply, a triage officer (not the treating doctor) ranks patients by organ-failure score and likely survival, with lotteries for ties and regular reassessment that can withdraw a ventilator.",
+            "zh": "当需求超出供给，由不负责治疗的分诊官按器官衰竭评分和存活可能性排序，平分时抽签，并定期复评，必要时撤下呼吸机。"
+          },
+          "pros": {
+            "en": [
+              "Explicit rules made in advance, not at the bedside",
+              "Spares treating doctors the choice"
+            ],
+            "zh": [
+              "规则事先公开制定，而非在床边临时决定",
+              "让主治医生不必亲自做取舍"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Scores disadvantage disabled and minority patients",
+              "Withdrawing care is morally fraught"
+            ],
+            "zh": [
+              "评分对残障和少数族裔病人不利",
+              "撤除治疗在道德上极具争议"
+            ]
+          },
+          "source": {
+            "title": "Emanuel et al., Fair Allocation of Scarce Medical Resources in the Time of Covid-19, NEJM 2020",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32202722/"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Triage in medicine, part I: concept, history, and types",
+          "author": "Kenneth V. Iserson, John C. Moskop",
+          "year": 2007,
+          "kind": "paper",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17141139/",
+          "note": {
+            "en": "Standard review of where triage came from and the main kinds used today.",
+            "zh": "梳理分诊起源和当今主要类型的标准综述。"
+          }
+        },
+        {
+          "title": "Evolution of triage systems",
+          "author": "I. Robertson-Steel",
+          "year": 2006,
+          "kind": "paper",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2564046/",
+          "note": {
+            "en": "Open-access history from Larrey to modern emergency scales, with diagrams of the systems.",
+            "zh": "开放获取的历史回顾，从拉雷到现代急诊量表，附各系统图示。"
+          }
+        },
+        {
+          "title": "Principles for allocation of scarce medical interventions",
+          "author": "Govind Persad, Alan Wertheimer, Ezekiel Emanuel",
+          "year": 2009,
+          "kind": "paper",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19186274/",
+          "note": {
+            "en": "Compares the allocation rules on offer (lottery, first come, sickest first, prognosis, social value) and their flaws.",
+            "zh": "比较各种分配规则（抽签、先到先得、病重优先、预后、社会价值）及其缺陷。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "informed-consent",
+      "sector": "health",
+      "name": {
+        "en": "Informed consent",
+        "zh": "知情同意"
+      },
+      "problem": {
+        "en": "How a patient or research subject agrees to what will be done to their body, and who may agree for them.",
+        "zh": "病人或受试者如何同意别人对自己身体所做的事，以及谁有权替他们同意。"
+      },
+      "summary": {
+        "en": "Consent began as a contract or a courtesy, became a legal right after court cases and research scandals, and was codified in the Nuremberg Code and the Declaration of Helsinki with ethics committees as gatekeepers. The standard shifted from what doctors usually tell to what a patient would want to know. Recent forms make consent ongoing and digital, while some systems, such as China's, have long placed the family's signature at the centre.",
+        "zh": "知情同意最初只是一纸合约或一种礼貌，经过判例和研究丑闻成为法定权利，并在《纽伦堡守则》和《赫尔辛基宣言》中成文，由伦理委员会把关。告知的标准从“医生通常会说什么”转为“病人想知道什么”。最新形式让同意变成持续的、数字化的过程；而在中国等地，家属签字长期处于核心位置。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "prussian-directive",
+          "year": 1900,
+          "name": {
+            "en": "State rule for research consent",
+            "zh": "国家层面的研究同意规定"
+          },
+          "where": {
+            "en": "Prussian Ministry of Religious, Educational and Medical Affairs, after the Neisser syphilis-serum scandal.",
+            "zh": "普鲁士宗教、教育与医疗事务部，起因是奈瑟梅毒血清丑闻。"
+          },
+          "how": {
+            "en": "Non-therapeutic experiments were banned on minors and the incompetent, and allowed on others only after explaining possible harms and obtaining unambiguous consent, approved by the hospital director.",
+            "zh": "禁止对未成年人和无行为能力者做非治疗性实验；对其他人须先说明可能的伤害、取得明确同意，并经医院院长批准。"
+          },
+          "pros": {
+            "en": [
+              "First written government standard",
+              "Puts explanation before consent"
+            ],
+            "zh": [
+              "第一份成文的政府标准",
+              "要求先解释再同意"
+            ]
+          },
+          "cons": {
+            "en": [
+              "An internal directive, not law",
+              "Largely forgotten and not enforced"
+            ],
+            "zh": [
+              "只是部门指令，不是法律",
+              "很快被遗忘，未被执行"
+            ]
+          },
+          "source": {
+            "title": "Vollmann & Winau, Informed consent in human experimentation before the Nuremberg code, BMJ 1996",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2352998/"
+          }
+        },
+        {
+          "id": "schloendorff",
+          "year": 1914,
+          "name": {
+            "en": "Right to refuse surgery",
+            "zh": "拒绝手术的权利"
+          },
+          "where": {
+            "en": "Schloendorff v. Society of New York Hospital, New York Court of Appeals (Judge Cardozo).",
+            "zh": "纽约上诉法院“施伦多夫诉纽约医院协会案”（卡多佐法官）。"
+          },
+          "how": {
+            "en": "'Every human being of adult years and sound mind has a right to determine what shall be done with his own body'; operating without consent is battery.",
+            "zh": "“每个成年且心智健全的人都有权决定如何处置自己的身体”；未经同意的手术构成伤害。"
+          },
+          "pros": {
+            "en": [
+              "Grounds consent in bodily self-determination",
+              "Gives patients a legal remedy"
+            ],
+            "zh": [
+              "把同意建立在身体自决之上",
+              "让病人有法律救济"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Requires only a yes, not understanding",
+              "Emergencies and 'incompetent' patients left vague"
+            ],
+            "zh": [
+              "只要求说“是”，不要求理解",
+              "对急诊和“无能力”病人规定模糊"
+            ]
+          },
+          "source": {
+            "title": "Schloendorff v. Society of New York Hospital (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Schloendorff_v._Society_of_New_York_Hospital"
+          }
+        },
+        {
+          "id": "nuremberg-code",
+          "year": 1947,
+          "name": {
+            "en": "Nuremberg Code",
+            "zh": "纽伦堡守则"
+          },
+          "where": {
+            "en": "Judgment of the Doctors' Trial, US military tribunal at Nuremberg.",
+            "zh": "纽伦堡美国军事法庭“医生审判”判决。"
+          },
+          "how": {
+            "en": "Ten principles, the first being that the voluntary consent of the human subject is absolutely essential; subjects may stop at any time.",
+            "zh": "十条原则，第一条是受试者的自愿同意绝对必要；受试者可随时退出。"
+          },
+          "pros": {
+            "en": [
+              "Makes consent the first rule of research",
+              "Universal moral reference"
+            ],
+            "zh": [
+              "把同意定为研究的第一原则",
+              "成为普遍的道德参照"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No enforcement body",
+              "Rules out research with children or unconscious patients"
+            ],
+            "zh": [
+              "没有执行机构",
+              "等于排除了儿童和昏迷病人的研究"
+            ]
+          },
+          "source": {
+            "title": "Nuremberg Code (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Nuremberg_Code"
+          }
+        },
+        {
+          "id": "helsinki-irb",
+          "year": 1964,
+          "name": {
+            "en": "Ethics committee review",
+            "zh": "伦理委员会审查"
+          },
+          "where": {
+            "en": "Declaration of Helsinki, World Medical Association; independent committee review added in 1975.",
+            "zh": "世界医学会《赫尔辛基宣言》；1975 年修订加入独立委员会审查。"
+          },
+          "how": {
+            "en": "Before a study starts, an independent committee reviews the protocol and consent form; consent should be written, and legal guardians may consent for those who cannot.",
+            "zh": "研究开始前由独立委员会审查方案和知情同意书；同意应书面作出，无能力者可由法定监护人代为同意。"
+          },
+          "pros": {
+            "en": [
+              "Checks before harm, not after",
+              "Allows research on those who cannot consent, with safeguards"
+            ],
+            "zh": [
+              "在伤害发生前审查",
+              "在保护措施下允许无法自行同意者参与研究"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Long consent forms few people read",
+              "Review becomes paperwork"
+            ],
+            "zh": [
+              "同意书冗长，很少有人读完",
+              "审查流于文书"
+            ]
+          },
+          "source": {
+            "title": "Declaration of Helsinki (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Declaration_of_Helsinki"
+          }
+        },
+        {
+          "id": "reasonable-patient",
+          "year": 1972,
+          "name": {
+            "en": "Reasonable-patient disclosure",
+            "zh": "“理性病人”告知标准"
+          },
+          "where": {
+            "en": "Canterbury v. Spence, US Court of Appeals for the D.C. Circuit; later Montgomery (UK Supreme Court, 2015).",
+            "zh": "美国哥伦比亚特区上诉法院“坎特伯雷诉斯彭斯案”；后有英国最高法院蒙哥马利案（2015）。"
+          },
+          "how": {
+            "en": "Doctors must disclose the risks a reasonable person in the patient's position would consider significant, not just what other doctors customarily disclose.",
+            "zh": "医生必须告知处于病人位置的理性人会认为重要的风险，而不只是同行通常会告知的内容。"
+          },
+          "pros": {
+            "en": [
+              "Centres the patient's view of what matters",
+              "Makes small but grave risks discussable"
+            ],
+            "zh": [
+              "以病人认为重要的事为中心",
+              "让小概率的严重风险也进入讨论"
+            ]
+          },
+          "cons": {
+            "en": [
+              "More defensive, longer risk lists",
+              "Harder for doctors to know where the line is"
+            ],
+            "zh": [
+              "更多防御性的冗长风险清单",
+              "医生更难把握界限"
+            ]
+          },
+          "source": {
+            "title": "Canterbury v. Spence (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Canterbury_v._Spence"
+          }
+        },
+        {
+          "id": "family-signature",
+          "year": 1994,
+          "name": {
+            "en": "Family signature for surgery",
+            "zh": "手术家属签字"
+          },
+          "where": {
+            "en": "China's Regulations on the Administration of Medical Institutions (1994), Article 33; debated after the 2007 death of Li Liyun in Beijing.",
+            "zh": "中国《医疗机构管理条例》（1994）第三十三条；2007 年北京李丽云事件后引发广泛讨论。"
+          },
+          "how": {
+            "en": "Surgery and special treatments need the patient's consent and also the signature of family members or a related person; if none can sign, the doctor in charge needs approval from hospital leaders.",
+            "zh": "手术和特殊治疗须征得患者同意，并取得家属或关系人签字；无法取得签字时，须经医院负责人批准。"
+          },
+          "pros": {
+            "en": [
+              "Fits family-centred decision making",
+              "Shares responsibility and lowers dispute risk"
+            ],
+            "zh": [
+              "符合以家庭为中心的决策习惯",
+              "分担责任，降低医疗纠纷风险"
+            ]
+          },
+          "cons": {
+            "en": [
+              "A relative's refusal can override the patient's need",
+              "Hospitals hesitate in emergencies"
+            ],
+            "zh": [
+              "家属拒签可能压过病人的需要",
+              "急救时医院犹豫不决"
+            ]
+          },
+          "source": {
+            "title": "Global Voices, China: Signature for Operation (2007)",
+            "url": "https://globalvoices.org/2007/11/23/china-signature-for-operation/"
+          }
+        },
+        {
+          "id": "dynamic-consent",
+          "year": 2015,
+          "name": {
+            "en": "Dynamic consent",
+            "zh": "动态同意"
+          },
+          "where": {
+            "en": "Biobanks and research networks (e.g. the UK EnCoRe and RUDY projects), described by Kaye et al.",
+            "zh": "生物样本库与研究网络（如英国 EnCoRe、RUDY 项目），由凯耶等人提出。"
+          },
+          "how": {
+            "en": "Instead of one signature for all future uses, participants manage their choices on a digital dashboard, get told about new studies and can opt in or out of each over time.",
+            "zh": "不再用一次签字覆盖所有未来用途；参与者在数字面板上管理自己的选择，获知新研究，并可随时逐项加入或退出。"
+          },
+          "pros": {
+            "en": [
+              "Consent tracks changing uses of data",
+              "Ongoing two-way relationship"
+            ],
+            "zh": [
+              "同意随数据用途变化而更新",
+              "形成持续的双向关系"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Consent fatigue from many requests",
+              "Excludes people offline"
+            ],
+            "zh": [
+              "请求太多导致同意疲劳",
+              "不上网的人被排除"
+            ]
+          },
+          "source": {
+            "title": "Kaye et al., Dynamic consent: a patient interface for twenty-first century research networks (2015)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4130658/"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Informed Consent",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "year": 2011,
+          "kind": "article",
+          "url": "https://plato.stanford.edu/entries/informed-consent/",
+          "note": {
+            "en": "Philosophical overview of what consent must contain and why, with its history in medicine and research.",
+            "zh": "从哲学角度梳理知情同意应包含什么、为何必要，以及它在医疗和研究中的历史。"
+          }
+        },
+        {
+          "title": "Informed consent in human experimentation before the Nuremberg code",
+          "author": "Jochen Vollmann, Rolf Winau",
+          "year": 1996,
+          "kind": "paper",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2352998/",
+          "note": {
+            "en": "Shows that consent rules for research existed in Germany decades before Nuremberg, and failed.",
+            "zh": "说明德国在纽伦堡之前几十年就已有研究同意规则，却未能阻止暴行。"
+          }
+        },
+        {
+          "title": "The Belmont Report",
+          "author": "US National Commission for the Protection of Human Subjects",
+          "year": 1979,
+          "kind": "report",
+          "url": "https://en.wikipedia.org/wiki/Belmont_Report",
+          "note": {
+            "en": "The short founding text of US research ethics: respect for persons, beneficence, justice.",
+            "zh": "美国研究伦理的奠基性短文：尊重个人、有利、公正。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "organ-allocation",
+      "sector": "health",
+      "name": {
+        "en": "Organ allocation",
+        "zh": "器官分配"
+      },
+      "problem": {
+        "en": "Who receives a scarce donated organ, and how donors and recipients are brought together.",
+        "zh": "稀缺的捐献器官给谁，以及如何让捐献者与受者配对。"
+      },
+      "summary": {
+        "en": "Early transplants used relatives and the surgeon's choice. Regional networks then pooled organs and ranked recipients by points for match, waiting time and urgency, later replaced by medical scores such as MELD. Economists added exchange algorithms for incompatible pairs, and countries split over incentives: Iran pays living kidney donors, Israel gives registered donors priority, and China moved to a single computer allocation system while critics question its organ sources.",
+        "zh": "早期移植靠亲属捐献和外科医生的选择。后来区域网络把器官集中起来，按配型、等待时间和紧急程度给受者打分排序，再被 MELD 等医学评分取代。经济学家为不相容的配对设计了交换算法；各国在激励问题上分道扬镳：伊朗付钱给活体肾捐献者，以色列让登记捐献者优先，中国则改用统一的计算机分配系统，但其器官来源仍受批评者质疑。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "living-related",
+          "year": 1954,
+          "name": {
+            "en": "Living related donation",
+            "zh": "亲属活体捐献"
+          },
+          "where": {
+            "en": "First successful kidney transplant between identical twins, Joseph Murray, Boston.",
+            "zh": "约瑟夫·默里在波士顿完成首例成功的同卵双胞胎肾移植。"
+          },
+          "how": {
+            "en": "The recipient's own family provides the organ; the surgical team decides whether donor and recipient are suitable.",
+            "zh": "器官由受者自己的家人提供；由手术团队判断供受双方是否合适。"
+          },
+          "pros": {
+            "en": [
+              "No waiting list, no competition",
+              "Good tissue match"
+            ],
+            "zh": [
+              "不用排队，没有竞争",
+              "组织配型好"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Only for those with a willing, matching relative",
+              "Family pressure on the donor"
+            ],
+            "zh": [
+              "只惠及有合适且愿意捐献亲属的人",
+              "捐献者承受家庭压力"
+            ]
+          },
+          "source": {
+            "title": "Joseph E. Murray (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Joseph_E._Murray"
+          }
+        },
+        {
+          "id": "eurotransplant",
+          "year": 1967,
+          "name": {
+            "en": "Regional exchange network",
+            "zh": "区域器官交换网络"
+          },
+          "where": {
+            "en": "Eurotransplant, founded in Leiden by Jon van Rood; now eight countries.",
+            "zh": "范鲁德在莱顿创立的欧洲器官移植组织，现覆盖八国。"
+          },
+          "how": {
+            "en": "Donor organs from member hospitals go to a shared pool and are offered to the best tissue match across borders, with balancing rules so countries that give also receive.",
+            "zh": "成员医院的捐献器官进入共享池，跨国分配给组织配型最好的受者，并有平衡规则保证出得多的国家也能收到。"
+          },
+          "pros": {
+            "en": [
+              "Bigger pool means better matches",
+              "Shares rare organs across countries"
+            ],
+            "zh": [
+              "池子大，配型更好",
+              "稀有器官跨国共享"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Transport time harms organs",
+              "National interests strain the rules"
+            ],
+            "zh": [
+              "运输时间损害器官",
+              "各国利益考验规则"
+            ]
+          },
+          "source": {
+            "title": "Eurotransplant (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Eurotransplant"
+          }
+        },
+        {
+          "id": "unos-points",
+          "year": 1984,
+          "name": {
+            "en": "National waiting list with points",
+            "zh": "全国积分等待名单"
+          },
+          "where": {
+            "en": "US National Organ Transplant Act (1984) creating the OPTN, run by UNOS from 1986.",
+            "zh": "美国《国家器官移植法》（1984）设立 OPTN，1986 年起由 UNOS 运营。"
+          },
+          "how": {
+            "en": "All candidates join one computerised list; each organ is offered in order of points for blood type and tissue match, waiting time, urgency and distance, and buying organs is banned.",
+            "zh": "所有候选人进入同一个计算机名单；每个器官按血型与组织配型、等待时间、紧急程度和距离得分依次提供；禁止买卖器官。"
+          },
+          "pros": {
+            "en": [
+              "Transparent and uniform rules",
+              "Ends selection by wealth or fame"
+            ],
+            "zh": [
+              "规则透明统一",
+              "终结按财富或名气挑人"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Local priority made geography decisive",
+              "Rules often trail medical evidence"
+            ],
+            "zh": [
+              "本地优先让地理位置决定命运",
+              "规则常常落后于医学证据"
+            ]
+          },
+          "source": {
+            "title": "United Network for Organ Sharing (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/United_Network_for_Organ_Sharing"
+          }
+        },
+        {
+          "id": "iran-paid",
+          "year": 1988,
+          "name": {
+            "en": "Regulated paid kidney donation",
+            "zh": "有监管的有偿肾捐献"
+          },
+          "where": {
+            "en": "Iran's living-unrelated donor programme, organised through a patients' association and paid partly by the state.",
+            "zh": "伊朗的非亲属活体捐献项目，通过病人协会组织，部分由国家支付。"
+          },
+          "how": {
+            "en": "Unrelated volunteers sell a kidney at a set price through a non-profit association that matches them with patients; the state pays a fee and health insurance, and foreigners are excluded.",
+            "zh": "非亲属志愿者通过非营利协会以固定价格出售肾脏，由协会配对病人；国家支付补偿和医疗保险，并禁止外国人参与。"
+          },
+          "pros": {
+            "en": [
+              "Claimed to shrink the kidney waiting list",
+              "Brings a black market into the open"
+            ],
+            "zh": [
+              "据称大幅缩短肾移植等待名单",
+              "把黑市搬到台面上"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Donors are mostly poor",
+              "Side payments and weak follow-up of donors"
+            ],
+            "zh": [
+              "捐献者多为穷人",
+              "存在私下加价，对捐献者随访不足"
+            ]
+          },
+          "source": {
+            "title": "Kidney trade in Iran (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Kidney_trade_in_Iran"
+          }
+        },
+        {
+          "id": "paired-exchange",
+          "year": 1991,
+          "name": {
+            "en": "Kidney paired exchange",
+            "zh": "肾脏配对交换"
+          },
+          "where": {
+            "en": "Started in South Korea (1991); algorithmic matching designed by Alvin Roth and colleagues in the US from 2004.",
+            "zh": "始于韩国（1991）；2004 年起美国的罗斯等人设计匹配算法。"
+          },
+          "how": {
+            "en": "A patient with a willing but incompatible donor swaps with another such pair, or joins a long chain started by an altruistic donor; software finds the best set of cycles and chains.",
+            "zh": "有愿意捐献但不相容的亲友的病人，与另一对同样情况的配对交换；或加入由无偿捐献者发起的长链，由软件找出最优的循环和链条。"
+          },
+          "pros": {
+            "en": [
+              "Turns incompatible donors into usable ones",
+              "No money changes hands"
+            ],
+            "zh": [
+              "让不相容的捐献者也能派上用场",
+              "不涉及金钱"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Needs simultaneous surgeries or trust in chains",
+              "Hard-to-match patients still wait"
+            ],
+            "zh": [
+              "需要同时手术，或信任链条不中断",
+              "难配型的病人仍要等"
+            ]
+          },
+          "source": {
+            "title": "Kidney paired donation (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Kidney_paired_donation"
+          }
+        },
+        {
+          "id": "meld",
+          "year": 2002,
+          "name": {
+            "en": "Sickest-first medical score",
+            "zh": "按病情评分优先"
+          },
+          "where": {
+            "en": "MELD score for liver allocation, adopted by UNOS in 2002.",
+            "zh": "UNOS 于 2002 年采用的肝移植 MELD 评分。"
+          },
+          "how": {
+            "en": "Liver candidates are ranked by a formula from three blood tests that predicts death within three months, instead of by time on the list.",
+            "zh": "肝移植候选人按三项血液指标计算出的三个月死亡风险排序，而不是按排队时间。"
+          },
+          "pros": {
+            "en": [
+              "Objective, hard to game",
+              "Fewer deaths on the waiting list"
+            ],
+            "zh": [
+              "客观，难以操纵",
+              "等待期间死亡减少"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Misses risks the formula does not capture",
+              "Exception points became a new loophole"
+            ],
+            "zh": [
+              "公式捕捉不到的风险被忽略",
+              "例外加分成为新漏洞"
+            ]
+          },
+          "source": {
+            "title": "Model for End-Stage Liver Disease (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Model_for_End-Stage_Liver_Disease"
+          }
+        },
+        {
+          "id": "israel-priority",
+          "year": 2008,
+          "name": {
+            "en": "Priority for registered donors",
+            "zh": "登记捐献者优先"
+          },
+          "where": {
+            "en": "Israel's Organ Transplant Law 2008; priority points operative from April 2012.",
+            "zh": "以色列《器官移植法》（2008）；加分规则自 2012 年 4 月起实行。"
+          },
+          "how": {
+            "en": "People who signed a donor card, or whose relative donated, get extra priority if they ever need an organ; the reward for reciprocity sits inside the allocation formula.",
+            "zh": "签署捐献卡的人，或亲属曾捐献器官的人，日后需要器官时获得额外优先；互惠奖励直接写进分配公式。"
+          },
+          "pros": {
+            "en": [
+              "Donor registrations and family consent rose",
+              "Addresses free-riding"
+            ],
+            "zh": [
+              "捐献登记和家属同意率上升",
+              "回应“搭便车”问题"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Penalises those with religious objections",
+              "Mixes desert with medical need"
+            ],
+            "zh": [
+              "对因宗教原因不登记的人不利",
+              "把“应得”与医学需要混在一起"
+            ]
+          },
+          "source": {
+            "title": "Lavee et al., A new law for allocation of donor organs in Israel, Lancet 2010",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/20022099/"
+          }
+        },
+        {
+          "id": "china-cotrs",
+          "year": 2013,
+          "name": {
+            "en": "Central computer allocation (China)",
+            "zh": "中国计算机统一分配"
+          },
+          "where": {
+            "en": "China Organ Transplant Response System (COTRS), mandatory from 2013; from 2015 officials said only citizen donations are used.",
+            "zh": "中国人体器官分配与共享计算机系统（COTRS），2013 年起强制使用；官方称自 2015 年起只使用公民自愿捐献器官。"
+          },
+          "how": {
+            "en": "Every deceased-donor organ must be entered into the national system, which matches it to recipients by geography, urgency and compatibility, removing the hospital's own choice.",
+            "zh": "每一个公民逝世后捐献的器官都必须进入全国系统，按地域、紧急程度和相容性自动匹配受者，医院不能自行挑选。"
+          },
+          "pros": {
+            "en": [
+              "Reduces hospital and broker discretion",
+              "Traceable records for each organ"
+            ],
+            "zh": [
+              "压缩医院和中介的操作空间",
+              "每个器官都有可追溯记录"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Organ sources still disputed by outside researchers",
+              "Oversight is not independent"
+            ],
+            "zh": [
+              "器官来源仍受外部研究者质疑",
+              "缺乏独立监督"
+            ]
+          },
+          "source": {
+            "title": "Organ transplantation in China (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Organ_transplantation_in_China"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Stable matching: Theory, evidence, and practical design (Nobel popular science background)",
+          "author": "Royal Swedish Academy of Sciences",
+          "year": 2012,
+          "kind": "report",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2012.pdf",
+          "note": {
+            "en": "Plain-language explanation of the matching theory behind kidney exchange and other markets without prices.",
+            "zh": "通俗解释肾脏交换等无价格市场背后的匹配理论。"
+          }
+        },
+        {
+          "title": "Iranian model of paid and regulated living-unrelated kidney donation",
+          "author": "Ahad J. Ghods, Shekoufeh Savaj",
+          "year": 2006,
+          "kind": "paper",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17699338/",
+          "note": {
+            "en": "The main account by its architects of how Iran's paid donation system works; read with its critics.",
+            "zh": "伊朗有偿捐献制度设计者的主要介绍；宜与批评文章对照阅读。"
+          }
+        },
+        {
+          "title": "Principles for allocation of scarce medical interventions",
+          "author": "Govind Persad, Alan Wertheimer, Ezekiel Emanuel",
+          "year": 2009,
+          "kind": "paper",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19186274/",
+          "note": {
+            "en": "Lays out the competing principles behind every organ list: lottery, waiting time, sickest first, prognosis, reciprocity.",
+            "zh": "梳理每个器官名单背后相互竞争的原则：抽签、等待时间、病重优先、预后、互惠。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "surgical-checklists",
+      "sector": "health",
+      "name": {
+        "en": "Surgical safety checklists",
+        "zh": "手术安全核查"
+      },
+      "problem": {
+        "en": "How a surgical team makes sure the right patient gets the right operation on the right side, with nothing forgotten or left inside.",
+        "zh": "手术团队如何确保对的病人、对的部位接受对的手术，不遗漏步骤，也不把东西留在体内。"
+      },
+      "summary": {
+        "en": "Medicine borrowed the checklist from aviation, first for single procedures such as central lines and wrong-site surgery, then as a whole-operation pause that the WHO spread worldwide in 2008. Once governments made checklists mandatory, studies found that ticking boxes alone does little without team buy-in, and the newest tools record the whole operating room like a flight recorder.",
+        "zh": "医学从航空业借来核查清单，先用于中心静脉置管、防止手术部位错误等单项操作，再发展为覆盖整台手术的暂停核对，WHO 在 2008 年将其推向全球。各国政府强制推行后，研究发现只打勾不改变团队文化收效甚微；最新的工具则像飞行记录仪一样记录整个手术室。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "pilot-checklist",
+          "year": 1935,
+          "name": {
+            "en": "Pilot's checklist",
+            "zh": "飞行员检查单"
+          },
+          "where": {
+            "en": "Boeing Model 299 (later B-17) after its 1935 test-flight crash, US Army Air Corps.",
+            "zh": "1935 年波音 299 型（后来的 B-17）试飞坠毁后，美国陆军航空兵。"
+          },
+          "how": {
+            "en": "Instead of more training, pilots read and confirm a short card of steps before takeoff, landing and taxiing, however experienced they are.",
+            "zh": "不靠更多训练，而是让飞行员无论多资深，都在起飞、着陆和滑行前逐项读出并确认一张短卡上的步骤。"
+          },
+          "pros": {
+            "en": [
+              "Catches lapses of memory under complexity",
+              "Cheap and teachable"
+            ],
+            "zh": [
+              "在复杂情况下弥补记忆疏漏",
+              "便宜，易于教学"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Experts resent it as deskilling",
+              "Only as good as the items chosen"
+            ],
+            "zh": [
+              "专家视之为降低专业性而抵触",
+              "效果取决于选了哪些条目"
+            ]
+          },
+          "source": {
+            "title": "Checklist (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Checklist"
+          }
+        },
+        {
+          "id": "central-line-checklist",
+          "year": 2001,
+          "name": {
+            "en": "Central line checklist",
+            "zh": "中心静脉置管核查单"
+          },
+          "where": {
+            "en": "Peter Pronovost at Johns Hopkins; scaled in the Michigan Keystone ICU project (2003-2006).",
+            "zh": "约翰斯·霍普金斯医院的普罗诺沃斯特；在密歇根 Keystone ICU 项目中推广（2003-2006）。"
+          },
+          "how": {
+            "en": "Five steps (hand washing, full barrier precautions, chlorhexidine, avoid the groin, remove unneeded lines), and nurses are empowered to stop a doctor who skips one.",
+            "zh": "五个步骤（洗手、全屏障防护、氯己定消毒、避开腹股沟、拔除不必要的导管），并授权护士在医生跳过任何一步时叫停。"
+          },
+          "pros": {
+            "en": [
+              "Infections in Michigan ICUs fell by about two thirds",
+              "Flattens the doctor-nurse hierarchy"
+            ],
+            "zh": [
+              "密歇根 ICU 感染率下降约三分之二",
+              "打破医生与护士之间的等级"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Gains depend on culture change, not the paper",
+              "Hard to copy elsewhere with same results"
+            ],
+            "zh": [
+              "效果取决于文化变化而不是纸本身",
+              "在别处难以复制同样效果"
+            ]
+          },
+          "source": {
+            "title": "Pronovost et al., An intervention to decrease catheter-related bloodstream infections in the ICU, NEJM 2006",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/17192537/"
+          }
+        },
+        {
+          "id": "universal-protocol",
+          "year": 2004,
+          "name": {
+            "en": "Universal Protocol and time-out",
+            "zh": "通用规程与术前暂停"
+          },
+          "where": {
+            "en": "US Joint Commission, after 'sign your site' campaigns by surgeons' associations in the late 1990s.",
+            "zh": "美国联合委员会，源于 1990 年代末外科协会的“标记你的手术部位”运动。"
+          },
+          "how": {
+            "en": "Three steps before every operation: verify patient and procedure, mark the site with the patient awake, and hold a final 'time-out' where the whole team stops to confirm.",
+            "zh": "每台手术前三步：核对病人和术式，在病人清醒时标记手术部位，并进行最后的“暂停”，全队停下确认。"
+          },
+          "pros": {
+            "en": [
+              "Simple national standard",
+              "Involves the patient in marking"
+            ],
+            "zh": [
+              "简单的全国标准",
+              "让病人参与部位标记"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Wrong-site surgery still occurs",
+              "Time-outs can become a ritual"
+            ],
+            "zh": [
+              "手术部位错误仍然发生",
+              "暂停可能变成走过场"
+            ]
+          },
+          "source": {
+            "title": "AHRQ PSNet: Wrong-Site, Wrong-Procedure, and Wrong-Patient Surgery",
+            "url": "https://psnet.ahrq.gov/primer/wrong-site-wrong-procedure-and-wrong-patient-surgery"
+          }
+        },
+        {
+          "id": "who-checklist",
+          "year": 2008,
+          "name": {
+            "en": "WHO Surgical Safety Checklist",
+            "zh": "WHO 手术安全核查表"
+          },
+          "where": {
+            "en": "World Health Organization's Safe Surgery Saves Lives programme, tested in eight cities from Seattle to Ifakara.",
+            "zh": "世界卫生组织“安全手术拯救生命”项目，在从西雅图到伊法卡拉的八座城市试行。"
+          },
+          "how": {
+            "en": "Nineteen items read aloud at three pauses: before anaesthesia (sign in), before incision (time out, with everyone introducing themselves) and before leaving the room (sign out, counts complete).",
+            "zh": "在三个节点大声读出十九项内容：麻醉前（签入）、切皮前（暂停，所有人自我介绍）、离开手术室前（签出，清点完毕）。"
+          },
+          "pros": {
+            "en": [
+              "Deaths fell from 1.5% to 0.8% in the pilot",
+              "Free and adaptable to any hospital"
+            ],
+            "zh": [
+              "试点中死亡率从 1.5% 降到 0.8%",
+              "免费，任何医院都能改编使用"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Pilot effects partly from being watched",
+              "Often filled in without being said aloud"
+            ],
+            "zh": [
+              "试点效果部分来自被观察",
+              "常常只填表不出声"
+            ]
+          },
+          "source": {
+            "title": "Haynes et al., A surgical safety checklist to reduce morbidity and mortality in a global population, NEJM 2009",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19144931/"
+          }
+        },
+        {
+          "id": "china-verification",
+          "year": 2010,
+          "name": {
+            "en": "Three-party surgical verification (China)",
+            "zh": "手术安全核查制度（三方核查）"
+          },
+          "where": {
+            "en": "China's Ministry of Health: hospital operating-room rules in force from 1 January 2010, followed by a national verification system and form.",
+            "zh": "中国卫生部：《医院手术部（室）管理规范（试行）》自 2010 年 1 月 1 日施行，随后推出全国统一的手术安全核查制度和核查表。"
+          },
+          "how": {
+            "en": "Surgeon, anaesthetist and operating-room nurse jointly verify patient identity, site, procedure and items at fixed points, and all three sign one form kept in the medical record.",
+            "zh": "手术医师、麻醉医师和巡回护士在固定节点共同核对患者身份、部位、术式和物品，三方在同一张核查表上签字并归入病历。"
+          },
+          "pros": {
+            "en": [
+              "One national standard for every hospital",
+              "Signatures make each role accountable"
+            ],
+            "zh": [
+              "所有医院统一标准",
+              "签字明确各方责任"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Signing can replace actually checking",
+              "Paper burden in busy theatres"
+            ],
+            "zh": [
+              "签字可能取代真正的核对",
+              "繁忙手术室的文书负担"
+            ]
+          },
+          "source": {
+            "title": "Ministry of Health, Hospital Operating Department Management Standards (trial), 2009",
+            "url": "https://yygl.bjmu.edu.cn/yygl/hlgl/f93de09a6ec843a1901481c2c8f9f7ba.htm"
+          }
+        },
+        {
+          "id": "surpass",
+          "year": 2010,
+          "name": {
+            "en": "Whole-pathway checklist (SURPASS)",
+            "zh": "全流程核查单（SURPASS）"
+          },
+          "where": {
+            "en": "SURPASS system in six Dutch hospitals.",
+            "zh": "荷兰六家医院的 SURPASS 系统。"
+          },
+          "how": {
+            "en": "Checklists follow the patient from admission through surgery to discharge, with items owned by ward doctors, surgeons, anaesthetists and nurses at each handover.",
+            "zh": "核查单跟随病人从入院、手术到出院，各项由病房医生、外科医生、麻醉医生和护士在每次交接时负责。"
+          },
+          "pros": {
+            "en": [
+              "Covers errors before and after the operating room",
+              "Complications and deaths fell"
+            ],
+            "zh": [
+              "覆盖手术室前后的差错",
+              "并发症和死亡率下降"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Around a hundred items, heavy to run",
+              "Needs strong local leadership"
+            ],
+            "zh": [
+              "约一百项，执行负担重",
+              "需要强有力的本地领导"
+            ]
+          },
+          "source": {
+            "title": "de Vries et al., Effect of a comprehensive surgical safety system on patient outcomes, NEJM 2010",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/21067384/"
+          }
+        },
+        {
+          "id": "mandated-checklist",
+          "year": 2010,
+          "name": {
+            "en": "Government-mandated checklist",
+            "zh": "政府强制推行的核查单"
+          },
+          "where": {
+            "en": "Ontario, Canada, required all hospitals to use and publicly report the checklist from 2010.",
+            "zh": "加拿大安大略省自 2010 年起要求所有医院使用核查单并公开报告。"
+          },
+          "how": {
+            "en": "Hospitals must report the share of operations where the checklist was completed; compliance becomes a public performance indicator.",
+            "zh": "医院必须报告完成核查单的手术比例，执行率成为公开的绩效指标。"
+          },
+          "pros": {
+            "en": [
+              "Fast, universal adoption",
+              "Easy to monitor"
+            ],
+            "zh": [
+              "推广快，覆盖全",
+              "便于监管"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No significant fall in deaths or complications was found",
+              "Measures box-ticking, not teamwork"
+            ],
+            "zh": [
+              "研究未发现死亡和并发症显著下降",
+              "衡量的是打勾而不是团队协作"
+            ]
+          },
+          "source": {
+            "title": "Urbach et al., Introduction of surgical safety checklists in Ontario, Canada, NEJM 2014",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/24620866/"
+          }
+        },
+        {
+          "id": "or-black-box",
+          "year": 2014,
+          "name": {
+            "en": "Operating room black box",
+            "zh": "手术室黑匣子"
+          },
+          "where": {
+            "en": "Teodor Grantcharov's team, St. Michael's Hospital and University of Toronto; later commercialised.",
+            "zh": "多伦多大学与圣迈克尔医院格兰查罗夫团队，后商业化。"
+          },
+          "how": {
+            "en": "Cameras, microphones and device feeds record every operation; analysts and software flag errors and near misses for team debriefs, like aviation's flight recorder.",
+            "zh": "摄像头、麦克风和设备数据记录每台手术；分析人员和软件标出差错与险情供团队复盘，类似航空飞行记录仪。"
+          },
+          "pros": {
+            "en": [
+              "Learns from what really happened, not memory",
+              "Finds near misses nobody reports"
+            ],
+            "zh": [
+              "从真实发生的事而不是回忆中学习",
+              "发现无人报告的险情"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Staff fear surveillance and lawsuits",
+              "Who owns and can subpoena the data is unsettled"
+            ],
+            "zh": [
+              "医护担心被监视和被起诉",
+              "数据归谁、能否被法庭调取尚无定论"
+            ]
+          },
+          "source": {
+            "title": "University of Toronto News: Researchers create 'black box' for operating rooms (2014)",
+            "url": "https://www.utoronto.ca/news/researchers-create-black-box-use-operating-rooms-improve-patient-care"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "The Checklist",
+          "author": "Atul Gawande (The New Yorker)",
+          "year": 2007,
+          "kind": "article",
+          "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+          "note": {
+            "en": "The essay that brought aviation checklists and the Keystone ICU story to a wide audience.",
+            "zh": "让航空检查单和 Keystone ICU 故事广为人知的文章。"
+          }
+        },
+        {
+          "title": "Safe New World",
+          "author": "Timber Stinson-Schroff (Summer of Protocols)",
+          "year": 2024,
+          "kind": "essay",
+          "url": "https://web.archive.org/web/20250120193227/https://summerofprotocols.com/research/module-three/safe-new-world",
+          "note": {
+            "en": "Derives a theory of how safety protocols evolve from the history of workplace safety.",
+            "zh": "从职业安全史中归纳安全协议如何演化的理论。"
+          }
+        },
+        {
+          "title": "Introduction of surgical safety checklists in Ontario, Canada",
+          "author": "David R. Urbach et al.",
+          "year": 2014,
+          "kind": "paper",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24620866/",
+          "note": {
+            "en": "The key counter-study: a province-wide mandate with no measurable effect, prompting debate on why checklists work.",
+            "zh": "关键的反面研究：全省强制推行却无可测效果，引发关于核查单为何有效的讨论。"
+          }
+        }
+      ],
+      "work_ids": [
+        "timber-stinson-schroff--safe-new-world"
+      ]
+    },
+    {
+      "id": "clinical-handoff",
+      "sector": "health",
+      "name": {
+        "en": "Clinical handoff",
+        "zh": "临床交接"
+      },
+      "problem": {
+        "en": "How responsibility and knowledge about a patient pass safely from one clinician or shift to the next.",
+        "zh": "如何把对病人的责任和信息安全地从一位医护人员或一个班次交给下一位。"
+      },
+      "summary": {
+        "en": "Hospitals first avoided handoffs by having doctors live on the wards. Limits on working hours, pushed by patient deaths, made handoffs frequent, and errors at the change of shift became a recognised hazard. The answer was structured scripts borrowed from the military (SBAR, I-PASS) and rules on who must hand over at the bedside; large language models now draft the handoff note itself.",
+        "zh": "医院最初让医生住在病房里来避免交接。病人死亡事件推动了工时限制，交接因此变得频繁，换班时的差错被认定为一大风险。应对办法是借自军队的结构化话术（SBAR、I-PASS）和床旁交接等规定；如今大语言模型开始起草交接记录本身。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "living-resident",
+          "year": 1889,
+          "name": {
+            "en": "Resident who lives in the hospital",
+            "zh": "住院医师住在医院"
+          },
+          "where": {
+            "en": "Johns Hopkins Hospital under William Osler and William Halsted.",
+            "zh": "奥斯勒和霍尔斯特德主持下的约翰斯·霍普金斯医院。"
+          },
+          "how": {
+            "en": "Young doctors literally resided in the hospital, unmarried, for years, so the same person followed each patient day and night and few handoffs were needed.",
+            "zh": "年轻医生真的住在医院里，多年不婚，同一个人日夜跟着病人，几乎不需要交接。"
+          },
+          "pros": {
+            "en": [
+              "Maximum continuity of care",
+              "Deep knowledge of each patient"
+            ],
+            "zh": [
+              "照护连续性最高",
+              "对每个病人了解深入"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Exhausted doctors make errors",
+              "Excludes anyone with family duties"
+            ],
+            "zh": [
+              "疲惫的医生容易出错",
+              "排斥有家庭责任的人"
+            ]
+          },
+          "source": {
+            "title": "Residency (medicine) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Residency_(medicine)"
+          }
+        },
+        {
+          "id": "duty-hours",
+          "year": 1989,
+          "name": {
+            "en": "Duty-hour limits",
+            "zh": "工时限制"
+          },
+          "where": {
+            "en": "New York's Bell regulations after the 1984 death of Libby Zion; national ACGME limits in 2003.",
+            "zh": "1984 年利比·锡安死亡后纽约州的贝尔规定；2003 年美国住院医师培训认证委员会推行全国限制。"
+          },
+          "how": {
+            "en": "Residents may work at most about 80 hours a week and limited continuous shifts, with senior supervision; patients must therefore change hands more often.",
+            "zh": "住院医师每周最多工作约 80 小时，连续值班有上限并须有上级监督；病人因此更频繁地易手。"
+          },
+          "pros": {
+            "en": [
+              "Less fatigue",
+              "More supervision of juniors"
+            ],
+            "zh": [
+              "减少疲劳",
+              "加强对年轻医生的监督"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Many more handoffs, each a chance for error",
+              "Weaker sense of ownership"
+            ],
+            "zh": [
+              "交接次数大增，每次都可能出错",
+              "对病人的归属感减弱"
+            ]
+          },
+          "source": {
+            "title": "Libby Zion Law (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Libby_Zion_Law"
+          }
+        },
+        {
+          "id": "sbar",
+          "year": 2002,
+          "name": {
+            "en": "SBAR script",
+            "zh": "SBAR 沟通模式"
+          },
+          "where": {
+            "en": "Adapted from US Navy nuclear submarines for healthcare by Michael Leonard and colleagues at Kaiser Permanente.",
+            "zh": "由凯撒医疗的迈克尔·伦纳德等人从美国海军核潜艇沟通方式改编。"
+          },
+          "how": {
+            "en": "Every report follows four headings: Situation, Background, Assessment, Recommendation, so a nurse calling a doctor states the problem and the request up front.",
+            "zh": "每次汇报按四项展开：现状、背景、评估、建议，护士给医生打电话时先说问题和请求。"
+          },
+          "pros": {
+            "en": [
+              "Easy to teach across professions",
+              "Gives juniors a script to speak up"
+            ],
+            "zh": [
+              "易于跨专业培训",
+              "给资历浅的人一个开口的脚本"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Too thin for complex patients",
+              "Evidence of outcome benefit is mixed"
+            ],
+            "zh": [
+              "对复杂病人信息太少",
+              "改善结局的证据不一"
+            ]
+          },
+          "source": {
+            "title": "SBAR (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/SBAR"
+          }
+        },
+        {
+          "id": "standardised-handoff-mandate",
+          "year": 2006,
+          "name": {
+            "en": "Mandated standardised handoff",
+            "zh": "强制标准化交接"
+          },
+          "where": {
+            "en": "US Joint Commission National Patient Safety Goal; WHO Patient Safety Solutions on hand-overs in 2007.",
+            "zh": "美国联合委员会国家患者安全目标；2007 年 WHO 发布交接相关患者安全方案。"
+          },
+          "how": {
+            "en": "Accredited hospitals must use a standard approach to handoffs that includes up-to-date information and a chance for the receiver to ask and answer questions.",
+            "zh": "受认证医院必须采用标准化交接方法，包含最新信息，并给接班者提问和获得回答的机会。"
+          },
+          "pros": {
+            "en": [
+              "Makes handoff a managed process",
+              "Spreads local good practice"
+            ],
+            "zh": [
+              "把交接变成受管理的流程",
+              "推广各地好做法"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Standard left undefined, so forms multiplied",
+              "Compliance checked on paper"
+            ],
+            "zh": [
+              "标准未具体规定，表格五花八门",
+              "检查流于书面"
+            ]
+          },
+          "source": {
+            "title": "AHRQ PSNet: Handoffs and Signouts",
+            "url": "https://psnet.ahrq.gov/primer/handoffs-and-signouts"
+          }
+        },
+        {
+          "id": "i-pass",
+          "year": 2014,
+          "name": {
+            "en": "I-PASS bundle",
+            "zh": "I-PASS 交接套件"
+          },
+          "where": {
+            "en": "I-PASS Study Group, nine US and Canadian children's hospitals.",
+            "zh": "I-PASS 研究组，美国和加拿大九家儿童医院。"
+          },
+          "how": {
+            "en": "Verbal and written handoff follows Illness severity, Patient summary, Action list, Situation awareness and contingency, Synthesis by receiver, backed by training and a shared electronic tool.",
+            "zh": "口头与书面交接按病情严重度、病人概况、待办事项、情境意识与应急预案、接班者复述总结的顺序进行，并配合培训和共享电子工具。"
+          },
+          "pros": {
+            "en": [
+              "Medical errors fell 23%, preventable harm 30%",
+              "Receiver read-back closes the loop"
+            ],
+            "zh": [
+              "医疗差错下降 23%，可预防的伤害下降 30%",
+              "接班者复述形成闭环"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Takes time and training to sustain",
+              "Works best with institutional support"
+            ],
+            "zh": [
+              "需要时间和持续培训",
+              "离不开机构支持"
+            ]
+          },
+          "source": {
+            "title": "Starmer et al., Changes in medical errors after implementation of a handoff program, NEJM 2014",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25372088/"
+          }
+        },
+        {
+          "id": "china-core-handoff",
+          "year": 2018,
+          "name": {
+            "en": "Duty and handover core rule (China)",
+            "zh": "值班和交接班制度（中国）"
+          },
+          "where": {
+            "en": "One of the 18 core medical quality and safety systems issued by China's National Health Commission.",
+            "zh": "国家卫生健康委员会印发的十八项医疗质量安全核心制度之一。"
+          },
+          "how": {
+            "en": "Each hospital runs a hospital-wide on-call system; critically ill and same-day major surgery patients must be handed over at the bedside, and handover content is logged in a register signed by both giver and receiver.",
+            "zh": "医疗机构建立全院性值班体系；急危重患者和四级手术当日患者必须床旁交班，交接内容专册记录，由交班和接班人员共同签字。"
+          },
+          "pros": {
+            "en": [
+              "Uniform national floor",
+              "Signatures make responsibility traceable"
+            ],
+            "zh": [
+              "全国统一的底线要求",
+              "签字让责任可追溯"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Paper logs can replace real communication",
+              "Details left to each hospital"
+            ],
+            "zh": [
+              "纸面登记可能取代真正沟通",
+              "细则交由各院自定"
+            ]
+          },
+          "source": {
+            "title": "National Health Commission, Key points of the core medical quality and safety systems (2018), reprint",
+            "url": "https://www.secrss.com/articles/2262"
+          }
+        },
+        {
+          "id": "llm-handoff",
+          "year": 2024,
+          "name": {
+            "en": "AI-drafted handoff note",
+            "zh": "AI 起草交接记录"
+          },
+          "where": {
+            "en": "NewYork-Presbyterian/Weill Cornell emergency department study, among the first published evaluations.",
+            "zh": "纽约长老会医院/威尔康奈尔急诊科的研究，属最早发表的评估之一。"
+          },
+          "how": {
+            "en": "A large language model drafts the emergency-to-inpatient handoff summary from the record; a physician reviews and edits it before it is sent.",
+            "zh": "大语言模型根据病历起草从急诊到住院的交接摘要，医生审核修改后再发送。"
+          },
+          "pros": {
+            "en": [
+              "Saves clinician writing time",
+              "More complete than hurried notes"
+            ],
+            "zh": [
+              "节省医生书写时间",
+              "比匆忙写的记录更完整"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Rated slightly less safe than physician notes",
+              "Needs a human in the loop"
+            ],
+            "zh": [
+              "安全性评分略低于医生所写",
+              "必须有人把关"
+            ]
+          },
+          "source": {
+            "title": "Hartman et al., Developing and evaluating LLM-generated emergency medicine handoff notes, JAMA Netw Open 2024",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11615705/"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Handoffs and Signouts (Patient Safety Primer)",
+          "author": "AHRQ PSNet",
+          "year": 2019,
+          "kind": "article",
+          "url": "https://psnet.ahrq.gov/primer/handoffs-and-signouts",
+          "note": {
+            "en": "Clear overview of why handoffs fail and the structured tools proposed to fix them.",
+            "zh": "清楚介绍交接为何出错以及各种结构化工具。"
+          }
+        },
+        {
+          "title": "Changes in medical errors after implementation of a handoff program",
+          "author": "Amy J. Starmer et al.",
+          "year": 2014,
+          "kind": "paper",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25372088/",
+          "note": {
+            "en": "The landmark multi-centre study behind I-PASS.",
+            "zh": "支撑 I-PASS 的里程碑式多中心研究。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "vaccination",
+      "sector": "health",
+      "name": {
+        "en": "Vaccination campaigns",
+        "zh": "疫苗接种"
+      },
+      "problem": {
+        "en": "How to protect a population by deliberately giving many healthy people a small, controlled exposure, and get enough of them to take part.",
+        "zh": "如何通过让大量健康人接受小而可控的暴露来保护整个人群，并让足够多的人参与。"
+      },
+      "summary": {
+        "en": "Inoculation began as folk and court practice in China, India, Africa and the Ottoman world, then spread to Europe and America. Jenner's safer cowpox vaccine raised the problem of distribution, solved first with chains of children carrying live vaccine across oceans, then by states making vaccination compulsory and later allowing conscientious objection. Eradication campaigns switched from vaccinating everyone to targeting rings around cases or whole nations on one day, and COVID-19 brought global pooling and digital certificates.",
+        "zh": "接种起源于中国、印度、非洲和奥斯曼世界的民间与宫廷做法，再传入欧美。詹纳的牛痘更安全，却带来了如何运送的问题：先是靠一串儿童以臂传臂把活疫苗带过大洋，后来由国家强制接种，再允许出于良心拒绝。消灭天花和脊灰的运动从人人接种转向围绕病例的环形接种或全国同日接种，新冠疫情则带来全球联合采购和数字证书。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "variolation-china",
+          "year": 1550,
+          "year_label": "16th c.",
+          "name": {
+            "en": "Nasal variolation",
+            "zh": "人痘鼻苗法"
+          },
+          "where": {
+            "en": "China, documented by the 16th century; promoted at court by the Kangxi Emperor.",
+            "zh": "中国，最迟于 16 世纪已有记载；康熙皇帝在宫中推广。"
+          },
+          "how": {
+            "en": "Dried, aged smallpox scabs were ground and blown into a healthy child's nostril through a tube, causing a mild infection that gave lifelong immunity.",
+            "zh": "把陈年的天花痘痂研成粉末，用管子吹入健康儿童鼻孔，引发轻度感染，从而终身免疫。"
+          },
+          "pros": {
+            "en": [
+              "Far lower death rate than natural smallpox",
+              "Aged material reduced virulence"
+            ],
+            "zh": [
+              "死亡率远低于自然感染天花",
+              "陈放痘痂降低毒力"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Some inoculated children died",
+              "The inoculated could spread smallpox"
+            ],
+            "zh": [
+              "部分接种儿童死亡",
+              "接种者可能传播天花"
+            ]
+          },
+          "source": {
+            "title": "Variolation (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Variolation"
+          }
+        },
+        {
+          "id": "boston-inoculation",
+          "year": 1721,
+          "name": {
+            "en": "Inoculation from African practice",
+            "zh": "源自非洲的接种法"
+          },
+          "where": {
+            "en": "Boston smallpox epidemic; Onesimus, an enslaved West African man, described the method to Cotton Mather; Zabdiel Boylston performed it.",
+            "zh": "波士顿天花流行；被奴役的西非人奥尼西姆斯向科顿·马瑟讲述此法，由博伊尔斯顿医生实施。"
+          },
+          "how": {
+            "en": "Matter from a smallpox pustule was put into a small cut in the skin; Boylston counted deaths and showed about 2% of the inoculated died versus about 14% of natural cases.",
+            "zh": "把天花脓疱的物质放入皮肤小切口；博伊尔斯顿统计死亡人数，接种者死亡约 2%，自然感染者约 14%。"
+          },
+          "pros": {
+            "en": [
+              "Early use of numbers to justify a practice",
+              "Shows medical knowledge from enslaved Africans"
+            ],
+            "zh": [
+              "早期用数字论证一种做法",
+              "体现了被奴役非洲人的医学知识"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Fierce public resistance, a bomb thrown at Mather's house",
+              "Risky for the inoculated and their contacts"
+            ],
+            "zh": [
+              "公众强烈反对，有人向马瑟家投掷炸弹",
+              "对接种者及其接触者都有风险"
+            ]
+          },
+          "source": {
+            "title": "Onesimus (Bostonian) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Onesimus_(Bostonian)"
+          }
+        },
+        {
+          "id": "jenner-vaccination",
+          "year": 1796,
+          "name": {
+            "en": "Cowpox vaccination",
+            "zh": "牛痘接种"
+          },
+          "where": {
+            "en": "Edward Jenner, Berkeley, England.",
+            "zh": "英格兰伯克利的爱德华·詹纳。"
+          },
+          "how": {
+            "en": "Material from a cowpox sore is inserted into the skin; it causes a mild local disease and protects against smallpox without making the person contagious for smallpox.",
+            "zh": "把牛痘疮里的物质接种到皮肤上，只引起轻微局部反应，就能预防天花，接种者也不会传播天花。"
+          },
+          "pros": {
+            "en": [
+              "Much safer than variolation",
+              "No risk of starting an outbreak"
+            ],
+            "zh": [
+              "比人痘安全得多",
+              "不会引发天花暴发"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Live vaccine hard to keep and transport",
+              "Protection waned, needing revaccination"
+            ],
+            "zh": [
+              "活疫苗难以保存和运输",
+              "保护力会减弱，需要复种"
+            ]
+          },
+          "source": {
+            "title": "Edward Jenner (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Edward_Jenner"
+          }
+        },
+        {
+          "id": "balmis-chain",
+          "year": 1803,
+          "name": {
+            "en": "Arm-to-arm chain of children",
+            "zh": "儿童臂传臂接力"
+          },
+          "where": {
+            "en": "Balmis Expedition, sent by the Spanish Crown to its American and Asian territories (1803-1806).",
+            "zh": "西班牙王室派往美洲和亚洲属地的巴尔米斯远征（1803-1806）。"
+          },
+          "how": {
+            "en": "Twenty-two orphan boys were vaccinated two at a time during the voyage, each pair passing fresh cowpox to the next, keeping the vaccine alive across the ocean; local vaccination boards continued the chain.",
+            "zh": "二十二名孤儿在航行途中每次两人接种，前一对把新鲜牛痘传给下一对，使疫苗跨洋保持活性；各地设立接种委员会延续接力。"
+          },
+          "pros": {
+            "en": [
+              "Carried vaccine where no storage existed",
+              "Set up lasting local programmes"
+            ],
+            "zh": [
+              "在没有保存条件的地方运送疫苗",
+              "建立了长期的地方接种机构"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Used orphans as living carriers",
+              "Arm-to-arm also passed other infections"
+            ],
+            "zh": [
+              "把孤儿当作活体载体",
+              "臂传臂也会传播其他感染"
+            ]
+          },
+          "source": {
+            "title": "Balmis Expedition (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Balmis_Expedition"
+          }
+        },
+        {
+          "id": "compulsory-conscience",
+          "year": 1853,
+          "name": {
+            "en": "Compulsory vaccination with conscience clause",
+            "zh": "强制接种与良心豁免"
+          },
+          "where": {
+            "en": "UK Vaccination Acts: infants compulsory from 1853, fines enforced from 1867, conscientious objection allowed from 1898.",
+            "zh": "英国《疫苗接种法》：1853 年起婴儿强制接种，1867 年起罚款执行，1898 年起允许良心拒绝。"
+          },
+          "how": {
+            "en": "Parents must vaccinate infants by a set age or be fined; later, a parent who satisfied magistrates of a conscientious objection could opt out.",
+            "zh": "父母须在规定年龄前为婴儿接种，否则罚款；后来能向治安法官证明出于良心反对的父母可以豁免。"
+          },
+          "pros": {
+            "en": [
+              "High coverage through law",
+              "Exemption lowered conflict"
+            ],
+            "zh": [
+              "依靠法律实现高覆盖率",
+              "豁免缓和了冲突"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Coercion fed a mass anti-vaccination movement",
+              "Exemptions erode herd immunity"
+            ],
+            "zh": [
+              "强制催生大规模反疫苗运动",
+              "豁免削弱群体免疫"
+            ]
+          },
+          "source": {
+            "title": "Vaccination Act (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Vaccination_Act"
+          }
+        },
+        {
+          "id": "ring-vaccination",
+          "year": 1967,
+          "name": {
+            "en": "Surveillance and ring vaccination",
+            "zh": "监测与环形接种"
+          },
+          "where": {
+            "en": "WHO Intensified Smallpox Eradication Programme; method developed in Nigeria by William Foege and others.",
+            "zh": "WHO 强化消灭天花规划；方法由福奇等人在尼日利亚发展。"
+          },
+          "how": {
+            "en": "Instead of vaccinating everyone, teams find each case fast, isolate it and vaccinate contacts and contacts of contacts, building a ring of immunity around the outbreak.",
+            "zh": "不再人人接种，而是迅速找出每个病例，隔离并为其接触者及接触者的接触者接种，在疫点周围筑起免疫环。"
+          },
+          "pros": {
+            "en": [
+              "Eradicated smallpox by 1980",
+              "Needs far fewer doses"
+            ],
+            "zh": [
+              "1980 年宣告消灭天花",
+              "所需剂量少得多"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Depends on strong case reporting",
+              "Sometimes enforced coercively"
+            ],
+            "zh": [
+              "依赖可靠的病例报告",
+              "有时以强制方式执行"
+            ]
+          },
+          "source": {
+            "title": "Ring vaccination (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Ring_vaccination"
+          }
+        },
+        {
+          "id": "pulse-polio",
+          "year": 1995,
+          "name": {
+            "en": "National immunisation days",
+            "zh": "全国统一接种日"
+          },
+          "where": {
+            "en": "India's Pulse Polio programme, part of the Global Polio Eradication Initiative.",
+            "zh": "印度“脉冲式消灭脊灰”项目，属全球消灭脊灰行动。"
+          },
+          "how": {
+            "en": "On fixed days every child under five gets oral drops at booths, then teams go house to house marking doors and fingers to find every missed child.",
+            "zh": "在固定日子里，所有五岁以下儿童在接种点服滴剂，随后工作队挨家挨户上门，在门上和手指上做标记以找出每个漏种儿童。"
+          },
+          "pros": {
+            "en": [
+              "India declared polio-free in 2014",
+              "Mobilises millions of volunteers"
+            ],
+            "zh": [
+              "印度于 2014 年被认证无脊灰",
+              "动员数以百万计的志愿者"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Pulls staff from routine health care",
+              "Distrust and rumours in some communities"
+            ],
+            "zh": [
+              "占用常规医疗人手",
+              "部分社区存在不信任和谣言"
+            ]
+          },
+          "source": {
+            "title": "Pulse Polio (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Pulse_Polio"
+          }
+        },
+        {
+          "id": "covax",
+          "year": 2020,
+          "name": {
+            "en": "Global pooled procurement (COVAX)",
+            "zh": "全球联合采购（COVAX）"
+          },
+          "where": {
+            "en": "COVAX, led by Gavi, CEPI and WHO, with UNICEF delivering.",
+            "zh": "由 Gavi、CEPI 和 WHO 牵头、UNICEF 负责配送的 COVAX。"
+          },
+          "how": {
+            "en": "Countries pool money to buy COVID-19 vaccines in advance; doses are shared in proportion to population, first for health workers and the most vulnerable.",
+            "zh": "各国把资金集中起来预购新冠疫苗；按人口比例分配剂量，优先给医护人员和最脆弱人群。"
+          },
+          "pros": {
+            "en": [
+              "Delivered nearly two billion doses",
+              "Gave poor countries a place in the queue"
+            ],
+            "zh": [
+              "交付近二十亿剂",
+              "让贫穷国家在队伍中有位置"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Rich countries bought first, so deliveries came late",
+              "Depended on donations and export permits"
+            ],
+            "zh": [
+              "富国先买，导致到货迟缓",
+              "依赖捐赠和出口许可"
+            ]
+          },
+          "source": {
+            "title": "COVAX (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/COVAX"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "History of Vaccines",
+          "author": "College of Physicians of Philadelphia",
+          "year": 2010,
+          "kind": "database",
+          "url": "https://historyofvaccines.org/",
+          "note": {
+            "en": "Timelines and articles on every major vaccine and campaign, from variolation to mRNA.",
+            "zh": "从人痘到 mRNA，涵盖各主要疫苗和接种运动的时间线与文章。"
+          }
+        },
+        {
+          "title": "Edward Jenner and the history of smallpox and vaccination",
+          "author": "Stefan Riedel",
+          "year": 2005,
+          "kind": "paper",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200696/",
+          "note": {
+            "en": "Open-access history of variolation in Asia, Africa and Europe and how Jenner's method spread.",
+            "zh": "开放获取的历史综述，讲述亚非欧的人痘接种以及詹纳方法的传播。"
+          }
+        },
+        {
+          "title": "Smallpox and its Eradication",
+          "author": "Frank Fenner et al. (WHO)",
+          "year": 1988,
+          "kind": "book",
+          "url": "https://iris.who.int/handle/10665/39485",
+          "note": {
+            "en": "WHO's full history of the eradication campaign, including the shift to surveillance and containment.",
+            "zh": "WHO 对消灭天花运动的完整记述，包括转向监测与围堵的过程。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "quarantine",
+      "sector": "health",
+      "name": {
+        "en": "Quarantine & contact tracing",
+        "zh": "隔离与接触者追踪"
+      },
+      "problem": {
+        "en": "How to stop an infection spreading by separating the sick and the possibly exposed, without stopping all of life.",
+        "zh": "如何通过隔开病人和可能接触者来阻止传染，又不让生活完全停摆。"
+      },
+      "summary": {
+        "en": "Quarantine started as a fixed waiting period for ships and travellers in Mediterranean ports, grew into military border cordons and then international rules that try to balance health against trade. Contact tracing shifted the focus from places to people, and in 2020 to phones: Bluetooth apps that warn contacts without revealing identity, and China's health codes that decide who may move.",
+        "zh": "隔离最初是地中海港口对船只和旅人规定的等待期，后来扩展为军事化的边境封锁线，再变成兼顾健康与贸易的国际规则。接触者追踪把焦点从地点转向人，2020 年又转向手机：既有在不暴露身份的前提下提醒接触者的蓝牙应用，也有决定谁能出行的中国健康码。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "trentino",
+          "year": 1377,
+          "name": {
+            "en": "Fixed isolation period",
+            "zh": "固定隔离期"
+          },
+          "where": {
+            "en": "Republic of Ragusa (Dubrovnik); Venice later set 40 days (quaranta giorni), giving the word quarantine.",
+            "zh": "拉古萨共和国（杜布罗夫尼克）；威尼斯后来定为 40 天，“quarantine”一词由此而来。"
+          },
+          "how": {
+            "en": "Ships and travellers from plague areas had to wait 30 days on a nearby island or outside the walls before entering the city; later, lazarettos housed them.",
+            "zh": "来自疫区的船只和旅人须在附近小岛或城外等待 30 天才能进城；后来建立检疫所收容他们。"
+          },
+          "pros": {
+            "en": [
+              "Kept trade open while limiting risk",
+              "Simple, rule-based, no diagnosis needed"
+            ],
+            "zh": [
+              "在限制风险的同时保持贸易",
+              "规则简单，无需诊断"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Long, costly waits for the healthy",
+              "Crowded lazarettos spread disease"
+            ],
+            "zh": [
+              "健康者也要漫长而昂贵的等待",
+              "拥挤的检疫所反而传播疾病"
+            ]
+          },
+          "source": {
+            "title": "Quarantine (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Quarantine"
+          }
+        },
+        {
+          "id": "cordon-sanitaire",
+          "year": 1770,
+          "name": {
+            "en": "Military sanitary cordon",
+            "zh": "军事防疫封锁线"
+          },
+          "where": {
+            "en": "Habsburg Military Frontier along the Ottoman border, made permanent in 1770.",
+            "zh": "哈布斯堡王朝沿奥斯曼边境的军事边疆区，1770 年成为常设。"
+          },
+          "how": {
+            "en": "A line of soldiers and watch posts along the whole border; crossing was allowed only at checkpoints with quarantine stations, and evaders could be shot.",
+            "zh": "沿整条边境布置士兵和哨所；只能经设有检疫站的关口通过，偷越者可被枪决。"
+          },
+          "pros": {
+            "en": [
+              "Kept plague out of central Europe for long periods",
+              "Clear, enforceable boundary"
+            ],
+            "zh": [
+              "长期把鼠疫挡在中欧之外",
+              "边界清晰，可执行"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Violent and expensive",
+              "Hit trade and border people hardest"
+            ],
+            "zh": [
+              "暴力且昂贵",
+              "贸易和边民受害最深"
+            ]
+          },
+          "source": {
+            "title": "Cordon sanitaire (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Cordon_sanitaire"
+          }
+        },
+        {
+          "id": "wu-lien-teh",
+          "year": 1910,
+          "name": {
+            "en": "Plague control by masks and rail checks",
+            "zh": "口罩与铁路检疫防控鼠疫"
+          },
+          "where": {
+            "en": "Manchurian plague, led by Wu Lien-teh for the Qing government; the 1911 International Plague Conference in Mukden followed.",
+            "zh": "东北鼠疫，伍连德受清政府委托主持防疫；随后于 1911 年在奉天召开万国鼠疫研究会。"
+          },
+          "how": {
+            "en": "Wu showed the plague spread person to person through the air, so cities were divided into districts, rail travel was stopped or quarantined, people wore gauze masks, and corpses were cremated.",
+            "zh": "伍连德证明鼠疫经空气人传人，于是城市分区管理，铁路停运或检疫，民众佩戴纱布口罩，尸体集中火化。"
+          },
+          "pros": {
+            "en": [
+              "Ended the epidemic in about four months",
+              "Evidence-based, led by a Chinese scientist"
+            ],
+            "zh": [
+              "约四个月内扑灭疫情",
+              "以证据为基础，由中国科学家主导"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Mass cremation broke deep burial customs",
+              "Strict controls fell hardest on poor migrant workers"
+            ],
+            "zh": [
+              "集中火化冲击了深厚的土葬习俗",
+              "严格管控对贫穷外来劳工打击最大"
+            ]
+          },
+          "source": {
+            "title": "Wu Lien-teh (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Wu_Lien-teh"
+          }
+        },
+        {
+          "id": "partner-notification",
+          "year": 1937,
+          "name": {
+            "en": "Contact tracing and partner notification",
+            "zh": "接触者追踪与性伴通知"
+          },
+          "where": {
+            "en": "US syphilis campaign under Surgeon General Thomas Parran; later standard for TB, STIs, Ebola.",
+            "zh": "美国卫生总监帕伦领导的梅毒防治运动；后来成为结核病、性病、埃博拉的标准做法。"
+          },
+          "how": {
+            "en": "Health workers interview each patient confidentially to list contacts, then find, test and treat those contacts without naming who reported them.",
+            "zh": "卫生工作者私下询问每位病人列出接触者，再去寻找、检测并治疗这些人，且不透露是谁提供的名字。"
+          },
+          "pros": {
+            "en": [
+              "Targets people, not whole places",
+              "Finds hidden cases early"
+            ],
+            "zh": [
+              "针对人而不是整片地区",
+              "及早发现隐匿病例"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Labour intensive",
+              "Fails when people fear stigma or police"
+            ],
+            "zh": [
+              "耗费人力",
+              "当人们害怕污名或执法时就会失效"
+            ]
+          },
+          "source": {
+            "title": "Contact tracing (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Contact_tracing"
+          }
+        },
+        {
+          "id": "ihr",
+          "year": 2005,
+          "name": {
+            "en": "International Health Regulations",
+            "zh": "《国际卫生条例》"
+          },
+          "where": {
+            "en": "World Health Organization; successor to the International Sanitary Conventions begun in 1851, revised after SARS and amended in 2024.",
+            "zh": "世界卫生组织；前身为 1851 年开始的国际卫生公约，SARS 后修订，2024 年再次修正。"
+          },
+          "how": {
+            "en": "Countries must assess and report possible public health emergencies to WHO within set deadlines; WHO can declare an emergency of international concern and issue recommendations, and measures must not restrict travel and trade more than needed.",
+            "zh": "各国须在规定时限内评估并向 WHO 报告可能的突发公共卫生事件；WHO 可宣布国际关注的突发公共卫生事件并提出建议；各国措施不得超出必要地限制旅行和贸易。"
+          },
+          "pros": {
+            "en": [
+              "Common early-warning duty",
+              "Limits panicked border closures"
+            ],
+            "zh": [
+              "共同的早期预警义务",
+              "限制恐慌性封关"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No enforcement against non-reporting",
+              "Widely ignored during COVID-19"
+            ],
+            "zh": [
+              "对瞒报没有强制手段",
+              "新冠期间被广泛无视"
+            ]
+          },
+          "source": {
+            "title": "International Health Regulations (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/International_Health_Regulations"
+          }
+        },
+        {
+          "id": "health-code",
+          "year": 2020,
+          "until": 2022,
+          "name": {
+            "en": "Health code",
+            "zh": "健康码"
+          },
+          "where": {
+            "en": "China, first in Hangzhou on Alipay in February 2020, then nationwide on WeChat and government apps; ended in December 2022.",
+            "zh": "中国，2020 年 2 月首先在杭州通过支付宝推出，随后经微信和政府应用推向全国；2022 年 12 月退出。"
+          },
+          "how": {
+            "en": "Each person's phone shows a green, yellow or red code computed from travel, contacts and test results; the colour must be scanned to enter places and travel, and red means quarantine.",
+            "zh": "每个人的手机上显示由行程、接触和检测结果算出的绿、黄、红码；进入场所和出行都要扫码，红码意味着隔离。"
+          },
+          "pros": {
+            "en": [
+              "Fast, population-wide control of movement",
+              "Replaced paper passes and manual checks"
+            ],
+            "zh": [
+              "快速对全人口进行出行管理",
+              "取代纸质通行证和人工检查"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Opaque rules, no clear appeal",
+              "Excluded people without smartphones and was reportedly misused"
+            ],
+            "zh": [
+              "规则不透明，缺乏申诉渠道",
+              "排斥没有智能手机的人，并有被滥用的报道"
+            ]
+          },
+          "source": {
+            "title": "Health Code (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Health_Code"
+          }
+        },
+        {
+          "id": "exposure-notification",
+          "year": 2020,
+          "name": {
+            "en": "Bluetooth exposure notification",
+            "zh": "蓝牙暴露通知"
+          },
+          "where": {
+            "en": "Google/Apple Exposure Notification framework, based on the DP-3T design, used by national apps in Europe, North America and elsewhere.",
+            "zh": "谷歌与苹果的暴露通知框架，基于 DP-3T 设计，被欧洲、北美等地的国家级应用采用。"
+          },
+          "how": {
+            "en": "Phones swap rotating random keys by Bluetooth; when a user tests positive and uploads their keys, other phones check locally for a match and warn their owner, with no central list of who met whom.",
+            "zh": "手机通过蓝牙交换不断变化的随机密钥；用户确诊并上传密钥后，其他手机在本地比对，若匹配就提醒机主，不存在谁见过谁的中央名单。"
+          },
+          "pros": {
+            "en": [
+              "Strong privacy by design",
+              "Reaches strangers manual tracing cannot"
+            ],
+            "zh": [
+              "从设计上保护隐私",
+              "能触及人工追踪找不到的陌生人"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Low uptake in many countries",
+              "Health authorities got little data to act on"
+            ],
+            "zh": [
+              "许多国家使用率低",
+              "卫生部门拿不到多少可用数据"
+            ]
+          },
+          "source": {
+            "title": "Exposure Notification (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Exposure_Notification"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Lessons from the history of quarantine, from plague to influenza A",
+          "author": "Eugenia Tognotti",
+          "year": 2013,
+          "kind": "paper",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3559034/",
+          "note": {
+            "en": "Open-access history of quarantine from Ragusa to modern pandemics and its recurring costs.",
+            "zh": "开放获取的隔离史，从拉古萨到现代大流行，以及其反复出现的代价。"
+          }
+        },
+        {
+          "title": "Exit through the App Store?",
+          "author": "Ada Lovelace Institute",
+          "year": 2020,
+          "kind": "report",
+          "url": "https://www.adalovelaceinstitute.org/evidence-review/covid-19-rapid-evidence-review-exit-through-the-app-store/",
+          "note": {
+            "en": "Rapid evidence review of contact-tracing apps and immunity certificates at the start of COVID-19.",
+            "zh": "新冠初期对追踪应用和免疫证明的快速证据评估。"
+          }
+        },
+        {
+          "title": "Epidemics and Society: From the Black Death to the Present",
+          "author": "Frank M. Snowden",
+          "year": 2019,
+          "kind": "book",
+          "url": "https://yalebooks.yale.edu/book/9780300256390/epidemics-and-society/",
+          "note": {
+            "en": "Yale course turned book on how plague, cholera and other epidemics shaped public health measures.",
+            "zh": "由耶鲁课程整理成书，讲述鼠疫、霍乱等疫病如何塑造公共卫生措施。"
+          }
+        }
+      ],
+      "work_ids": [
+        "yvonne-rainer--passing-and-jostling"
+      ]
+    },
+    {
+      "id": "drug-approval",
+      "sector": "health",
+      "name": {
+        "en": "Drug approval",
+        "zh": "药物审批"
+      },
+      "problem": {
+        "en": "Who decides that a new medicine is safe and effective enough to sell, and on what evidence.",
+        "zh": "由谁、依据什么证据，判定一种新药足够安全有效、可以上市。"
+      },
+      "summary": {
+        "en": "Drug regulation grew disaster by disaster: contaminated serum led to licensing makers, a poisonous elixir to pre-market safety review, thalidomide to proof of efficacy from controlled trials. Since then the pressure has run the other way: AIDS activists, pandemics and patients pushed for faster paths on surrogate or emergency evidence, regulators harmonised their dossiers, and China rebuilt its system to clear a backlog and test real-world data in a special zone.",
+        "zh": "药品监管是在一次次灾难中成长的：污染的血清催生了生产商许可，有毒的酏剂催生了上市前安全审查，沙利度胺催生了以对照试验证明疗效的要求。此后压力转向另一边：艾滋病运动者、大流行和患者推动基于替代终点或紧急证据的快速通道，各国监管机构统一申报格式，中国则重建审评体系以消化积压，并在特区试用真实世界数据。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "biologics-licensing",
+          "year": 1902,
+          "name": {
+            "en": "Licensing of makers",
+            "zh": "生产商许可"
+          },
+          "where": {
+            "en": "US Biologics Control Act, after children in St. Louis and Camden died from contaminated antitoxin and vaccine.",
+            "zh": "美国《生物制品管制法》，起因是圣路易斯和卡姆登的儿童因受污染的抗毒素和疫苗死亡。"
+          },
+          "how": {
+            "en": "Manufacturers of vaccines and serums need a federal licence, renewed yearly, and their plants are open to inspection; products must carry the maker's name and licence.",
+            "zh": "疫苗和血清生产商须持有每年更新的联邦许可证，工厂接受检查；产品必须标明生产商和许可证号。"
+          },
+          "pros": {
+            "en": [
+              "Controls quality at the source",
+              "Inspection, not just after-the-fact lawsuits"
+            ],
+            "zh": [
+              "从源头控制质量",
+              "依靠检查，而不只是事后诉讼"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Covers biologics only, not ordinary drugs",
+              "Says nothing about whether products work"
+            ],
+            "zh": [
+              "只管生物制品，不管普通药物",
+              "不涉及产品是否有效"
+            ]
+          },
+          "source": {
+            "title": "Biologics Control Act (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Biologics_Control_Act"
+          }
+        },
+        {
+          "id": "premarket-safety",
+          "year": 1938,
+          "name": {
+            "en": "Pre-market safety review",
+            "zh": "上市前安全审查"
+          },
+          "where": {
+            "en": "US Federal Food, Drug, and Cosmetic Act, after Elixir Sulfanilamide killed over 100 people in 1937.",
+            "zh": "美国《联邦食品、药品和化妆品法》，起因是 1937 年磺胺酏剂致百余人死亡。"
+          },
+          "how": {
+            "en": "A maker must file evidence of safety with the FDA before selling a new drug; the application takes effect unless the agency objects.",
+            "zh": "新药上市前，生产商须向 FDA 提交安全性证据；若机构不提出异议，申请即生效。"
+          },
+          "pros": {
+            "en": [
+              "Moves the burden of proof onto the seller",
+              "Stops obvious poisons before sale"
+            ],
+            "zh": [
+              "举证责任转给卖方",
+              "在上市前拦下明显的毒物"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Efficacy still not required",
+              "Passive approval by default"
+            ],
+            "zh": [
+              "仍不要求证明疗效",
+              "默认放行"
+            ]
+          },
+          "source": {
+            "title": "Elixir sulfanilamide (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Elixir_sulfanilamide"
+          }
+        },
+        {
+          "id": "proof-of-efficacy",
+          "year": 1962,
+          "name": {
+            "en": "Proof of efficacy from controlled trials",
+            "zh": "以对照试验证明疗效"
+          },
+          "where": {
+            "en": "Kefauver-Harris Amendment, US, after the thalidomide disaster that FDA reviewer Frances Kelsey had kept out of the US market.",
+            "zh": "美国《基福弗-哈里斯修正案》，起因是沙利度胺灾难，FDA 审评员凯尔西曾把该药挡在美国市场之外。"
+          },
+          "how": {
+            "en": "Drugs need FDA approval based on 'adequate and well-controlled investigations' showing they work, with informed consent of trial subjects and reporting of adverse events; trials proceed in phases.",
+            "zh": "药品须根据证明有效的“充分且良好对照的研究”获得 FDA 批准，试验须取得受试者知情同意并报告不良事件；试验按分期推进。"
+          },
+          "pros": {
+            "en": [
+              "Created the modern evidence standard",
+              "Cleared many useless drugs off the market"
+            ],
+            "zh": [
+              "建立现代证据标准",
+              "清理了大量无效药物"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Raised cost and time of development",
+              "Patients with no options wait years"
+            ],
+            "zh": [
+              "研发成本和时间大增",
+              "别无选择的病人要等很多年"
+            ]
+          },
+          "source": {
+            "title": "Kefauver-Harris Amendment (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Kefauver%E2%80%93Harris_Amendment"
+          }
+        },
+        {
+          "id": "ich",
+          "year": 1990,
+          "name": {
+            "en": "International harmonisation (ICH)",
+            "zh": "国际协调（ICH）"
+          },
+          "where": {
+            "en": "International Council for Harmonisation, founded by US, European and Japanese regulators and industry; China joined in 2017.",
+            "zh": "人用药品技术要求国际协调理事会，由美、欧、日监管机构与行业创立；中国于 2017 年加入。"
+          },
+          "how": {
+            "en": "Members agree common technical guidelines for quality, safety and efficacy and a Common Technical Document format, so one dossier can be filed in many countries.",
+            "zh": "成员就质量、安全性和有效性制定共同技术指南和通用技术文件格式，一套申报资料可提交多国。"
+          },
+          "pros": {
+            "en": [
+              "Less duplicate testing",
+              "Faster global access"
+            ],
+            "zh": [
+              "减少重复试验",
+              "加快全球可及性"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Standards set by rich markets",
+              "Industry has a seat at the table"
+            ],
+            "zh": [
+              "标准由富裕市场制定",
+              "行业直接参与规则制定"
+            ]
+          },
+          "source": {
+            "title": "ICH (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/International_Council_for_Harmonisation_of_Technical_Requirements_for_Pharmaceuticals_for_Human_Use"
+          }
+        },
+        {
+          "id": "accelerated-approval",
+          "year": 1992,
+          "name": {
+            "en": "Accelerated approval on surrogate endpoints",
+            "zh": "基于替代终点的加速批准"
+          },
+          "where": {
+            "en": "US FDA, after AIDS activists such as ACT UP demanded faster access; the same year PDUFA let companies pay user fees for faster review.",
+            "zh": "美国 FDA，源于 ACT UP 等艾滋病运动者要求更快获得药物；同年《处方药使用者付费法》让企业付费换取更快审评。"
+          },
+          "how": {
+            "en": "For serious diseases, a drug can be approved on a lab or imaging marker reasonably likely to predict benefit, on condition that confirmatory trials follow.",
+            "zh": "对严重疾病，药物可依据可合理预测获益的化验或影像指标获批，条件是之后完成确证性试验。"
+          },
+          "pros": {
+            "en": [
+              "Years faster for desperate patients",
+              "Gave patients a voice in regulation"
+            ],
+            "zh": [
+              "为绝望的病人节省数年",
+              "让病人在监管中有了声音"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Confirmatory trials often late or never done",
+              "Some drugs later shown not to help"
+            ],
+            "zh": [
+              "确证性试验常常延迟甚至没做",
+              "部分药物后来被证明无效"
+            ]
+          },
+          "source": {
+            "title": "Accelerated approval (FDA) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Accelerated_approval_(FDA)"
+          }
+        },
+        {
+          "id": "eua",
+          "year": 2004,
+          "name": {
+            "en": "Emergency use authorisation",
+            "zh": "紧急使用授权"
+          },
+          "where": {
+            "en": "US Project BioShield Act; used at scale for COVID-19 tests, vaccines and drugs in 2020.",
+            "zh": "美国《生物盾牌计划法》；2020 年大规模用于新冠检测、疫苗和药物。"
+          },
+          "how": {
+            "en": "During a declared emergency, a product may be used if it 'may be effective' and known benefits outweigh known risks, before full approval; the authorisation ends with the emergency.",
+            "zh": "在宣布的紧急状态下，产品只要“可能有效”且已知获益大于已知风险，就可在完全批准前使用；紧急状态结束授权即终止。"
+          },
+          "pros": {
+            "en": [
+              "Vaccines reached people within a year",
+              "Flexible to the speed of a crisis"
+            ],
+            "zh": [
+              "疫苗在一年内送到民众手中",
+              "能跟上危机的速度"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Political pressure on weak evidence (e.g. hydroxychloroquine)",
+              "Public confuses authorised with approved"
+            ],
+            "zh": [
+              "政治压力推动证据薄弱的授权（如羟氯喹）",
+              "公众分不清授权与批准"
+            ]
+          },
+          "source": {
+            "title": "Emergency use authorization (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Emergency_use_authorization"
+          }
+        },
+        {
+          "id": "china-reform",
+          "year": 2015,
+          "name": {
+            "en": "China's review and approval reform",
+            "zh": "中国药品审评审批制度改革"
+          },
+          "where": {
+            "en": "State Council Opinions No. 44 (August 2015), followed by the 2017 innovation opinions and ICH membership.",
+            "zh": "国务院 2015 年 8 月《关于改革药品医疗器械审评审批制度的意见》（国发〔2015〕44号），随后有 2017 年鼓励创新意见并加入 ICH。"
+          },
+          "how": {
+            "en": "Cleared a backlog of tens of thousands of applications, added priority review and conditional approval, made trial-site approval implied after 60 days of silence, and began to accept overseas trial data.",
+            "zh": "清理数以万计的积压申请，增设优先审评和附条件批准，临床试验申请 60 日内未获否定即可开展，并开始接受境外试验数据。"
+          },
+          "pros": {
+            "en": [
+              "New drugs reach Chinese patients years sooner",
+              "Boosted domestic innovation"
+            ],
+            "zh": [
+              "新药提前数年惠及中国患者",
+              "带动本土创新"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Fast pace strains review quality",
+              "Many near-identical 'me-too' drugs"
+            ],
+            "zh": [
+              "速度过快对审评质量构成压力",
+              "大量同质化的跟随药物"
+            ]
+          },
+          "source": {
+            "title": "Regulatory reform and drug approval in China (Therapeutic Innovation & Regulatory Science, 2022)",
+            "url": "https://link.springer.com/article/10.1007/s43441-022-00472-3"
+          }
+        },
+        {
+          "id": "boao-rwd",
+          "year": 2019,
+          "name": {
+            "en": "Special zone for real-world data",
+            "zh": "真实世界数据特区"
+          },
+          "where": {
+            "en": "Hainan Boao Lecheng International Medical Tourism Pilot Zone, set up by China's drug regulator and Hainan province.",
+            "zh": "海南博鳌乐城国际医疗旅游先行区，由国家药监局与海南省共同设立。"
+          },
+          "how": {
+            "en": "Hospitals in the zone may use drugs and devices approved abroad but not in China; data from these patients can then support a national approval.",
+            "zh": "区内医院可使用已在境外上市、尚未在国内获批的药品和器械，这些病人的使用数据可用于支持国内注册。"
+          },
+          "pros": {
+            "en": [
+              "Early access without leaving the country",
+              "Builds local evidence in parallel"
+            ],
+            "zh": [
+              "不出国就能提前用上新药",
+              "同步积累本土证据"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Few products approved this way so far",
+              "Uncontrolled data and access only for those who travel and pay"
+            ],
+            "zh": [
+              "迄今通过此途径获批的产品不多",
+              "数据缺乏对照，且只惠及能前往并自付的人"
+            ]
+          },
+          "source": {
+            "title": "Li et al., Use of real-world evidence ... in the Boao Lecheng Pilot Zone (2023)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9850538/"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "Milestones in U.S. Food and Drug Law",
+          "author": "US Food and Drug Administration",
+          "year": 2023,
+          "kind": "article",
+          "url": "https://www.fda.gov/about-fda/fda-history/milestones-us-food-and-drug-law",
+          "note": {
+            "en": "Official timeline of each US law and the disaster or campaign behind it.",
+            "zh": "FDA 官方时间线，列出每部法律及其背后的灾难或运动。"
+          }
+        },
+        {
+          "title": "Reputation and Power: Organizational Image and Pharmaceutical Regulation at the FDA",
+          "author": "Daniel Carpenter",
+          "year": 2010,
+          "kind": "book",
+          "url": "https://archive.org/details/reputationpowero0000carp",
+          "note": {
+            "en": "The definitive history of how the FDA's approval gatekeeping was built and why it became a global model.",
+            "zh": "关于 FDA 审批守门人角色如何形成、为何成为全球模板的权威史著。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "blood-donation",
+      "sector": "health",
+      "name": {
+        "en": "Blood donation",
+        "zh": "献血"
+      },
+      "problem": {
+        "en": "How to get enough safe blood from healthy strangers to patients who need it, when blood cannot be manufactured.",
+        "zh": "血液无法人工制造，如何从健康的陌生人那里获得足够安全的血液，送到需要的病人身上。"
+      },
+      "summary": {
+        "en": "Transfusion began as a direct link between two people, became a panel of volunteers on call, and then a bank that stored blood for later. The big fight has been over payment: Titmuss argued that unpaid gifts give safer blood, while paid plasma economies, most tragically in 1990s China, spread HIV. Screening rules moved from excluding whole groups to assessing individual behaviour, and platforms now match donors and requests on social networks.",
+        "zh": "输血起初是两个人之间的直接连接，后来变成随叫随到的志愿者名册，再变成把血储存起来备用的血库。最大的争论在于是否付钱：蒂特马斯认为无偿捐献的血更安全，而有偿采浆经济，最惨痛的是 1990 年代的中国，传播了艾滋病。筛查规则从排除整个群体转向评估个人行为，如今社交平台也在为献血者与用血需求配对。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "direct-transfusion",
+          "year": 1818,
+          "until": 1940,
+          "name": {
+            "en": "Direct person-to-person transfusion",
+            "zh": "人对人直接输血"
+          },
+          "where": {
+            "en": "James Blundell, London, mainly for women bleeding after childbirth.",
+            "zh": "伦敦的詹姆斯·布伦德尔，主要用于产后大出血的妇女。"
+          },
+          "how": {
+            "en": "A donor, often the husband or an assistant, gave blood by syringe or tube straight into the patient's vein at the bedside.",
+            "zh": "献血者（常是丈夫或助手）在床边用注射器或管子把血直接输进病人静脉。"
+          },
+          "pros": {
+            "en": [
+              "Saved some dying mothers",
+              "Needs no storage"
+            ],
+            "zh": [
+              "救活了部分垂死的产妇",
+              "不需要储存"
+            ]
+          },
+          "cons": {
+            "en": [
+              "No blood typing, so many reactions were fatal",
+              "Only works if a donor is present"
+            ],
+            "zh": [
+              "没有血型检测，许多反应是致命的",
+              "必须有献血者在场"
+            ]
+          },
+          "source": {
+            "title": "James Blundell (physician) (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/James_Blundell_(physician)"
+          }
+        },
+        {
+          "id": "donor-panel",
+          "year": 1921,
+          "name": {
+            "en": "Volunteer donor panel",
+            "zh": "志愿献血者名册"
+          },
+          "where": {
+            "en": "Percy Oliver and the British Red Cross in London.",
+            "zh": "伦敦的珀西·奥利弗与英国红十字会。"
+          },
+          "how": {
+            "en": "Screened, blood-typed volunteers were listed by phone number and called to hospitals day or night when needed, unpaid.",
+            "zh": "经过体检和血型鉴定的志愿者登记电话号码，医院需要时不分昼夜召唤，不付报酬。"
+          },
+          "pros": {
+            "en": [
+              "Fast access to typed blood",
+              "Founded the unpaid donation tradition"
+            ],
+            "zh": [
+              "能快速找到已知血型的血",
+              "开创无偿献血传统"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Relies on donors being reachable",
+              "Blood still used fresh, no reserve"
+            ],
+            "zh": [
+              "依赖随时联系得上献血者",
+              "血液仍须新鲜使用，无储备"
+            ]
+          },
+          "source": {
+            "title": "Percy Oliver (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Percy_Oliver"
+          }
+        },
+        {
+          "id": "blood-bank",
+          "year": 1937,
+          "name": {
+            "en": "Blood bank with deposits and withdrawals",
+            "zh": "存取式血库"
+          },
+          "where": {
+            "en": "Bernard Fantus at Cook County Hospital, Chicago.",
+            "zh": "芝加哥库克县医院的伯纳德·范图斯。"
+          },
+          "how": {
+            "en": "Citrated blood is stored cold for days; patients or their families 'deposit' blood to repay what they 'withdraw', like a bank account.",
+            "zh": "加柠檬酸盐的血液冷藏数天；病人或家属像银行账户一样“存入”血液，以偿还“取出”的部分。"
+          },
+          "pros": {
+            "en": [
+              "Blood ready before it is needed",
+              "Replacement rule keeps stocks up"
+            ],
+            "zh": [
+              "需要之前血就已备好",
+              "偿还规则维持库存"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Pressure on families to find donors",
+              "Replacement donors may hide risks"
+            ],
+            "zh": [
+              "家属被迫寻找献血者",
+              "替代献血者可能隐瞒风险"
+            ]
+          },
+          "source": {
+            "title": "Bernard Fantus (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Bernard_Fantus"
+          }
+        },
+        {
+          "id": "paid-donation",
+          "year": 1940,
+          "year_label": "1940s",
+          "name": {
+            "en": "Paid donation and commercial plasma",
+            "zh": "有偿献血与商业采浆"
+          },
+          "where": {
+            "en": "Commercial blood banks and plasma centres, especially in the US; critiqued in Richard Titmuss's The Gift Relationship (1970).",
+            "zh": "以美国为主的商业血库和采浆中心；蒂特马斯在《礼物关系》（1970）中提出批评。"
+          },
+          "how": {
+            "en": "Donors are paid per unit or per plasma session; plasmapheresis returns red cells so people can give plasma often.",
+            "zh": "按单位或按次付费给献血者；单采血浆把红细胞回输，人们可以频繁献浆。"
+          },
+          "pros": {
+            "en": [
+              "Reliable large supply, especially plasma",
+              "Supplies global plasma medicines"
+            ],
+            "zh": [
+              "供应量大且稳定，尤其是血浆",
+              "支撑全球血浆制品"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Money draws donors who hide health risks",
+              "Exploits the poor"
+            ],
+            "zh": [
+              "金钱吸引隐瞒健康风险的人",
+              "剥削穷人"
+            ]
+          },
+          "source": {
+            "title": "Richard Titmuss (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Richard_Titmuss"
+          }
+        },
+        {
+          "id": "china-unpaid-law",
+          "year": 1998,
+          "name": {
+            "en": "Unpaid donation by law, with unit quotas (China)",
+            "zh": "无偿献血法与单位计划献血"
+          },
+          "where": {
+            "en": "China's Blood Donation Law, after paid plasma collection in Henan and nearby provinces spread HIV in the early 1990s.",
+            "zh": "中国《献血法》，此前 1990 年代初河南等地的有偿采浆导致艾滋病传播。"
+          },
+          "how": {
+            "en": "Paid blood selling is banned; healthy adults aged 18-55 are encouraged to give unpaid, and in practice work units, schools and the army were assigned donation quotas, with donors and families gaining priority if they later need blood.",
+            "zh": "禁止卖血；鼓励 18 至 55 岁健康公民无偿献血，实际执行中由单位、学校和部队承担献血指标，献血者及家属日后用血可获优先。"
+          },
+          "pros": {
+            "en": [
+              "Ended blood selling and its infections",
+              "Rapid shift to voluntary donation"
+            ],
+            "zh": [
+              "终结卖血及其感染",
+              "迅速转向无偿献血"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Quotas blurred voluntary and assigned",
+              "Shortages each spring festival"
+            ],
+            "zh": [
+              "指标让“自愿”与“摊派”界限模糊",
+              "每逢春节都闹血荒"
+            ]
+          },
+          "source": {
+            "title": "The History and Challenges of Blood Donor Screening in China, Transfus Med Rev 2017",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/28012709/"
+          }
+        },
+        {
+          "id": "facebook-donors",
+          "year": 2017,
+          "name": {
+            "en": "Social network donor matching",
+            "zh": "社交平台献血配对"
+          },
+          "where": {
+            "en": "Facebook blood donations feature, launched in India on National Voluntary Blood Donation Day, later Bangladesh, Brazil and other countries.",
+            "zh": "Facebook 献血功能，在印度全国自愿献血日推出，后扩展到孟加拉国、巴西等国。"
+          },
+          "how": {
+            "en": "Users sign up as donors with their blood type; hospitals or people post requests, and nearby matching donors are notified and contact the requester directly.",
+            "zh": "用户登记为献血者并填写血型；医院或个人发布需求后，附近血型匹配的献血者收到通知并直接联系求助者。"
+          },
+          "pros": {
+            "en": [
+              "Millions signed up within months",
+              "Fills gaps where blood banks are weak"
+            ],
+            "zh": [
+              "数月内数百万人登记",
+              "弥补血库薄弱地区的缺口"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Sign-up is not donation",
+              "Bypasses screening and the blood bank system"
+            ],
+            "zh": [
+              "登记不等于真正献血",
+              "绕开筛查和血库体系"
+            ]
+          },
+          "source": {
+            "title": "Meta Newsroom, Introducing a New Feature in India to Help Increase Blood Donations (2017)",
+            "url": "https://about.fb.com/news/2017/09/blood-donations-in-india/"
+          }
+        },
+        {
+          "id": "individual-risk",
+          "year": 2021,
+          "name": {
+            "en": "Individual risk assessment",
+            "zh": "个体风险评估"
+          },
+          "where": {
+            "en": "UK FAIR policy (June 2021), followed by US FDA (2023) and others, replacing deferrals of all men who have sex with men begun in 1983-85.",
+            "zh": "英国 FAIR 政策（2021 年 6 月），随后美国 FDA（2023）等跟进，取代 1983-85 年起对所有男男性行为者的推迟献血规定。"
+          },
+          "how": {
+            "en": "Every donor, whatever their gender or orientation, answers the same questions about recent sexual behaviour; only those with specific higher-risk behaviour are deferred.",
+            "zh": "每位献血者无论性别和性取向，都回答相同的近期性行为问题；只有存在特定高风险行为的人才被推迟献血。"
+          },
+          "pros": {
+            "en": [
+              "Ends discrimination by group identity",
+              "Adds donors without lowering safety"
+            ],
+            "zh": [
+              "终结按群体身份的歧视",
+              "增加献血者而不降低安全性"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Relies on honest self-report",
+              "Questions feel intrusive to some donors"
+            ],
+            "zh": [
+              "依赖如实自我报告",
+              "部分献血者觉得问题太私密"
+            ]
+          },
+          "source": {
+            "title": "Blood donation restrictions on men who have sex with men (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Blood_donation_restrictions_on_men_who_have_sex_with_men"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "The history of blood transfusion",
+          "author": "Paul L. F. Giangrande",
+          "year": 2000,
+          "kind": "paper",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11054057/",
+          "note": {
+            "en": "Concise history from the first animal transfusions to blood banks and modern safety.",
+            "zh": "从最早的动物输血到血库和现代安全的简明历史。"
+          }
+        },
+        {
+          "title": "The Gift Relationship: From Human Blood to Social Policy",
+          "author": "Richard Titmuss",
+          "year": 1970,
+          "kind": "book",
+          "url": "https://archive.org/details/giftrelationship0000titm",
+          "note": {
+            "en": "Classic comparison of paid and voluntary blood systems that argued gifts give safer blood and stronger societies.",
+            "zh": "比较有偿与无偿献血制度的经典之作，认为礼物式献血更安全、更能凝聚社会。"
+          }
+        }
+      ],
+      "work_ids": []
+    },
+    {
+      "id": "death-determination",
+      "sector": "health",
+      "name": {
+        "en": "Determining death",
+        "zh": "死亡判定"
+      },
+      "problem": {
+        "en": "How a society decides, with enough certainty and agreement, that a person is dead.",
+        "zh": "一个社会如何以足够的确定性和共识判定一个人已经死亡。"
+      },
+      "summary": {
+        "en": "For centuries death meant no breath and no heartbeat, and fear of being buried alive led to waiting houses. Ventilators broke that link: bodies could breathe with dead brains, so committees defined brain death, which countries adopted as a whole-brain or brainstem standard. Organ donation pushed further, with protocols for donation after the heart stops, while religious exemptions in New Jersey and Japan's donor-only brain death show that death is partly a social choice.",
+        "zh": "几百年来，死亡意味着停止呼吸和心跳，对活埋的恐惧催生了停尸待殓所。呼吸机打破了这一联系：大脑已死的身体仍能呼吸，于是委员会界定了脑死亡，各国分别采用全脑或脑干标准。器官捐献进一步推动了心脏停搏后捐献的流程；而新泽西州的宗教豁免和日本只对捐献者适用脑死亡，则表明死亡在一定程度上也是社会选择。"
+      },
+      "featured": false,
+      "protocols": [
+        {
+          "id": "waiting-mortuary",
+          "year": 1791,
+          "year_label": "1790s",
+          "until": 1900,
+          "name": {
+            "en": "Waiting mortuary",
+            "zh": "停尸待殓所"
+          },
+          "where": {
+            "en": "Weimar, Germany, promoted by physician Christoph Hufeland; spread across German cities in the 19th century.",
+            "zh": "德国魏玛，由医生胡费兰倡导；19 世纪推广到德国多个城市。"
+          },
+          "how": {
+            "en": "Bodies were kept in a warm hall, often with strings tied to fingers and bells, and watched until putrefaction proved death beyond doubt.",
+            "zh": "尸体被放在温暖的大厅，手指常系上连着铃铛的绳子，有人看守，直到腐败无可置疑地证明死亡。"
+          },
+          "pros": {
+            "en": [
+              "Answers a real public fear of premature burial",
+              "Decay is an unmistakable sign"
+            ],
+            "zh": [
+              "回应公众对活埋的真实恐惧",
+              "腐败是不会出错的标志"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Costly and grim",
+              "Almost nobody ever woke up"
+            ],
+            "zh": [
+              "花费大、令人不适",
+              "几乎从无人醒来"
+            ]
+          },
+          "source": {
+            "title": "Morgue: waiting mortuaries (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Morgue"
+          }
+        },
+        {
+          "id": "coma-depasse",
+          "year": 1959,
+          "name": {
+            "en": "Coma dépassé",
+            "zh": "超昏迷"
+          },
+          "where": {
+            "en": "Pierre Mollaret and Maurice Goulon, Paris.",
+            "zh": "巴黎的莫拉雷和古隆。"
+          },
+          "how": {
+            "en": "Described ventilated patients with no brain function, no reflexes and no breathing of their own as being in a state 'beyond coma', without yet calling it death.",
+            "zh": "描述使用呼吸机、无脑功能、无反射、无自主呼吸的病人处于“超越昏迷”的状态，但尚未称之为死亡。"
+          },
+          "pros": {
+            "en": [
+              "Named a new clinical reality honestly",
+              "Basis for later criteria"
+            ],
+            "zh": [
+              "如实命名了一种新的临床现实",
+              "为后来的标准奠定基础"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Left doctors without rules on stopping support",
+              "No link to organ donation yet"
+            ],
+            "zh": [
+              "医生仍无停止支持的规则",
+              "尚未与器官捐献相联系"
+            ]
+          },
+          "source": {
+            "title": "Brain death (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Brain_death"
+          }
+        },
+        {
+          "id": "harvard-criteria",
+          "year": 1968,
+          "name": {
+            "en": "Harvard brain death criteria",
+            "zh": "哈佛脑死亡标准"
+          },
+          "where": {
+            "en": "Ad Hoc Committee of Harvard Medical School, published in JAMA.",
+            "zh": "哈佛医学院特别委员会，发表于《美国医学会杂志》。"
+          },
+          "how": {
+            "en": "'Irreversible coma' is defined as death: unreceptive and unresponsive, no movement or breathing off the ventilator, no reflexes, with a flat EEG advised, repeated after 24 hours.",
+            "zh": "把“不可逆昏迷”定义为死亡：对刺激无感知无反应，脱离呼吸机后无运动、无呼吸，无反射，建议脑电图呈直线，24 小时后复查。"
+          },
+          "pros": {
+            "en": [
+              "Clear bedside tests",
+              "Frees ICU beds and permits organ donation"
+            ],
+            "zh": [
+              "床边检查标准清晰",
+              "腾出 ICU 床位并使器官捐献成为可能"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Written partly with transplants in mind",
+              "Unclear philosophical basis"
+            ],
+            "zh": [
+              "起草时部分考虑了移植需要",
+              "哲学依据不明"
+            ]
+          },
+          "source": {
+            "title": "A definition of irreversible coma, JAMA 1968",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/5694976/"
+          }
+        },
+        {
+          "id": "brainstem-death",
+          "year": 1976,
+          "name": {
+            "en": "Brainstem death",
+            "zh": "脑干死亡"
+          },
+          "where": {
+            "en": "Conference of Medical Royal Colleges, United Kingdom; also used in India and other Commonwealth countries.",
+            "zh": "英国皇家医学院联席会议；印度及其他英联邦国家也采用。"
+          },
+          "how": {
+            "en": "Death is the irreversible loss of brainstem function, shown by absent brainstem reflexes and an apnoea test by two senior doctors; no EEG is required.",
+            "zh": "死亡是脑干功能的不可逆丧失，由两名资深医生通过脑干反射消失和呼吸暂停试验确认，不要求脑电图。"
+          },
+          "pros": {
+            "en": [
+              "Simple clinical tests anywhere",
+              "No expensive equipment"
+            ],
+            "zh": [
+              "任何地方都能做的简单临床检查",
+              "不需要昂贵设备"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Some brain activity may remain above the stem",
+              "Differs from whole-brain rules abroad"
+            ],
+            "zh": [
+              "脑干以上可能仍有部分活动",
+              "与他国的全脑标准不同"
+            ]
+          },
+          "source": {
+            "title": "Brainstem death (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Brainstem_death"
+          }
+        },
+        {
+          "id": "udda",
+          "year": 1980,
+          "name": {
+            "en": "Two-route legal definition",
+            "zh": "双路径法定定义"
+          },
+          "where": {
+            "en": "US Uniform Determination of Death Act, adopted by almost every state.",
+            "zh": "美国《统一死亡判定法》，几乎所有州采用。"
+          },
+          "how": {
+            "en": "A person is dead after irreversible cessation of either circulatory and respiratory functions, or all functions of the entire brain including the brainstem, judged by accepted medical standards.",
+            "zh": "循环和呼吸功能不可逆停止，或包括脑干在内的全脑功能不可逆停止，二者之一即为死亡，依公认医学标准判定。"
+          },
+          "pros": {
+            "en": [
+              "One clear law across states",
+              "Leaves tests to medicine"
+            ],
+            "zh": [
+              "各州统一的法律",
+              "具体检查交给医学"
+            ]
+          },
+          "cons": {
+            "en": [
+              "'All functions' conflicts with some surviving hormone function",
+              "Families can contest it in court"
+            ],
+            "zh": [
+              "“全部功能”与部分残存的激素功能相矛盾",
+              "家属可在法庭上质疑"
+            ]
+          },
+          "source": {
+            "title": "Uniform Determination of Death Act (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Uniform_Determination_of_Death_Act"
+          }
+        },
+        {
+          "id": "religious-exemption",
+          "year": 1991,
+          "name": {
+            "en": "Religious exemption from brain death",
+            "zh": "脑死亡的宗教豁免"
+          },
+          "where": {
+            "en": "New Jersey Declaration of Death Act.",
+            "zh": "美国新泽西州《死亡宣告法》。"
+          },
+          "how": {
+            "en": "If a patient's religious beliefs reject brain death, doctors must use only cardiorespiratory criteria for that person; insurers must keep paying for care.",
+            "zh": "如果病人的宗教信仰不接受脑死亡，医生对其只能使用心肺标准判定死亡，保险须继续支付治疗费用。"
+          },
+          "pros": {
+            "en": [
+              "Respects Orthodox Jewish and other views",
+              "Reduces conflict with families"
+            ],
+            "zh": [
+              "尊重正统犹太教等信仰",
+              "减少与家属的冲突"
+            ]
+          },
+          "cons": {
+            "en": [
+              "The same body can be dead or alive by belief",
+              "Prolonged ventilation of brain-dead patients"
+            ],
+            "zh": [
+              "同一个身体可因信仰不同而生或死",
+              "脑死亡者被长期维持通气"
+            ]
+          },
+          "source": {
+            "title": "Olick, Brain death, religious freedom, and public policy: New Jersey's landmark legislative initiative, 1991",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/10115859/"
+          }
+        },
+        {
+          "id": "dcd-maastricht",
+          "year": 1995,
+          "name": {
+            "en": "Donation after circulatory death",
+            "zh": "心脏死亡后捐献"
+          },
+          "where": {
+            "en": "First International Workshop on Non-Heart-Beating Donors, Maastricht, which set the Maastricht categories.",
+            "zh": "马斯特里赫特首届无心跳供者国际研讨会，确立马斯特里赫特分类。"
+          },
+          "how": {
+            "en": "After life support is withdrawn or resuscitation fails, the team waits a fixed 'no touch' period (often five minutes) after the heart stops, declares death, then recovers organs; the transplant team must play no part in the decision.",
+            "zh": "撤除生命支持或复苏失败后，在心跳停止后等待固定的“不触碰”时间（常为五分钟），宣告死亡后再获取器官；移植团队不得参与此前的决定。"
+          },
+          "pros": {
+            "en": [
+              "Many more donors",
+              "Separates end-of-life decisions from transplant"
+            ],
+            "zh": [
+              "大大增加供者数量",
+              "把临终决定与移植分开"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Is death really irreversible after five minutes?",
+              "Perfusion methods reopen the debate"
+            ],
+            "zh": [
+              "五分钟后死亡真的不可逆吗",
+              "器官灌注技术重新引发争论"
+            ]
+          },
+          "source": {
+            "title": "Donation after circulatory death (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Donation_after_circulatory_death"
+          }
+        },
+        {
+          "id": "japan-donor-only",
+          "year": 1997,
+          "name": {
+            "en": "Brain death only for donors",
+            "zh": "仅对捐献者适用脑死亡"
+          },
+          "where": {
+            "en": "Japan's Organ Transplant Law, three decades after the contested 1968 Wada heart transplant; revised in 2009 (in force 2010).",
+            "zh": "日本《器官移植法》，出台于 1968 年备受争议的和田心脏移植三十年后；2009 年修订（2010 年施行）。"
+          },
+          "how": {
+            "en": "Brain death counts as death only for a person who agreed to donate organs and whose family does not refuse; for everyone else death is still cardiac. The 2009 revision let families consent if the person had not refused.",
+            "zh": "只有同意捐献器官且家属不反对的人，脑死亡才算死亡；其他人仍以心脏死亡为准。2009 年修订允许在本人未拒绝时由家属同意。"
+          },
+          "pros": {
+            "en": [
+              "Respects public distrust and family views",
+              "Lets each person choose their definition"
+            ],
+            "zh": [
+              "尊重公众的不信任和家庭意见",
+              "让每个人选择适用哪种死亡定义"
+            ]
+          },
+          "cons": {
+            "en": [
+              "Very few brain-dead donors for years",
+              "Children had to go abroad for transplants"
+            ],
+            "zh": [
+              "多年来脑死亡捐献极少",
+              "儿童只能出国移植"
+            ]
+          },
+          "source": {
+            "title": "Brain death: Japan (Wikipedia)",
+            "url": "https://en.wikipedia.org/wiki/Brain_death"
+          }
+        }
+      ],
+      "reading": [
+        {
+          "title": "The Definition of Death",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "year": 2016,
+          "kind": "article",
+          "url": "https://plato.stanford.edu/entries/death-definition/",
+          "note": {
+            "en": "Clear map of the competing definitions (cardiac, whole-brain, brainstem, higher-brain) and their problems.",
+            "zh": "清楚梳理心脏、全脑、脑干、高级脑等相互竞争的死亡定义及其问题。"
+          }
+        },
+        {
+          "title": "Controversies in the Determination of Death",
+          "author": "US President's Council on Bioethics",
+          "year": 2008,
+          "kind": "report",
+          "url": "https://bioethicsarchive.georgetown.edu/pcbe/reports/death/",
+          "note": {
+            "en": "Official re-examination of whole-brain death and donation after cardiac death, with dissenting views.",
+            "zh": "官方重审全脑死亡和心脏死亡后捐献，附不同意见。"
+          }
+        },
+        {
+          "title": "Twice Dead: Organ Transplants and the Reinvention of Death",
+          "author": "Margaret Lock",
+          "year": 2002,
+          "kind": "book",
+          "url": "https://archive.org/details/twicedeadorgantr00lock",
+          "note": {
+            "en": "Anthropological comparison of why North America accepted brain death and Japan resisted it.",
+            "zh": "人类学比较：为何北美接受脑死亡而日本抵制。"
+          }
+        }
+      ],
+      "work_ids": []
+    }
+  ]
+}
