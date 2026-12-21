@@ -107,23 +107,36 @@ def catalog_md(data: dict, lang: str) -> str:
 
 def llms_txt(data: dict) -> str:
     fields = ", ".join(f"{f['en']} ({sum(w['field'] == f['id'] for w in data['works'])})" for f in data["taxonomy"]["fields"])
+    years = [w["year"] for w in data["works"] if w.get("year")]
     return "\n".join([
         "# Protocolized Inspire",
         "",
         f"> {T['en']['intro']}",
         "",
-        f"{len(data['creators'])} creators, {len(data['works'])} works ({fields}), "
+        f"{len(data['creators'])} creators, {len(data['works'])} works from {min(years)} to {max(years)} ({fields}), "
         f"{sum(bool(w.get('contract_url')) for w in data['works'])} with a contract link, updated {data['generated']}. "
-        "Bilingual (English / Simplified Chinese).",
+        "Bilingual (English / Simplified Chinese). Built by Reality Design Lab (https://reality.design).",
+        "",
+        f"How to cite: Reality Design Lab. Protocolized Inspire: a bilingual gallery of protocol art. {SITE}/ (updated {data['generated']}).",
         "",
         "## Full catalog",
         "",
-        f"- [English catalog]({SITE}/catalog.md): every field and sub-category with all works, then all creators",
+        f"- [English catalog]({SITE}/catalog.md): every field and sub-category with all works (idea, protocol, what the collective did, links), then all creators, institutions and websites",
         f"- [Chinese catalog]({SITE}/catalog.zh.md): 中文版完整目录",
-        f"- [Raw data (JSON)]({SITE}/data/entries.json)",
+        f"- [Full text in one file]({SITE}/llms-full.txt): the English catalog under the llms-full.txt name",
+        f"- [Raw data (JSON)]({SITE}/data/entries.json): works, creators, taxonomy, resources and update log",
+        "",
+        "## Fields",
+        "",
+        *[f"- [{f['en']}]({SITE}/#field-{f['id']}): {f['desc_en']}" for f in data["taxonomy"]["fields"]],
         "",
         "## Website",
         "",
-        f"- [{SITE}]({SITE}): images and videos, protocol and collective behaviour for every work, timeline, filters by field, mechanism, substrate and type, starring and SKILL.md export",
+        f"- [{SITE}]({SITE}/): images and videos, protocol and collective behaviour for every work, timeline, filters by field, mechanism, substrate and type, starring and SKILL.md export. "
+        f"Link to one work as {SITE}/#<work-id> (ids are in entries.json)",
+        "",
+        "## Optional",
+        "",
+        f"- [Research brief]({SITE}/data/RESEARCH_BRIEF.md): the inclusion test for a work",
         "",
     ])

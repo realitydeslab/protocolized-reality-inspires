@@ -35,7 +35,12 @@ Every work records its **protocol** (the rules) and its **collective** (what peo
 
 - [`llms.txt`](llms.txt): index
 - [`catalog.md`](catalog.md) / [`catalog.zh.md`](catalog.zh.md): full catalog in English / Chinese
+- [`llms-full.txt`](llms-full.txt): the English catalog in one file
 - [`data/entries.json`](data/entries.json): raw data
+
+The page is readable without JavaScript: `index.html` carries a static list of every work (title, creators, year, idea, anchor `#<work-id>`) and JSON-LD (WebSite, CollectionPage with an ItemList of all works, Dataset). `robots.txt` allows search engines and AI crawlers; `sitemap.xml` lists the page.
+
+How to cite: Reality Design Lab. *Protocolized Inspire: a bilingual gallery of protocol art.* https://protocolized.reality.design/
 
 ## Maintain it with AI
 
@@ -54,6 +59,8 @@ Open this folder in [Claude Code](https://claude.com/claude-code) and run:
 | `python3 tools/check_media.py <url>…` / `--doi` / `--arxiv` / `--og <page>` | Check videos, images, DOIs and arXiv ids; list image candidates on a page |
 | `python3 tools/validate.py data/raw/<file>.json` (or `--all`) | Check a batch: required bilingual fields, taxonomy ids, duplicates |
 | `python3 tools/build_data.py [--recheck]` | Merge batches, verify every link, write `data/entries.*`, catalogs and `llms.txt`; warns about works removed since the last build |
+| `python3 tools/prerender.py` | Rewrite the static catalogue and JSON-LD in `index.html`, `sitemap.xml`, `llms.txt` and `llms-full.txt` from `data/entries.json` (build_data.py runs it) |
+| `python3 tools/make_icons.py` | Redraw the share image `assets/og-image.png` and the icons (only when the headline or colours change) |
 | `python3 tools/audit_titles.py` | List same-title works across batches (possible duplicates) |
 | `tools/publish.sh "<message>"` | Validate all, rebuild, refuse on errors or unexpected removals, commit and push |
 

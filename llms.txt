@@ -2,14 +2,30 @@
 
 > A catalog of protocol art: works in which an artist or designer writes a protocol — instructions, a score, a contract, a game, a smart contract — that shapes what a group of people does, and that group behaviour is the work. From 1920s instructions and Fluxus scores to smart-contract art and DAOs, compiled by Reality Design Lab as idea material. Each work lists its core idea, its rules, what the collective did, and links to images, video, texts and contracts.
 
-325 creators, 574 works (Scores & Instructions (115), Social Protocols & Economies (116), Network & Crowd Protocols (102), Smart-Contract Art (135), Autonomous Entities & DAOs (37), Theory & Texts (69)), 81 with a contract link, updated 2026-12-20. Bilingual (English / Simplified Chinese).
+325 creators, 574 works from 1919 to 2026 (Scores & Instructions (115), Social Protocols & Economies (116), Network & Crowd Protocols (102), Smart-Contract Art (135), Autonomous Entities & DAOs (37), Theory & Texts (69)), 81 with a contract link, updated 2026-12-20. Bilingual (English / Simplified Chinese). Built by Reality Design Lab (https://reality.design).
+
+How to cite: Reality Design Lab. Protocolized Inspire: a bilingual gallery of protocol art. https://protocolized.reality.design/ (updated 2026-12-20).
 
 ## Full catalog
 
-- [English catalog](https://protocolized.reality.design/catalog.md): every field and sub-category with all works, then all creators
+- [English catalog](https://protocolized.reality.design/catalog.md): every field and sub-category with all works (idea, protocol, what the collective did, links), then all creators, institutions and websites
 - [Chinese catalog](https://protocolized.reality.design/catalog.zh.md): 中文版完整目录
-- [Raw data (JSON)](https://protocolized.reality.design/data/entries.json)
+- [Full text in one file](https://protocolized.reality.design/llms-full.txt): the English catalog under the llms-full.txt name
+- [Raw data (JSON)](https://protocolized.reality.design/data/entries.json): works, creators, taxonomy, resources and update log
+
+## Fields
+
+- [Scores & Instructions](https://protocolized.reality.design/#field-score): The artist writes instructions; other people carry them out, and each execution is the work. From telephone paintings and Fluxus event scores to Sol LeWitt's wall drawings.
+- [Social Protocols & Economies](https://protocolized.reality.design/#field-social): Rules for groups, exchanges and contracts in physical space: social sculpture, performance protocols, mail-art networks and artist-made economies.
+- [Network & Crowd Protocols](https://protocolized.reality.design/#field-network): Rules posted to a network and played by thousands or millions of people: telematic art, crowdsourced works and collective online experiments.
+- [Smart-Contract Art](https://protocolized.reality.design/#field-onchain): Artworks whose rules run in a smart contract: supply, burning, merging, transfer, taxes and co-authorship enforced on-chain, and shaped by what collectors do.
+- [Autonomous Entities & DAOs](https://protocolized.reality.design/#field-autonomous): Artworks that own themselves, reproduce, or are governed by their community: self-owning forests, blockchain life forms, autonomous artists and art DAOs.
+- [Theory & Texts](https://protocolized.reality.design/#field-theory): Books, essays and research programmes that define protocols, systems and participation in art.
 
 ## Website
 
-- [https://protocolized.reality.design](https://protocolized.reality.design): images and videos, protocol and collective behaviour for every work, timeline, filters by field, mechanism, substrate and type, starring and SKILL.md export
+- [https://protocolized.reality.design](https://protocolized.reality.design/): images and videos, protocol and collective behaviour for every work, timeline, filters by field, mechanism, substrate and type, starring and SKILL.md export. Link to one work as https://protocolized.reality.design/#<work-id> (ids are in entries.json)
+
+## Optional
+
+- [Research brief](https://protocolized.reality.design/data/RESEARCH_BRIEF.md): the inclusion test for a work

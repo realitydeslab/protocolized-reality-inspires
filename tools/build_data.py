@@ -5,7 +5,8 @@
 - Dedupes works by id, then DOI, then video, unioning creator_ids.
 - Verifies videos, images, DOIs (Crossref) and arXiv ids (cached in data/media_cache.json);
   drops dead media, and drops works left with no video, image or paper.
-- Writes data/entries.json, data/entries.js (window.PROTO), leads, creators index, Markdown catalogs, llms.txt.
+- Writes data/entries.json, data/entries.js (window.PROTO), leads, creators index, Markdown catalogs, llms.txt,
+  and (via prerender.py) the static catalogue and JSON-LD in index.html, sitemap.xml and llms-full.txt.
 
 Usage: python3 tools/build_data.py [--recheck]
 """
@@ -368,6 +369,9 @@ def write_outputs(data: dict, open_leads: list, checked_leads: list, dropped: li
     if index.exists():
         stamp = str(int(time.time()))
         index.write_text(re.sub(r'(assets/(?:app|i18n|export)\.(?:js|css)|data/entries\.js)(\?v=\d+)?"', rf'\1?v={stamp}"', index.read_text()))
+    # static catalogue, JSON-LD, sitemap.xml, llms.txt and llms-full.txt for search engines and AI crawlers
+    from prerender import main as prerender  # noqa: PLC0415
+    prerender()
 
 
 def main() -> None:

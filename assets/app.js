@@ -47,6 +47,15 @@
   /* ---------- state <-> URL hash ---------- */
   const set = (p, k) => new Set((p.get(k) || "").split(",").filter(Boolean));
   function readHash() {
+    // plain anchors from the static catalogue (tools/prerender.py): #<work-id>, #field-<id>, #sub-<id>
+    const anchor = decodeURIComponent(location.hash.slice(1));
+    if (anchor && !anchor.includes("=")) {
+      Object.assign(state, { view: "atlas", sub: "", ...EMPTY_FILTERS() });
+      const sub = anchor.startsWith("sub-") && FIELDS.find((f) => f.subs.some((s) => s.id === anchor.slice(4)));
+      if (fieldById[anchor.slice(6)] && anchor.startsWith("field-")) state.view = anchor.slice(6);
+      else if (sub) Object.assign(state, { view: sub.id, sub: anchor.slice(4) });
+      return { work: worksById[anchor] ? anchor : null };
+    }
     const p = new URLSearchParams(location.hash.slice(1));
     state.view = VIEWS.includes(p.get("view")) ? p.get("view") : "atlas";
     Object.assign(state, { q: p.get("q") || "", mechs: set(p, "m"), subs: set(p, "s"), cols: set(p, "col"), fields: set(p, "f"), kinds: set(p, "k"), era: p.get("era") || "",

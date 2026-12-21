@@ -129,6 +129,11 @@ select, .clear {
 main { padding: 22px clamp(16px, 4vw, 56px) 60px; min-height: 60vh; }
 .view { display: none; }
 .view.is-on { display: block; }
+/* Static catalogue written into index.html by tools/prerender.py, for readers and crawlers without JavaScript. */
+.js #view-static { display: none; }
+.static-cat { padding: 24px clamp(16px, 4vw, 56px); max-width: 80ch; }
+.static-cat h2 { margin: 32px 0 8px; } .static-cat h3 { margin: 20px 0 6px; }
+.static-cat li { margin: 4px 0; color: var(--muted); } .static-cat li a { color: var(--ink); }
 .count { color: var(--muted); font-size: 12px; margin: 0 0 16px; }
 .grid { align-items: start; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 28px 20px; }
 .card { background: none; border: 0; padding: 0; text-align: left; display: flex; flex-direction: column; justify-content: flex-start; align-self: start; width: 100%; }
