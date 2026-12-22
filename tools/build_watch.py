@@ -175,8 +175,8 @@ def load_highlights(domains, work_ids) -> list:
     protos = {d["id"]: {q["id"] for q in d["protocols"]} for d in domains}
     bad = []
     for h in items:
-        if h.get("tag") not in ("landmark", "theory", "new"):
-            bad.append(f"{h}: tag must be landmark, theory or new")
+        if h.get("tag") not in ("landmark", "theory", "essay", "new"):
+            bad.append(f"{h}: tag must be landmark, theory, essay or new")
         if h["type"] == "work" and h["id"] not in work_ids:
             bad.append(f"unknown gallery work {h['id']}")
         elif h["type"] == "domain" and h["id"] not in protos:

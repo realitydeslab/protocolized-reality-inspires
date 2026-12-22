@@ -542,6 +542,7 @@ a.chip { text-decoration: none; }
 .hl__tag--new { color: var(--accent-text); border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); }
 .hl__tag--landmark { color: #d9883f; border-color: color-mix(in srgb, #d9883f 55%, var(--line)); }
 .hl__tag--theory { color: #3fa576; border-color: color-mix(in srgb, #3fa576 55%, var(--line)); }
+.hl__tag--essay { color: #9a6fd0; border-color: color-mix(in srgb, #9a6fd0 55%, var(--line)); }
 .hl__kicker { font-size: 11px; color: var(--muted); }
 .hl__title { font: 400 20px/1.2 var(--serif); letter-spacing: -.01em; }
 .hl__why { font-size: 13px; line-height: 1.55; color: var(--muted); }

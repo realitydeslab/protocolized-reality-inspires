@@ -156,3 +156,12 @@ Amber's raw words about this project, verbatim, newest at the bottom (append onl
 - Logged by: Claude Code (Opus 5.5), route: direct
 - RA reading (not her words): "salience" = salient. Highlights should feature striking artworks and key theory papers from the gallery (with images), not protocol trivia cards.
 - Action taken: rebuilding data/highlights.json around salient works and theory texts.
+
+## 2026-12-22 time unknown SAST · Claude Code session (repo chat)
+
+> or essay
+
+- Answering: my rebuilt Highlights (landmark artworks, theory texts, new works), not yet pushed
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): Highlights should also feature salient essays, alongside artworks and theory papers.
+- Action taken: added an Essay tag to Highlights with key essays from the gallery.

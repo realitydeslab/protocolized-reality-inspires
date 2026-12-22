@@ -1,5 +1,5 @@
 {
- "_doc": "Curated Highlights (Atlas strip + Highlights tab): salient artworks and key theory texts. Order = display order. type: work (gallery id) | domain (Protocol Watch domain id) | protocol (domain + protocol id). tag: landmark | theory | new. why: optional hook {en, zh}; works without one show their idea line.",
+ "_doc": "Curated Highlights (Atlas strip + Highlights tab): salient artworks, key theory texts and essays. Order = display order. type: work (gallery id) | domain (Protocol Watch domain id) | protocol (domain + protocol id). tag: landmark | theory | essay | new. why: optional hook {en, zh}; works without one show their idea line.",
  "items": [
   {
    "type": "work",
@@ -210,15 +210,6 @@
   },
   {
    "type": "work",
-   "id": "venkatesh-rao--unreasonable-sufficiency",
-   "tag": "theory",
-   "why": {
-    "en": "Why do so few rules do so much? The founding essay of the Summer of Protocols.",
-    "zh": "为什么那么少的规则能做那么多事？Summer of Protocols 的奠基文章。"
-   }
-  },
-  {
-   "type": "work",
    "id": "primavera-de-filippi--living-aesthetics",
    "tag": "theory",
    "why": {
@@ -228,11 +219,83 @@
   },
   {
    "type": "work",
+   "id": "venkatesh-rao--unreasonable-sufficiency",
+   "tag": "essay",
+   "why": {
+    "en": "Why do so few rules do so much? The founding essay of the Summer of Protocols.",
+    "zh": "为什么那么少的规则能做那么多事？Summer of Protocols 的奠基文章。"
+   }
+  },
+  {
+   "type": "work",
    "id": "shreeda-segan--dangerous-dating-protocols",
-   "tag": "theory",
+   "tag": "essay",
    "why": {
     "en": "Why swipe apps win on liquidity and fail their users. The best short read on protocols in intimate life.",
     "zh": "为什么左滑右滑的应用赢了流动性却辜负了用户。关于亲密生活中的协议，最好的一篇短文。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "brian-droitcour--breaking-protocol",
+   "tag": "essay",
+   "why": {
+    "en": "The Outland essay that read protocol art as a genre of its own: a rule set written by an artist for other artists can itself be the work.",
+    "zh": "Outland 上的这篇文章把协议艺术当作一种独立的类型来读：艺术家为别人写下的一套规则，本身就可以是作品。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "brian-droitcour--beautiful-rules",
+   "tag": "essay",
+   "why": {
+    "en": "Once a protocol's rules are visible, you can judge it the way you judge an artwork. What makes a rule beautiful?",
+    "zh": "协议的规则一旦可见，就可以像评判艺术品一样评判它。什么样的规则才算美？"
+   }
+  },
+  {
+   "type": "work",
+   "id": "nadia-asparouhova--dangerous-protocols",
+   "tag": "essay",
+   "why": {
+    "en": "Protocols reduce complexity by reducing agency. A clear map of when rules quietly take freedom away.",
+    "zh": "协议用减少能动性来降低复杂性。一份关于规则何时悄悄拿走自由的清晰地图。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "holly-herndon--all-media-is-training-data",
+   "tag": "essay",
+   "why": {
+    "en": "Every work is now future training data, so artists should design the rules for how it gets used.",
+    "zh": "每件作品如今都是未来的训练数据，所以艺术家应该亲自设计它被使用的规则。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "kei-kreutler--prehistory-of-daos",
+   "tag": "essay",
+   "why": {
+    "en": "DAOs are not new: they are guilds and cooperatives with their rules written in code.",
+    "zh": "DAO 并不新：它们是把规则写进代码的行会和合作社。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "jacob-horne--hyperstructures",
+   "tag": "essay",
+   "why": {
+    "en": "Build something that runs for free and forever, even after its makers walk away. The 2022 essay that gave the idea a name.",
+    "zh": "造一个免费、永续运行、创造者离开后依然运转的东西。2022 年为这个想法命名的文章。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "roy-ascott--telematic-embrace",
+   "tag": "essay",
+   "why": {
+    "en": "1990: can a network hold love? On a network authorship spreads across the link, and perhaps intimacy does too.",
+    "zh": "1990 年：网络里能有爱吗？在网络上，作者身份散布在连接之中，亲密或许也是。"
    }
   },
   {
