@@ -89,3 +89,70 @@ Amber's raw words about this project, verbatim, newest at the bottom (append onl
 - Answering: my question whether to push the 4 local commits
 - Logged by: Claude Code (Opus 5.5), route: direct
 - Action taken: ran tools/publish.sh (validate, rebuild, push); see the commit that follows.
+
+## 2026-12-22 time unknown SAST · Claude Code session (repo chat)
+
+> 有没有 protocol of love ?
+
+- Answering: unprompted (after the site went live)
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): asking whether the site (gallery or Protocol Watch) covers protocols of love, or whether a work/essay by that name exists.
+- Action taken: searched the gallery, Protocol Watch and the protocolized.io catalog; answered in chat.
+
+## 2026-12-22 time unknown SAST · Claude Code session (repo chat)
+
+> 中文回答我，   你觉得Love有protocol么？ 没有对吧？
+
+- Answering: my reply listing the love-related domains and works, and offering a "Love & intimacy" domain
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): asks for my own view on whether love itself has a protocol; she leans towards "no". Answer language from now on in this thread: Chinese.
+- Action taken: answered in chat (view: love itself is not a protocol, but it grows inside protocols and leaves its own).
+
+## 2026-12-22 time unknown SAST · Claude Code session (repo chat)
+
+> dating的阶段算是一种protocol?
+
+- Answering: my view that love itself has no protocol but is wrapped in protocols
+- Logged by: Claude Code (Opus 5.5), route: direct
+- Action taken: answered in chat (view: yes, dating is the most protocolized stage of love, and a good dating protocol aims to make itself unnecessary).
+
+## 2026-12-22 time unknown SAST · Claude Code session (repo chat)
+
+> 光遇的 protocolized friendship 在这里怎么定位呢？ Protocol Love ？
+
+- Answering: my view that dating is the most protocolized stage of love and a good dating protocol sends people out of itself
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): 光遇 = Sky: Children of the Light (thatgamecompany, 2019), whose friendship system unlocks intimacy step by step with candles. Asks where it sits in the site's framing, and whether it is "Protocol Love".
+- Action taken: checked the gallery and Protocol Watch for it; answered in chat.
+
+## 2026-12-22 time unknown SAST · Claude Code session (repo chat)
+
+> protocolized Friendship ？ protocolized love ?  还是叫什么比较准确？适合学术论文
+
+- Answering: my suggestion to call Sky's friendship system "protocolized intimacy" rather than "Protocol Love"
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): looking for the right academic term for the concept (possible paper), comparing protocolized friendship / protocolized love / something else.
+- Action taken: answered in chat with a recommended term and reasoning; no literature check run yet.
+
+## 2026-12-22 time unknown SAST · Claude Code session (repo chat)
+
+> 送礼物 增进关系 ？   protocoolzeid relstionship ?
+
+- Answering: my recommendation of "protocolized intimacy" (umbrella) and "graduated intimacy protocol" (mechanism) as academic terms
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): "protocoolzeid relstionship" = "protocolized relationship". Asks whether gift-giving (which builds relationships) points to a broader term, protocolized relationship.
+- Action taken: answered in chat.
+
+## 2026-12-22 time unknown SAST · Claude Code session (repo chat)
+
+> Highlights
+> 29
+> The fun, the surprising and the newest: hand-picked works from the gallery and protocols from Protocol Watch worth a look first.
+>
+>
+>   this is boring highlight   show salience art work or theory paper
+
+- Answering: the live Highlights tab (29 items, 20 of them text-only Protocol Watch protocol cards)
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): "salience" = salient. Highlights should feature striking artworks and key theory papers from the gallery (with images), not protocol trivia cards.
+- Action taken: rebuilding data/highlights.json around salient works and theory texts.

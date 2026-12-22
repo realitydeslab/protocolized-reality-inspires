@@ -1,56 +1,277 @@
 {
- "_doc": "Curated Highlights (Atlas strip + Highlights tab). Order = display order. type: work (gallery id) | domain (Protocol Watch domain id) | protocol (domain + protocol id). tag: new | fun | discovery. why: optional hook {en, zh}; works without one show their idea line.",
+ "_doc": "Curated Highlights (Atlas strip + Highlights tab): salient artworks and key theory texts. Order = display order. type: work (gallery id) | domain (Protocol Watch domain id) | protocol (domain + protocol id). tag: landmark | theory | new. why: optional hook {en, zh}; works without one show their idea line.",
  "items": [
-  {"type": "domain", "id": "peer-review", "tag": "new", "added": "2026-12-21",
-   "why": {"en": "New deep dive: 18 ways to judge a paper, from Oldenburg's desk in 1665 to AI reviewers in 2025.", "zh": "新深度专题：从 1665 年奥尔登堡的一人拍板到 2025 年的 AI 审稿人，18 种评判论文的方式。"}},
-  {"type": "domain", "id": "dating", "tag": "new", "added": "2026-12-21",
-   "why": {"en": "New deep dive: 16 dating protocols, from the matchmaker to the swipe, the date-me doc and AI wingmen.", "zh": "新深度专题：从媒人到左滑右滑、约我文档和 AI 僚机，16 种约会协议。"}},
-  {"type": "work", "id": "neal-agarwal--cursor-camp", "tag": "new", "added": "2026-12-21"},
-  {"type": "work", "id": "lina-lapelyte--serendipity-island", "tag": "new", "added": "2026-12-21"},
-  {"type": "work", "id": "figure31--sprawl", "tag": "new", "added": "2026-12-21"},
-  {"type": "work", "id": "jack-butcher--know-your-collector", "tag": "new", "added": "2026-12-21"},
-  {"type": "work", "id": "kim-asendorf--pxl-net", "tag": "new", "added": "2026-12-21"},
-  {"type": "work", "id": "oscar-murillo--frequencies", "tag": "new", "added": "2026-12-21"},
-  {"type": "work", "id": "moniker--puff-up-club", "tag": "new", "added": "2026-12-21"},
-  {"type": "protocol", "domain": "sortition", "protocol": "venetian-doge-election", "tag": "fun", "added": "2026-12-21",
-   "why": {"en": "Ten alternating rounds of lottery and voting to pick one doge: too convoluted to bribe.", "zh": "抽签与投票交替十轮才选出一位总督：复杂到没法贿赂。"}},
-  {"type": "protocol", "domain": "bill-splitting", "protocol": "no-treating", "tag": "fun", "added": "2026-12-21",
-   "why": {"en": "In wartime Britain, buying someone else a drink was against the law.", "zh": "一战时的英国，请别人喝一杯是违法的。"}},
-  {"type": "protocol", "domain": "award-juries", "protocol": "dionysia-lot-judges", "tag": "fun", "added": "2026-12-21",
-   "why": {"en": "Athenian drama prizes: ten judges vote, then only five ballots, drawn at random, count.", "zh": "雅典戏剧评奖：十位评判投票，但只随机抽出五张票算数。"}},
-  {"type": "protocol", "domain": "player-draft", "protocol": "npb-lottery-draft", "tag": "fun", "added": "2026-12-21",
-   "why": {"en": "Japanese baseball's draft: when two teams want the same player, the managers draw lots on stage.", "zh": "日本职棒选秀：两队看中同一人时，领队当场上台抽签。"}},
-  {"type": "protocol", "domain": "pilgrimage", "protocol": "ise-ko", "tag": "fun", "added": "2026-12-21",
-   "why": {"en": "Edo villagers pooled money and drew lots: the winners made the pilgrimage for everyone.", "zh": "江户村民凑钱抽签，抽中的人代全村去伊势参拜。"}},
-  {"type": "protocol", "domain": "music-charts", "protocol": "melon-no-realtime", "tag": "fun", "added": "2026-12-21",
-   "why": {"en": "When fans gamed the hourly chart with bots, Korea's biggest music service simply abolished it.", "zh": "粉丝用机器人刷每小时排行，韩国最大的音乐平台干脆把它取消了。"}},
-  {"type": "protocol", "domain": "dating", "protocol": "marriage-market-park", "tag": "fun", "added": "2026-12-21",
-   "why": {"en": "Shanghai's marriage market: the parents come, the singles stay home, the CVs hang on umbrellas.", "zh": "上海相亲角：来的是父母，当事人不在场，简历挂在伞上。"}},
-  {"type": "protocol", "domain": "queueing", "protocol": "fastpass", "tag": "fun", "added": "2026-12-21",
-   "why": {"en": "Disney turned waiting in line into a ticket with a time on it.", "zh": "迪士尼把排队变成一张印着时间的票。"}},
-  {"type": "protocol", "domain": "petitions", "protocol": "meyasubako", "tag": "fun", "added": "2026-12-21",
-   "why": {"en": "A locked complaint box only the shogun could open; one letter founded a free hospital.", "zh": "一个只有将军能打开的意见箱；一封信催生了一座免费医院。"}},
-  {"type": "protocol", "domain": "grant-funding", "protocol": "partial-lottery", "tag": "discovery", "added": "2026-12-21",
-   "why": {"en": "Reviewers only decide what is fundable; a lottery picks the winners. Honest about how noisy review is.", "zh": "评审只判断能不能资助，获资助者靠抽签。坦承评审本来就很随机。"}},
-  {"type": "protocol", "domain": "admissions", "protocol": "weighted-lottery", "tag": "discovery", "added": "2026-12-21",
-   "why": {"en": "Dutch medical schools: better grades buy more lottery tickets, not a guaranteed seat.", "zh": "荷兰医学院：成绩越好，抽签券越多，但没有稳拿的席位。"}},
-  {"type": "protocol", "domain": "award-juries", "protocol": "e-pluribus-hugo", "tag": "discovery", "added": "2026-12-21",
-   "why": {"en": "After a voting bloc hijacked the Hugo Awards, fans rewrote the counting rule so no slate can take every slot.", "zh": "雨果奖被投票集团劫持后，书迷改写计票规则，让任何统一名单都无法包揽入围。"}},
-  {"type": "protocol", "domain": "succession", "protocol": "golden-urn", "tag": "discovery", "added": "2026-12-21",
-   "why": {"en": "Recognising a reincarnation by drawing an ivory slip from a golden urn, in front of the emperor's envoy.", "zh": "在驻藏大臣面前从金瓶中抽出象牙签，以此认定转世。"}},
-  {"type": "protocol", "domain": "vaccination", "protocol": "balmis-chain", "tag": "discovery", "added": "2026-12-21",
-   "why": {"en": "1803: the smallpox vaccine crossed the Atlantic alive, passed arm to arm between 22 orphan boys.", "zh": "1803 年，天花疫苗在 22 名孤儿的手臂之间接力，活着跨过了大西洋。"}},
-  {"type": "protocol", "domain": "accounting", "protocol": "tally-sticks", "tag": "discovery", "added": "2026-12-21",
-   "why": {"en": "Medieval debt records: notch a stick, split it in half, and only the two halves together prove the debt.", "zh": "中世纪的债据：在木棍上刻痕后劈成两半，两半对上才能证明欠债。"}},
-  {"type": "protocol", "domain": "commons-management", "protocol": "legal-personhood", "tag": "discovery", "added": "2026-12-21",
-   "why": {"en": "A river that owns its own bed, with two human guardians who speak for it.", "zh": "一条拥有自己河床的河，由两位人类监护人替它发言。"}},
-  {"type": "protocol", "domain": "jury", "protocol": "kleros-jury", "tag": "discovery", "added": "2026-12-21",
-   "why": {"en": "A jury of strangers who stake tokens and are paid for agreeing with the majority.", "zh": "一个由陌生人组成的陪审团：质押代币，与多数一致就有报酬。"}},
-  {"type": "protocol", "domain": "surgical-checklists", "protocol": "or-black-box", "tag": "discovery", "added": "2026-12-21",
-   "why": {"en": "A flight recorder for the operating room, so surgical teams can replay their near misses.", "zh": "给手术室装上飞行记录仪，让团队能回放每一次险情。"}},
-  {"type": "protocol", "domain": "anti-doping", "protocol": "enhanced-games", "tag": "discovery", "added": "2026-12-21",
-   "why": {"en": "The inverse of anti-doping: disclosed, supervised enhancement, and bonuses for breaking records.", "zh": "反兴奋剂的反面：公开、受医疗监督的增强，破纪录还有奖金。"}},
-  {"type": "protocol", "domain": "peer-review", "protocol": "ai-reviewer-venue", "tag": "discovery", "added": "2026-12-21",
-   "why": {"en": "A 2025 conference where AI agents were first authors and AI reviewers read every paper first.", "zh": "2025 年的一场会议：AI 智能体当第一作者，AI 审稿人先读完所有论文。"}}
+  {
+   "type": "work",
+   "id": "yoko-ono--cut-piece",
+   "tag": "landmark",
+   "why": {
+    "en": "1964: Ono kneels on stage with scissors beside her, and the audience decides how far to go. One instruction, and the crowd becomes the work.",
+    "zh": "1964 年：小野洋子跪在台上，身边放一把剪刀，观众自己决定剪到哪一步。一条指令，人群就成了作品。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "sol-lewitt--wall-drawing-797",
+   "tag": "landmark",
+   "why": {
+    "en": "Each drafter copies the line above as closely as they can. The errors add up into the drawing: a protocol you can see on the wall.",
+    "zh": "每位绘图员尽量照着上一条线描下一条，误差层层累积成整幅画：一条挂在墙上、看得见的协议。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "john-cage--4-33",
+   "tag": "landmark",
+   "why": {
+    "en": "Four minutes thirty-three seconds of a frame with nothing written in it. The room, the coughs and the rain play the piece.",
+    "zh": "四分三十三秒，一个什么都没写的框。房间、咳嗽声和雨声替你演奏。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "terry-riley--in-c",
+   "tag": "landmark",
+   "why": {
+    "en": "53 short phrases in a fixed order, each player moving on when they like. A simple rule set that has been performed for sixty years.",
+    "zh": "53 个短乐句，顺序固定，每个人自己决定何时进入下一句。一套简单规则，被演奏了六十年。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "felix-gonzalez-torres--portrait-of-ross-in-la",
+   "tag": "landmark",
+   "why": {
+    "en": "175 pounds of sweets, the weight of a healthy body, which visitors may take. The pile shrinks and is refilled: grief written as a rule of care.",
+    "zh": "175 磅糖果，一个健康身体的重量，观众可以随手拿走。糖堆变少又被补满：用一条照料的规则写下哀悼。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "rirkrit-tiravanija--untitled-free",
+   "tag": "landmark",
+   "why": {
+    "en": "The gallery office becomes a kitchen and the artist cooks curry for whoever walks in. The founding case of relational art.",
+    "zh": "画廊办公室变成厨房，艺术家给走进来的人煮咖喱。关系艺术的奠基案例。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "marina-abramovic--the-artist-is-present",
+   "tag": "landmark",
+   "why": {
+    "en": "One table, two chairs, one rule: sit and look. About 1,500 strangers queued for the chance, and the queue became the public.",
+    "zh": "一张桌子、两把椅子、一条规则：坐下，对视。约 1500 位陌生人排队等这一刻，队伍本身成了公众。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "joseph-beuys--7000-eichen",
+   "tag": "landmark",
+   "why": {
+    "en": "7,000 basalt stones piled in Kassel, each removed only when an oak is planted beside it. A city reforested by one counter.",
+    "zh": "7000 块玄武岩堆在卡塞尔，每种下一棵橡树才搬走一块。一个看得见的计数器，让一座城重新长出树林。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "kit-galloway--hole-in-space",
+   "tag": "landmark",
+   "why": {
+    "en": "1980: a life-size video window between New York and Los Angeles, left unexplained. Within days families were booking reunions through it.",
+    "zh": "1980 年：纽约和洛杉矶之间开了一扇真人大小的视频窗口，不作任何说明。几天之内，人们就约着在窗前和远方的家人见面。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "mierle-laderman-ukeles--touch-sanitation",
+   "tag": "landmark",
+   "why": {
+    "en": "Eleven months shaking the hand of every one of New York's 8,500 sanitation workers, saying 'Thank you for keeping New York City alive.'",
+    "zh": "用十一个月，与纽约 8500 名环卫工人逐一握手，对每个人说：谢谢你让纽约活着。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "terra0--self-owning-forest",
+   "tag": "landmark",
+   "why": {
+    "en": "A forest that sells its own timber through smart contracts and slowly buys itself out. Can a non-human own property?",
+    "zh": "一片森林通过智能合约卖自己的木材，慢慢把自己赎买出来。非人类能拥有财产吗？"
+   }
+  },
+  {
+   "type": "work",
+   "id": "primavera-de-filippi--plantoid",
+   "tag": "landmark",
+   "why": {
+    "en": "A mechanical flower that collects crypto, then commissions artists to build its offspring. An artwork that reproduces by paying people.",
+    "zh": "一朵收集加密货币的机械花，攒够钱就委托艺术家造出它的后代。一件靠付钱给人来繁殖的作品。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "josh-wardle--place",
+   "tag": "landmark",
+   "why": {
+    "en": "One pixel every few minutes per person, on a shared canvas. Over 72 hours a million strangers formed alliances, borders and wars over art.",
+    "zh": "每人每隔几分钟只能放一个像素，画布是共享的。72 小时里，上百万陌生人为了画面结盟、划界、开战。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "pak--merge",
+   "tag": "landmark",
+   "why": {
+    "en": "A contract where every token you buy merges into one growing mass. Sold to about 28,000 collectors as one artwork that keeps shrinking in number.",
+    "zh": "一份合约：买到的每个代币都会合并成一个不断变大的团块。约 28,000 位藏家买下了同一件、数量不断减少的作品。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "holly-herndon--holly-plus",
+   "tag": "landmark",
+   "why": {
+    "en": "Herndon released a model of her own voice for anyone to sing through, with a DAO deciding which uses count as official.",
+    "zh": "Herndon 把自己声音的模型开放给任何人使用，由一个 DAO 决定哪些作品算作官方。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "botto--decentralized-autonomous-artist",
+   "tag": "landmark",
+   "why": {
+    "en": "A machine generates images every week; a paying community votes on which one to mint. Who is the artist here?",
+    "zh": "机器每周生成图像，付费社群投票决定铸造哪一张。这里谁是艺术家？"
+   }
+  },
+  {
+   "type": "work",
+   "id": "alexander-galloway--protocol",
+   "tag": "theory",
+   "why": {
+    "en": "The book that named it: after decentralization, control lives in protocols. Required reading for everything in this gallery.",
+    "zh": "为它命名的书：去中心化之后，控制存在于协议之中。读懂这个画廊的必读书。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "jack-burnham--systems-esthetics",
+   "tag": "theory",
+   "why": {
+    "en": "1968: the artwork moves from object to system. The essay that saw protocol art coming half a century early.",
+    "zh": "1968 年：艺术从物体转向系统。这篇文章提前半个世纪看见了协议艺术。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "sol-lewitt--paragraphs-on-conceptual-art",
+   "tag": "theory",
+   "why": {
+    "en": "'The idea becomes a machine that makes the art.' The one-line manifesto behind every instruction piece.",
+    "zh": "“观念成为制造艺术的机器。”所有指令作品背后的一句话宣言。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "roy-ascott--behaviourist-art",
+   "tag": "theory",
+   "why": {
+    "en": "1966: a cybernetic theory of art as a feedback loop with its audience. Interactive art, written down before it existed.",
+    "zh": "1966 年：把艺术当作与观众之间的反馈回路的控制论理论。互动艺术还没出现，就先被写了下来。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "nicolas-bourriaud--relational-aesthetics",
+   "tag": "theory",
+   "why": {
+    "en": "The artwork as a situation where people meet. The term that framed a decade of art made of social exchange.",
+    "zh": "艺术作品是一个让人相遇的情境。这个术语框定了此后十年以社会交往为材料的艺术。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "claire-bishop--artificial-hells",
+   "tag": "theory",
+   "why": {
+    "en": "The sharpest critique of participatory art: judge it by the tensions its rules create, not by how nice it feels.",
+    "zh": "对参与式艺术最犀利的批评：看规则制造了什么张力，而不是看它让人感觉多好。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "mat-dryhurst--protocol-art",
+   "tag": "theory",
+   "why": {
+    "en": "A 2025 statement of the field: protocol art as executable critique, a rule set others can run.",
+    "zh": "2025 年对这个领域的一份宣言：协议艺术是可执行的批判，一套别人能运行的规则。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "venkatesh-rao--unreasonable-sufficiency",
+   "tag": "theory",
+   "why": {
+    "en": "Why do so few rules do so much? The founding essay of the Summer of Protocols.",
+    "zh": "为什么那么少的规则能做那么多事？Summer of Protocols 的奠基文章。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "primavera-de-filippi--living-aesthetics",
+   "tag": "theory",
+   "why": {
+    "en": "A grammar for protocol art and worldbuilding: when rules stop describing objects and start describing worlds.",
+    "zh": "协议艺术与世界构建的语法：当规则不再描述物体，而开始描述世界。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "shreeda-segan--dangerous-dating-protocols",
+   "tag": "theory",
+   "why": {
+    "en": "Why swipe apps win on liquidity and fail their users. The best short read on protocols in intimate life.",
+    "zh": "为什么左滑右滑的应用赢了流动性却辜负了用户。关于亲密生活中的协议，最好的一篇短文。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "figure31--sprawl",
+   "tag": "new"
+  },
+  {
+   "type": "work",
+   "id": "andy-ayrey--truth-terminal",
+   "tag": "new",
+   "why": {
+    "en": "An AI raised in public with its own wallet, which a crowd made into a millionaire. Protocol art without an author in charge.",
+    "zh": "一个在公众面前长大、有自己钱包的 AI，被一群人捧成了百万富翁。没有作者掌舵的协议艺术。"
+   }
+  },
+  {
+   "type": "work",
+   "id": "kim-asendorf--pxl-net",
+   "tag": "new"
+  },
+  {
+   "type": "work",
+   "id": "neal-agarwal--cursor-camp",
+   "tag": "new"
+  },
+  {
+   "type": "work",
+   "id": "lina-lapelyte--serendipity-island",
+   "tag": "new"
+  },
+  {
+   "type": "work",
+   "id": "nolen-royalty--one-million-checkboxes",
+   "tag": "new",
+   "why": {
+    "en": "A million checkboxes, shared by everyone online at once. Teenagers secretly used it to write binary messages to each other.",
+    "zh": "一百万个复选框，所有在线的人同时共用。一群青少年偷偷用它拼出二进制的留言。"
+   }
+  }
  ]
 }

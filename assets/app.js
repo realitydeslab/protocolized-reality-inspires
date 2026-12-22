@@ -222,7 +222,7 @@
     currentList = lists.flat();
     return UPDATES.length;
   }
-  /* ---------- Highlights: curated fun, surprising and new items from the gallery and Protocol Watch ---------- */
+  /* ---------- Highlights: salient artworks, key theory texts and new arrivals ---------- */
   function hlCard(h) {
     const tag = `<span class="hl__tag hl__tag--${esc(h.tag)} mono">${esc(S().hl_tags[h.tag] || h.tag)}</span>`;
     if (h.type === "work") {
@@ -245,13 +245,13 @@
     const list = HIGHLIGHTS.filter((h) => !state.hl || h.tag === state.hl);
     const chip = (k, label, n) => `<button class="chip" data-hl="${k}" aria-pressed="${state.hl === k}">${esc(label)}<small>${n}</small></button>`;
     $("#highlightList").innerHTML = `<div class="starred__head"><h2 class="starred__title">${esc(S().hl_title)}</h2><p class="starred__lede">${esc(S().hl_lede)}</p>
-      <div class="chips">${chip("", S().hl_all, HIGHLIGHTS.length)}${["new", "fun", "discovery"].map((k) => chip(k, S().hl_tags[k], HIGHLIGHTS.filter((h) => h.tag === k).length)).join("")}</div></div>
+      <div class="chips">${chip("", S().hl_all, HIGHLIGHTS.length)}${["landmark", "theory", "new"].map((k) => chip(k, S().hl_tags[k], HIGHLIGHTS.filter((h) => h.tag === k).length)).join("")}</div></div>
       <div class="hl__grid">${list.map(hlCard).join("")}</div>`;
     return list.length;
   }
   function atlasHighlights() {
     if (!HIGHLIGHTS.length) return "";
-    const pick = ["new", "fun", "discovery"].flatMap((k) => HIGHLIGHTS.filter((h) => h.tag === k).slice(0, k === "discovery" ? 2 : 3));
+    const pick = ["landmark", "theory", "new"].flatMap((k) => HIGHLIGHTS.filter((h) => h.tag === k).slice(0, k === "new" ? 2 : 3));
     return `<section class="cols hl__strip"><div class="scat__head"><h2 class="scat__title">${esc(S().hl_title)}</h2><span class="scat__n mono">${HIGHLIGHTS.length}</span></div>
       <p class="scat__desc">${esc(S().hl_lede)}</p><div class="hl__grid">${pick.map(hlCard).join("")}</div>
       <button class="tour__start mono" data-go="highlights">${esc(S().hl_more(HIGHLIGHTS.length))}</button></section>`;
