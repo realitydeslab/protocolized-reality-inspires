@@ -81,3 +81,11 @@ Amber's raw words about this project, verbatim, newest at the bottom (append onl
 - Answering: my question whether to push Protocol Watch, Highlights and the link fix
 - Logged by: Claude Code (Opus 5.5), route: direct
 - Action taken: answered that nothing is pushed yet (2 commits local); waiting for an explicit go.
+
+## 2026-12-22 time unknown SAST · Claude Code session (repo chat)
+
+> push
+
+- Answering: my question whether to push the 4 local commits
+- Logged by: Claude Code (Opus 5.5), route: direct
+- Action taken: ran tools/publish.sh (validate, rebuild, push); see the commit that follows.
