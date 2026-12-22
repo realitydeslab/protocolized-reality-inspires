@@ -2,7 +2,7 @@
 
 A catalog of protocol art: works in which an artist or designer writes a protocol — instructions, a score, a contract, a game, a smart contract — that shapes what a group of people does, and that group behaviour is the work. From 1920s instructions and Fluxus scores to smart-contract art and DAOs, compiled by Reality Design Lab as idea material. Each work lists its core idea, its rules, what the collective did, and links to images, video, texts and contracts.
 
-https://protocolized.reality.design · 2026-12-20 · 325 creators · 574 works
+https://protocolized.reality.design · 2026-12-22 · 325 creators · 574 works
 
 ## How an AI assistant should use this file
 
@@ -849,9 +849,9 @@ Instructions addressed to readers, visitors and strangers, who become the perfor
 - What it is: An essay and a card deck that guide a team through an 'exit to protocol' ritual: dissecting the everyday processes that make up their work so that its value survives when a role or organisation winds down.
 - Protocol: A team or working group uses the card deck to surface the latent productivity protocols in its day-to-day rituals, name them and preserve them as the role or organisation sunsets.
 - What the collective did: The deck is meant to be played by working groups; the work asks where value goes when a protocol is no longer in use, drawing on Graeber's 'Bullshit Jobs' and Nathan Schneider's 'Exit to Community'.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/06/98-GONG-card-set-2024-03-28.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_sunset_soft_round_exploded_technical_diagram_orange_w_ae37eb3c-ff5e-4d7d-a85b-3a4f5367677a-jpg.webp
-- Project page: https://summerofprotocols.com/research/exit-to-protocol
+- Text: https://files.protocolized.io/98-GONG-card-set-2024-03-28.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20251114122241id_/https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_sunset_soft_round_exploded_technical_diagram_orange_w_ae37eb3c-ff5e-4d7d-a85b-3a4f5367677a-jpg.webp
+- Project page: https://protocolized.io/resources/exit-to-protocol
 
 #### New Time Machines Working Group — Aaron Z. Lewis, Spencer Chang, Kei Kreutler, Nahee Kim, Alice Noujaim (2024)
 - Type: Series & collection · Substrate: Text & paper · Mechanisms: Instruction & score, Open participation, Time, decay & death
@@ -859,9 +859,9 @@ Instructions addressed to readers, visitors and strangers, who become the perfor
 - What it is: A fictional agency formed by five 2023 researchers that designs memory protocols for 'aspiring time travellers': a memory kit of exercises, products and practices, with works such as Four Doors, Re-Move and the Memory Pouch.
 - Protocol: The kit is issued as a cover letter and five missives with exercises that let readers revisit people and places no longer present, from low-tech objects to imagined devices.
 - What the collective did: The group frames memory protocols as tools for curating the collective lore that holds communities together; readers are invited to carry out the exercises themselves.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/03/Starproject-Missive-1.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_how_to_remember_procedure_exploded_technical_diagram__9be04fb1-2598-4feb-8b6e-ddad72708b24-jpg.webp https://summerofprotocols.com/wp-content/uploads/2023/12/Four-Doors-Cover-jpg.webp https://summerofprotocols.com/wp-content/uploads/2023/12/Re-Move-Header-jpg.webp
-- Project page: https://summerofprotocols.com/research/new-time-machines
+- Text: https://files.protocolized.io/Starproject-Missive-1.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20260421142317id_/https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_how_to_remember_procedure_exploded_technical_diagram__9be04fb1-2598-4feb-8b6e-ddad72708b24-jpg.webp https://web.archive.org/web/20250126141022id_/https://summerofprotocols.com/wp-content/uploads/2023/12/Four-Doors-Cover-jpg.webp https://web.archive.org/web/20250123213256id_/https://summerofprotocols.com/wp-content/uploads/2023/12/Re-Move-Header-jpg.webp
+- Project page: https://protocolized.io/resources/four-doors-an-architectural-memory-protocol
 
 #### Weaving Memory / Memory Pouch — Spencer Chang (2024)
 - Type: Score & instruction set · Substrate: Text & paper · Mechanisms: Instruction & score, Time, decay & death
@@ -869,9 +869,9 @@ Instructions addressed to readers, visitors and strangers, who become the perfor
 - What it is: A speculative DIY design for a pouch in which the wearer collects everyday objects to memorialise what they want to pay attention to, presented as a reconstruction of devices worn by the 'Time Rangers' of the New Time Machines Working Group.
 - Protocol: Anyone can make their own pouch following the design; the standard carry has six components, one for each sense plus a sixth sense of time, and wearers add personal pouches for what they care about.
 - What the collective did: Each wearer builds a personal memory practice; the work draws on Ursula K. Le Guin's carrier-bag theory of fiction.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/03/Weaving-Memory-Spencer-Chang.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/03/Image33040-jpg.webp https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_embroidered_hard_drive_on_a_white_background_orange_ff3d72b7-e5aa-48fe-a5cb-db92a02900c6-jpg.webp
-- Project page: https://summerofprotocols.com/research/weaving-memory
+- Text: https://files.protocolized.io/Weaving-Memory-Spencer-Chang.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20260319000146id_/https://summerofprotocols.com/wp-content/uploads/2024/03/Image33040-jpg.webp https://web.archive.org/web/20250425184823id_/https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_embroidered_hard_drive_on_a_white_background_orange_ff3d72b7-e5aa-48fe-a5cb-db92a02900c6-jpg.webp
+- Project page: https://protocolized.io/resources/weaving-memory
 
 #### A Sexual History of the Internet — Mindy Seu (2025)
 - Type: Artwork · Substrate: Internet & platforms · Mechanisms: Instruction & score, Open participation, Rules & constraints
@@ -1088,9 +1088,9 @@ Rule systems, constraints and chance procedures that generate outcomes the autho
 - What it is: A card-based protocol for composable memory: players build the life of a new fictional character, 'Eve', from a pool of real memory fragments contributed by different people, and the protocol generates her 'Memory Island'.
 - Protocol: Players draw from a shared pool of 'collective real memory' cards, select fragments from different people and arrange them into Eve's life archive. Each card carries a landscape on its back, and the landscapes combine into the island.
 - What the collective did: The island is co-written by the people who contributed memories and the player who composes them; no two islands are the same.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/06/66-FANGTING.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/06/joshd4078_murmuration_curving_exploded_technical_diagram_orange_a56879ee-cc0e-4e7d-86d4-f6cd7853a434-jpg.webp
-- Project page: https://summerofprotocols.com/research/composable-life-us-and-our-island
+- Text: https://files.protocolized.io/66-FANGTING.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20250121135616id_/https://summerofprotocols.com/wp-content/uploads/2024/06/joshd4078_murmuration_curving_exploded_technical_diagram_orange_a56879ee-cc0e-4e7d-86d4-f6cd7853a434-jpg.webp
+- Project page: https://protocolized.io/resources/composable-life-our-island-and-us
 
 #### Protocol Party — Mashal Waqar (2024)
 - Type: Game & experiment · Substrate: Text & paper · Mechanisms: Open participation, Instruction & score
@@ -1098,9 +1098,9 @@ Rule systems, constraints and chance procedures that generate outcomes the autho
 - What it is: A printable board game with cards, designed as 'a starting point for your protocol journey', by a researcher who found that seeing the world through protocols changed how she navigated it.
 - Protocol: Players use a game board and a deck of cards (both downloadable) to explore the protocols they already follow.
 - What the collective did: The game is released for anyone to print and play, so groups can run their own sessions.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/06/69-WAQAR-GAMEBOARD.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/06/Screenshot-2024-06-13-at-14.16.23.png
-- Project page: https://summerofprotocols.com/research/protocol-party
+- Text: https://files.protocolized.io/69-WAQAR-GAMEBOARD.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20250425091722id_/https://summerofprotocols.com/wp-content/uploads/2024/06/Screenshot-2024-06-13-at-14.16.23.png
+- Project page: https://protocolized.io/resources/protocol-cards-by-waqar
 
 #### Protocol with uncommunicables — Yuemin Huang (2024)
 - Type: Game & experiment · Substrate: Text & paper · Mechanisms: Open participation, Instruction & score
@@ -1109,8 +1109,8 @@ Rule systems, constraints and chance procedures that generate outcomes the autho
 - Protocol: Guided by options drawn from existing protocols, players negotiate cases such as a pigeon defecation protocol for urban space or a baby-screaming protocol for public space, and end by reflecting on whom or what they actually want to sign a protocol with.
 - What the collective did: Each playthrough produces a player's own draft protocols.
 - Video: https://vimeo.com/979955247
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/08/Cover-1.png
-- Project page: https://summerofprotocols.com/pills/protocol-with-uncommunicables
+- Images: https://web.archive.org/web/20260702053615id_/https://summerofprotocols.com/wp-content/uploads/2024/08/Cover-1.png
+- Project page: https://web.archive.org/web/20260711143317/https://summerofprotocols.com/pills/protocol-with-uncommunicables
 
 #### Renotations — Ben Zucker (2024)
 - Type: Score & instruction set · Substrate: Text & paper · Mechanisms: Instruction & score, Rules & constraints
@@ -1118,8 +1118,8 @@ Rule systems, constraints and chance procedures that generate outcomes the autho
 - What it is: A prototype kit of instructions and tools for reassigning the information in a musical score, so any piece can be played upside down, backwards or otherwise re-read.
 - Protocol: Performers apply the kit's reassignment rules to any score, remapping pitch, rhythm and other parameters.
 - What the collective did: Each performer who applies the kit produces a new version of a familiar piece; the demonstration includes musical examples.
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/08/Renotations-cover-3.png
-- Project page: https://summerofprotocols.com/pills/renotations
+- Images: https://web.archive.org/web/20260702053614id_/https://summerofprotocols.com/wp-content/uploads/2024/08/Renotations-cover-3.png
+- Project page: https://web.archive.org/web/20260711150757/https://summerofprotocols.com/pills/renotations
 
 ## Social Protocols & Economies
 
@@ -1402,8 +1402,8 @@ Works made by many people acting together under one rule: planting, walking, mov
 - What it is: A week-long worldbuilding event run by Summer of Protocols and 0xPARC at Edge Esmeralda in June 2024, in which teams co-created speculative worlds from converging protocol constraints.
 - Protocol: After a kick-off workshop on 23 June, daily worldbuilding workshops (24–26 June) helped teams instantiate their worlds and onboard new contributors; researchers exposed participants to the key tensions in their fields.
 - What the collective did: The week ended with a playful reveal of the speculative futures the teams had built.
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/06/2024-06-05-10.44.02-jpg.webp
-- Project page: https://summerofprotocols.com/protocol-week
+- Images: https://web.archive.org/web/20251114161712id_/https://summerofprotocols.com/wp-content/uploads/2024/06/2024-06-05-10.44.02-jpg.webp
+- Project page: https://protocol-institute.org/events/edge-esmeralda-workshop-2024/
 
 #### The flooded garden — Oscar Murillo (2024)
 - Type: Artwork · Substrate: Bodies & space · Mechanisms: Instruction & score, Open participation, Co-authorship & derivatives
@@ -2397,8 +2397,8 @@ Works for modems, bulletin boards, robots and the early web that let distant par
 - What it is: A multi-node real-time video protocol in which camera nodes meet, mask and displace each other through temporary virtual private networks, across geopolitical and platform boundaries.
 - Protocol: Participants join as camera nodes over VPN tunnels and make images and videos together in the space between peers, servers and addresses.
 - What the collective did: The resulting footage is produced jointly by the connected nodes as they lurk, surveil, participate or disengage.
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/09/floating-fob.png
-- Project page: https://summerofprotocols.com/pills/all-just-fresh-off-the-boat-or-floating
+- Images: https://web.archive.org/web/20260702053617id_/https://summerofprotocols.com/wp-content/uploads/2024/09/floating-fob.png
+- Project page: https://web.archive.org/web/20260606081444/https://summerofprotocols.com/pills/all-just-fresh-off-the-boat-or-floating
 
 #### Undercurrents — Rafael Lozano-Hemmer (2026)
 - Type: Artwork · Substrate: Bodies & space · Mechanisms: Open participation, Circulation & passing on, Time, decay & death
@@ -3003,8 +3003,8 @@ Shared canvases, buttons and games where one simple rule meets a very large crow
 - What it is: A tiny browser game about crossing an ocean to meet a stranger, modelled on how Tor sets up anonymous rendezvous points; afterwards players visit a Tor site where earlier players have left islands and waves for future visitors.
 - Protocol: Players complete the game, then travel to an onion site through Tor and leave a contribution to a shared landscape.
 - What the collective did: The deep-net landscape is built by everyone who has played and keeps growing for those who journey to find it.
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/09/can-you-imagine.gif
-- Project page: https://summerofprotocols.com/pills/meet-me-on-the-deep-net
+- Images: https://web.archive.org/web/20260421142251id_/https://summerofprotocols.com/wp-content/uploads/2024/09/can-you-imagine.gif
+- Project page: https://web.archive.org/web/20260818024755/https://summerofprotocols.com/pills/meet-me-on-the-deep-net
 
 #### One Million Checkboxes — Nolen Royalty (2024)
 - Type: Game & experiment · Substrate: Internet & platforms · Mechanisms: Open participation, Rules & constraints, Time, decay & death
@@ -3202,7 +3202,7 @@ Artist-built infrastructures, file drops and commons that strangers maintain and
 - Protocol: FingerSync establishes a shared mixed-reality session through an embodied gesture, inspired by the ancient secret handshake; the shared layer is meant to stay persistent and autonomous even when no one is viewing it. The meta-protocol draws on Autonomous Worlds and Zupass.
 - What the collective did: Presented as a 2024 Summer of Protocols case study and at Protocol Symposium 2024; the protocols are designed for groups of headset users to establish and keep shared realities.
 - Video: https://www.youtube.com/watch?v=xIJP3Dtj7Sc
-- Project page: https://summerofprotocols.com/case-study/autonomous-realities
+- Project page: https://protocolized.io/resources/autonomous-realities-2024-protocol-symposium
 
 #### PD12M / Source.Plus / Public Diffusion — Spawning, Mat Dryhurst, Holly Herndon (2024)
 - Type: Platform & protocol · Substrate: AI & machine · Mechanisms: Open participation, Voting & governance, Co-authorship & derivatives
@@ -4248,8 +4248,8 @@ Works whose layers, parameters or worlds are written by their holders and by the
 - What it is: A proposal and prototype for an exhibition in which creators sculpt physical objects that interpret the stories held in their own on-chain data.
 - Protocol: Creators take their on-chain records as material and each make a data sculpture from chosen materials, shown together in an exhibition.
 - What the collective did: The exhibition's content comes from what each participant's data and choices produce.
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/08/cover.png
-- Project page: https://summerofprotocols.com/pills/on-chain-data-sculpture-exhibition
+- Images: https://web.archive.org/web/20260702053615id_/https://summerofprotocols.com/wp-content/uploads/2024/08/cover.png
+- Project page: https://web.archive.org/web/20260818025840/https://summerofprotocols.com/pills/on-chain-data-sculpture-exhibition
 
 #### Predict The Number — Steve Pikelny (2024)
 - Type: Game & experiment · Substrate: Ethereum & L2s · Mechanisms: Market & exchange, Chance & randomness, Currency & value
@@ -5112,9 +5112,9 @@ Texts on systems aesthetics, protocols and control in networks.
 - What it is: An essay on protocols as the middle layer between the fast 'software' and slow 'hardware' of the city, with a Protocol Pattern Language for Urban Space after Christopher Alexander.
 - Protocol: The accompanying pattern language, serialised in six parts with a DIY blank, gives patterns readers can apply and extend.
 - What the collective did: The blank template invites readers to write their own urban protocol patterns.
-- Text: https://summerofprotocols.com/wp-content/uploads/2023/12/02-AUSTIN-2023-12-13.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2023/10/Protocols-Dont-Build-Pyramids-1-jpg.webp
-- Project page: https://summerofprotocols.com/research/protocols-dont-build-pyramids
+- Text: https://files.protocolized.io/02-AUSTIN-2023-12-13.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20260921071506id_/https://summerofprotocols.com/wp-content/uploads/2023/10/Protocols-Dont-Build-Pyramids-1-jpg.webp
+- Project page: https://files.protocolized.io/02-AUSTIN-2023-12-13.pdf
 
 #### Protocols in (Emergency) Time — Olivia Steiert (2023)
 - Type: Book & essay · Substrate: Text & paper · Mechanisms: Time, decay & death
@@ -5122,9 +5122,9 @@ Texts on systems aesthetics, protocols and control in networks.
 - What it is: A study based on interviews with the 2023 core researchers, proposing three theses on protocols and time: they emerge from crisis, they both change and conserve behaviour, and they lack goal-orientation toward the future.
 - Protocol: Examines when protocols enable innovative agency and when they enforce convention or emergency measures.
 - What the collective did: Synthesises the programme's own projects as its data.
-- Text: https://summerofprotocols.com/wp-content/uploads/2023/12/03-STEIERT-2023-12-13.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2023/11/joshd4078_an_exploded_diagram_of_a_spiral_made_of_changing_prot_139c0c85-8728-41fd-99e5-da7499547e09-jpg.webp
-- Project page: https://summerofprotocols.com/research/protocols-in-emergency-time
+- Text: https://files.protocolized.io/03-STEIERT-2023-12-13.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20260702052132id_/https://summerofprotocols.com/wp-content/uploads/2023/11/joshd4078_an_exploded_diagram_of_a_spiral_made_of_changing_prot_139c0c85-8728-41fd-99e5-da7499547e09-jpg.webp
+- Project page: https://protocolized.io/resources/summer-of-protocols-research-steiert
 
 #### Standards Make the World — David Lang (2023)
 - Type: Book & essay · Substrate: Text & paper · Mechanisms: Rules & constraints, Open participation
@@ -5132,9 +5132,9 @@ Texts on systems aesthetics, protocols and control in networks.
 - What it is: Part history, part personal narrative about the Bristlemouth connector standard, and part guidebook for creating disruptive new technical standards.
 - Protocol: Describes how standards are proposed, adopted and maintained by communities of makers alongside companies and institutions.
 - What the collective did: Draws on the author's experience of rallying an ocean-technology community around an open connector standard.
-- Text: https://summerofprotocols.com/wp-content/uploads/2023/12/04-LANG-2023-12-13.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2023/11/joshd4078_standards_and_measurements_nautical_use_orange_white__42bfe211-da4c-42b5-a50b-135acc2c0ded-jpg.webp
-- Project page: https://summerofprotocols.com/research/standards-make-the-world
+- Text: https://files.protocolized.io/04-LANG-2023-12-13.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20260421142317id_/https://summerofprotocols.com/wp-content/uploads/2023/11/joshd4078_standards_and_measurements_nautical_use_orange_white__42bfe211-da4c-42b5-a50b-135acc2c0ded-jpg.webp
+- Project page: https://protocolized.io/resources/summer-of-protocols-research-lang
 
 #### A Phenomenology of Protocols — Janna Tay (2024)
 - Type: Book & essay · Substrate: Text & paper · Mechanisms: Rules & constraints
@@ -5142,9 +5142,9 @@ Texts on systems aesthetics, protocols and control in networks.
 - What it is: An essay arguing that protocols encourage particular states of being in their participants, and can impair or enhance human flourishing.
 - Protocol: Uses phenomenological method to examine how following a protocol changes how a participant thinks and acts beyond the behaviour it prescribes.
 - What the collective did: Asks designers to wield protocols as ends in themselves as well as means.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/04/A-Phenomenology-of-Protocols-Janna-Tay.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_abstract_labyrinth_phenomenology_exploded_technical_d_e4db1ff9-e3ea-431a-bb59-2fd9206403ad-jpg.webp
-- Project page: https://summerofprotocols.com/research/a-phenomenology-of-protocols
+- Text: https://files.protocolized.io/A-Phenomenology-of-Protocols-Janna-Tay.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20250501141916id_/https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_abstract_labyrinth_phenomenology_exploded_technical_d_e4db1ff9-e3ea-431a-bb59-2fd9206403ad-jpg.webp
+- Project page: https://protocolized.io/resources/a-phenomenology-of-protocols
 
 #### Addressable Space — Chenoe Hart (2024)
 - Type: Book & essay · Substrate: Text & paper · Mechanisms: Rules & constraints
@@ -5152,9 +5152,9 @@ Texts on systems aesthetics, protocols and control in networks.
 - What it is: Research on how digital information and addressing systems are encoded in the built environment, with a serialised visual appendix of scenarios and proposals for new spatial protocols.
 - Protocol: The appendix is explicitly open-ended and could be expanded over time with contributions from other authors.
 - What the collective did: Proposes new protocols for representing and inhabiting space.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/01/Addressable-Space-Chenoe-Hart.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2023/12/Addressable-Space-Cover-Image-jpg.webp
-- Project page: https://summerofprotocols.com/research/addressable-space
+- Text: https://files.protocolized.io/Addressable-Space-Chenoe-Hart.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20260702030646id_/https://summerofprotocols.com/wp-content/uploads/2023/12/Addressable-Space-Cover-Image-jpg.webp
+- Project page: https://protocolized.io/resources/addressable-space-pdf
 
 #### Artificial Memory and Orienting Infinity — Kei Kreutler (2024)
 - Type: Book & essay · Substrate: Text & paper · Mechanisms: Time, decay & death, Instruction & score
@@ -5162,9 +5162,9 @@ Texts on systems aesthetics, protocols and control in networks.
 - What it is: An essay on the history of 'artificial memory', procedural aids to recollection from the method of loci to transistors and community lore, proposing memory as orientation.
 - Protocol: Builds a framework beyond computing metaphors for how memory operates in the world.
 - What the collective did: Part of the memory research shared with the New Time Machines Working Group.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/03/Artificial-Memory-and-Orienting-Infinity-Kei-Kreutler.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2023/12/joshd4078_artificial_memory_orienting_infinity_exploded_technic_255f4914-be13-44fa-bd40-d0a2512994f9-jpg-e1708541287775.webp
-- Project page: https://summerofprotocols.com/research/artificial-memory-and-orienting-infinity
+- Text: https://files.protocolized.io/Artificial-Memory-and-Orienting-Infinity-Kei-Kreutler.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20260721230830id_/https://summerofprotocols.com/wp-content/uploads/2023/12/joshd4078_artificial_memory_orienting_infinity_exploded_technic_255f4914-be13-44fa-bd40-d0a2512994f9-jpg-e1708541287775.webp
+- Project page: https://protocolized.io/resources/artificial-memory-and-orienting-infinity-pdf
 
 #### Control and Consciousness of Time — Saffron Huang (2024)
 - Type: Book & essay · Substrate: Text & paper · Mechanisms: Time, decay & death, Rules & constraints
@@ -5172,9 +5172,9 @@ Texts on systems aesthetics, protocols and control in networks.
 - What it is: An essay tracing how timekeeping protocols and devices, from Roman sundials to colonial clock towers, have shaped consciousness and served as a site of control.
 - Protocol: Argues that minute-by-minute clock time enables complex collective endeavours while straining against human biology, and that timekeeping protocols may need to diversify.
 - What the collective did: Frames time as the most widely shared protocol humans follow.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/03/Control-and-Consciousness-of-Time-Saffron-Huang.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_Control_and_consciousness_of_time_exploded_technical__fa0362d1-0f5a-4008-bd90-475b9a341932-jpg.webp
-- Project page: https://summerofprotocols.com/research/control-and-consciousness-of-time
+- Text: https://files.protocolized.io/Control-and-Consciousness-of-Time-Saffron-Huang.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20260702052132id_/https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_Control_and_consciousness_of_time_exploded_technical__fa0362d1-0f5a-4008-bd90-475b9a341932-jpg.webp
+- Project page: https://protocolized.io/resources/control-and-consciousness-of-time
 
 #### Dangerous Dating Protocols — Shreeda Segan (2024)
 - Type: Book & essay · Substrate: Text & paper · Mechanisms: Rules & constraints, Market & exchange
@@ -5182,9 +5182,9 @@ Texts on systems aesthetics, protocols and control in networks.
 - What it is: An essay on how swipe-based apps hold a 'protocol monopoly' over dating in the West, and what decentralised alternatives might look like.
 - Protocol: Traces dating protocols from arranged marriage and courtship to swiping, and details the swipe's failure modes (ghosting, canned messages, attractiveness bias).
 - What the collective did: Applies Nadia Asparouhova's framework of dangerous protocols to a market used by millions.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/04/Dangerous-Dating-Protocols-Shreeda-Segan.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/04/joshd4078_dating_funnel_exploded_technical_diagram_orange_white_d08f6582-d16f-4acc-a549-417e80b7ac49-jpg.webp
-- Project page: https://summerofprotocols.com/research/dangerous-dating-protocols
+- Text: https://files.protocolized.io/Dangerous-Dating-Protocols-Shreeda-Segan.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20260421142317id_/https://summerofprotocols.com/wp-content/uploads/2024/04/joshd4078_dating_funnel_exploded_technical_diagram_orange_white_d08f6582-d16f-4acc-a549-417e80b7ac49-jpg.webp
+- Project page: https://protocolized.io/resources/dangerous-dating-protocols
 
 #### Dangerous Protocols — Nadia Asparouhova (2024)
 - Type: Book & essay · Substrate: Text & paper · Mechanisms: Rules & constraints, Voting & governance
@@ -5192,9 +5192,9 @@ Texts on systems aesthetics, protocols and control in networks.
 - What it is: An essay on the dangerous side of protocols: the same power to drive coordination lets them control people, eventually through their internalised sense of self.
 - Protocol: Argues that work, relationships, leisure and ideology are increasingly 'protocolized', and that reasserting control means first noticing protocols, then working subversively through their constraints. Comes with a 'Kafka Index'.
 - What the collective did: Widely cited within the programme; Shreeda Segan's essay on dating apps applies its framework.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/04/Dangerous-Protocols-Nadia-Asparouhova.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/04/joshd4078_warning_symbol_protocols_exploded_technical_diagram_o_3f614bf2-b9da-46c2-a7af-e6a8d21f02b5-jpg.webp
-- Project page: https://summerofprotocols.com/research/dangerous-protocols
+- Text: https://files.protocolized.io/Dangerous-Protocols-Nadia-Asparouhova.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20260209181418id_/https://summerofprotocols.com/wp-content/uploads/2024/04/joshd4078_warning_symbol_protocols_exploded_technical_diagram_o_3f614bf2-b9da-46c2-a7af-e6a8d21f02b5-jpg.webp
+- Project page: https://protocolized.io/resources/dangerous-protocols
 
 #### Dispatches from Cascadia — Rithikha Rajamohan (2024)
 - Type: Book & essay · Substrate: Text & paper · Mechanisms: Voting & governance
@@ -5202,9 +5202,9 @@ Texts on systems aesthetics, protocols and control in networks.
 - What it is: A six-part speculative fiction set in 2065, told by a journalist reporting on Vancouver three decades after its transition to protocolized governance.
 - Protocol: Defines protocols as behaviours that, adopted by enough participants, reliably lead to good-enough outcomes for all, and follows threads of the 2023 programme into the future.
 - What the collective did: Uses fiction as a vehicle for hope rather than warning.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/03/Dispatches-from-Cascadia-Rithikha-Rajamohan-1.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_series_of_overlapping_circles_ecosystem_protocols_con_443785e2-df49-4db4-890e-d952f70ac384-jpg.webp
-- Project page: https://summerofprotocols.com/research/dispatches-from-cascadia
+- Text: https://files.protocolized.io/Dispatches-from-Cascadia-Rithikha-Rajamohan-1.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20250428185131id_/https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_series_of_overlapping_circles_ecosystem_protocols_con_443785e2-df49-4db4-890e-d952f70ac384-jpg.webp
+- Project page: https://protocolized.io/resources/dispatches-from-cascadia
 
 #### Fire Protocols: Attention as Autopoietic Space — Nathalia Scherer, Jiordi Rosales (2024)
 - Type: Book & essay · Substrate: Text & paper · Mechanisms: Open participation, Voting & governance
@@ -5212,10 +5212,10 @@ Texts on systems aesthetics, protocols and control in networks.
 - What it is: A case study mapping the protocols of low-intensity cultural burning in California, which state institutions have repopularised after once criminalising the Indigenous knowledge they now rely on.
 - Protocol: The study draws a base map of relations among agencies, practitioners and communities around prescribed and cultural burning, the protocols by which fire is permitted, carried out and learned.
 - What the collective did: Communities, burn practitioners and agencies are the ones who carry out these protocols; the case was presented at Protocol Symposium 2024.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/10/Fire-Protocols-Case-File.pdf (Summer of Protocols)
+- Text: https://files.protocolized.io/Fire-Protocols-Case-File.pdf (Summer of Protocols)
 - Video: https://www.youtube.com/watch?v=ZcnI_ErQoV8
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/10/image1.png
-- Project page: https://summerofprotocols.com/case-study/fire-protocols
+- Images: https://web.archive.org/web/20251101165518id_/https://summerofprotocols.com/wp-content/uploads/2024/10/image1.png
+- Project page: https://protocolized.io/resources/fire-protocols-case-file
 
 #### Retrofitting the Web — Dorian Taylor (2024)
 - Type: Book & essay · Substrate: Text & paper · Mechanisms: Rules & constraints
@@ -5223,9 +5223,9 @@ Texts on systems aesthetics, protocols and control in networks.
 - What it is: An essay arguing that the Web's links are brittle, one-way and untyped, and proposing how to retrofit it into denser hypermedia.
 - Protocol: Lays out the costs of sparse linking for readers, authors and developers and the practical steps to add backlinks and typed links.
 - What the collective did: Addressed to the web's builders as a protocol-level fix.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/09/Retrofitting-the-Web-Dorian-Taylor.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/08/joshd4078_sphere_made_of_infinite_links_internet_exploded_techn_88b49247-3d68-4d17-bda7-74faa48ac00d-jpg.webp
-- Project page: https://summerofprotocols.com/research/retrofitting-the-web
+- Text: https://files.protocolized.io/Retrofitting-the-Web-Dorian-Taylor.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20250505021036id_/https://summerofprotocols.com/wp-content/uploads/2024/08/joshd4078_sphere_made_of_infinite_links_internet_exploded_techn_88b49247-3d68-4d17-bda7-74faa48ac00d-jpg.webp
+- Project page: https://protocolized.io/resources/retrofitting-the-web-pdf
 
 #### Safe New World / Self Ensured Card Collection — Timber Stinson-Schroff, Shuya Gong (2024)
 - Type: Book & essay · Substrate: Text & paper · Mechanisms: Instruction & score, Rules & constraints
@@ -5233,9 +5233,9 @@ Texts on systems aesthetics, protocols and control in networks.
 - What it is: An essay deriving a theory of protocol evolution from the history of workplace safety, paired with the Self Ensured Card Collection, a twelve-suit deck teams play to improve the health ergonomics of their workplace.
 - Protocol: The deck holds protocols for movement, office design, nutrition, stress management and company norms; it can be played with a team, with a coworker, or solitaire-style.
 - What the collective did: Teams choose and adopt protocols through play, testing the essay's claim about which pressures select protocols as a technology matures.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/04/Safe-New-World-Timber-Stinson-Schroff.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/04/joshd4078_abstract_coal_mining_safety_protocol_exploded_technic_15e15b4f-a8c1-4ec9-a0cb-e6e727bc04d3-jpg.webp
-- Project page: https://summerofprotocols.com/research/module-three/safe-new-world
+- Text: https://files.protocolized.io/Safe-New-World-Timber-Stinson-Schroff.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20261004050640id_/https://summerofprotocols.com/wp-content/uploads/2024/04/joshd4078_abstract_coal_mining_safety_protocol_exploded_technic_15e15b4f-a8c1-4ec9-a0cb-e6e727bc04d3-jpg.webp
+- Project page: https://protocolized.io/resources/safe-new-world-pdf
 
 #### Unprotocolized Knowledge — Kara Kittel, Toby Shorin (2024)
 - Type: Book & essay · Substrate: Text & paper · Mechanisms: Open participation
@@ -5243,9 +5243,9 @@ Texts on systems aesthetics, protocols and control in networks.
 - What it is: An essay on how internet crankery, amateur science and cases like the LK-99 replication craze expose the limits of official knowledge protocols such as peer review, and how new roles emerge to make internet fascinations credible.
 - Protocol: Reads 'post-truth' as paradigm shifts playing out over an expanded social field, and asks how protocol thinking could speed up and widen legitimate knowledge production.
 - What the collective did: Uses crowds of online replicators and fraud-hunting bloggers as its evidence.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/06/15-e41-KITTEL-rev-2024-06-12-1448.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/04/joshd4078_letters_turning_into_journals_that_turn_into_a_networ_452b85e9-3806-4ca1-ae6c-dfba88490b10-jpg.webp
-- Project page: https://summerofprotocols.com/research/module-four/unprotocolized-knowledge
+- Text: https://files.protocolized.io/15-e41-KITTEL-rev-2024-06-12-1448.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20250519083532id_/https://summerofprotocols.com/wp-content/uploads/2024/04/joshd4078_letters_turning_into_journals_that_turn_into_a_networ_452b85e9-3806-4ca1-ae6c-dfba88490b10-jpg.webp
+- Project page: https://protocolized.io/resources/unprotocolized-knowledge
 
 #### As for Protocols — Vera List Center for Art and Politics (2025)
 - Type: Book & essay · Substrate: Text & paper · Mechanisms: Rules & constraints, Open participation
@@ -5357,9 +5357,9 @@ Texts on participatory, relational and social practice art.
 - What it is: A case study of the fall of Orkut, the social network that dominated Brazil in the 2000s, contrasting its careful deactivation protocols with the abrupt end of its Community Archive.
 - Protocol: Emphasises Orkut's forum-like communities as sites of collective experiments with new social protocols.
 - What the collective did: Orkut persists through fragmented online traces and users' personal recollections.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/08/The-Death-and-the-Death-of-Orkut-Alice-Noujaim.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/08/joshd4078_digital_footprints_fading_into_the_distance_exploded__878264bd-431f-4c2c-bd8a-34308a147bf6-jpg.webp
-- Project page: https://summerofprotocols.com/research/death-and-the-death-of-orkut
+- Text: https://files.protocolized.io/The-Death-and-the-Death-of-Orkut-Alice-Noujaim.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20260702140135id_/https://summerofprotocols.com/wp-content/uploads/2024/08/joshd4078_digital_footprints_fading_into_the_distance_exploded__878264bd-431f-4c2c-bd8a-34308a147bf6-jpg.webp
+- Project page: https://protocolized.io/resources/the-death-and-the-death-of-orkut
 
 #### The Protocol System Experience — Angela Walch (2024)
 - Type: Book & essay · Substrate: Text & paper · Mechanisms: Open participation, Voting & governance
@@ -5367,9 +5367,9 @@ Texts on participatory, relational and social practice art.
 - What it is: An essay on what it feels like to be an individual in a protocol system (nations, religions, professions, families, blockchains): how one enters, performs a role and decides to stay or leave.
 - Protocol: Presents a conceptual framework and a set of archetypes participants meet, and asks whether they even know they are participating.
 - What the collective did: Invites readers to examine the protocol systems in their own lives.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/09/The-Fundamentals-of-Protocol-Systems-Angela-Walch.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/08/joshd4078_protocol_archetypes_exploded_technical_diagram_orange_c726bed1-e7b9-4432-9a5a-b7c8de1ab6da-jpg.webp
-- Project page: https://summerofprotocols.com/research/the-protocol-system-experience
+- Text: https://files.protocolized.io/The-Fundamentals-of-Protocol-Systems-Angela-Walch.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20260702140135id_/https://summerofprotocols.com/wp-content/uploads/2024/08/joshd4078_protocol_archetypes_exploded_technical_diagram_orange_c726bed1-e7b9-4432-9a5a-b7c8de1ab6da-jpg.webp
+- Project page: https://protocolized.io/resources/the-protocol-system-experience
 
 #### The Swarm and the Formation — Rafael Fernández (2024)
 - Type: Book & essay · Substrate: Text & paper · Mechanisms: Open participation, Voting & governance
@@ -5377,9 +5377,9 @@ Texts on participatory, relational and social practice art.
 - What it is: An essay on online swarms, networks of people, bots and content that act collectively without explicit protocols, contrasted with formations that have them, with a swarm-protocol workshop and design fiction.
 - Protocol: Studies cases such as the mutual-aid response to Hurricane María; the workshop document and 'Flow' onboarding fiction let groups practise swarm-like coordination.
 - What the collective did: The workshop is designed to be run by groups exploring how to steer swarms.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/06/67-FERNANDEZ-Swarm-Protocol-Workshop.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/06/joshd4078_large_dynamic_and_often_chaotic_group_moving_together_83db37b3-f204-4541-b516-3c0aeed5ec6d-jpg.webp
-- Project page: https://summerofprotocols.com/research/the-swarm-and-the-formation
+- Text: https://files.protocolized.io/67-FERNANDEZ-Swarm-Protocol-Workshop.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20260702060005id_/https://summerofprotocols.com/wp-content/uploads/2024/06/joshd4078_large_dynamic_and_often_chaotic_group_moving_together_83db37b3-f204-4541-b516-3c0aeed5ec6d-jpg.webp
+- Project page: https://protocolized.io/resources/the-swarm-and-the-formation
 
 ### Crypto Art & Protocol Research
 
@@ -5511,9 +5511,9 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - What it is: A three-ring binder of more than 400 pages, mailed out in six modules, containing printed versions of all research from the 2023 programme plus tools for study, policy-making, scene-making and entrepreneurship.
 - Protocol: The kit is not for sale: 512 copies were offered to selected individuals and organisations who request one; the binder format invites recipients to add their own selections.
 - What the collective did: Recipients use it for systematic study and to run their own protocol groups and research.
-- Text: https://summerofprotocols.com/wp-content/uploads/2023/12/01-RETROSPECTUS-2023-12-13.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2023/12/Protocol-Kit-M1-small.png
-- Project page: https://summerofprotocols.com/kit
+- Text: https://files.protocolized.io/01-RETROSPECTUS-2023-12-13.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20241013051746id_/https://summerofprotocols.com/wp-content/uploads/2023/12/Protocol-Kit-M1-small.png
+- Project page: https://protocolized.io/books/protocol-kit
 
 #### Summer of Protocols — Summer of Protocols, Venkatesh Rao (2023)
 - Type: Platform & protocol · Substrate: Text & paper · Mechanisms: Rules & constraints, Voting & governance, Open participation
@@ -5521,8 +5521,8 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - What it is: Research programme commissioned by the Ethereum Foundation that ran seasons in 2023, 2024 and 2025, funding researchers, artists and engineers to study protocols across fields from blockchains to traffic, safety and diplomacy.
 - Protocol: Each season invited cohorts of researchers to produce essays, artworks and tools under a shared brief; outputs are published openly and discussed in a public forum and newsletter.
 - What the collective did: SoP23 brought together 12 core and 18 affiliate researchers; across its seasons the programme counts 70-odd alumni and more than 100 research outputs, including the Protocol Reader, the ProtocolKit and a 358-page proto-textbook, and it continues as the Protocol Institute.
-- Text: https://summerofprotocols.com/about (Summer of Protocols / Ethereum Foundation)
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/03/SoP24-Hero-scaled.webp
+- Text: https://protocol-institute.org/programs/program/?slug=summer-of-protocols (Summer of Protocols / Ethereum Foundation)
+- Images: https://web.archive.org/web/20260921071536id_/https://summerofprotocols.com/wp-content/uploads/2024/03/SoP24-Hero-scaled.webp
 - Project page: https://summerofprotocols.com/
 
 #### The Unreasonable Sufficiency of Protocols — Venkatesh Rao, Summer of Protocols (2023)
@@ -5531,9 +5531,9 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - What it is: Pilot study by Venkatesh Rao, Tim Beiko, Danny Ryan, Josh Stark, Trent Van Epps and Bastian Aue, released in March 2023 to open the Summer of Protocols, that asks why simple protocols coordinate so much complex behaviour.
 - Protocol: The paper defines a protocol as 'a stratum of codified behavior that allows for the construction or emergence of complex coordinated behaviors at adjacent loci', and describes protocols along dimensions such as generativity, legibility, evolvability, legitimacy, play value and mortality.
 - What the collective did: The text framed the research questions for the first Summer of Protocols cohort and was revised and republished in 2024 as a reference work for the programme.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/03/The-Unreasonable-Sufficiency-of-Protocols.pdf (Summer of Protocols, 2023 (revised 2024))
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_intricate_flowchart_where_symbols_morph_and_transform_1cccf476-f315-4f8f-881a-dd323482c3b4-jpg.webp
-- Project page: https://summerofprotocols.com/the-unreasonable-sufficiency-of-protocols-web
+- Text: https://files.protocolized.io/The-Unreasonable-Sufficiency-of-Protocols.pdf (Summer of Protocols, 2023 (revised 2024))
+- Images: https://web.archive.org/web/20260702052132id_/https://summerofprotocols.com/wp-content/uploads/2024/03/joshd4078_intricate_flowchart_where_symbols_morph_and_transform_1cccf476-f315-4f8f-881a-dd323482c3b4-jpg.webp
+- Project page: https://protocolized.io/resources/the-unreasonable-sufficiency-of-protocols
 
 #### All Media Is Training Data — Holly Herndon, Mat Dryhurst (2024)
 - Type: Book & essay · Substrate: Text & paper · Mechanisms: Co-authorship & derivatives, Voting & governance
@@ -5571,9 +5571,9 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - What it is: An essay on the end of life of 'worlds', the communities that grow on protocols, games and platforms, arguing that a world's death is a decision-making process with a duration, with proposals for how to kill worlds well.
 - Protocol: Accompanied by a taxonomy of protocol deaths and 'Founding Memorabilia from the Order of Protocological Death', a series of proposals for ending worlds in blockchains and DAOs.
 - What the collective did: Draws on eulogies for dead video games, 4chan's auto-deleted posts and the history of diagnosing human death; it connects to the artist's Lifeforms.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/08/Good-Death-Sarah-Friend.pdf (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2023/12/joshd4078_abstract_composition_where_solid_geometric_forms_are__7523f357-bd79-456c-93bc-2d704c451581-jpg.webp
-- Project page: https://summerofprotocols.com/research/good-death
+- Text: https://files.protocolized.io/Good-Death-Sarah-Friend.pdf (Summer of Protocols)
+- Images: https://web.archive.org/web/20260702060017id_/https://summerofprotocols.com/wp-content/uploads/2023/12/joshd4078_abstract_composition_where_solid_geometric_forms_are__7523f357-bd79-456c-93bc-2d704c451581-jpg.webp
+- Project page: https://protocolized.io/resources/good-death-pdf
 
 #### Plurality in Practice — Martin Benedikt Busch, Rich McDowell (2024)
 - Type: Book & essay · Substrate: Text & paper · Mechanisms: Voting & governance, Open participation
@@ -5581,10 +5581,10 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - What it is: A case study that field-tests plural alternatives to quadratic voting and funding, especially cluster match, which take voter identity and expertise into account.
 - Protocol: The project runs experimental votes and allocations with groups using cluster-match style mechanisms and compares their outcomes with quadratic voting.
 - What the collective did: Results were presented at Protocol Symposium 2024 in a public case file.
-- Text: https://summerofprotocols.com/wp-content/uploads/2024/10/Plurality-in-Practice-Case-File.pdf (Summer of Protocols)
+- Text: https://files.protocolized.io/Plurality-in-Practice-Case-File.pdf (Summer of Protocols)
 - Video: https://www.youtube.com/watch?v=snnk_8q1w_4
-- Images: https://summerofprotocols.com/wp-content/uploads/2024/10/image3.png
-- Project page: https://summerofprotocols.com/case-study/plurality-in-practice
+- Images: https://web.archive.org/web/20251101145449id_/https://summerofprotocols.com/wp-content/uploads/2024/10/image3.png
+- Project page: https://protocolized.io/resources/plurality-in-practice-case-file
 
 #### Beautiful Rules — Brian Droitcour (2025)
 - Type: Book & essay · Substrate: Text & paper · Mechanisms: Rules & constraints, Co-authorship & derivatives
@@ -5651,9 +5651,9 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - What it is: A 358-page book of 26 foundational essays by 31 authors from the programme, edited as an introduction to protocol studies in four parts: Seeing Protocols, Arguing Protocols, World Engines and Living With Protocols.
 - Protocol: Released as a free EPUB for a weekend deep dive or as the core text of a course.
 - What the collective did: The Reader collects the cohorts' essays into a shared canon for new readers and teachers.
-- Text: https://summerofprotocols.com/protocol-reader (Summer of Protocols)
-- Images: https://summerofprotocols.com/wp-content/uploads/2025/02/1740686225-e1740686328589.png
-- Project page: https://summerofprotocols.com/protocol-reader
+- Text: https://protocolized.io/resources/protocol-reader-2025 (Summer of Protocols)
+- Images: https://web.archive.org/web/20251113224719id_/https://summerofprotocols.com/wp-content/uploads/2025/02/1740686225-e1740686328589.png
+- Project page: https://protocolized.io/resources/protocol-reader-2025
 
 #### Living Aesthetics: A Grammar of Protocol Art and Worldbuilding — Primavera De Filippi, Peter Bauman (2026)
 - Type: Book & essay · Substrate: Text & paper · Mechanisms: Instruction & score, Self-ownership & autonomy, Co-authorship & derivatives

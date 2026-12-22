@@ -2,9 +2,9 @@
 
 > A catalog of protocol art: works in which an artist or designer writes a protocol — instructions, a score, a contract, a game, a smart contract — that shapes what a group of people does, and that group behaviour is the work. From 1920s instructions and Fluxus scores to smart-contract art and DAOs, compiled by Reality Design Lab as idea material. Each work lists its core idea, its rules, what the collective did, and links to images, video, texts and contracts.
 
-325 creators, 574 works from 1919 to 2026 (Scores & Instructions (115), Social Protocols & Economies (116), Network & Crowd Protocols (102), Smart-Contract Art (135), Autonomous Entities & DAOs (37), Theory & Texts (69)), 81 with a contract link, updated 2026-12-20. Bilingual (English / Simplified Chinese). Built by Reality Design Lab (https://reality.design).
+325 creators, 574 works from 1919 to 2026 (Scores & Instructions (115), Social Protocols & Economies (116), Network & Crowd Protocols (102), Smart-Contract Art (135), Autonomous Entities & DAOs (37), Theory & Texts (69)), 81 with a contract link, updated 2026-12-22. Bilingual (English / Simplified Chinese). Built by Reality Design Lab (https://reality.design).
 
-How to cite: Reality Design Lab. Protocolized Inspire: a bilingual gallery of protocol art. https://protocolized.reality.design/ (updated 2026-12-20).
+How to cite: Reality Design Lab. Protocolized Inspire: a bilingual gallery of protocol art. https://protocolized.reality.design/ (updated 2026-12-22).
 
 ## Full catalog
 
@@ -12,6 +12,8 @@ How to cite: Reality Design Lab. Protocolized Inspire: a bilingual gallery of pr
 - [Chinese catalog](https://protocolized.reality.design/catalog.zh.md): 中文版完整目录
 - [Full text in one file](https://protocolized.reality.design/llms-full.txt): the English catalog under the llms-full.txt name
 - [Raw data (JSON)](https://protocolized.reality.design/data/entries.json): works, creators, taxonomy, resources and update log
+- [Protocol Watch](https://protocolized.reality.design/watch.md): the protocols of everyday and institutional life (dating, peer review, voting, triage…), domain by domain in time order, with pros, cons and the best reading
+- [协议观察 Protocol Watch, 中文](https://protocolized.reality.design/watch.zh.md): 按领域梳理日常与制度中的协议
 
 ## Fields
 
