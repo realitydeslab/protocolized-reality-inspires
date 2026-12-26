@@ -2,7 +2,7 @@
 
 协议艺术作品目录：艺术家或设计师写下一个协议——指令、乐谱、契约、游戏或智能合约——它塑造一群人的行为，而这群人的行为就是作品。从 1920 年代的指令、激浪派乐谱，到智能合约艺术与 DAO，由 Reality Design Lab 整理，作为灵感素材。每件作品都列出核心想法、规则、群体做了什么，以及图片、视频、文本和合约链接。
 
-https://protocolized.reality.design · 2026-12-22 · 325 位创作者 · 574 件作品
+https://protocolized.reality.design · 2026-12-26 · 327 位创作者 · 579 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -927,6 +927,17 @@ https://protocolized.reality.design · 2026-12-22 · 325 位创作者 · 574 件
 - 图片: https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Uniqlo_Tate_Play_Lina_Lapelyte_Se.width-1440.format-jpeg.jpg https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/6._Uniqlo_Tate_Play_Lina_Lapelyte.width-1440.format-jpeg.jpg
 - 项目主页: https://www.tate.org.uk/press/press-releases/uniqlo-tate-play-lina-lapelyt%C4%97-serendipity-island
 
+#### Solstice Bells — Greg Niemeyer (2026)
+- 类型: 乐谱与指令集 · 载体: 身体与空间 · 机制: 指令与乐谱, 开放参与, 时间、衰变与死亡
+- 核心想法: 让一个天文时刻来当指挥：不论身在哪个时区，它对所有人都同时到来。
+- 作品内容: 一份为 2026 年 12 月 21 日冬至写的全球敲钟乐谱，由 Greg Niemeyer 与钟琴演奏家 Darren Zhu、电影人 Mark Barger Elliott 共同创作。任何人在任何地方都可以拿起任何一只铃，在同一个天文时刻（格林尼治时间 20:50）敲响，乐谱来自一年中昼长的变化。
+- 协议: 带上任何一只铃，钟琴、自行车铃乃至厨房水槽都行，在冬至那一刻敲响，独自或结伴均可。乐谱把一年压缩成一分钟或十二分钟：昼长逐日变化越快，钟声越密，因此敲击集中在春分、秋分前后，临近冬至、夏至时变得稀疏，节奏还随演奏者所在的纬度而不同。供集体聚会使用的流程则为每个月播放一段动机，请大家在每段结束后敲铃。演奏者可以自由诠释乐谱。
+- 群体做了什么: 已公布的公开聚会有两处：在加州大学伯克利分校的 Sather Tower，由 Darren Zhu 用 61 口钟的钟琴演奏十二个短乐章，观众在乐章之间敲响自己带来的铃；以及旧金山的 Grace Cathedral。其他人可以自行组织聚会，也可以独自敲铃。项目网站请敲铃的人说出自己为谁而敲，并收集这些故事。截至 2026 年 12 月 26 日，尚未找到参与人数的统计。
+- 文本: https://solsticebells.org/assets/solstice-bells-gathering-english.pdf (Solstice Bells, 2026)
+- 视频: https://vimeo.com/1242406386
+- 图片: https://solsticebells.org/assets/solstice-landscape-splash-2026-11-21.jpg https://images.squarespace-cdn.com/content/v1/5c01db6329711448140d245f/26132b00-24f2-4a0c-93ae-e7ebb3fb3106/bell_schedule_lat%2B37.77_dur600.png
+- 项目主页: https://www.gregniemeyer.com/solstice-bells
+
 ### 约束、偶然与游戏
 
 生成作者无法控制之结果的规则系统、约束和偶然程序。
@@ -1423,6 +1434,16 @@ https://protocolized.reality.design · 2026-12-22 · 325 位创作者 · 574 件
 - 视频: https://www.youtube.com/watch?v=B7U_7kTxUWA
 - 图片: https://i.ytimg.com/vi/B7U_7kTxUWA/maxresdefault.jpg
 - 项目主页: https://www.shinhanagata.com/en/works/chimeria
+
+#### Foraging Quipu — Cecilia Vicuña (2025)
+- 类型: 艺术作品 · 载体: 身体与空间 · 机制: 指令与乐谱, 开放参与, 共同创作与衍生
+- 核心想法: 请一个街区的人捡起平日路过的东西，作品就成了这个地方、也是这份留心的记录。
+- 作品内容: 一件悬挂在空中的大型奇普（quipu，安第斯结绳记事），材料是公众采集来的植物和碎屑。2025 年首次在都柏林的爱尔兰现代艺术博物馆实现，之后通过新的公开征集在伦敦 Whitechapel Gallery 重新制作，展期为 2026 年 10 月 7 日至 2027 年 2 月 14 日。
+- 协议: 公开征集请人们从身边收集干燥的植物和轻便的碎屑并交来；在伦敦，交件处是画廊前台，时间为 2026 年 9 月 2 日至 21 日。收到的东西随后被编织成一件悬挂的奇普，这一形式取自安第斯的结绳记事系统。伦敦版是通过一次新的征集重新制作的。
+- 群体做了什么: 参与者带来日常生活中遇到的东西；按画廊的说明，作品里有树枝、种子、根、菌类、织物、木片和塑料。画廊称它是一份集体档案，收着生态的痕迹、偶然的相遇和个人的留心。由于大部分是有机物，作品在悬挂期间一直在分解、变化。参与人数没有公布。
+- 文本: https://theconversation.com/cecilia-vicunas-radical-eco-feminist-vision-comes-to-london-294178 (The Conversation, 13 October 2026)
+- 图片: https://www.whitechapelgallery.org/wp-content/uploads/2026/08/Foraging-Quipu-Featured-image-1.png
+- 项目主页: https://www.whitechapelgallery.org/exhibitions/cecilia-vicuna-foraging-quipu/
 
 #### Harvesting Climate Action — Ling Tan (2025)
 - 类型: 艺术作品 · 载体: 身体与空间 · 机制: 开放参与, 投票与治理, 偶然与随机
@@ -2373,6 +2394,17 @@ https://protocolized.reality.design · 2026-12-22 · 325 位创作者 · 574 件
 - 图片: https://www.lozano-hemmer.com/image_sets/amodal_suspension/yamaguchi_2003/amodalsuspension_yamaguchi_01.jpg https://www.lozano-hemmer.com/image_sets/amodal_suspension/yamaguchi_2003/amodalsuspension_yamaguchi_02.jpg
 - 项目主页: https://www.lozano-hemmer.com/amodal_suspension.php
 
+#### Polartide — Greg Niemeyer (2013)
+- 类型: 艺术作品 · 载体: 互联网与平台 · 机制: 开放参与, 共同创作与衍生
+- 核心想法: 把一个公开网页接到钟楼上，一群拿着手机的人就写出了整个校园都能听到的乐谱。
+- 作品内容: 一件由海平面与石油股价构成的网页乐器，由 Greg Niemeyer 与作曲家 Chris Chafe、声音设计师 Perrin Meyer、声音艺术家 Rama Gottfried 合作完成。2013 年在威尼斯双年展马尔代夫馆展出；同年 12 月 4 日，加州大学伯克利分校的人们在地面上用它决定钟琴演奏家 Tiffany Ng 在 Sather Tower 用真钟奏出什么。
+- 协议: 打开网站的任何人都可以调整四个地方的海平面：凯尔盖朗群岛、马尔代夫、威尼斯和雷克雅未克，每点一下就响起一声钟。下方一栏显示四家大型石油公司的股价，点击则播放企业广告式的短曲。在伯克利的音乐会上，这些点击变成交给钟琴演奏家的实时乐谱，短曲则不在钟楼上演奏。
+- 群体做了什么: 在威尼斯，观众奏响的是合成钟声。伯克利的十分钟音乐会则请大家聚在 Stephens Hall 的台阶旁，用手机、平板或笔记本打开网站，众人的输入合在一起，转成钟楼奏出的声音。主办方称这是 Sather Tower 的第一场参与式钟琴音乐会。
+- 文本: https://www.berkeleyside.org/2013/12/04/at-cal-an-interactive-climate-change-bell-ringing-concert (Berkeleyside, 4 December 2013)
+- 视频: https://www.youtube.com/watch?v=rv8uA3bkyPc
+- 图片: https://townsendcenter.berkeley.edu/sites/default/files/events/layered_venice-1.jpg
+- 项目主页: https://townsendcenter.berkeley.edu/events/polartide
+
 #### SOMEONE — Lauren Lee McCarthy (2019)
 - 类型: 艺术作品 · 载体: 互联网与平台 · 机制: 开放参与, 指令与乐谱
 - 核心想法: 用恰好在画廊里的那个陌生人替换智能音箱。
@@ -2715,6 +2747,18 @@ https://protocolized.reality.design · 2026-12-22 · 325 位创作者 · 574 件
 - 视频: https://studiomoniker.com/videos/direct/275273689.hd.mp4
 - 图片: https://studiomoniker.com/thumbs/projects/a-social-game-in-the-park/sculpture_2-1280x720-q85.jpg https://studiomoniker.com/thumbs/projects/a-social-game-in-the-park/photo-1280x720-q85.png https://studiomoniker.com/thumbs/projects/a-social-game-in-the-park/large-two-forms_thumb-530x662-q85.png
 - 项目主页: https://studiomoniker.com/projects/a-social-game-in-the-park
+
+#### Do Not Draw a Penis — Moniker (2019)
+- 类型: 游戏与实验 · 载体: 人工智能与机器 · 机制: 开放参与, 规则与约束, 共同创作与衍生
+- 核心想法: 告诉人们别做某件事，记录他们如何不听话，再把结果还给那个漏掉它的数据集。
+- 作品内容: 2019 年 6 月发布的浏览器绘画工具，由 Mozilla 与 HKW 委托制作。一个声音会评论访客画的东西，一旦认出不雅图形就把它擦掉。这些被禁的涂鸦被收集起来，作为谷歌 Quick, Draw! 数据集的附录发布；原数据集有 345 个类别，唯独没有这一类。
+- 协议: 任何人都可以在空白页面上随便画。浏览器里运行的模型会念出它认出的东西；如果看出是阴茎，那个声音就会反对，并把画擦掉。涂鸦交到 Moniker 手里，经人工审核，合格的按谷歌数据的同一格式以开放许可发布。
+- 群体做了什么: 据 Moniker 在 GitHub 上的说明，最初的 10,000 幅涂鸦来自 Amazon Mechanical Turk 上的付费工人；公开网站随后又带来 250,000 幅，其中 15,000 幅被判定合用。发布的附录共收 25,000 幅。访客想方设法让画骗过那个声音，而每一次尝试都可能成为训练数据。
+- 文本: https://www.itsnicethat.com/articles/do-not-draw-a-penis-studio-moniker-digital-030719 (It's Nice That, 3 July 2019)
+- 视频: https://studiomoniker.com/videos/direct/342705219.hd.mp4
+- 图片: https://m.itsnicethat.com/original_images/5d1c6cfb7fa44c48b9000076.jpg?class=w828
+- 项目主页: https://studiomoniker.com/projects/do-not-draw-a-penis
+- 代码: https://github.com/studiomoniker/Quickdraw-appendix
 
 #### Neuhaus.world — Moniker (2019)
 - 类型: 艺术作品 · 载体: 互联网与平台 · 机制: 开放参与, 共同创作与衍生, 规则与约束
@@ -3070,6 +3114,16 @@ https://protocolized.reality.design · 2026-12-22 · 325 位创作者 · 574 件
 - 群体做了什么: 2025 年上线后的十天里，超过 15 万名玩家走了 1,500 多万步。玩家利用“不能跨棋盘吃子”的规则搭出无法摧毁的阵型，被戏称为 Rooklyn 和 Queens。
 - 图片: https://eieio.games/images/a-million-realtime-chess-boards-in-a-single-process/og-image.png
 - 项目主页: https://eieio.games/blog/a-million-realtime-chess-boards-in-a-single-process/
+
+#### To The Sun — Greg Niemeyer (2025)
+- 类型: 艺术作品 · 载体: 互联网与平台 · 机制: 开放参与, 规则与约束
+- 核心想法: 给观众一个简单的节奏游戏，让每次按对都发出声音，人群就成了第二件乐器。
+- 作品内容: 一场为钟琴与手机而作的十分钟音乐会，追随 NASA 的帕克太阳探测器飞向太阳。Chris Chafe 用探测器的数据作曲，Tiffany Ng 演奏钟琴，Greg Niemeyer 与 William Wu、Faye Held 制作了供观众一起演奏的网页应用。2025 年 4 月 11 日在加州大学伯克利分校 Sather Tower 首演。
+- 协议: 在钟楼下打开网页应用，等待倒计时。金色的磁场波到达左键时按左，橙色的等离子体波到达右键时按右。按得准，手机就会发声，声音与探测器测得的那道波的强度相对应。规则请玩家把音量调大，好让塔上的演奏者听见。钟声停止，游戏随之结束，屏幕上显示得分，可以和旁人比较。
+- 群体做了什么: 每场音乐会上，塔下的人用手机组成一支合唱队，围绕着追踪探测器航程的钟声。伯克利首演之后，项目网站列出了 2025 年在密歇根州立大学、芝加哥大学、堪萨斯大学和加州大学圣巴巴拉分校的演出，以及预告于 2026 年 2 月在斯坦福 Hoover Tower 举行的一场。应用不保存玩家数据，因此没有公布观众人数。
+- 文本: https://www.suncarillon.org/pdf/TotheSun_PressRelease_v02.pdf (2025)
+- 图片: https://www.suncarillon.org/img/screenshot.jpg https://bcnm.berkeley.edu/images/PSPv6Artboard.png?w=1245
+- 项目主页: https://www.suncarillon.org/webapp.html
 
 #### Wplace — Murilo Matsubara (2025)
 - 类型: 平台与协议 · 载体: 互联网与平台 · 机制: 规则与约束, 货币与价值, 共同创作与衍生
@@ -5699,8 +5753,8 @@ https://protocolized.reality.design · 2026-12-22 · 325 位创作者 · 574 件
 
 - **Rhea Myers** (17) — 艺术家、作家、黑客. 艺术家、黑客与作家，自 2011 年起创作区块链艺术，包括早期的智能合约作品以及关于价值与所有权的观念作品。 https://rhea.art/
 - **Jonas Lund** (14) — 艺术家. 瑞典艺术家（1984 年生），创作关于权力、优化与艺术市场的系统、契约和游戏，从装有 GPS 追踪器的画作，到让股东投票决定他艺术生涯的代币。 https://jonaslund.com
+- **Moniker** (13) — 互动设计工作室. 2012 年由 Luna Maurer、Roel Wouters 和 Jonathan Puckey 在阿姆斯特丹创立的互动设计工作室，Puckey 于 2016 年离开。工作室的项目涵盖网站、印刷品、影像、装置和表演，2023 年由 Maurer 和 Wouters 结束。 https://studiomoniker.com
 - **Jack Butcher** (12) — 观念艺术家，Visualize Value 创始人. 艺术家，Visualize Value 创始人，作品常由简单符号构成（对勾、收据、商标符号）。自 2023 年起，他常与开发者 Jalil Wahdatehagh 合作，做出一系列由藏家改变图像与供应量的版数作品。 https://jack.art
-- **Moniker** (12) — 互动设计工作室. 2012 年由 Luna Maurer、Roel Wouters 和 Jonathan Puckey 在阿姆斯特丹创立的互动设计工作室，Puckey 于 2016 年离开。工作室的项目涵盖网站、印刷品、影像、装置和表演，2023 年由 Maurer 和 Wouters 结束。 https://studiomoniker.com
 - **Mat Dryhurst** (11) — 艺术家、音乐人、研究者. 艺术家与研究者，与 Holly Herndon 合作 Holly+ 等 AI 与声音项目，并联合创办 Spawning，为 AI 训练数据开发授权同意工具。
 - **Sol LeWitt** (11) — 观念艺术家. 美国艺术家（1928—2007），观念艺术的奠基者之一。自 1968 年起创作约 1350 件墙绘，它们以文字指令和示意图的形式存在，由他人画到墙上。 https://www.cahiersdartinstitute.org/catalogues/sol-lewitt-wall-drawings/description
 - **Holly Herndon** (10) — 作曲家、艺术家. 常驻柏林的美国作曲家与艺术家，毕业于斯坦福大学 CCRMA（博士）。她与 Mat Dryhurst 合作关于 AI、声音和集体训练数据的作品，包括 PROTO、Holly+、xhairymutantx 和 The Call。 https://holly.plus
@@ -5751,6 +5805,7 @@ https://protocolized.reality.design · 2026-12-22 · 325 位创作者 · 574 件
 - **Felix Gonzalez-Torres** (3) — 艺术家. 古巴出生的美国艺术家（1957–1996），以糖果堆和纸堆作品闻名：观众可以从中拿走，收藏者必须补充。 https://www.felixgonzalez-torresfoundation.org/
 - **Furtherfield** (3) — 艺术画廊、实验室与线上社群. 1996 年由 Ruth Catlow 与 Marc Garrett 创立的艺术机构，在伦敦芬斯伯里公园设有画廊和公地实验室，运营去中心化艺术实验室 DECAL，并长期开展关于 DAO、投票与跨物种治理的项目。 https://www.furtherfield.org
 - **George Maciunas** (3) — 艺术家、设计师、激浪派组织者. 立陶宛裔美国艺术家、设计师（1931—1978），为激浪派命名并组织其活动，设计了它的出版物、盒子和套装。
+- **Greg Niemeyer** (3) — 数据艺术家、教授. 早年在瑞士求学的数据艺术家，加州大学伯克利分校艺术实践系媒体创新教授，伯克利新媒体中心联合创办人。 https://www.gregniemeyer.com/
 - **Jack Burnham** (3) — 艺术家、评论家与策展人. 美国艺术家与评论家（1931–2019），在《Artforum》上把系统论和控制论引入艺术批评，并于 1970 年在犹太博物馆策划展览 Software。
 - **Jeremy Deller** (3) — 艺术家. 英国艺术家，2004 年特纳奖得主，以大量非专业参与者组织游行、历史重演和公共事件。 https://www.jeremydeller.org/
 - **Jonathan Puckey** (3) — 设计师、开发者. 设计师，2006 年毕业于 Gerrit Rietveld Academie 平面设计专业，参与撰写 Conditional Design 宣言，2012 年共同创立 Moniker，2016 年离开。他现在主持 Studio Puckey，项目包括 Radio Garden 和 Pointer Pointer。 https://puckey.studio
@@ -5843,6 +5898,7 @@ https://protocolized.reality.design · 2026-12-22 · 325 位创作者 · 574 件
 - **Caleb Larsen** (1) — 以联网物件和装置创作的艺术家. 美国艺术家，最初学习绘画，创作在网络和市场上自行运作的装置与机器。他的黑盒子《欺骗与屠宰的工具》自 2009 年起一直在 eBay 上把自己挂出拍卖。
 - **Carey Young** (1) — 艺术家. 艺术家，1970 年生于赞比亚卢萨卡，拥有美国与英国双重国籍，以法律语言、合同和免责声明为创作材料。 https://www.careyyoung.com/
 - **Casey Pugh** (1) — 开发者，电影人. 美国网页开发者与电影人，制作并剪辑了 Star Wars Uncut，该片获得 2010 年互动媒体类艾美奖。
+- **Cecilia Vicuña** (1) — 艺术家、诗人. 智利艺术家、诗人，1948 年生于圣地亚哥，1974 年在伦敦参与创立 Artists for Democracy，2022 年获威尼斯双年展终身成就金狮奖。 https://www.ceciliavicuna.com/
 - **Chenoe Hart** (1) — 建筑设计师、作家. 2023 年和 2024 年 Summer of Protocols 的研究者。 http://www.chenoehart.com
 - **Christian Wolff** (1) — 作曲家. 美国作曲家（生于 1934 年），与约翰·凯奇、莫顿·费尔德曼同属一个圈子，他的乐谱通过提示和聆听协调演奏者。
 - **Cildo Meireles** (1) — 艺术家. 巴西观念艺术家，自 1960 年代末军政府统治时期起，以作品探讨流通、价值与政治控制。

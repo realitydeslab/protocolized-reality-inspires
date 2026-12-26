@@ -45,6 +45,7 @@ brigitta-muntendorf | Brigitta Muntendorf | 1 works
 caleb-larsen | Caleb Larsen | 1 works
 carey-young | Carey Young | 1 works
 casey-pugh | Casey Pugh | 1 works
+cecilia-vicuna | Cecilia Vicuña | 1 works
 chenoe-hart | Chenoe Hart | 1 works
 chris-milk | Chris Milk | 2 works
 christian-falsnaes | Christian Falsnaes | 7 works
@@ -108,6 +109,7 @@ george-maciunas | George Maciunas | 3 works
 gillian-wearing | Gillian Wearing | 1 works
 goodbye-monkey | Goodbye Monkey | 1 works
 grant-kester | Grant Kester | 1 works
+greg-niemeyer | Greg Niemeyer | 3 works
 guy-debord | Guy Debord | 2 works
 hans-haacke | Hans Haacke | 4 works
 hans-ulrich-obrist | Hans Ulrich Obrist | 2 works
@@ -210,7 +212,7 @@ miranda-july | Miranda July | 1 works
 misha-de-ridder | misha de ridder | 1 works
 mitchell-f-chan | Mitchell F. Chan | 1 works
 moma | MoMA (The Museum of Modern Art) | 1 works
-moniker | Moniker | 12 works
+moniker | Moniker | 13 works
 moxie-marlinspike | Moxie Marlinspike | 2 works
 murilo-matsubara | Murilo Matsubara | 1 works
 nadia-asparouhova | Nadia Asparouhova | 1 works

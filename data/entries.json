@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-26",
  "taxonomy": {
   "fields": [
    {
@@ -814,7 +814,7 @@
    "bio_zh": "2012 年由 Luna Maurer、Roel Wouters 和 Jonathan Puckey 在阿姆斯特丹创立的互动设计工作室，Puckey 于 2016 年离开。工作室的项目涵盖网站、印刷品、影像、装置和表演，2023 年由 Maurer 和 Wouters 结束。",
    "why_zh": "它的项目把一个简单的任务交给人群——在网上，或在美术馆里——再把人群的做法呈现出来：音乐录像里的光标、变成动画帧的观众涂画、被耳机指令带动的观众。",
    "discovered_via": "luna-maurer",
-   "work_count": 12
+   "work_count": 13
   },
   {
    "id": "jonathan-puckey",
@@ -942,6 +942,44 @@
    "based_zh": "乌得勒支，荷兰",
    "bio_zh": "荷兰艺术家，1985 年生于斯海尔托亨博斯，从“短暂”与“永久”的角度研究数字文化。作品曾在蓬皮杜中心、transmediale 和 IDFA DocLab 展出。",
    "why_zh": "自 2010 年起，他请世界各地的人用一封手写信回答同一个关于互联网的问题，这批不断增加的信件就是作品本身。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "greg-niemeyer",
+   "links": {
+    "site": "https://www.gregniemeyer.com/"
+   },
+   "connected_to": [],
+   "name": "Greg Niemeyer",
+   "kind": "person",
+   "role": "Data artist and professor",
+   "based": "Richmond, California, US",
+   "bio": "Swiss-trained data artist, Professor of Media Innovation in the Department of Art Practice at UC Berkeley and co-founder of the Berkeley Center for New Media.",
+   "why": "Since 2013 he has turned data into bell scores that an audience plays: by phone from the foot of a tower, or with any bell at the moment of the solstice.",
+   "role_zh": "数据艺术家、教授",
+   "based_zh": "里士满，加利福尼亚，美国",
+   "bio_zh": "早年在瑞士求学的数据艺术家，加州大学伯克利分校艺术实践系媒体创新教授，伯克利新媒体中心联合创办人。",
+   "why_zh": "自 2013 年起，他把数据写成由观众演奏的钟声乐谱：或在钟楼下用手机，或在冬至时刻用随便哪一只铃。",
+   "discovered_via": "seed",
+   "work_count": 3
+  },
+  {
+   "id": "cecilia-vicuna",
+   "links": {
+    "site": "https://www.ceciliavicuna.com/"
+   },
+   "connected_to": [],
+   "name": "Cecilia Vicuña",
+   "kind": "person",
+   "role": "Artist and poet",
+   "based": "New York, US",
+   "bio": "Chilean artist and poet, born in Santiago in 1948, a founding member of Artists for Democracy in London in 1974. She received the Golden Lion for lifetime achievement at the 2022 Venice Biennale.",
+   "why": "She works with the quipu, the Andean system of recording with knotted cords, and in Foraging Quipu hands the gathering of its material to the public.",
+   "role_zh": "艺术家、诗人",
+   "based_zh": "纽约，美国",
+   "bio_zh": "智利艺术家、诗人，1948 年生于圣地亚哥，1974 年在伦敦参与创立 Artists for Democracy，2022 年获威尼斯双年展终身成就金狮奖。",
+   "why_zh": "她长期以安第斯的结绳记事系统“奇普”（quipu）创作，并在 Foraging Quipu 中把采集材料这一步交给公众。",
    "discovered_via": "seed",
    "work_count": 1
   },
@@ -8116,6 +8154,64 @@
    "added": "2026-10-18"
   },
   {
+   "id": "greg-niemeyer--solstice-bells",
+   "creator_ids": [
+    "greg-niemeyer"
+   ],
+   "title": "Solstice Bells",
+   "year": 2026,
+   "field": "score",
+   "sub": "public-instructions",
+   "also": [
+    "social"
+   ],
+   "mechanisms": [
+    "instruction",
+    "participation",
+    "time"
+   ],
+   "substrate": "body",
+   "kind": "score",
+   "description": "A worldwide bell-ringing score for the winter solstice of 21 December 2026, created by Greg Niemeyer with the carillonist Darren Zhu and the filmmaker Mark Barger Elliott. Anyone, anywhere, was invited to ring any bell at the same astronomical instant, 20:50 GMT, following a score drawn from the changing length of daylight.",
+   "description_zh": "一份为 2026 年 12 月 21 日冬至写的全球敲钟乐谱，由 Greg Niemeyer 与钟琴演奏家 Darren Zhu、电影人 Mark Barger Elliott 共同创作。任何人在任何地方都可以拿起任何一只铃，在同一个天文时刻（格林尼治时间 20:50）敲响，乐谱来自一年中昼长的变化。",
+   "idea_en": "Use an astronomical instant as the conductor: it reaches everyone at once, whatever their time zone.",
+   "idea_zh": "让一个天文时刻来当指挥：不论身在哪个时区，它对所有人都同时到来。",
+   "protocol": "Bring any bell, from a carillon to a bicycle bell or the kitchen sink, and ring at the moment of the solstice, alone or in a group. The score compresses the year into one minute or twelve: the faster daylight changes from day to day, the more often the bells sound, so strikes crowd around the equinoxes and thin out near the solstices, and the pattern shifts with the player's latitude. The programme for group gatherings plays a motif for each month and asks people to ring after each one. Players may interpret the score freely.",
+   "protocol_zh": "带上任何一只铃，钟琴、自行车铃乃至厨房水槽都行，在冬至那一刻敲响，独自或结伴均可。乐谱把一年压缩成一分钟或十二分钟：昼长逐日变化越快，钟声越密，因此敲击集中在春分、秋分前后，临近冬至、夏至时变得稀疏，节奏还随演奏者所在的纬度而不同。供集体聚会使用的流程则为每个月播放一段动机，请大家在每段结束后敲铃。演奏者可以自由诠释乐谱。",
+   "collective": "Public gatherings were announced at UC Berkeley's Sather Tower, where Darren Zhu was to play twelve short movements on the 61-bell carillon with the audience ringing their own bells in between, and at Grace Cathedral in San Francisco; others could host their own gathering or ring alone. The project site asks ringers to say whom they ring for and collects their stories. No count of participants had been found by 26 December 2026.",
+   "collective_zh": "已公布的公开聚会有两处：在加州大学伯克利分校的 Sather Tower，由 Darren Zhu 用 61 口钟的钟琴演奏十二个短乐章，观众在乐章之间敲响自己带来的铃；以及旧金山的 Grace Cathedral。其他人可以自行组织聚会，也可以独自敲铃。项目网站请敲铃的人说出自己为谁而敲，并收集这些故事。截至 2026 年 12 月 26 日，尚未找到参与人数的统计。",
+   "keywords": [
+    "Greg Niemeyer",
+    "Darren Zhu",
+    "Mark Barger Elliott",
+    "A Composition Written by Light",
+    "winter solstice",
+    "carillon",
+    "Sather Tower",
+    "Grace Cathedral",
+    "bells",
+    "daylight data"
+   ],
+   "video": {
+    "url": "https://vimeo.com/1242406386",
+    "platform": "vimeo",
+    "id": "1242406386",
+    "thumbnail": "https://i.vimeocdn.com/video/2220645140-a0e580a27fad02e6a16463bd84952fcf0f3052e3b27f0b163b21dde6d61b5b0b-d?f=webp&amp;region=us",
+    "embeddable": true
+   },
+   "images": [
+    "https://solsticebells.org/assets/solstice-landscape-splash-2026-11-21.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5c01db6329711448140d245f/26132b00-24f2-4a0c-93ae-e7ebb3fb3106/bell_schedule_lat%2B37.77_dur600.png"
+   ],
+   "paper": {
+    "url": "https://solsticebells.org/assets/solstice-bells-gathering-english.pdf",
+    "title": "A Solstice Bells Gathering (programme)",
+    "venue": "Solstice Bells, 2026"
+   },
+   "source_url": "https://www.gregniemeyer.com/solstice-bells",
+   "added": "2026-12-26"
+  },
+  {
    "id": "figure31--sprawl",
    "creator_ids": [
     "figure31"
@@ -9190,6 +9286,55 @@
    "video": {},
    "also": [],
    "added": "2026-11-13"
+  },
+  {
+   "id": "cecilia-vicuna--foraging-quipu",
+   "creator_ids": [
+    "cecilia-vicuna"
+   ],
+   "title": "Foraging Quipu",
+   "year": 2025,
+   "field": "social",
+   "sub": "collective-action",
+   "also": [
+    "score"
+   ],
+   "mechanisms": [
+    "instruction",
+    "participation",
+    "co-authorship"
+   ],
+   "substrate": "body",
+   "kind": "artwork",
+   "description": "A large suspended quipu made from plant matter and debris that the public gathers. First realised at the Irish Museum of Modern Art in Dublin in 2025, it was made again through a new open call at the Whitechapel Gallery in London, where it is on view from 7 October 2026 to 14 February 2027.",
+   "description_zh": "一件悬挂在空中的大型奇普（quipu，安第斯结绳记事），材料是公众采集来的植物和碎屑。2025 年首次在都柏林的爱尔兰现代艺术博物馆实现，之后通过新的公开征集在伦敦 Whitechapel Gallery 重新制作，展期为 2026 年 10 月 7 日至 2027 年 2 月 14 日。",
+   "idea_en": "Ask a neighbourhood to pick up what it walks past, and the work becomes a record of that place and of its attention.",
+   "idea_zh": "请一个街区的人捡起平日路过的东西，作品就成了这个地方、也是这份留心的记录。",
+   "protocol": "An open call invites people to gather dry plant matter and lightweight debris from their surroundings and hand it in; in London the drop-off was the gallery's reception, from 2 to 21 September 2026. The contributions are then woven together into a hanging quipu, a form taken from the Andean system of recording with knotted cords. For London the work was made again from a new call.",
+   "protocol_zh": "公开征集请人们从身边收集干燥的植物和轻便的碎屑并交来；在伦敦，交件处是画廊前台，时间为 2026 年 9 月 2 日至 21 日。收到的东西随后被编织成一件悬挂的奇普，这一形式取自安第斯的结绳记事系统。伦敦版是通过一次新的征集重新制作的。",
+   "collective": "Contributors brought what they came across in daily life, and the gallery lists branches, seeds, roots, fungi, textiles, fragments of wood and plastics among the materials in the work. It calls the result a collective archive of ecological traces, chance encounters and personal acts of attention. Because most of it is organic, the piece keeps decomposing and changing while it hangs. The number of contributors has not been published.",
+   "collective_zh": "参与者带来日常生活中遇到的东西；按画廊的说明，作品里有树枝、种子、根、菌类、织物、木片和塑料。画廊称它是一份集体档案，收着生态的痕迹、偶然的相遇和个人的留心。由于大部分是有机物，作品在悬挂期间一直在分解、变化。参与人数没有公布。",
+   "keywords": [
+    "Cecilia Vicuña",
+    "quipu",
+    "Whitechapel Gallery",
+    "IMMA",
+    "Living Threads",
+    "Reverse Migration",
+    "open call",
+    "foraging"
+   ],
+   "images": [
+    "https://www.whitechapelgallery.org/wp-content/uploads/2026/08/Foraging-Quipu-Featured-image-1.png"
+   ],
+   "paper": {
+    "url": "https://theconversation.com/cecilia-vicunas-radical-eco-feminist-vision-comes-to-london-294178",
+    "title": "Cecilia Vicuña’s radical eco-feminist vision comes to London",
+    "venue": "The Conversation, 13 October 2026"
+   },
+   "source_url": "https://www.whitechapelgallery.org/exhibitions/cecilia-vicuna-foraging-quipu/",
+   "video": {},
+   "added": "2026-12-26"
   },
   {
    "id": "jack-butcher--full-set",
@@ -10282,6 +10427,57 @@
    "video": {},
    "paper": {},
    "added": "2026-11-13"
+  },
+  {
+   "id": "greg-niemeyer--to-the-sun",
+   "creator_ids": [
+    "greg-niemeyer"
+   ],
+   "title": "To The Sun",
+   "year": 2025,
+   "field": "network",
+   "sub": "collective-games",
+   "also": [
+    "score"
+   ],
+   "mechanisms": [
+    "participation",
+    "constraint"
+   ],
+   "substrate": "network",
+   "kind": "artwork",
+   "description": "A ten-minute concert for carillon and cellphones that follows NASA's Parker Solar Probe towards the Sun. Chris Chafe composed the music from the probe's data, Tiffany Ng played the bells, and Greg Niemeyer, with William Wu and Faye Held, made the web app through which the audience plays along. It premiered at Sather Tower, UC Berkeley, on 11 April 2025.",
+   "description_zh": "一场为钟琴与手机而作的十分钟音乐会，追随 NASA 的帕克太阳探测器飞向太阳。Chris Chafe 用探测器的数据作曲，Tiffany Ng 演奏钟琴，Greg Niemeyer 与 William Wu、Faye Held 制作了供观众一起演奏的网页应用。2025 年 4 月 11 日在加州大学伯克利分校 Sather Tower 首演。",
+   "idea_en": "Give the audience a simple timing game whose correct moves are sounds, and the crowd becomes a second instrument.",
+   "idea_zh": "给观众一个简单的节奏游戏，让每次按对都发出声音，人群就成了第二件乐器。",
+   "protocol": "Open the web app at the foot of the tower and wait for the countdown. Press left when a gold magnetic wave reaches the left button and right when an orange plasma wave reaches the right one. If the timing is right, the phone sounds at a level matching the wave the probe measured. Players are asked to turn the speaker up so that the carillonist can hear them in the tower. When the bells stop, the game ends and shows a score to compare with the others.",
+   "protocol_zh": "在钟楼下打开网页应用，等待倒计时。金色的磁场波到达左键时按左，橙色的等离子体波到达右键时按右。按得准，手机就会发声，声音与探测器测得的那道波的强度相对应。规则请玩家把音量调大，好让塔上的演奏者听见。钟声停止，游戏随之结束，屏幕上显示得分，可以和旁人比较。",
+   "collective": "At each concert the people below the tower form a choir of phones around the bells, which track the probe's flight. After Berkeley the project's site lists performances in 2025 at Michigan State University, the University of Chicago, the University of Kansas and UC Santa Barbara, and one announced for Stanford's Hoover Tower in February 2026. The app stores no player data, so no audience figures are published.",
+   "collective_zh": "每场音乐会上，塔下的人用手机组成一支合唱队，围绕着追踪探测器航程的钟声。伯克利首演之后，项目网站列出了 2025 年在密歇根州立大学、芝加哥大学、堪萨斯大学和加州大学圣巴巴拉分校的演出，以及预告于 2026 年 2 月在斯坦福 Hoover Tower 举行的一场。应用不保存玩家数据，因此没有公布观众人数。",
+   "keywords": [
+    "Greg Niemeyer",
+    "Chris Chafe",
+    "Tiffany Ng",
+    "William Wu",
+    "Faye Held",
+    "Chelle Gentemann",
+    "Parker Solar Probe",
+    "carillon",
+    "cellphones",
+    "sonification"
+   ],
+   "images": [
+    "https://www.suncarillon.org/img/screenshot.jpg",
+    "https://bcnm.berkeley.edu/images/PSPv6Artboard.png?w=1245"
+   ],
+   "paper": {
+    "url": "https://www.suncarillon.org/pdf/TotheSun_PressRelease_v02.pdf",
+    "title": "To The Sun (press release)",
+    "venue": "2025"
+   },
+   "source_url": "https://www.suncarillon.org/webapp.html",
+   "video": {},
+   "added": "2026-12-26"
   },
   {
    "id": "murilo-matsubara--wplace",
@@ -17707,6 +17903,61 @@
    "added": "2026-11-13"
   },
   {
+   "id": "moniker--do-not-draw-a-penis",
+   "creator_ids": [
+    "moniker"
+   ],
+   "title": "Do Not Draw a Penis",
+   "year": 2019,
+   "field": "network",
+   "sub": "crowdsourced",
+   "also": [],
+   "mechanisms": [
+    "participation",
+    "constraint",
+    "co-authorship"
+   ],
+   "substrate": "ai",
+   "kind": "game",
+   "description": "A browser drawing tool released in June 2019, commissioned by Mozilla and HKW. A voice comments on whatever the visitor draws and erases anything it recognises as indecent. The forbidden doodles are collected and published as an appendix to Google's Quick, Draw! dataset, which has 345 categories and leaves this one out.",
+   "description_zh": "2019 年 6 月发布的浏览器绘画工具，由 Mozilla 与 HKW 委托制作。一个声音会评论访客画的东西，一旦认出不雅图形就把它擦掉。这些被禁的涂鸦被收集起来，作为谷歌 Quick, Draw! 数据集的附录发布；原数据集有 345 个类别，唯独没有这一类。",
+   "idea_en": "Tell people not to do something, record how they disobey, and give the result back to the dataset that left it out.",
+   "idea_zh": "告诉人们别做某件事，记录他们如何不听话，再把结果还给那个漏掉它的数据集。",
+   "protocol": "Anyone may draw anything on the blank page. A model running in the browser names the drawing aloud; if it sees a penis, the voice objects and the drawing is erased. The doodles go to Moniker, who check them by hand and release those that qualify in the same format as Google's data, under an open licence.",
+   "protocol_zh": "任何人都可以在空白页面上随便画。浏览器里运行的模型会念出它认出的东西；如果看出是阴茎，那个声音就会反对，并把画擦掉。涂鸦交到 Moniker 手里，经人工审核，合格的按谷歌数据的同一格式以开放许可发布。",
+   "collective": "By Moniker's account on GitHub, the first 10,000 doodles were bought from workers on Amazon's Mechanical Turk; the public site then brought in another 250,000 drawings, of which 15,000 were marked suitable. The published appendix holds 25,000. Visitors looked for ways to slip a drawing past the voice, and each attempt could end up as training data.",
+   "collective_zh": "据 Moniker 在 GitHub 上的说明，最初的 10,000 幅涂鸦来自 Amazon Mechanical Turk 上的付费工人；公开网站随后又带来 250,000 幅，其中 15,000 幅被判定合用。发布的附录共收 25,000 幅。访客想方设法让画骗过那个声音，而每一次尝试都可能成为训练数据。",
+   "keywords": [
+    "Moniker",
+    "Luna Maurer",
+    "Roel Wouters",
+    "Mozilla",
+    "HKW",
+    "Quick, Draw!",
+    "dataset",
+    "content moderation",
+    "TensorFlow.js"
+   ],
+   "video": {
+    "url": "https://studiomoniker.com/videos/direct/342705219.hd.mp4",
+    "platform": "mp4",
+    "id": "https://studiomoniker.com/videos/direct/342705219.hd.mp4",
+    "thumbnail": "",
+    "embeddable": true
+   },
+   "images": [
+    "https://m.itsnicethat.com/original_images/5d1c6cfb7fa44c48b9000076.jpg?class=w828"
+   ],
+   "paper": {
+    "url": "https://www.itsnicethat.com/articles/do-not-draw-a-penis-studio-moniker-digital-030719",
+    "title": "Studio Moniker's latest project encourages you to draw as many penises as possible",
+    "venue": "It's Nice That, 3 July 2019"
+   },
+   "source_url": "https://studiomoniker.com/projects/do-not-draw-a-penis",
+   "code_url": "https://github.com/studiomoniker/Quickdraw-appendix",
+   "added": "2026-12-26"
+  },
+  {
    "id": "rhea-myers--hack-line-properties",
    "creator_ids": [
     "rhea-myers"
@@ -22416,6 +22667,62 @@
    "video": {},
    "also": [],
    "added": "2026-10-18"
+  },
+  {
+   "id": "greg-niemeyer--polartide",
+   "creator_ids": [
+    "greg-niemeyer"
+   ],
+   "title": "Polartide",
+   "year": 2013,
+   "field": "network",
+   "sub": "telematic",
+   "also": [
+    "score"
+   ],
+   "mechanisms": [
+    "participation",
+    "co-authorship"
+   ],
+   "substrate": "network",
+   "kind": "artwork",
+   "description": "A web instrument made of sea levels and oil stocks, by Greg Niemeyer with the composer Chris Chafe, the sound designer Perrin Meyer and the sound artist Rama Gottfried. It was shown in the Maldives Pavilion at the 2013 Venice Biennale; on 4 December 2013 people on the ground at UC Berkeley used it to determine what the carillonist Tiffany Ng played on the real bells of Sather Tower.",
+   "description_zh": "一件由海平面与石油股价构成的网页乐器，由 Greg Niemeyer 与作曲家 Chris Chafe、声音设计师 Perrin Meyer、声音艺术家 Rama Gottfried 合作完成。2013 年在威尼斯双年展马尔代夫馆展出；同年 12 月 4 日，加州大学伯克利分校的人们在地面上用它决定钟琴演奏家 Tiffany Ng 在 Sather Tower 用真钟奏出什么。",
+   "idea_en": "Connect a public web page to a bell tower, and a crowd with phones writes the score that a whole campus hears.",
+   "idea_zh": "把一个公开网页接到钟楼上，一群拿着手机的人就写出了整个校园都能听到的乐谱。",
+   "protocol": "Anyone with the site open can adjust the sea level of four places, Kerguelen, the Maldives, Venice and Reykjavik; each click sounds a bell. A lower register shows the share prices of four large oil companies, and clicking those triggers corporate jingles. In the Berkeley concert the clicks became a real-time score for the carillonist; the jingles stayed off the tower.",
+   "protocol_zh": "打开网站的任何人都可以调整四个地方的海平面：凯尔盖朗群岛、马尔代夫、威尼斯和雷克雅未克，每点一下就响起一声钟。下方一栏显示四家大型石油公司的股价，点击则播放企业广告式的短曲。在伯克利的音乐会上，这些点击变成交给钟琴演奏家的实时乐谱，短曲则不在钟楼上演奏。",
+   "collective": "In Venice visitors played synthesised bells. For the ten-minute concert in Berkeley people were asked to gather by the steps of Stephens Hall with the site open on a phone, tablet or laptop, and their combined input was translated into what the tower played. The organisers called it the first participatory carillon concert from Sather Tower.",
+   "collective_zh": "在威尼斯，观众奏响的是合成钟声。伯克利的十分钟音乐会则请大家聚在 Stephens Hall 的台阶旁，用手机、平板或笔记本打开网站，众人的输入合在一起，转成钟楼奏出的声音。主办方称这是 Sather Tower 的第一场参与式钟琴音乐会。",
+   "keywords": [
+    "Greg Niemeyer",
+    "Chris Chafe",
+    "Perrin Meyer",
+    "Rama Gottfried",
+    "Tiffany Ng",
+    "Maldives Pavilion",
+    "Venice Biennale",
+    "Sather Tower",
+    "sea level",
+    "sonification"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=rv8uA3bkyPc",
+    "platform": "youtube",
+    "id": "rv8uA3bkyPc",
+    "thumbnail": "https://i.ytimg.com/vi/rv8uA3bkyPc/maxresdefault.jpg",
+    "embeddable": true
+   },
+   "images": [
+    "https://townsendcenter.berkeley.edu/sites/default/files/events/layered_venice-1.jpg"
+   ],
+   "paper": {
+    "url": "https://www.berkeleyside.org/2013/12/04/at-cal-an-interactive-climate-change-bell-ringing-concert",
+    "title": "Be part of a novel bell-ringing concert at UC Berkeley",
+    "venue": "Berkeleyside, 4 December 2013"
+   },
+   "source_url": "https://townsendcenter.berkeley.edu/events/polartide",
+   "added": "2026-12-26"
   },
   {
    "id": "rimini-protokoll--remote-x",
@@ -34286,6 +34593,25 @@
   ]
  },
  "updates": [
+  {
+   "id": "latest-2026-12-26",
+   "date": "2026-12-26",
+   "title_en": "26 December 2026: bells for the solstice, a foraged quipu and forbidden doodles",
+   "title_zh": "2026 年 12 月 26 日：冬至的钟声、采集而来的奇普与被禁的涂鸦",
+   "note_en": "Five works. The newest is Solstice Bells by Greg Niemeyer with Darren Zhu and Mark Barger Elliott, a score for anyone with a bell, set for the instant of the solstice on 21 December 2026. Two earlier bell works by Niemeyer lead up to it: Polartide (2013) and To The Sun (2025), both played by an audience with phones. Cecilia Vicuña's Foraging Quipu (2025), made from what the public gathers, is on view in London until 14 February 2027. From the leads queue comes Moniker's Do Not Draw a Penis (2019).",
+   "note_zh": "五件作品。最新的一件是 Greg Niemeyer 与 Darren Zhu、Mark Barger Elliott 的 Solstice Bells：一份写给任何有铃之人的乐谱，定在 2026 年 12 月 21 日冬至那一刻敲响。Niemeyer 此前的两件钟声作品是它的前身：Polartide（2013）和 To The Sun（2025），都由观众用手机演奏。Cecilia Vicuña 的 Foraging Quipu（2025）由公众采集来的材料制成，在伦敦展出至 2027 年 2 月 14 日。Moniker 的 Do Not Draw a Penis（2019）来自线索队列。",
+   "work_ids": [
+    "greg-niemeyer--solstice-bells",
+    "cecilia-vicuna--foraging-quipu",
+    "greg-niemeyer--to-the-sun",
+    "moniker--do-not-draw-a-penis",
+    "greg-niemeyer--polartide"
+   ],
+   "creator_ids": [
+    "cecilia-vicuna",
+    "greg-niemeyer"
+   ]
+  },
   {
    "id": "latest-2026-12-20",
    "date": "2026-12-20",

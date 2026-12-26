@@ -456,6 +456,14 @@
   "batch": "latest-2026-12-19"
  },
  {
+  "name": "Moniker, works still to decide (My Inner Wolf, Do Not Draw a Penis, Touch for Luck, The Sweet Screen, Paperstorm.it, To Be Continued)",
+  "why": "covered: moniker--do-not-draw-a-penis; My Inner Wolf is carried in a new open lead. In Touch for Luck and The Sweet Screen each player acts alone, Paperstorm.it is a campaign tool and To Be Continued a theatre piece.",
+  "link": "https://studiomoniker.com/projects",
+  "found_via": "moniker",
+  "status": "covered",
+  "batch": "latest-2026-12-26"
+ },
+ {
   "name": "0xhaiku, other relational contract works (Receipt, Recycle Bin, Public Art, Still Remember, human-readable)",
   "why": "covered: 0xhaiku--receipt, 0xhaiku--still-remember; human-readable and Public Art are generative series with no shared rule; Recycle Bin and Preview are carried in a new open lead.",
   "link": "https://0xhaiku.com/",
@@ -486,6 +494,14 @@
   "found_via": "mindy-seu",
   "status": "duplicate",
   "batch": "latest-2026-12-20"
+ },
+ {
+  "name": "Derrick Adams & the LEGO Group, Pool Party (Miami Beach, 3–5 December 2026)",
+  "why": "More than 1,600 visitors helped assemble a nine-foot LEGO unicorn over two days, but the design was fixed in advance by the artist and LEGO's model team, so the visitors' behaviour did not shape the result; a brand-sponsored build.",
+  "link": "https://design-milk.com/lego-derrick-adams-miami-art-week/",
+  "found_via": "seed",
+  "status": "off_topic",
+  "batch": "latest-2026-12-26"
  },
  {
   "name": "Jonas Lund, Network Maintenance (2025)",

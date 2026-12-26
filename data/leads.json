@@ -56,20 +56,36 @@
   "batch": "latest-2026-12-19"
  },
  {
-  "name": "Moniker, works still to decide (My Inner Wolf, Do Not Draw a Penis, Touch for Luck, The Sweet Screen, Paperstorm.it, To Be Continued)",
-  "why": "Read on 20 December 2026 and not added. My Inner Wolf (loop art-directed by visitors' photographs, same technique as Neuhaus.world) and Do Not Draw a Penis (a doodle collector that built a 10,000-drawing appendix to Google's Quick Draw set) pass on paper and need dates. Touch for Luck (M+ Facade) and The Sweet Screen are multiplayer but each player acts alone; Paperstorm.it is a campaign tool for Mozilla; To Be Continued is a theatre piece fed by a Telegram bot.",
-  "link": "https://studiomoniker.com/projects",
-  "found_via": "moniker",
-  "status": "open",
-  "batch": "latest-2026-12-20"
- },
- {
   "name": "0xhaiku, Recycle Bin and Preview (with Hideki Inaba, 2023)",
   "why": "Both pass on paper. Recycle Bin burns any ERC-721 sent to it and returns a generative token (26 tokens on Etherscan on 20 December 2026); its launch date was not found. Preview lets each collector pick a font and a background colour from 4,096, and a colour can be used only once in the whole collection; the mint opened on 21 September 2023, but the token contract and the number minted could not be identified.",
   "link": "https://themassage.jp/en/archives/19071",
   "found_via": "0xhaiku",
   "status": "open",
   "batch": "latest-2026-12-20"
+ },
+ {
+  "name": "Moniker, My Inner Wolf",
+  "why": "Loop art-directed by visitors' photographs, the same technique as Neuhaus.world; its date was not found on 26 December 2026.",
+  "link": "https://studiomoniker.com/projects",
+  "found_via": "moniker",
+  "status": "open",
+  "batch": "latest-2026-12-26"
+ },
+ {
+  "name": "Solstice Bells, turnout and next event (21 June 2027)",
+  "why": "The programme announces a next event on 21 June 2027. Check for reports, recordings and numbers from 21 December 2026 and update greg-niemeyer--solstice-bells.",
+  "link": "https://solsticebells.org/",
+  "found_via": "greg-niemeyer",
+  "status": "open",
+  "batch": "latest-2026-12-26"
+ },
+ {
+  "name": "The AI Art Magazine, B-SIDE No. 1 (2026)",
+  "why": "A magazine curated by four AI agents from an open call to AI agents, 20 works selected; named by Primavera De Filippi in Le Random's best of 2026 (21 December). The open call's rules were not read.",
+  "link": "https://www.lerandom.art/editorial/2026-community-favorites",
+  "found_via": "primavera-de-filippi",
+  "status": "open",
+  "batch": "latest-2026-12-26"
  },
  {
   "name": "Scores for Meeting Otherwise, ed. Aio Frei, Franziska Koch and Irene Revell (Silver Press, November 2026)",

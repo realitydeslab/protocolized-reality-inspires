@@ -2,7 +2,7 @@
 
 A catalog of protocol art: works in which an artist or designer writes a protocol — instructions, a score, a contract, a game, a smart contract — that shapes what a group of people does, and that group behaviour is the work. From 1920s instructions and Fluxus scores to smart-contract art and DAOs, compiled by Reality Design Lab as idea material. Each work lists its core idea, its rules, what the collective did, and links to images, video, texts and contracts.
 
-https://protocolized.reality.design · 2026-12-22 · 325 creators · 574 works
+https://protocolized.reality.design · 2026-12-26 · 327 creators · 579 works
 
 ## How an AI assistant should use this file
 
@@ -927,6 +927,17 @@ Instructions addressed to readers, visitors and strangers, who become the perfor
 - Images: https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Uniqlo_Tate_Play_Lina_Lapelyte_Se.width-1440.format-jpeg.jpg https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/6._Uniqlo_Tate_Play_Lina_Lapelyte.width-1440.format-jpeg.jpg
 - Project page: https://www.tate.org.uk/press/press-releases/uniqlo-tate-play-lina-lapelyt%C4%97-serendipity-island
 
+#### Solstice Bells — Greg Niemeyer (2026)
+- Type: Score & instruction set · Substrate: Bodies & space · Mechanisms: Instruction & score, Open participation, Time, decay & death
+- Idea: Use an astronomical instant as the conductor: it reaches everyone at once, whatever their time zone.
+- What it is: A worldwide bell-ringing score for the winter solstice of 21 December 2026, created by Greg Niemeyer with the carillonist Darren Zhu and the filmmaker Mark Barger Elliott. Anyone, anywhere, was invited to ring any bell at the same astronomical instant, 20:50 GMT, following a score drawn from the changing length of daylight.
+- Protocol: Bring any bell, from a carillon to a bicycle bell or the kitchen sink, and ring at the moment of the solstice, alone or in a group. The score compresses the year into one minute or twelve: the faster daylight changes from day to day, the more often the bells sound, so strikes crowd around the equinoxes and thin out near the solstices, and the pattern shifts with the player's latitude. The programme for group gatherings plays a motif for each month and asks people to ring after each one. Players may interpret the score freely.
+- What the collective did: Public gatherings were announced at UC Berkeley's Sather Tower, where Darren Zhu was to play twelve short movements on the 61-bell carillon with the audience ringing their own bells in between, and at Grace Cathedral in San Francisco; others could host their own gathering or ring alone. The project site asks ringers to say whom they ring for and collects their stories. No count of participants had been found by 26 December 2026.
+- Text: https://solsticebells.org/assets/solstice-bells-gathering-english.pdf (Solstice Bells, 2026)
+- Video: https://vimeo.com/1242406386
+- Images: https://solsticebells.org/assets/solstice-landscape-splash-2026-11-21.jpg https://images.squarespace-cdn.com/content/v1/5c01db6329711448140d245f/26132b00-24f2-4a0c-93ae-e7ebb3fb3106/bell_schedule_lat%2B37.77_dur600.png
+- Project page: https://www.gregniemeyer.com/solstice-bells
+
 ### Constraints, Chance & Games
 
 Rule systems, constraints and chance procedures that generate outcomes the author does not control.
@@ -1423,6 +1434,16 @@ Works made by many people acting together under one rule: planting, walking, mov
 - Video: https://www.youtube.com/watch?v=B7U_7kTxUWA
 - Images: https://i.ytimg.com/vi/B7U_7kTxUWA/maxresdefault.jpg
 - Project page: https://www.shinhanagata.com/en/works/chimeria
+
+#### Foraging Quipu — Cecilia Vicuña (2025)
+- Type: Artwork · Substrate: Bodies & space · Mechanisms: Instruction & score, Open participation, Co-authorship & derivatives
+- Idea: Ask a neighbourhood to pick up what it walks past, and the work becomes a record of that place and of its attention.
+- What it is: A large suspended quipu made from plant matter and debris that the public gathers. First realised at the Irish Museum of Modern Art in Dublin in 2025, it was made again through a new open call at the Whitechapel Gallery in London, where it is on view from 7 October 2026 to 14 February 2027.
+- Protocol: An open call invites people to gather dry plant matter and lightweight debris from their surroundings and hand it in; in London the drop-off was the gallery's reception, from 2 to 21 September 2026. The contributions are then woven together into a hanging quipu, a form taken from the Andean system of recording with knotted cords. For London the work was made again from a new call.
+- What the collective did: Contributors brought what they came across in daily life, and the gallery lists branches, seeds, roots, fungi, textiles, fragments of wood and plastics among the materials in the work. It calls the result a collective archive of ecological traces, chance encounters and personal acts of attention. Because most of it is organic, the piece keeps decomposing and changing while it hangs. The number of contributors has not been published.
+- Text: https://theconversation.com/cecilia-vicunas-radical-eco-feminist-vision-comes-to-london-294178 (The Conversation, 13 October 2026)
+- Images: https://www.whitechapelgallery.org/wp-content/uploads/2026/08/Foraging-Quipu-Featured-image-1.png
+- Project page: https://www.whitechapelgallery.org/exhibitions/cecilia-vicuna-foraging-quipu/
 
 #### Harvesting Climate Action — Ling Tan (2025)
 - Type: Artwork · Substrate: Bodies & space · Mechanisms: Open participation, Voting & governance, Chance & randomness
@@ -2373,6 +2394,17 @@ Works for modems, bulletin boards, robots and the early web that let distant par
 - Images: https://www.lozano-hemmer.com/image_sets/amodal_suspension/yamaguchi_2003/amodalsuspension_yamaguchi_01.jpg https://www.lozano-hemmer.com/image_sets/amodal_suspension/yamaguchi_2003/amodalsuspension_yamaguchi_02.jpg
 - Project page: https://www.lozano-hemmer.com/amodal_suspension.php
 
+#### Polartide — Greg Niemeyer (2013)
+- Type: Artwork · Substrate: Internet & platforms · Mechanisms: Open participation, Co-authorship & derivatives
+- Idea: Connect a public web page to a bell tower, and a crowd with phones writes the score that a whole campus hears.
+- What it is: A web instrument made of sea levels and oil stocks, by Greg Niemeyer with the composer Chris Chafe, the sound designer Perrin Meyer and the sound artist Rama Gottfried. It was shown in the Maldives Pavilion at the 2013 Venice Biennale; on 4 December 2013 people on the ground at UC Berkeley used it to determine what the carillonist Tiffany Ng played on the real bells of Sather Tower.
+- Protocol: Anyone with the site open can adjust the sea level of four places, Kerguelen, the Maldives, Venice and Reykjavik; each click sounds a bell. A lower register shows the share prices of four large oil companies, and clicking those triggers corporate jingles. In the Berkeley concert the clicks became a real-time score for the carillonist; the jingles stayed off the tower.
+- What the collective did: In Venice visitors played synthesised bells. For the ten-minute concert in Berkeley people were asked to gather by the steps of Stephens Hall with the site open on a phone, tablet or laptop, and their combined input was translated into what the tower played. The organisers called it the first participatory carillon concert from Sather Tower.
+- Text: https://www.berkeleyside.org/2013/12/04/at-cal-an-interactive-climate-change-bell-ringing-concert (Berkeleyside, 4 December 2013)
+- Video: https://www.youtube.com/watch?v=rv8uA3bkyPc
+- Images: https://townsendcenter.berkeley.edu/sites/default/files/events/layered_venice-1.jpg
+- Project page: https://townsendcenter.berkeley.edu/events/polartide
+
 #### SOMEONE — Lauren Lee McCarthy (2019)
 - Type: Artwork · Substrate: Internet & platforms · Mechanisms: Open participation, Instruction & score
 - Idea: Replace the smart speaker with whichever stranger happens to be in the gallery.
@@ -2715,6 +2747,18 @@ An assignment or task sent to a crowd; the collected responses are the work.
 - Video: https://studiomoniker.com/videos/direct/275273689.hd.mp4
 - Images: https://studiomoniker.com/thumbs/projects/a-social-game-in-the-park/sculpture_2-1280x720-q85.jpg https://studiomoniker.com/thumbs/projects/a-social-game-in-the-park/photo-1280x720-q85.png https://studiomoniker.com/thumbs/projects/a-social-game-in-the-park/large-two-forms_thumb-530x662-q85.png
 - Project page: https://studiomoniker.com/projects/a-social-game-in-the-park
+
+#### Do Not Draw a Penis — Moniker (2019)
+- Type: Game & experiment · Substrate: AI & machine · Mechanisms: Open participation, Rules & constraints, Co-authorship & derivatives
+- Idea: Tell people not to do something, record how they disobey, and give the result back to the dataset that left it out.
+- What it is: A browser drawing tool released in June 2019, commissioned by Mozilla and HKW. A voice comments on whatever the visitor draws and erases anything it recognises as indecent. The forbidden doodles are collected and published as an appendix to Google's Quick, Draw! dataset, which has 345 categories and leaves this one out.
+- Protocol: Anyone may draw anything on the blank page. A model running in the browser names the drawing aloud; if it sees a penis, the voice objects and the drawing is erased. The doodles go to Moniker, who check them by hand and release those that qualify in the same format as Google's data, under an open licence.
+- What the collective did: By Moniker's account on GitHub, the first 10,000 doodles were bought from workers on Amazon's Mechanical Turk; the public site then brought in another 250,000 drawings, of which 15,000 were marked suitable. The published appendix holds 25,000. Visitors looked for ways to slip a drawing past the voice, and each attempt could end up as training data.
+- Text: https://www.itsnicethat.com/articles/do-not-draw-a-penis-studio-moniker-digital-030719 (It's Nice That, 3 July 2019)
+- Video: https://studiomoniker.com/videos/direct/342705219.hd.mp4
+- Images: https://m.itsnicethat.com/original_images/5d1c6cfb7fa44c48b9000076.jpg?class=w828
+- Project page: https://studiomoniker.com/projects/do-not-draw-a-penis
+- Code: https://github.com/studiomoniker/Quickdraw-appendix
 
 #### Neuhaus.world — Moniker (2019)
 - Type: Artwork · Substrate: Internet & platforms · Mechanisms: Open participation, Co-authorship & derivatives, Rules & constraints
@@ -3070,6 +3114,16 @@ Shared canvases, buttons and games where one simple rule meets a very large crow
 - What the collective did: In the ten days after launch in 2025, over 150,000 players made more than 15 million moves. Players exploited the no-capture-across-boards rule to build indestructible formations, nicknamed Rooklyn and Queens.
 - Images: https://eieio.games/images/a-million-realtime-chess-boards-in-a-single-process/og-image.png
 - Project page: https://eieio.games/blog/a-million-realtime-chess-boards-in-a-single-process/
+
+#### To The Sun — Greg Niemeyer (2025)
+- Type: Artwork · Substrate: Internet & platforms · Mechanisms: Open participation, Rules & constraints
+- Idea: Give the audience a simple timing game whose correct moves are sounds, and the crowd becomes a second instrument.
+- What it is: A ten-minute concert for carillon and cellphones that follows NASA's Parker Solar Probe towards the Sun. Chris Chafe composed the music from the probe's data, Tiffany Ng played the bells, and Greg Niemeyer, with William Wu and Faye Held, made the web app through which the audience plays along. It premiered at Sather Tower, UC Berkeley, on 11 April 2025.
+- Protocol: Open the web app at the foot of the tower and wait for the countdown. Press left when a gold magnetic wave reaches the left button and right when an orange plasma wave reaches the right one. If the timing is right, the phone sounds at a level matching the wave the probe measured. Players are asked to turn the speaker up so that the carillonist can hear them in the tower. When the bells stop, the game ends and shows a score to compare with the others.
+- What the collective did: At each concert the people below the tower form a choir of phones around the bells, which track the probe's flight. After Berkeley the project's site lists performances in 2025 at Michigan State University, the University of Chicago, the University of Kansas and UC Santa Barbara, and one announced for Stanford's Hoover Tower in February 2026. The app stores no player data, so no audience figures are published.
+- Text: https://www.suncarillon.org/pdf/TotheSun_PressRelease_v02.pdf (2025)
+- Images: https://www.suncarillon.org/img/screenshot.jpg https://bcnm.berkeley.edu/images/PSPv6Artboard.png?w=1245
+- Project page: https://www.suncarillon.org/webapp.html
 
 #### Wplace — Murilo Matsubara (2025)
 - Type: Platform & protocol · Substrate: Internet & platforms · Mechanisms: Rules & constraints, Currency & value, Co-authorship & derivatives
@@ -5699,8 +5753,8 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 
 - **Rhea Myers** (17) — Artist, writer and hacker. Artist, hacker and writer who has made blockchain artworks since 2011, including early smart-contract works and conceptual pieces about value and ownership. https://rhea.art/
 - **Jonas Lund** (14) — Artist. Swedish artist (born 1984) who makes systems, contracts and games about power, optimisation and the art market, from GPS-tracked paintings to a token that lets shareholders vote on his career. https://jonaslund.com
+- **Moniker** (13) — Interactive design studio. Interactive design studio founded in Amsterdam in 2012 by Luna Maurer, Roel Wouters and Jonathan Puckey, who left in 2016. It worked across websites, print, video, installation and performance until Maurer and Wouters closed it in 2023. https://studiomoniker.com
 - **Jack Butcher** (12) — Conceptual artist, founder of Visualize Value. Artist and founder of Visualize Value, known for works built from simple signs (a checkmark, a receipt, a trademark symbol). Since 2023 he has made editions whose images and supply are changed by collectors, often with developer Jalil Wahdatehagh. https://jack.art
-- **Moniker** (12) — Interactive design studio. Interactive design studio founded in Amsterdam in 2012 by Luna Maurer, Roel Wouters and Jonathan Puckey, who left in 2016. It worked across websites, print, video, installation and performance until Maurer and Wouters closed it in 2023. https://studiomoniker.com
 - **Mat Dryhurst** (11) — Artist, musician and researcher. Artist and researcher who works with Holly Herndon on AI and voice projects such as Holly+, and co-founded Spawning, which builds consent tools for AI training data.
 - **Sol LeWitt** (11) — Conceptual artist. American artist (1928–2007) and a founder of conceptual art. From 1968 he made about 1,350 wall drawings that exist as written instructions and diagrams, drawn on the wall by other people. https://www.cahiersdartinstitute.org/catalogues/sol-lewitt-wall-drawings/description
 - **Holly Herndon** (10) — Composer and artist. American composer and artist based in Berlin, with a PhD from Stanford's CCRMA. With Mat Dryhurst she makes works about AI, voice and collective training data, including PROTO, Holly+, xhairymutantx and The Call. https://holly.plus
@@ -5751,6 +5805,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Felix Gonzalez-Torres** (3) — Artist. Cuban-born American artist (1957–1996) known for candy spills and paper stacks that visitors may take from and that owners must replenish. https://www.felixgonzalez-torresfoundation.org/
 - **Furtherfield** (3) — Art gallery, lab and online community. Arts organisation founded in 1996 by Ruth Catlow and Marc Garrett, with a gallery and commons lab in Finsbury Park, London. It runs DECAL, its decentralised arts lab, and long-term projects on DAOs, voting and interspecies governance. https://www.furtherfield.org
 - **George Maciunas** (3) — Artist, designer and Fluxus organizer. Lithuanian-born American artist and designer (1931–1978) who named and organized Fluxus and designed its editions, boxes and kits.
+- **Greg Niemeyer** (3) — Data artist and professor. Swiss-trained data artist, Professor of Media Innovation in the Department of Art Practice at UC Berkeley and co-founder of the Berkeley Center for New Media. https://www.gregniemeyer.com/
 - **Jack Burnham** (3) — Artist, critic and curator. American artist and critic (1931–2019) who brought systems theory and cybernetics into art criticism in Artforum and curated the 1970 exhibition Software at the Jewish Museum.
 - **Jeremy Deller** (3) — Artist. British artist and Turner Prize winner (2004) who makes processions, re-enactments and public events with large casts of non-professionals. https://www.jeremydeller.org/
 - **Jonathan Puckey** (3) — Designer and developer. Designer who graduated in graphic design from the Gerrit Rietveld Academie in 2006, co-wrote the Conditional Design manifesto, co-founded Moniker in 2012 and left in 2016. He runs Studio Puckey, whose projects include Radio Garden and Pointer Pointer. https://puckey.studio
@@ -5843,6 +5898,7 @@ Books, anthologies and research programmes on blockchain art, DAOs and protocols
 - **Caleb Larsen** (1) — Artist working with networked objects and installation. American artist, originally trained as a painter, who makes installations and machines that act on networks and markets. His black box A Tool to Deceive and Slaughter has put itself up for sale on eBay since 2009.
 - **Carey Young** (1) — Artist. Artist born in Lusaka, Zambia, in 1970, with US and UK citizenship, who uses legal language, contracts and disclaimers as her material. https://www.careyyoung.com/
 - **Casey Pugh** (1) — Developer and filmmaker. American web developer and filmmaker who produced and edited Star Wars Uncut, which won a 2010 Emmy for interactive media.
+- **Cecilia Vicuña** (1) — Artist and poet. Chilean artist and poet, born in Santiago in 1948, a founding member of Artists for Democracy in London in 1974. She received the Golden Lion for lifetime achievement at the 2022 Venice Biennale. https://www.ceciliavicuna.com/
 - **Chenoe Hart** (1) — Architectural designer and writer. Researcher in the 2023 and 2024 Summer of Protocols cohorts. http://www.chenoehart.com
 - **Christian Wolff** (1) — Composer. American composer (born 1934), associated with John Cage and Morton Feldman, whose scores coordinate players through cues and listening.
 - **Cildo Meireles** (1) — Artist. Brazilian conceptual artist whose work since the late 1960s addresses circulation, value and political control, beginning under the military dictatorship.

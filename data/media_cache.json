@@ -8088,5 +8088,78 @@
   "ok": true,
   "type": "image",
   "content_type": "image/webp"
+ },
+ "video:vimeo:1242406386": {
+  "url": "https://vimeo.com/1242406386",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "1242406386",
+  "embeddable": true,
+  "title": "Solstice Bells Trailer 5.0",
+  "thumbnail": "https://i.vimeocdn.com/video/2220645140-a0e580a27fad02e6a16463bd84952fcf0f3052e3b27f0b163b21dde6d61b5b0b-d?f=webp&amp;region=us"
+ },
+ "img:https://solsticebells.org/assets/solstice-landscape-splash-2026-11-21.jpg": {
+  "url": "https://solsticebells.org/assets/solstice-landscape-splash-2026-11-21.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://images.squarespace-cdn.com/content/v1/5c01db6329711448140d245f/26132b00-24f2-4a0c-93ae-e7ebb3fb3106/bell_schedule_lat%2B37.77_dur600.png": {
+  "url": "https://images.squarespace-cdn.com/content/v1/5c01db6329711448140d245f/26132b00-24f2-4a0c-93ae-e7ebb3fb3106/bell_schedule_lat%2B37.77_dur600.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://www.suncarillon.org/img/screenshot.jpg": {
+  "url": "https://www.suncarillon.org/img/screenshot.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://bcnm.berkeley.edu/images/PSPv6Artboard.png?w=1245": {
+  "url": "https://bcnm.berkeley.edu/images/PSPv6Artboard.png?w=1245",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:youtube:rv8uA3bkyPc": {
+  "url": "https://www.youtube.com/watch?v=rv8uA3bkyPc",
+  "ok": true,
+  "platform": "youtube",
+  "id": "rv8uA3bkyPc",
+  "title": "polartide carillion",
+  "author": "Greg Niemeyer",
+  "thumbnail": "https://i.ytimg.com/vi/rv8uA3bkyPc/hqdefault.jpg"
+ },
+ "img:https://townsendcenter.berkeley.edu/sites/default/files/events/layered_venice-1.jpg": {
+  "url": "https://townsendcenter.berkeley.edu/sites/default/files/events/layered_venice-1.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://www.whitechapelgallery.org/wp-content/uploads/2026/08/Foraging-Quipu-Featured-image-1.png": {
+  "url": "https://www.whitechapelgallery.org/wp-content/uploads/2026/08/Foraging-Quipu-Featured-image-1.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "video:mp4:https://studiomoniker.com/videos/direct/342705219.hd.mp4": {
+  "url": "https://studiomoniker.com/videos/direct/342705219.hd.mp4",
+  "ok": true,
+  "platform": "mp4",
+  "id": "https://studiomoniker.com/videos/direct/342705219.hd.mp4",
+  "content_type": "video/mp4"
+ },
+ "img:https://m.itsnicethat.com/original_images/5d1c6cfb7fa44c48b9000076.jpg?class=w828": {
+  "url": "https://m.itsnicethat.com/original_images/5d1c6cfb7fa44c48b9000076.jpg?class=w828",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "ytmax:rv8uA3bkyPc": {
+  "url": "https://i.ytimg.com/vi/rv8uA3bkyPc/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }
